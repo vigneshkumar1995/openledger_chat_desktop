@@ -10,6 +10,7 @@
  */
 import http from "node:http";
 import { apiRequestGuard } from "../shared/web/lib/http/api-request-guard.js";
+import { COMPARE_MODELS, answerFeature, featureState } from "./mock-features.mjs";
 import { upstreamRouteAllowed } from "../shared/web/lib/auth/upstream-routes.js";
 
 const b64 = (v) => Buffer.from(JSON.stringify(v)).toString("base64url");
@@ -28,7 +29,7 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 export async function startMockBackend(port = 0) {
   const seen = []; // every request: { method, path, headers, cookie, bytes }
-  const state = { plan: "FREE", offline: false, chatWords: 12, chatDelay: 15, aborted: 0, oauth: "existing", refuseThreads: false };
+  const state = { plan: "FREE", offline: false, chatWords: 12, chatDelay: 15, aborted: 0, oauth: "existing", refuseThreads: false, ...featureState() };
   const ago = (days) => new Date(Date.now() - days * 86_400_000).toISOString();
   const thread = (id, title, days, rest = {}) => ({ id, title, last_run_at: ago(days), updated_at: ago(days), pinned: false, archived: false, folder: null, project_id: null, ...rest });
   state.threads = [thread("th-launch", "Launch plan research", 0), thread("th-budget", "Q1 budget comparison", 1, { folder: "Finance" }), thread("th-pinned", "Team offsite ideas", 4, { pinned: true }), thread("th-old", "Competitor notes", 40), thread("th-archived", "Old draft", 60, { archived: true })];
@@ -57,6 +58,10 @@ export async function startMockBackend(port = 0) {
     // ---- Clerk's native API
     if (path.startsWith("/v1/client")) return clerk({ req, res, url, path, body, json });
 
+    /* Before the generic answers, but never past the guard and allow-list below. */
+    const feature = () => state.features && answerFeature({ req, res, url, path, data: data(), state, origin: `http://${req.headers.host}`, signedIn, json });
+    if (!path.startsWith("/api/") && (await feature())) return;
+
     // ---- signed-out calls to Studio and the account API
     if (path === "/studio/proxyllm/guest-session") return json(200, { guest: true, apiKey: "guest-secret", models: MODELS.map((m) => m.id) });
     if (path === "/base/auth/oauth/exchange") return data().id_token === CLERK_JWT ? json(200, { data: { token: TOKEN, user_id: 7, is_new_user: false } }) : json(401, { message: "Unknown identity." });
@@ -80,7 +85,8 @@ export async function startMockBackend(port = 0) {
       }
       return json(200, { signedIn, label: signedIn ? "test@example.com" : null });
     }
-    if (path === "/api/models") return json(200, { models: MODELS, degraded: false });
+    if (path === "/api/models") return json(200, { models: state.features ? [...MODELS, ...COMPARE_MODELS] : MODELS, degraded: false });
+    if (!path.startsWith("/api/upstream/") && (await feature())) return;
     if (path === "/api/chat") return chat({ req, res });
 
     const upstream = /^\/api\/upstream\/([a-z]+)(\/.*)$/.exec(path);
@@ -88,6 +94,7 @@ export async function startMockBackend(port = 0) {
       if (!upstreamRouteAllowed(upstream[1], req.method, upstream[2])) return json(404, { code: "not_found" });
       if (!signedIn) return json(401, { code: "unauthenticated", message: "Sign in to continue." });
       if (body.length === 0 && req.headers["transfer-encoding"]) return json(411, { code: "length_required" });
+      if (await feature()) return;
       const threads = /^\/agentic\/threads(?:\/([^/]+))?$/.exec(upstream[2]);
       if (threads) return threadsReply({ method: req.method, id: threads[1], url, patch: data(), json });
       return upstreamReply(upstream[2], json);

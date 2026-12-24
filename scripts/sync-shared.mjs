@@ -96,7 +96,7 @@ function sourceCommit() {
 }
 
 /** A partial trace must never look like a small, successful sync. */
-const EXPECTED = ["components/chat/chat-screen.jsx", "components/agentic-v2/agentic-v2-screen.jsx", "components/tools-hub/workspaces/index.jsx", "components/subscription/subscription-plans.jsx", "lib/chat/conversation-repository.js"];
+const EXPECTED = ["components/chat/chat-screen.jsx", "components/agentic-v2/agentic-v2-screen.jsx", "components/tools-hub/workspaces/index.jsx", "components/subscription/subscription-plans.jsx", "components/council/council-screen.jsx", "components/souls/directory.jsx", "components/agentic-v2/library-screen.jsx", "components/feed/feed.jsx", "lib/chat/conversation-repository.js"];
 const files = ["app/globals.css", ...(await trace()), ...publicFiles()];
 const absent = EXPECTED.filter((f) => !files.includes(f));
 if (absent.length) {

@@ -218,9 +218,20 @@ describe("frame", () => {
     ["/ai-tools", "tools", true, null],
     ["/ai-tools/ai-humanizer", "tools", true, "tool"],
     ["/history", "history", true, null],
+    ["/compare-mode", "compare", true, null],
+    ["/compare/abc", "compare", true, null],
+    ["/soul", "souls", true, null],
+    ["/soul/emma/t1", "souls", true, "agentic"],
+    ["/library", "library", true, null],
+    ["/feed", "feed", true, null],
+    ["/agentic-chat/scheduled", "scheduled", true, null],
     ["/credits", "plans", true, null],
     ["/login", "account", false, null],
   ])("%s", (p, area, sidebar, details) => expect(viewFor(p)).toEqual({ area, sidebar, details }));
+  it("reads the open chat from every kind of address, and only from those", () => {
+    expect(["/chat/a", "/agentic-chat/a", "/compare/a", "/soul/emma/a"].map(chatIdIn)).toEqual(["a", "a", "a", "a"]);
+    expect(["/chat", "/compare-mode", "/soul/emma", "/agentic-chat/scheduled", "/agentic-chat/connectors", "/library"].map(chatIdIn)).toEqual([null, null, null, null, null, null]);
+  });
   it("knows an empty new chat", () => {
     expect(["/chat", "/chat/", "/agentic-chat", "/quick-chat"].every(isStart)).toBe(true);
     expect(["/chat/a", "/agentic-chat/connectors", "/ai-tools"].some(isStart)).toBe(false);

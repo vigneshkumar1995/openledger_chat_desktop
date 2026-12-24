@@ -43,7 +43,7 @@ async function run() {
   let pendingLink = deepLinkIn(process.argv);
 
   registerLinkScheme();
-  const windows = createWindowManager({ config, prefs, log, isQuitting: () => quitting });
+  const windows = createWindowManager({ config, prefs, log, isQuitting: () => quitting, onStay: () => (quitting = false) });
   const command = (c) => {
     windows.show();
     windows.send(IPC.COMMAND, c);

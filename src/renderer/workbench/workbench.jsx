@@ -84,7 +84,7 @@ function Frame({ children }) {
       ) : view.sidebar ? <PeekSidebar area={view.area} width={layout.sidebar} /> : null}
       <div className="relative flex min-w-0 flex-1 flex-col">
         <Header view={view} sidebar={fit.sidebar > 0} details={fit.inspector > 0} />
-        <main data-pane="main" tabIndex={-1} data-wide={layout.wide || undefined} className="wb-main">{children}</main>
+        <main data-pane="main" tabIndex={-1} data-area={view.area} data-wide={layout.wide || undefined} className="wb-main">{children}</main>
         {view.area === "chat" || view.area === "agentic" ? <StartPanel /> : null}
         <Toast />
       </div>
@@ -118,13 +118,14 @@ function PeekSidebar({ area, width }) {
   );
 }
 
-const AREAS = { chat: "New chat", agentic: "New agentic chat", tools: "AI Tools", history: "History", connections: "Connected apps", plans: "Credits", account: "HeyOpen" };
+const AREAS = { compare: "Compare", souls: "Souls", library: "Library", feed: "Community Feed", scheduled: "Scheduled", notes: "Meeting notes", styles: "Photo styles", rooms: "Team chats", chat: "New chat", agentic: "New agentic chat", tools: "AI Tools", history: "History", connections: "Connected apps", plans: "Credits", account: "HeyOpen" };
+const CHATS = new Set(["chat", "agentic", "compare", "souls"]);
 /** { name, chat, tool }: the window's name, and what the header shows. Pages carry their own title. */
 function useTitle(area) {
   const pathname = usePathname();
   const { rows, activeId } = useHistoryList();
   const localize = useToolText();
-  const chat = area === "chat" || area === "agentic" ? rows.find((r) => r.id === activeId)?.title : null;
+  const chat = CHATS.has(area) ? rows.find((r) => r.id === activeId)?.title : null;
   const found = area === "tools" ? findTool(pathname.split("/")[2] ?? "") : null;
   const tool = found ? localize(found).name : null;
   return { chat, tool, name: chat || tool || AREAS[area] };

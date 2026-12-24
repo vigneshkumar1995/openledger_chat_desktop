@@ -39,6 +39,15 @@ html[data-platform="darwin"] :is(.wb-side-head, .wb-header[data-alone]) { paddin
 .wb-sidebar { background: var(--wb-side-bg); }
 .wb-place { min-height: 32px; }
 .wb-place kbd { opacity: 0; }
+.wb-place[data-inner] { padding-left: 20px; }
+/* The chats scroll under the places. In a short window that would leave them no room, so everything scrolls together. */
+.wb-side-body { display: flex; flex: 1; flex-direction: column; min-height: 0; }
+@media (max-height: 700px) {
+  .wb-side-body { overflow-y: auto; }
+  .wb-side-body > * { flex: none; overflow: visible; }
+}
+.wb-more[aria-expanded="false"] > svg { transform: rotate(-90deg); }
+.wb-more:disabled { color: inherit; }
 .wb-place:is(:hover, :focus-visible) kbd { opacity: 1; }
 .wb-fade { flex: 1; min-width: 0; overflow: hidden; white-space: nowrap; mask-image: linear-gradient(to right, #000 calc(100% - 24px), transparent); }
 .wb-account { min-height: 36px; }

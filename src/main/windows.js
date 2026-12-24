@@ -1,6 +1,6 @@
 /** The app's windows, and what they may open or navigate to. */
 import path from "node:path";
-import { BrowserWindow, Menu, clipboard, screen, shell } from "electron";
+import { BrowserWindow, Menu, clipboard, dialog, screen, shell } from "electron";
 import { isWebsitePath } from "../common/web-paths.js";
 import { APP_ORIGIN } from "./app-protocol.js";
 
@@ -30,7 +30,7 @@ export function classifyUrl(raw) {
   return ["https:", "mailto:"].includes(url.protocol) ? "external" : "blocked";
 }
 
-export function createWindowManager({ config, prefs, log, isQuitting }) {
+export function createWindowManager({ config, prefs, log, isQuitting, onStay = () => {} }) {
   const open = new Set();
   let checkoutOpened = false;
 
@@ -98,6 +98,14 @@ export function createWindowManager({ config, prefs, log, isQuitting }) {
     };
     webContents.on("will-navigate", guard);
     webContents.on("will-redirect", guard);
+    /* The page asks to stay while an answer is being written. A browser would put the question itself; Electron
+       only refuses to close, so without this Quit does nothing and says nothing. It must be answered at once. */
+    webContents.on("will-prevent-unload", (event) => {
+      win.show();
+      const choice = dialog.showMessageBoxSync(win, { type: "question", message: "An answer is still being written", detail: "If you leave now, it may be lost.", buttons: ["Leave", "Stay"], defaultId: 1, cancelId: 1, noLink: true });
+      if (choice === 0) event.preventDefault(); // allows the page to close
+      else onStay();
+    });
     webContents.on("context-menu", (_e, params) => contextMenu(webContents, params));
     webContents.on("render-process-gone", (_e, details) => {
       log.error("window crashed", details.reason);

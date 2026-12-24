@@ -28,6 +28,11 @@ export async function launch({ backend, profile } = {}) {
       globalThis.asked.push({ kind: "dialog", message: options.message, buttons: options.buttons });
       return { response: options.buttons.indexOf(globalThis.answers.shift() ?? "Cancel") };
     };
+    /* Unless a test says otherwise a window may close, or a test that ends mid-answer could never quit. */
+    dialog.showMessageBoxSync = (_window, options) => {
+      globalThis.asked.push({ kind: "dialog", message: options.message, buttons: options.buttons });
+      return Math.max(0, options.buttons.indexOf(globalThis.answers.shift() ?? options.buttons[0]));
+    };
     const build = Menu.buildFromTemplate;
     Menu.buildFromTemplate = (template) => {
       const flat = (items) => items.flatMap((i) => (i.submenu ? flat(i.submenu) : [i]));

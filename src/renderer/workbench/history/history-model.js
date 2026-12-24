@@ -1,5 +1,5 @@
 /** Pure history logic: groups for the sidebar, filtering and sorting for the History screen. */
-import { KIND_AGENTIC, KIND_QUICK, withCreatedFolders } from "@/lib/chat/unified-history";
+import { KIND_AGENTIC, KIND_COMPARE, KIND_QUICK, withCreatedFolders } from "@/lib/chat/unified-history";
 
 const DAY = 86_400_000;
 const startOfDay = (time) => new Date(time).setHours(0, 0, 0, 0);
@@ -11,7 +11,7 @@ export function ageGroup(at, now = Date.now()) {
   if (days < 7) return "Previous 7 days";
   return "Older";
 }
-const KINDS = { all: null, chat: KIND_QUICK, agentic: KIND_AGENTIC };
+const KINDS = { all: null, chat: KIND_QUICK, agentic: KIND_AGENTIC, compare: KIND_COMPARE };
 
 export function filterRows(rows, { kind = "all", text = "", archived = false } = {}) {
   const words = text.trim().toLowerCase().split(/\s+/).filter(Boolean);

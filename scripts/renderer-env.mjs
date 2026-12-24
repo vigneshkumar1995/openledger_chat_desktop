@@ -57,6 +57,8 @@ export function rendererDefines(config, mode) {
 export const PUBLIC_LINK_FILES = Object.freeze([
   "components/chat/chat-screen.jsx",
   "components/agentic-v2/share-dialog.jsx",
+  "components/souls/directory.jsx",
+  "lib/referral/store.js",
 ]);
 export function rewritePublicLinks(relative, code) {
   if (!PUBLIC_LINK_FILES.includes(relative)) return null;

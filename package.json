@@ -23,7 +23,7 @@
     "mock": "node tests/mock-backend.mjs 4010",
     "start:mock": "node scripts/start-mock.mjs",
     "test": "vitest run",
-    "test:e2e": "node --test --test-reporter=spec --test-concurrency=1 tests/e2e/app.test.mjs tests/e2e/workbench.test.mjs",
+    "test:e2e": "node --test --test-reporter=spec --test-concurrency=1 tests/e2e/app.test.mjs tests/e2e/workbench.test.mjs tests/e2e/features.test.mjs",
     "test:packaged": "node scripts/smoke-packaged.mjs",
     "test:all": "npm test && npm run build && npm run test:e2e",
     "package": "npm run build && electron-builder --config electron-builder.config.cjs --dir --publish never",

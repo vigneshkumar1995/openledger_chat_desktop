@@ -1,7 +1,6 @@
 /** Search: chats (titles and messages), tools, settings and commands in one box. Tab narrows it to one type. */
 import { useEffect, useMemo, useRef, useState } from "react";
-import { Bot, Command, CornerDownLeft, LayoutGrid, MessageSquare, X } from "lucide-react";
-import { KIND_AGENTIC } from "@/lib/chat/unified-history";
+import { Command, CornerDownLeft, LayoutGrid, X } from "lucide-react";
 import { createDeviceRepository } from "@/lib/agentic-v2/thread-repository";
 import { agenticApi } from "@/lib/agentic-v2/agentic-api";
 import { searchAgenticThreads } from "@/lib/agentic-v2/sidebar-search";
@@ -11,6 +10,7 @@ import { COMMANDS, keysLabel } from "../../common/commands.js";
 import { allTools, useToolText } from "../app/tools-catalog";
 import { runCommand } from "./command-runner";
 import { go, openRow, useHistoryList } from "./history/history-provider";
+import { kindIcon } from "./history/chat-kind";
 import { timeLabel } from "./history/history-model";
 import { moveIndex } from "./list-keys";
 import { rank, score } from "./palette-model";
@@ -84,7 +84,7 @@ function Search({ commandsOnly }) {
   const sections = useMemo(() => {
     const known = new Map(history.rows.map((r) => [r.id, r]));
     const titled = new Set(history.rows.filter((r) => score(query, r.title)).map((r) => r.id));
-    const chat = (r) => ({ id: r.key, label: r.title || "Untitled", icon: r.kind === KIND_AGENTIC ? Bot : MessageSquare, side: timeLabel(r.at), run: (o) => openRow(r, o) });
+    const chat = (r) => ({ id: r.key, label: r.title || "Untitled", icon: kindIcon(r.kind), side: timeLabel(r.at), run: (o) => openRow(r, o) });
     const every = [
       { id: "chats", label: query ? "Chats" : "Recents", initial: 7, items: history.rows.filter((r) => query || !r.archived).map(chat) },
       { id: "messages", type: "chats", label: "In messages", items: hits.filter((h) => known.has(h.id) && !titled.has(h.id)).map((h) => ({ ...chat(known.get(h.id)), id: `m:${h.id}`, hint: plain(h.snippet), found: true })) },

@@ -85,8 +85,8 @@ describe("guest", () => {
     await t.go("/terms");
     await until(async () => (await t.opened()).some((u) => u.endsWith("/terms")), "terms in the browser");
     const before = await t.page.evaluate(() => location.pathname);
-    await t.go("/soul");
-    await until(async () => (await t.opened()).some((u) => u.endsWith("/soul")), "a feature outside the app in the browser");
+    await t.go("/agents");
+    await until(async () => (await t.opened()).some((u) => u.endsWith("/agents")), "a feature outside the app in the browser");
     assert.equal(await t.page.evaluate(() => location.pathname), before);
   });
   it("nothing in the UI logged a crash", () => {
@@ -239,6 +239,22 @@ describe("signed in", () => {
     await text(t.page.getByTestId("chat-list"), "Hello from the test");
     await t.go("/settings/desktop");
     await until(async () => (await t.page.getByRole("switch", { name: "Notifications" }).getAttribute("aria-checked")) === "false", "the saved switch");
+  });
+  it("quitting while an answer is being written asks first, and does what you say", async () => {
+    const own = await launch();
+    own.server.state.chatWords = 2000;
+    await own.page.locator('[data-pane="main"]').locator("textarea:visible, [contenteditable=true]:visible").last().fill("A long one");
+    await own.page.keyboard.press("Enter");
+    await own.page.getByText(/word5 /).waitFor();
+    await own.answer("Stay");
+    await own.app.evaluate(({ app }) => app.quit());
+    await until(async () => (await own.asked()).some((a) => a.message === "An answer is still being written"), "the question");
+    await until(async () => /word60 /.test(await own.page.locator('[data-pane="main"]').innerText()), "the answer goes on");
+    const closed = own.app.waitForEvent("close");
+    await own.answer("Leave");
+    await own.app.evaluate(({ app }) => app.quit()).catch(() => {});
+    await closed;
+    await own.server.close();
   });
   it("signing out clears the session here and at the backend", async () => {
     await t.page.getByRole("button", { name: "Close settings" }).click();

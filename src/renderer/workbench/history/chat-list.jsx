@@ -1,11 +1,11 @@
 /** The sidebar's chats: pinned, folders, recents. Keyboard, right-click and drag to a folder. */
 import { useMemo, useRef, useState } from "react";
-import { Bot, ChevronDown, FolderPlus, MessageSquare } from "lucide-react";
-import { KIND_AGENTIC } from "@/lib/chat/unified-history";
+import { ChevronDown, FolderPlus } from "lucide-react";
 import { useStorageNotice } from "@/lib/chat/storage-notice";
 import { askText } from "../ask-text";
 import { IconButton } from "../controls";
 import { moveFocus } from "../list-keys";
+import { KindIcon, kindName } from "./chat-kind";
 import { chatMenu, deleteRows } from "./history-actions";
 import { filterRows, sidebarGroups } from "./history-model";
 import { go, openRow, useHistoryList } from "./history-provider";
@@ -96,7 +96,7 @@ export function ChatList() {
                 key={row.key}
                 role="treeitem"
                 data-item
-                aria-label={`${row.title || "Untitled"}, ${row.kind === KIND_AGENTIC ? "Agentic" : "Quick"}`}
+                aria-label={`${row.title || "Untitled"}, ${kindName(row.kind)}`}
                 aria-selected={row.id === history.activeId}
                 tabIndex={row.key === tabStop ? 0 : -1}
                 title={row.title}
@@ -111,7 +111,7 @@ export function ChatList() {
                   void menu([row]);
                 }}
               >
-                {row.kind === KIND_AGENTIC ? <Bot aria-hidden /> : <MessageSquare aria-hidden />}
+                <KindIcon kind={row.kind} />
                 <span className="wb-fade">{row.title || "Untitled"}</span>
               </div>
             ),

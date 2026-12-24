@@ -7,7 +7,7 @@
  * that a focused text field keeps for itself.
  */
 export const COMMANDS = Object.freeze([
-  { id: "chat.new", label: "New chat", group: "File", keys: "CmdOrCtrl+N" }, // in whichever mode is showing,
+  { id: "chat.new", label: "New chat", group: "File", keys: "CmdOrCtrl+N" }, // of whichever kind is showing
   { id: "agentic.new", label: "New agentic chat", group: "File", keys: "CmdOrCtrl+Shift+N" },
   { id: "window.new", label: "Open in new window", group: "File", keys: "CmdOrCtrl+Shift+O" },
   { id: "settings.open", label: "Settings", group: "File", keys: "CmdOrCtrl+," },
@@ -27,6 +27,13 @@ export const COMMANDS = Object.freeze([
   { id: "go.tools", label: "AI Tools", group: "Go", keys: "CmdOrCtrl+3" },
   { id: "go.history", label: "History", group: "Go", keys: "CmdOrCtrl+4" },
   { id: "go.connections", label: "Connected apps", group: "Go", keys: "CmdOrCtrl+5" },
+  { id: "go.compare", label: "Compare", group: "Go", keys: "CmdOrCtrl+6" },
+  { id: "go.souls", label: "Souls", group: "Go", keys: "CmdOrCtrl+7" },
+  { id: "go.library", label: "Library", group: "Go", keys: "CmdOrCtrl+8" },
+  { id: "go.feed", label: "Community Feed", group: "Go", keys: "CmdOrCtrl+9" },
+  { id: "go.scheduled", label: "Scheduled", group: "Go" },
+  { id: "go.notes", label: "Meeting notes", group: "Go" },
+  { id: "go.styles", label: "Photo styles", group: "Go" },
   { id: "go.plans", label: "Plans and billing", group: "Go" },
   { id: "go.account", label: "Account", group: "Go" },
   { id: "chat.next", label: "Next chat", group: "Go", keys: "Ctrl+Tab" },

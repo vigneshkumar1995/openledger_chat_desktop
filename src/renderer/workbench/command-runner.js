@@ -4,7 +4,7 @@
  * arrival within DOUBLE_MS from the other source is the same press.
  */
 import { themeStore } from "@/lib/theme";
-import { KIND_AGENTIC, KIND_QUICK } from "@/lib/chat/unified-history";
+import { KIND_AGENTIC, KIND_COMPARE, KIND_QUICK } from "@/lib/chat/unified-history";
 import { getSnapshot } from "@desktop/next/location-store";
 import { commandForEvent } from "../../common/commands.js";
 import { go, openRow, startNew } from "./history/history-provider";
@@ -29,10 +29,11 @@ function step(by) {
   openRow(rows[at < 0 ? 0 : (at + by + rows.length) % rows.length]);
 }
 
+const NEW = { chat: KIND_QUICK, agentic: KIND_AGENTIC, compare: KIND_COMPARE };
 /* Read from the address: the stored mode follows a moment later, and keys can come faster than that. */
 function currentMode() {
   const { area } = viewFor(window.location.pathname);
-  return area === "chat" || area === "agentic" ? area : layoutStore.get().mode;
+  return Object.hasOwn(NEW, area) ? area : layoutStore.get().mode;
 }
 function showMode(mode, to) {
   layoutStore.set({ mode });
@@ -40,7 +41,7 @@ function showMode(mode, to) {
 }
 
 const RUN = {
-  "chat.new": () => startNew(currentMode() === "agentic" ? KIND_AGENTIC : KIND_QUICK),
+  "chat.new": () => startNew(NEW[currentMode()]),
   "agentic.new": () => startNew(KIND_AGENTIC),
   "window.new": () => window.heyopen.openWindow(getSnapshot().href),
   "settings.open": () => openSettings(),
@@ -57,6 +58,14 @@ const RUN = {
   "go.agentic": () => showMode("agentic", "/agentic-chat"),
   "go.tools": () => go("/ai-tools"),
   "go.history": () => go("/history"),
+  /* From an open comparison this starts the next one, as the web's menu does. */
+  "go.compare": () => startNew(KIND_COMPARE),
+  "go.souls": () => go("/soul"),
+  "go.library": () => go("/library"),
+  "go.feed": () => go("/feed"),
+  "go.scheduled": () => go("/agentic-chat/scheduled"),
+  "go.notes": () => go("/agentic-chat/notes"),
+  "go.styles": () => go("/agentic-chat/styles"),
   "go.plans": () => openPlans(),
   "go.account": () => openSettings("account"),
   "go.connections": () => go("/agentic-chat/connectors"),

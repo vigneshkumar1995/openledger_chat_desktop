@@ -10,7 +10,8 @@ export function focusComposer() {
   return Boolean(box);
 }
 export function focusPageSearch() {
-  const box = [...document.querySelectorAll('[data-pane="main"] [data-page-search]')].find(visible);
+  /* Our own pages mark their search box; the shared Library and Souls pages have one each. */
+  const box = [...document.querySelectorAll('[data-pane="main"] :is([data-page-search], [data-testid="library-filters"] input, [data-testid="souls-search"])')].find(visible);
   box?.focus();
   box?.select();
   return Boolean(box);

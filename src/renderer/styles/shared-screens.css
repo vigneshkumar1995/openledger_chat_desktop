@@ -57,3 +57,14 @@
 .wb-plans .sp-btn.acc { background: var(--color-brand, #f16622); box-shadow: none; }
 .wb-plans .sp-card .sp-pinc { margin-top: 18px; padding-top: 16px; font-size: 14px; }
 .wb-plans .sp-pf2 li { font-size: 13px; }
+
+/* ---- pages that are not a chat: the shared pages take the same column, title and spacing as ours */
+.wb-shared .max-w-5xl { max-width: 1000px; padding: 20px 32px 48px; }
+.wb-shared h1 { font: inherit; font-size: 22px; font-weight: 600; letter-spacing: -0.01em; }
+.wb-shared [data-testid="v2-page-back"] { display: none; } /* the sidebar is always there */
+.wb-shared [role="tablist"] { flex-wrap: wrap; }
+.wb-page-wide { max-width: 1400px; }
+.wb-page-sub { margin: 2px 0 20px; color: var(--text-secondary); }
+/* Titles in the start screen's type, not the website's display face. */
+.wb-main[data-area="compare"] h1.font-display, .souls-hub h1.font-display { font-family: inherit; font-size: 30px; font-weight: 500; letter-spacing: -0.02em; line-height: 1.3; }
+.souls-hub .souls { padding-top: 24px; }

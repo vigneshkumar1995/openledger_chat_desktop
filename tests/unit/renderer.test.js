@@ -27,11 +27,21 @@ describe("routes", () => {
     expect(matchRoute("/agentic-chat/connectors").route.path).toBe("/agentic-chat/connectors");
     expect(matchRoute("/agentic-chat/studio/image").route.redirect({})).toBe("/agentic-chat");
     expect(matchRoute("/account").route.redirect({})).toBe("/settings/account");
+    for (const page of ["scheduled", "notes", "styles"]) expect(matchRoute(`/agentic-chat/${page}`).route.path).toBe(`/agentic-chat/${page}`);
+    const souls = matchRoute("/agentic-chat/souls/emma/t1");
+    expect(souls.route.redirect(souls.params)).toBe("/soul/emma/t1");
     expect(matchRoute("/desktop-preferences").route.redirect({})).toBe("/settings/desktop");
   });
-  it.each(["/terms", "/blog/post", "/models/x", "/pricing", "/share/abc", "/compare", "/soul/ada", "/library", "/feed", "/agents", "/agentic-chat/notes", "/agentic-chat/rooms"])("%s stays on the website", (p) => expect(isWebsitePath(p)).toBe(true));
+  it("a new comparison and a saved one are one screen, so a running answer survives the change of address", () => {
+    expect(matchRoute("/compare-mode").route.key).toBe(matchRoute("/compare/abc").route.path);
+  });
+  it("a Soul's address must name one, and Team chats need their flag", () => {
+    expect(matchRoute("/soul/emma-english-teacher/t1").params).toEqual({ slug: "emma-english-teacher", threadId: "t1" });
+    for (const p of ["/soul/Not%20One", "/soul/..%2Fx", "/soul/emma/a%2Fb", "/agentic-chat/rooms", "/agentic-chat/rooms/aaaaaaaa-0000-4000-8000-000000000001"]) expect(matchRoute(p), p).toBeNull();
+  });
+  it.each(["/terms", "/blog/post", "/models/x", "/pricing", "/share/abc", "/agents", "/discover", "/compare-ai-models"])("%s stays on the website", (p) => expect(isWebsitePath(p)).toBe(true));
   it("no app screen is also a website path", () => {
-    for (const p of ["/chat", "/agentic-chat", "/agentic-chat/abc", "/agentic-chat/connectors", "/ai-tools", "/history", "/settings", "/account", "/subscription", "/credits", "/login"]) expect(isWebsitePath(p)).toBe(false);
+    for (const p of ["/chat", "/agentic-chat", "/agentic-chat/abc", "/agentic-chat/connectors", "/ai-tools", "/history", "/settings", "/account", "/subscription", "/credits", "/login", "/compare", "/compare/abc", "/compare-mode", "/soul/emma", "/library", "/feed", "/community-feed", "/agentic-chat/notes", "/agentic-chat/scheduled", "/agentic-chat/styles"]) expect(isWebsitePath(p)).toBe(false);
   });
 });
 
@@ -79,8 +89,8 @@ describe("history", () => {
   it("a feature left on the website opens there, and the app stays where it is", () => {
     const open = vi.spyOn(window, "open").mockImplementation(() => null);
     navigate("/chat");
-    navigate("/soul/ada");
-    expect(open.mock.calls.at(-1)[0]).toMatch(/^https:\/\/.+\/soul\/ada$/);
+    navigate("/agents/chat");
+    expect(open.mock.calls.at(-1)[0]).toMatch(/^https:\/\/.+\/agents\/chat$/);
     expect(window.location.pathname).toBe("/chat");
   });
   it("another site opens outside", () => {

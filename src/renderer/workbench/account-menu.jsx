@@ -2,8 +2,9 @@
 import { useEffect, useRef, useState } from "react";
 import { useSelector } from "react-redux";
 import { useTranslation } from "react-i18next";
-import { ArrowUpRight, ChartNoAxesColumn, ChevronDown, CircleArrowUp, CircleHelp, Globe, Keyboard, LogOut, Settings, UserRound } from "lucide-react";
+import { ArrowUpRight, ChartNoAxesColumn, ChevronDown, CircleArrowUp, CircleHelp, Gift, Globe, Keyboard, LogOut, Settings, UserRound } from "lucide-react";
 import { useDisplayIdentity } from "@/components/auth/use-display-name";
+import { InvitePanel } from "@/components/referral/invite-panel";
 import { useWalletSession } from "@/components/providers/wallet-session-provider";
 import { planName } from "@/lib/billing/plans";
 import { formatCreditsCompact } from "@/lib/billing/usage";
@@ -27,6 +28,7 @@ export function AccountMenu() {
   const { signedIn, plan } = useAccess();
   const { performLogout } = useWalletSession();
   const [open, setOpen] = useState(false);
+  const [inviting, setInviting] = useState(false);
   const root = useRef(null);
   const button = useRef(null);
 
@@ -58,6 +60,7 @@ export function AccountMenu() {
     { icon: Keyboard, label: "Keyboard shortcuts", side: keysOf("help.shortcuts"), run: () => runCommand("help.shortcuts") },
     { icon: CircleHelp, label: "Help center", side: <ArrowUpRight aria-label="opens in your browser" />, run: () => go("/help") },
     null,
+    { icon: Gift, label: "Invite friends", run: () => setInviting(true) },
     { icon: CircleArrowUp, label: "Plans", run: () => go("/subscription") },
     null,
     { icon: LogOut, label: t("chat:account.logOut", "Log Out"), run: () => whenLogoutAllowed(() => performLogout()) },
@@ -75,6 +78,7 @@ export function AccountMenu() {
   };
   return (
     <div ref={root} className="relative">
+      <InvitePanel open={inviting} onClose={() => setInviting(false)} />
       {open ? (
         <div role="menu" aria-label="Account" className="wb-menu" onKeyDown={onKeyDown}>
           <p className="truncate px-2 pb-1 pt-0.5 text-xs text-muted">{name}</p>

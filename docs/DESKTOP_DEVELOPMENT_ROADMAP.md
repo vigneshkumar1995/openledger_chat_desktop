@@ -25,6 +25,7 @@ Window, menu, tray, updates: independent of the screens
 | 13 | Auto-update | Medium | Medium | `updater.js` | An old build updates itself | Built; needs a host and signed builds |
 | 14 | Desktop workbench: panes, commands, palette, history, inspector, windows | High | High | `src/renderer/workbench`, `src/common` | Keyboard and mouse tests pass | Done on Linux; macOS and Windows check open |
 | 16 | One sidebar, dialogs for settings and plans, shared page layout | High | Medium | `src/renderer/workbench`, `styles` | Reviewed on each OS, then merged to `main` | Built on branch `redesign/desktop-layout` |
+| 17 | Compare, Souls, Library, Community Feed and the other web features | High | Medium | `screens/features.jsx`, `workbench/history` | Live check of each | Built; live check open |
 | 15 | Translate the frame | Medium | Low | `workbench`, `commands.js` | Seven languages | Not started |
 
 ## Testing strategy

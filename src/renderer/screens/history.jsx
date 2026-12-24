@@ -1,7 +1,7 @@
 /** Every chat in a table: sort, multi-select, and act on many at once. */
 import { useMemo, useRef, useState } from "react";
-import { ArrowDown, ArrowUp, Bot, MessageSquare, Pin } from "lucide-react";
-import { KIND_AGENTIC } from "@/lib/chat/unified-history";
+import { ArrowDown, ArrowUp, Pin } from "lucide-react";
+import { KindIcon, kindName } from "../workbench/history/chat-kind";
 import { chatMenu, deleteRows } from "../workbench/history/history-actions";
 import { filterRows, selectWith, sortRows, timeLabel } from "../workbench/history/history-model";
 import { RenameField } from "../workbench/history/chat-list";
@@ -11,7 +11,7 @@ import { Page, SearchBox, Tabs } from "../workbench/controls";
 import { moveIndex } from "../workbench/list-keys";
 
 const COLUMNS = [["title", "Name"], ["kind", "Kind"], ["folder", "Folder"], ["at", "Last active"]];
-const VIEWS = [["all", "All"], ["chat", "Quick"], ["agentic", "Agentic"], ["archived", "Archived"]];
+const VIEWS = [["all", "All"], ["chat", "Quick"], ["agentic", "Agentic"], ["compare", "Compare"], ["archived", "Archived"]];
 
 export default function HistoryScreen() {
   const history = useHistoryList();
@@ -105,7 +105,7 @@ export default function HistoryScreen() {
                     }} />
                   ) : <span className="flex items-center gap-2">{row.pinned ? <Pin aria-label="Pinned" /> : null}<span className="truncate">{row.title || "Untitled"}</span></span>}
                 </td>
-                <td><span className="flex items-center gap-2">{row.kind === KIND_AGENTIC ? <><Bot aria-hidden />Agentic</> : <><MessageSquare aria-hidden />Quick</>}</span></td>
+                <td><span className="flex items-center gap-2"><KindIcon kind={row.kind} />{kindName(row.kind)}</span></td>
                 <td>{row.folder}</td>
                 <td className="tabular-nums">{timeLabel(row.at)}</td>
               </tr>

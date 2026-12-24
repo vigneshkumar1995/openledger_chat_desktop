@@ -1,0 +1,71 @@
+/* Octo, the "working" indicator, for team rooms. The same keyframes as the
+ * UI update's app/globals.css `octo-*` (components/chat/octo-loader.jsx),
+ * kept in a module here because this branch doesn't have them yet.
+ * Transform and opacity only (compositor), and still under reduced motion. */
+.sway {
+  display: inline-flex;
+  transform-origin: 50% 90%;
+  animation: octoSway 1.4s ease-in-out infinite;
+}
+.bob {
+  display: inline-flex;
+  transform-origin: 50% 100%;
+  animation: octoBob 0.7s ease-in-out infinite;
+}
+.dot {
+  display: inline-block;
+  width: 5px;
+  height: 5px;
+  border-radius: 9999px;
+  background: #e8582a;
+  opacity: 0.3;
+  transform: scale(0.85);
+  animation: octoDot 1.4s ease-in-out infinite;
+}
+@keyframes octoSway {
+  0%,
+  100% {
+    transform: rotate(0deg);
+  }
+  25% {
+    transform: rotate(8deg);
+  }
+  75% {
+    transform: rotate(-8deg);
+  }
+}
+@keyframes octoBob {
+  0%,
+  100% {
+    transform: translateY(0) scaleY(0.95);
+  }
+  50% {
+    transform: translateY(-2px) scaleY(1);
+  }
+}
+@keyframes octoDot {
+  0% {
+    opacity: 0.3;
+    transform: translateY(0) scale(0.85);
+  }
+  17.5% {
+    opacity: 1;
+    transform: translateY(-3px) scale(1.1);
+  }
+  35%,
+  100% {
+    opacity: 0.3;
+    transform: translateY(0) scale(0.85);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sway,
+  .bob,
+  .dot {
+    animation: none;
+  }
+  .dot {
+    opacity: 0.6;
+    transform: none;
+  }
+}

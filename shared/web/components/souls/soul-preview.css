@@ -1,0 +1,18 @@
+/*
+ * The only Soul catalog styles Tailwind can't say cleanly: the profile sheet's
+ * entrance keyframes (used through `animate-[soul-slide-in_…]` in
+ * components/souls/directory.jsx). Everything else on /soul is Tailwind.
+ */
+
+@keyframes soul-slide-in {
+  from {
+    transform: translateX(40px);
+    opacity: 0;
+  }
+}
+@keyframes soul-slide-up {
+  from {
+    transform: translateY(60px);
+    opacity: 0;
+  }
+}

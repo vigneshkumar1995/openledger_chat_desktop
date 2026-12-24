@@ -2,7 +2,7 @@
 
 Source of truth for what the desktop app contains. Based on the web app's source on 24 December 2026 (branch `other/ui-feedback`): 87 page routes, 116 files under `app/api`.
 
-**Rule used (owner's decision, 24 December 2026):** the desktop app has seven features: chat, agentic chat, tools, history, sign-in, subscriptions and settings. The web app is a reference for behaviour, not for layout. Everything else stays on the website.
+**Rule used (owner's decision, 24 December 2026, replacing the earlier seven-feature scope):** the desktop app has every feature a person can reach in the web app. The web app is a reference for behaviour, not for layout. Marketing pages, and features the web app itself switches off, are left out.
 
 ## 1. What the web app is
 
@@ -21,14 +21,26 @@ Source of truth for what the desktop app contains. Based on the web app's source
 | Agentic chat | `/agentic-chat/[id]` | Same |
 | Documents an agentic chat makes | `/agentic-chat/{docs,sheets,slides}/[id]` | Same. Opened from a chat, not from navigation |
 | Tools | `/ai-tools`, `/ai-tools/[slug]` | Same: 174 live tools, including the Uncensored group |
+| Compare | `/compare-mode`, `/compare/[id]` | Same screen, pickers, price check and judge |
+| Souls | `/soul`, `/soul/[slug]/[threadId]` | Same catalogue, profiles and chat |
+| Library | `/library` | Same |
+| Community Feed | `/feed` | Same |
+| Scheduled, Meeting notes, Photo styles | `/agentic-chat/{scheduled,notes,styles}` | Same. Under More in the sidebar |
+| Team chats | `/agentic-chat/rooms/[id]` | Same. Only when `NEXT_PUBLIC_AGENTIC_ROOMS=1`, as on the web |
+| Invite friends | Account menu | The web's Invite panel |
 | History | `/history`, and the sidebar | New: the web only has its sidebar |
 | Sign-in | `/login`, `/signup` | Same panel, desktop layout |
 | Subscriptions | Plans dialog (`/subscription`), `/credits`, `/cancellation-survey` | Same payment logic, new layout |
 | Settings | Settings dialog (`/settings/[section]`), `/agentic-chat/connectors` | The web's Settings dialog and `/account` |
 
-### On the website only
+### Left out because the web app switches them off
 
-`/compare`, `/soul`, `/library`, `/feed`, `/agents`, and `/agentic-chat/{rooms,notes,scheduled,styles}`. A link to one of these opens the browser (`src/common/web-paths.js`). Pictures an agentic chat makes still appear in the chat; the Library that collects them is on the website.
+| Feature | How the web app has it |
+|---|---|
+| Agents (`/agents`) | Not in its menu (`enabled: false`); cards show placeholder ratings and downloads (`lib/agents/placeholder.js`) |
+| Projects, Assistants, Templates, voice mode | Off in `lib/agentic-v2/chat-features.js` |
+| Studios | Redirect to Agentic Chat |
+| Discover | Not in its menu; sample data |
 
 ### Redirected to the nearest desktop screen
 
@@ -79,5 +91,4 @@ Router and Next.js replacements, native sign-in, API forwarding, session storage
 | A guest's remaining credits are not shown | No API returns them; the web renders them into the page. The backend still enforces the limit | Add a small `GET /api/guest/credits` route |
 | No support chat widgets | Third-party scripts are not allowed in the app window | Help menu opens the help center |
 | The desktop frame is in English in every language | New text, not yet translated. Chats, tools, plans and most settings use the web's translations | Translate the text in `src/renderer/workbench` and `src/common/commands.js` |
-| No invite or referral screens | Outside the seven features | |
 | Dictation records, then transcribes | Chrome's live speech service is not available in Electron | None needed |

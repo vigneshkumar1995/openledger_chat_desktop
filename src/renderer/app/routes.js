@@ -1,9 +1,13 @@
 /**
- * The desktop route table: chat, agentic chat, tools, history, sign-in,
- * subscription and settings. Everything else is absent on purpose
- * (docs/DESKTOP_APPLICATION_SCOPE.md) and opens on the website (common/web-paths.js).
+ * The desktop route table: every part of the web app a person uses. Marketing
+ * pages, and what the web app itself switches off, are absent on purpose
+ * (docs/DESKTOP_APPLICATION_SCOPE.md) and open on the website (common/web-paths.js).
  * `:name` is one segment, `:name?` an optional one.
  */
+import { isAgenticRoomsEnabled } from "@/lib/agentic-v2/flags";
+import { isUuid } from "@/lib/agentic-v2/rooms/shapes";
+import { isSoulId, isSoulSlug } from "@/lib/agentic-v2/souls";
+
 const AGENTIC = "/agentic-chat";
 const isId = (v) => /^[A-Za-z0-9_-]{1,128}$/.test(v ?? "");
 
@@ -11,6 +15,7 @@ const screen = (path, load, options = {}) => ({ path, load, ...options });
 const alias = (path, to) => ({ path, redirect: typeof to === "function" ? to : () => to });
 
 const pick = (load, name) => () => load().then((m) => ({ default: m[name] }));
+const feature = (name) => pick(() => import("../screens/features"), name);
 
 export const ROUTES = [
   alias("/", "/chat"),
@@ -20,7 +25,29 @@ export const ROUTES = [
   screen("/chat/:id?", () => import("../screens/quick-chat")),
   screen("/quick-chat", () => import("../screens/quick-chat"), { key: "/chat/:id?" }),
 
-  // Agentic Chat, and the documents it makes
+  // Compare: a new comparison is /compare-mode, a saved one /compare/<id>, and both are one screen, as on the web
+  screen("/compare/:id?", feature("Compare")),
+  screen("/compare-mode", feature("Compare"), { key: "/compare/:id?" }),
+
+  // Souls
+  screen("/soul", feature("Souls")),
+  screen("/soul/:slug/:threadId?", feature("SoulChat"), { valid: ({ slug, threadId }) => (isSoulSlug(slug) || isSoulId(slug)) && (!threadId || isId(threadId)) }),
+  alias(`${AGENTIC}/souls`, "/soul"),
+  alias(`${AGENTIC}/souls/:slug/:id?`, ({ slug, id }) => `/soul/${encodeURIComponent(slug)}${id ? `/${encodeURIComponent(id)}` : ""}`),
+
+  // Library and Community Feed
+  screen("/library", feature("Library")),
+  alias(`${AGENTIC}/library`, "/library"),
+  screen("/feed", feature("CommunityFeed")),
+  alias("/community-feed", "/feed"),
+
+  // Agentic Chat: its own pages, and the documents it makes
+  screen(`${AGENTIC}/scheduled`, feature("Scheduled")),
+  screen(`${AGENTIC}/notes`, feature("Notes")),
+  screen(`${AGENTIC}/styles`, feature("Styles")),
+  // Team chats exist only where the build turns them on, as on the web.
+  screen(`${AGENTIC}/rooms`, feature("Rooms"), { valid: isAgenticRoomsEnabled }),
+  screen(`${AGENTIC}/rooms/:id`, feature("Room"), { valid: ({ id }) => isAgenticRoomsEnabled() && isUuid(id) }),
   screen(`${AGENTIC}/docs/:id`, pick(() => import("../screens/office"), "DocsScreen"), { valid: ({ id }) => isId(id) }),
   screen(`${AGENTIC}/sheets/:id`, pick(() => import("../screens/office"), "SheetScreen"), { valid: ({ id }) => isId(id) }),
   screen(`${AGENTIC}/slides/:id`, pick(() => import("../screens/office"), "SlidesScreen"), { valid: ({ id }) => isId(id) }),

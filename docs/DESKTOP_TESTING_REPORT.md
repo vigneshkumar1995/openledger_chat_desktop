@@ -9,8 +9,8 @@ Where: Linux x64 container, as an ordinary user with the sandbox on, against `te
 
 | Suite | Result |
 |---|---|
-| Unit (`npm test`) | 151 of 151 passed |
-| End to end (`npm run test:e2e`) | 60 of 60 passed: 34 app, 26 workbench |
+| Unit (`npm test`) | 157 of 157 passed |
+| End to end (`npm run test:e2e`) | 90 of 90 passed, three runs in a row: 34 app, 27 workbench, 29 features |
 | Fresh sync, build, then both suites | Passed |
 | Packaged Linux app starts (`npm run test:packaged`) | Passed |
 | AppImage and deb | Built from the previous version; not rebuilt since the workbench |
@@ -30,6 +30,14 @@ Where: Linux x64 container, as an ordinary user with the sandbox on, against `te
 | Email sign-in, wrong code, sign-out, session after restart | Tested |
 | Google, Apple, Discord, X sign-in | Unit-tested with a mock; not run live |
 | Plan reload after checkout; checkout opens in the browser | Tested, with a mock URL |
+| Compare: text, judge, pictures with a price first, a failing model, carrying on in the background, reopen, rename, delete | Tested, with a mock |
+| Compare on a Free plan or signed out: says what it needs | Free tested; signed out not |
+| Souls: browse, search, chat, continue, coming soon | Tested, with a mock |
+| Library: filters, search, open, use in chat, download, delete | Tested, with a mock |
+| Community Feed: endless scroll, full size, download, failure; signed out too | Tested, with a mock. Video playback not |
+| Scheduled: list, pause, delete. Meeting notes: list. Photo styles: pick a picture, start a chat | Tested, with a mock |
+| Making and editing a schedule; recording a meeting; Team chats | Not covered by an automatic test |
+| Quit while an answer is being written | Tested |
 | Offline and recovery | Tested |
 | Panes: drag, keyboard, reset, collapse, remembered | Tested |
 | Shortcuts, native menu, command palette, search in messages | Tested |
@@ -55,6 +63,8 @@ Where: Linux x64 container, as an ordinary user with the sandbox on, against `te
 | An unknown service name returned the page instead of an error | Now refused |
 | A finished chat left the history list when you left the chat screen | The list is held until storage has been read again |
 | The current model was not marked in the model list | Fixed, with a test |
+| Quit did nothing while an answer was being written | It asks "Leave" or "Stay", with a test |
+| In a short window the longer sidebar hid the chats and the account | Everything scrolls together, with a test |
 | Electron 39 had known high-severity advisories | Moved to 45.8.2 |
 
 ## Performance (Linux container, 2 cores, no GPU; first version, not measured again)
@@ -74,6 +84,10 @@ Use a test account and Stripe **test mode**.
 - [ ] Is it the same account as on the website? (email, plan, credits)
 - [ ] Quick Chat: answer, image, video, attachment, stop
 - [ ] Agentic Chat: a run with an approval; a document, a sheet, slides
+- [ ] Compare two models with a judge, then two picture models; check the credits charged
+- [ ] Talk to a Soul; open it again from History
+- [ ] Library: open, download and delete one of each kind; Community Feed: play a video, download
+- [ ] A reminder that fires; meeting notes from a short recording
 - [ ] One tool of each kind; share a chat and open the link
 - [ ] Dictation and read aloud: the system asks for the microphone once
 - [ ] Upgrade, cancel at Stripe, top up; the plan updates when you return

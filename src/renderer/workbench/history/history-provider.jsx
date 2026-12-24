@@ -11,20 +11,24 @@ import { agentStore } from "@/lib/chat/agent-store";
 import { getCouncilConversations } from "@/lib/chat/council-conversations";
 import { SOURCE_CLASSIC, SOURCE_DEVICE_AGENTIC, addFolder, clearHistoryMeta, createdFolders, forgetFolder, setHistoryMeta, useHistoryMeta } from "@/lib/chat/history-meta";
 import { modelStore } from "@/lib/chat/model-store";
-import { KIND_AGENTIC, KIND_QUICK, ROW_CLASSIC, ROW_SYNCED, agenticRows, classicRows, listFolderNames, mergeHistory } from "@/lib/chat/unified-history";
+import { KIND_AGENTIC, KIND_COMPARE, KIND_QUICK, ROW_CLASSIC, ROW_SYNCED, agenticRows, classicRows, listFolderNames, mergeHistory } from "@/lib/chat/unified-history";
 import { useSidebarHistory } from "@/lib/chat/use-sidebar-history";
 import { whenLeaveAllowed } from "@/lib/generation/leave-guard";
 import { navigate } from "@desktop/next/location-store";
 import { screenHandlers, useScreenControls } from "../screen-controls";
 import { chatIdIn } from "../views";
 import { agenticHistory } from "./agentic-history";
+import { isShownKind } from "./chat-kind";
 
 const HistoryContext = createContext(null);
 export const useHistoryList = () => useContext(HistoryContext);
 
 const path = () => window.location.pathname;
-const onQuickChat = () => /^\/(quick-)?chat(\/|$)/.test(path());
-export const hrefOf = (row) => `${row.kind === KIND_AGENTIC ? AGENTIC_CHAT_PATH : "/chat"}/${encodeURIComponent(row.id)}`;
+const BASE = { [KIND_QUICK]: "/chat", [KIND_COMPARE]: "/compare", [KIND_AGENTIC]: AGENTIC_CHAT_PATH };
+/** Quick Chat and Compare switch between their own chats without mounting again, so an answer on its way is not lost. */
+const ON_SCREEN = { [KIND_QUICK]: /^\/(quick-)?chat(\/|$)/, [KIND_COMPARE]: /^\/compare(-mode)?(\/|$)/ };
+const isOnScreen = (kind) => Boolean(ON_SCREEN[kind]?.test(path()));
+export const hrefOf = (row) => `${BASE[row.kind]}/${encodeURIComponent(row.id)}`;
 export const go = (to) => whenLeaveAllowed(() => navigate(to));
 
 export function startNew(kind) {
@@ -34,15 +38,15 @@ export function startNew(kind) {
     if (kind === KIND_AGENTIC) {
       if (path().startsWith(AGENTIC_CHAT_PATH)) window.dispatchEvent(new CustomEvent(AGENTIC_NEW_CHAT_EVENT));
       navigate(AGENTIC_CHAT_PATH);
-    } else if (onQuickChat() && screenHandlers().create) screenHandlers().create();
-    else navigate("/chat");
+    } else if (isOnScreen(kind) && screenHandlers().create) screenHandlers().create();
+    else navigate(kind === KIND_COMPARE ? "/compare-mode" : "/chat");
   });
 }
 
 export function openRow(row, { newWindow = false } = {}) {
   if (newWindow) return void window.heyopen.openWindow(hrefOf(row));
   whenLeaveAllowed(() => {
-    if (row.kind === KIND_QUICK && onQuickChat() && screenHandlers().select) screenHandlers().select(row.id);
+    if (isOnScreen(row.kind) && screenHandlers().select) screenHandlers().select(row.id);
     else navigate(hrefOf(row));
   });
 }
@@ -89,8 +93,7 @@ export function HistoryProvider({ children }) {
 
   const value = useMemo(() => {
     const maps = { agents: getAgentConversations(), councils: getCouncilConversations(), agenticChats: getAgenticChatConversations() };
-    /* Compare and agent chats belong to screens the desktop app leaves out. */
-    const classic = classicRows(threads, maps, meta).filter((r) => r.kind === KIND_QUICK || r.kind === KIND_AGENTIC);
+    const classic = classicRows(threads, maps, meta).filter((r) => isShownKind(r.kind));
     const rows = mergeHistory(classic, agenticRows(agentic.rows, meta));
     const created = createdFolders(meta);
 
@@ -131,7 +134,7 @@ export function HistoryProvider({ children }) {
         return 0;
       },
       async remove(list) {
-        const open = list.find((r) => path() === hrefOf(r));
+        const open = list.find((r) => chatIdIn(path()) === r.id);
         let failed = 0;
         for (const row of list.filter((r) => r.source === ROW_CLASSIC)) {
           await (screenHandlers().remove ?? own.remove)(row.id);
@@ -142,7 +145,7 @@ export function HistoryProvider({ children }) {
         }
         const synced = list.filter((r) => r.source === ROW_SYNCED).map((r) => r.id);
         if (synced.length) failed += await agenticHistory.remove(synced);
-        if (open && !failed && path() === hrefOf(open)) startNew(open.kind);
+        if (open && !failed && chatIdIn(path()) === open.id) startNew(open.kind);
         return failed;
       },
     };

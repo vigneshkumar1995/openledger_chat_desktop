@@ -2,7 +2,7 @@
 
 Last updated: 24 December 2026.
 
-**Next step:** review branch `redesign/desktop-layout`, then merge it. After that, on the Mac, run `npm run setup && npm run test:all`. Then sign in with a test account and work through the live checklist in the testing report.
+**Next step:** review the work on `feature/web-features` (it contains `redesign/desktop-layout`), then commit and merge it. After that, on the Mac, run `npm run setup && npm run test:all`. Then sign in with a test account and work through the live checklist in the testing report.
 
 "Verified Completed" is used only where every completion condition was tested.
 
@@ -21,6 +21,12 @@ Last updated: 24 December 2026.
 | Workbench: sidebar, search, shortcuts, dialogs, details | Testing In Progress | Unit, e2e (Linux) | macOS and Windows by hand |
 | History: sidebar, table, folders, bulk actions | Testing In Progress | Unit, e2e with a mock account | Live account |
 | Multiple windows, native context menus | Testing In Progress | e2e; menus answered by a stand-in | By hand on each OS |
+| Compare | Testing In Progress | e2e with a mock: answers, judge, pictures, failure, background run, history | Live models and credits |
+| Souls | Testing In Progress | e2e with a mock: catalogue, search, chat, reopening | Live Souls and trial limits |
+| Library, Community Feed | Testing In Progress | e2e with a mock: filters, search, delete, use in chat, scrolling, download | Live media |
+| Scheduled, Meeting notes, Photo styles | Testing In Progress | e2e with a mock: reminders; notes list; a style starting a chat | Live task run; recording a meeting |
+| Team chats | Implementation Completed | Tried once by hand in a build with the flag on | Automatic tests, live agents |
+| Invite friends | Testing In Progress | e2e with a mock | Live code |
 | AI Tools | Testing In Progress | e2e: opens, divider | Live run |
 | Settings | Testing In Progress | e2e: 5 of 9 sections open | Live data |
 | Documents, sheets, slides | Implementation Completed | Builds | Open a real document |
@@ -33,13 +39,15 @@ Last updated: 24 December 2026.
 
 ## Record
 
+- **Web features (24 December, `feature/web-features`):** Compare, Souls, Library, Community Feed, Scheduled, Meeting notes, Photo styles, Team chats (flagged) and Invite, on the web app's own code. Comparisons joined the history, search and folders. Fixed: Quit did nothing, silently, while an answer was being written; it now asks.
+
 - **Octopus (24 December, same branch):** the website's 3D octopus, at rest and without the seasonal hat, beside the start screen's greeting. It ships as a 0.3 MB image strip, so the app doesn't load the 3D engine. `scripts/render-octopus.mjs` makes the strip again if the website's octopus changes.
 - **Third pass (24 December, branch `redesign/desktop-layout`):** icon rail, top toolbar, per-area sidebars and status bar replaced by one sidebar; settings and plans became dialogs; AI Tools and History became pages; start screen centred. Fixed: resizing beside a chat row could drag the chat instead; a plain link to plans reloaded the window.
 - **Second pass (24 December):** the web-style frame was replaced by the workbench, and the scope cut to seven features. Compare, Souls, Library, Feed, Agents, Notes, Scheduled, Styles and Rooms were removed; 90 fewer shared files ship.
 - **Modified in the web app:** nothing.
-- **Reused:** 762 source files, listed with hashes in `shared/manifest.json`; 16 overrides.
+- **Reused:** 804 source files, listed with hashes in `shared/manifest.json`; 16 overrides.
 - **APIs:** unchanged. The web app's `/api/*`, Studio, the account API, Clerk's native API.
-- **Tests:** 151 unit, 60 end to end, all passing.
+- **Tests:** 157 unit, 90 end to end, all passing.
 
 ## Decisions waiting for the owner
 
