@@ -367,6 +367,89 @@ describe("workbench", () => {
     await p.getByRole("region", { name: "Recently used" }).getByText("AI Humanizer").waitFor();
     await p.getByRole("tab", { name: "Study" }).click();
     assert.equal(await p.getByTestId("tools-page").getByRole("region").count(), 1);
+    await p.getByRole("tab", { name: "All" }).click();
+  });
+  describe("AI Tools", () => {
+    const page = () => p.getByTestId("tools-page");
+    const region = (name) => page().getByRole("region", { name, exact: true });
+    const row = (name) => page().getByRole("button", { name: new RegExp(`^${name}`) }).first();
+    it("a tool is pinned from its menu or its own window bar, and stays pinned", async () => {
+      assert.equal(await region("Pinned").count(), 0, "nothing extra until something is pinned");
+      await t.answer("Pin");
+      await row("AI Summarizer").click({ button: "right" });
+      await region("Pinned").getByText("AI Summarizer").waitFor();
+      await row("Grammar Checker").click();
+      await p.getByRole("button", { name: "Pin tool", exact: true }).click();
+      await t.go("/ai-tools");
+      await region("Pinned").getByText("Grammar Checker").waitFor();
+      await p.reload();
+      await region("Pinned").getByText("AI Summarizer").waitFor();
+      await t.answer("Unpin");
+      await region("Pinned").getByRole("button", { name: /^AI Summarizer/ }).click({ button: "right" });
+      await until(async () => (await region("Pinned").locator(".wb-tool-item").count()) === 1, "one pin is left");
+    });
+    it("the list: whole purposes, arrows across the columns, a pin on the row, no tool twice on top", async () => {
+      await t.go("/ai-tools");
+      const rows = region("Write").locator(".wb-tool-item");
+      const at0 = await rows.nth(0).boundingBox();
+      await rows.nth(0).focus();
+      await p.keyboard.press("ArrowDown");
+      const below = await p.evaluate(() => { const b = document.activeElement.getBoundingClientRect(); return { x: b.x, y: b.y }; });
+      assert.ok(Math.abs(below.x - at0.x) < 2 && below.y > at0.y, "down stays in its column");
+      await region("Recently used").getByText("AI Humanizer").waitFor();
+      await region("Write").getByText("AI Humanizer").hover();
+      await region("Write").getByRole("button", { name: "Pin AI Humanizer" }).click();
+      await region("Pinned").getByText("AI Humanizer").waitFor();
+      assert.equal(await region("Recently used").getByText("AI Humanizer").count(), 0);
+      await region("Pinned").getByRole("button", { name: "Unpin AI Humanizer" }).click();
+      const list = page().locator(".kit-body");
+      const heading = region("Write").getByRole("heading");
+      await region("Write").locator(".wb-tool-item").last().scrollIntoViewIfNeeded();
+      assert.ok(await list.evaluate((el) => el.scrollTop) > 200, "the page's own body scrolls");
+      assert.ok((await heading.boundingBox()).y - (await list.boundingBox()).y < 2, "the kind stays on top");
+      await p.getByRole("tab", { name: "Study" }).click();
+      assert.equal(await list.evaluate((el) => el.scrollTop), 0, "another kind starts at its top");
+      await p.getByRole("tab", { name: "All", exact: true }).click();
+      const cut = await page().locator(".tool-about").evaluateAll((all) => all.filter((el) => el.scrollHeight > el.clientHeight + 1).length);
+      assert.ok(cut < 20, `${cut} purposes are cut off`);
+    });
+    it("opens ready to type, with its main button in view and both columns as tall as the window", async () => {
+      await row("AI Writer").click();
+      await arrive("/ai-tools/ai-writer");
+      const tool = p.getByTestId("tool-page");
+      await tool.getByRole("heading", { name: "AI Writer" }).waitFor();
+      await until(() => tool.getByRole("textbox").first().evaluate((el) => el === document.activeElement), "the box has the focus");
+      const inside = async () => {
+        const [run, room] = [await tool.getByRole("button", { name: "Generate" }).boundingBox(), await p.evaluate(() => innerHeight)];
+        assert.ok(run.y > 0 && run.y + run.height <= room, `the button is at ${run.y} of ${room}`);
+      };
+      await inside();
+      const heights = await tool.locator(".ws-cols > :is(form, section)").evaluateAll((all) => all.map((el) => Math.round(el.getBoundingClientRect().bottom)));
+      assert.deepEqual(heights, [await p.evaluate(() => innerHeight), await p.evaluate(() => innerHeight)]);
+      await t.app.evaluate(({ BrowserWindow }) => BrowserWindow.getAllWindows()[0].setSize(640, 480));
+      await until(async () => (await p.evaluate(() => innerHeight)) <= 480, "a small window");
+      await inside();
+      await t.app.evaluate(({ BrowserWindow }) => BrowserWindow.getAllWindows()[0].setSize(1400, 880));
+    });
+    it("a run goes on when its screen is left, and the result is there on return", async () => {
+      server.state.toolDelay = 2500;
+      const tool = p.getByTestId("tool-page");
+      await tool.getByRole("textbox").first().fill("A post about tea");
+      await p.keyboard.press("ControlOrMeta+Enter");
+      await tool.getByTestId("tool-working").waitFor();
+      await p.keyboard.press("ControlOrMeta+3");
+      await arrive("/ai-tools");
+      await row("AI Writer").click();
+      await tool.getByText("Line 40 of the tool's answer.").waitFor();
+      const result = tool.getByRole("region", { name: "Result" });
+      assert.equal(await result.evaluate((el) => el.scrollWidth <= el.clientWidth), true, "nothing scrolls sideways");
+      server.state.toolDelay = 50;
+    });
+    it("a tool that is only a way into a chat goes there at once", async () => {
+      await t.go("/ai-tools");
+      await row("Compare AI Models").click();
+      await until(async () => /^\/compare/.test(await at()), "Compare opens");
+    });
   });
 
   it("a tool's form and result are divided by a movable divider", async () => {

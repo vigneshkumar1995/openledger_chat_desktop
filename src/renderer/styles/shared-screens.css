@@ -27,13 +27,6 @@
 [data-testid="chat-stage"][data-centred] > .wb-start-tools { margin: 16px auto 0; padding: 0 20px; }
 @media (max-height: 620px) { .wb-start-tools { display: none; } }
 
-/* ---- tools: form and result share the width by the user's divider */
-.wb-tool { padding: 8px; }
-.wb-tool .ws-cols:not(.ws-cols-wide) { gap: 12px; }
-@container ws (min-width: 760px) {
-  .wb-tool .ws-cols:not(.ws-cols-wide) { grid-template-columns: minmax(0, var(--tool-form)) minmax(0, var(--tool-result)); }
-}
-.wb-tool .ws-card { border-radius: 10px; }
 
 /* ---- plans: cards side by side. The shared grid already lines their parts up in rows; this fits it to the dialog. */
 .wb-plans { padding: 28px 28px 36px; }

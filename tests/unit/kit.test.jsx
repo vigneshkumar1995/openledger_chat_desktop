@@ -18,6 +18,7 @@ const { clock, columnsFor, fitZoom, keepInside, nextBox, zoomAt, zoomStep } = aw
 const { useCollection } = await import("../../src/renderer/kit/use-collection.js");
 const { usePages } = await import("../../src/renderer/kit/use-pages.js");
 const { popupActions } = await import("../../src/renderer/kit/actions.jsx");
+const { MAX_PINS, togglePin } = await import("../../src/renderer/app/tool-shelf.js");
 const { playerKey } = await import("../../src/renderer/kit/player.jsx");
 
 const box = (left, top, width = 100, height = 100) => ({ left, top, width, height });
@@ -229,5 +230,14 @@ describe("changes to shared files", () => {
   it("a miss stops the build, and other files are left alone", () => {
     expect(() => editShared(Object.keys(SHARED_EDITS)[0], "nothing here")).toThrow("SHARED_EDITS");
     expect(editShared("lib/theme.js", "x")).toBeNull();
+  });
+});
+
+describe("pinned tools", () => {
+  it("pins are kept in order, up to a limit", () => {
+    for (let i = 0; i < MAX_PINS; i += 1) expect(togglePin(`t${i}`)).toBe(true);
+    expect(togglePin("one-too-many")).toBe(false);
+    expect(togglePin("t0")).toBe(true);
+    expect(JSON.parse(storage.get("heyopen:pinnedTools"))).toHaveLength(MAX_PINS - 1);
   });
 });

@@ -107,6 +107,7 @@ export async function startMockBackend(port = 0) {
     if (path === "/api/agentic/v2/connectors/catalog") return json(200, { connectors: [], kinds: [] });
     if (path === "/api/agentic/v2/notifications/unread") return json(200, { unread: 0 });
     if (path === "/api/agentic/v2/credits-rate") return json(200, { credits_per_usd: 800 });
+    if (/^\/api\/tools\/[^/]+\/run$/.test(path)) return toolRun({ res, path });
     if (path === "/api/tools/catalog") return json(200, { total: 0, families: [] });
     return json(200, { data: [], items: [], threads: [], assets: [] });
   });
@@ -136,6 +137,17 @@ export async function startMockBackend(port = 0) {
     return json(200, { data: [], items: [], threads: [] });
   }
 
+  /** A tool's answer: lines of JSON. `state.toolDelay` holds it back, to look at a run in progress. */
+  async function toolRun({ res, path }) {
+    res.writeHead(200, { "content-type": "application/x-ndjson" });
+    const send = (event) => res.write(`${JSON.stringify(event)}\n`);
+    send({ type: "run", run_id: "run-tool-1" });
+    await new Promise((r) => setTimeout(r, state.toolDelay ?? 50));
+    if (/image-generator|background-remover/.test(path)) send({ type: "image", url: "/images/cdn/3.png" });
+    else for (let i = 0; i < 40; i += 1) send({ type: "delta", text: `Line ${i + 1} of the tool's answer.\n\n` });
+    send({ type: "done" });
+    return res.end();
+  }
   async function chat({ req, res }) {
     res.writeHead(200, { "content-type": "text/event-stream", "x-vercel-ai-ui-message-stream": "v1", "cache-control": "no-store" });
     let open = true;

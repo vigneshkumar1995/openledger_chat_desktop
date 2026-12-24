@@ -1,6 +1,6 @@
 # Testing report
 
-Date: 24 December 2026. Version 0.1.0, Electron 45.8.2.
+Date: 25 December 2026. Version 0.1.0, Electron 45.8.2.
 Where: Linux x64 container, as an ordinary user with the sandbox on, against `tests/mock-backend.mjs`.
 
 **Not production-ready yet.** The app has not been run against the live backend, or on macOS or Windows. My build environment could not reach heyopen.ai.
@@ -9,8 +9,8 @@ Where: Linux x64 container, as an ordinary user with the sandbox on, against `te
 
 | Suite | Result |
 |---|---|
-| Unit (`npm test`) | 189 of 189 passed |
-| End to end (`npm run test:e2e`) | 110 of 110 passed |
+| Unit (`npm test`) | 190 of 190 passed |
+| End to end (`npm run test:e2e`) | 115 of 115 passed |
 | Fresh sync, build, then both suites | Passed |
 | Packaged Linux app starts (`npm run test:packaged`) | Passed |
 | AppImage and deb | Built from the previous version; not rebuilt since the workbench |
@@ -46,7 +46,8 @@ Where: Linux x64 container, as an ordinary user with the sandbox on, against `te
 | A chat in its own window, same session | Tested |
 | Context menus and confirmations | Tested with a stand-in: a test cannot click a native menu |
 | Settings and Plans over a chat that is answering; checkout above the plans | Tested, with a mock |
-| AI Tools, Settings (appearance, desktop, storage, usage, memory) | Opens |
+| AI Tools: kinds, search, pins, recent, a text tool run and left running, link tools | Tested, with a mock. The other tools share the same form and were not each run |
+| Settings (appearance, desktop, storage, usage, memory) | Opens |
 | Settings (account, billing, credits, privacy), top-up | Built; no automatic test |
 | Documents, sheets, slides | Built; not opened |
 | Attachments, uploads, dictation, read aloud | Not run |

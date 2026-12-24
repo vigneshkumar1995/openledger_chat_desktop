@@ -27,7 +27,7 @@ Last updated: 24 December 2026.
 | Scheduled, Meeting notes, Photo styles | Testing In Progress | e2e with a mock: reminders; notes list; a style starting a chat | Live task run; recording a meeting |
 | Team chats | Implementation Completed | Tried once by hand in a build with the flag on | Automatic tests, live agents |
 | Invite friends | Testing In Progress | e2e with a mock | Live code |
-| AI Tools | Testing In Progress | e2e: opens, divider | Live run |
+| AI Tools | Testing In Progress | e2e: search, kinds, pins, recent, run, link tools, divider, small window | Live run |
 | Settings | Testing In Progress | e2e: 5 of 9 sections open | Live data |
 | Documents, sheets, slides | Implementation Completed | Builds | Open a real document |
 | Account, plans, credits, cancel | Testing In Progress | e2e: plan reload, checkout opens outside | Stripe test payment |
@@ -39,6 +39,7 @@ Last updated: 24 December 2026.
 
 ## Record
 
+- **AI Tools (25 December, `feature/web-features`):** a tool opens as a full-height workspace: name, one line, form and result side by side, main button always in view, no mascot. The list keeps its compact rows by kind; a card layout grouped by goal was tried and dropped at the owner's request. Tools can be pinned, and then show above "Recently used". Rows show the whole purpose on two lines, headings carry a count and stay on top while scrolling, and a pin appears on the row under the pointer.
 - **Without an account (24 December, `feature/web-features`):** a settings menu beside "Sign in", with theme and language, and a Sign in button in the top bar of chats. The theme is in the signed-in account menu too.
 - **New (24 December, `feature/web-features`):** it opens a small choice beside the button, Quick Chat or Agentic Chat, instead of a chat. A new comparison starts from Compare.
 - **Desktop-native pages (24 December, `feature/web-features`):** a design system (`src/renderer/kit`, [DESKTOP_DESIGN_SYSTEM.md](DESKTOP_DESIGN_SYSTEM.md)) and Library, Community Feed, Souls, Scheduled, Meeting notes, Photo styles, History and AI Tools rebuilt on it, over the web app's own data code. One media viewer and one video player everywhere. Synced, Share and the Soul moved to the window's top bar; Share is a panel under its button. Confirmations are the system's. Downloads go to Downloads and say so. No new packages. The backend has no polls, and no names, likes or comments for the feed, so none are shown.
@@ -48,9 +49,9 @@ Last updated: 24 December 2026.
 - **Third pass (24 December, branch `redesign/desktop-layout`):** icon rail, top toolbar, per-area sidebars and status bar replaced by one sidebar; settings and plans became dialogs; AI Tools and History became pages; start screen centred. Fixed: resizing beside a chat row could drag the chat instead; a plain link to plans reloaded the window.
 - **Second pass (24 December):** the web-style frame was replaced by the workbench, and the scope cut to seven features. Compare, Souls, Library, Feed, Agents, Notes, Scheduled, Styles and Rooms were removed; 90 fewer shared files ship.
 - **Modified in the web app:** nothing.
-- **Reused:** 789 source files, listed with hashes in `shared/manifest.json`; 22 overrides.
+- **Reused:** 933 source files, listed with hashes in `shared/manifest.json`; 23 overrides.
 - **APIs:** unchanged. The web app's `/api/*`, Studio, the account API, Clerk's native API.
-- **Tests:** 189 unit, 110 end to end, all passing.
+- **Tests:** 190 unit, 115 end to end, all passing.
 
 ## Decisions waiting for the owner
 

@@ -1,0 +1,72 @@
+/* AI Tools: the list, and the workspace a tool opens into (screens/tools.jsx). */
+
+/* ---- the list: the workbench's rows, with room for the whole purpose and a pin */
+.tools-hub.tool-list { height: auto; overflow: visible; padding: 0 24px 40px; background: none; }
+.tool-list section + section { margin-top: 10px; }
+/* A kind's name stays on top while its tools scroll by. */
+.tool-list h2 { position: sticky; z-index: 1; top: 0; display: flex; align-items: center; gap: 8px; margin: 0 -24px 2px; padding: 14px 24px 6px; background: var(--bg-canvas); font-size: 13.5px; font-weight: 600; color: var(--text-primary); }
+.tool-list h2 span { font-size: 12px; font-weight: 500; font-variant-numeric: tabular-nums; color: var(--text-secondary); }
+.tool-list h2::after { content: ""; flex: 1; height: 1px; background: var(--border-default); }
+.tool-list .wb-tool-grid { gap: 4px 12px; margin: 0 -10px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); }
+.tool-row { position: relative; min-width: 0; }
+.tool-row .wb-tool-item { align-items: flex-start; width: 100%; height: 100%; padding: 10px; border: 1px solid transparent; border-radius: 10px; transition: background 0.12s, border-color 0.12s; }
+.tool-row:hover .wb-tool-item { border-color: var(--border-default); background: var(--bg-surface); }
+.tool-row .font-medium { padding-right: 24px; font-size: 14px; line-height: 20px; }
+.tool-about { display: -webkit-box; overflow: hidden; margin-top: 1px; -webkit-box-orient: vertical; -webkit-line-clamp: 2; font-size: 12.5px; line-height: 17px; color: var(--text-secondary); }
+.tool-row > .wb-icon { position: absolute; top: 7px; right: 7px; width: 26px; height: 26px; opacity: 0; }
+.tool-row:hover > .wb-icon, .tool-row > .wb-icon:focus-visible { opacity: 1; }
+.tool-row > .wb-icon svg { width: 14px; height: 14px; }
+
+/* ---- related tools, in the details panel */
+.tool-head .th-glyph, .tool-chip .th-glyph { width: 32px; height: 32px; border-radius: 9px; }
+.tool-head .th-glyph svg, .tool-chip .th-glyph svg { width: 17px; height: 17px; }
+.tool-chip { display: flex; align-items: center; gap: 9px; width: 100%; min-width: 0; height: 44px; padding: 0 12px 0 6px; border: 1px solid var(--border-default); border-radius: 10px; background: var(--bg-surface); font-size: 13px; text-align: left; color: var(--text-primary); cursor: default; outline: none; transition: border-color 0.15s, box-shadow 0.15s; }
+.tool-chip:hover { border-color: var(--border-strong); box-shadow: 0 4px 12px -8px rgb(0 0 0 / 0.35); }
+.tool-chip:focus-visible { outline: 2px solid var(--color-brand, #f16622); outline-offset: -2px; }
+
+/* ---- a tool: title, then form and result from edge to edge */
+.wb-tool { --pane: var(--bg-canvas); display: flex; flex-direction: column; height: 100%; overflow: hidden; background: var(--bg-canvas); }
+.tool-head { display: flex; align-items: center; gap: 12px; flex: none; padding: 12px 20px; border-bottom: 1px solid var(--border-default); }
+.tool-head h2 { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 15px; font-weight: 600; line-height: 1.35; }
+.tool-head p { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 12.5px; color: var(--text-secondary); }
+.tool-body { flex: 1; container: tool / inline-size; }
+.tool-columns { position: relative; min-height: 100%; }
+.wb-tool .ws-root { min-height: 100%; font-size: 14px; }
+.wb-tool .ws-card { border-radius: 0; background: var(--pane); box-shadow: none; }
+.wb-tool .ws-pad { padding: 18px 20px; }
+.wb-tool .ws-out { padding: 18px 22px 12px; } /* the shared result bar counts on these */
+.wb-tool .ws-card-head { top: 13px; right: 20px; }
+.wb-tool .ws-hist-open.ws-btn-sm { min-height: 28px; }
+.wb-tool .ws-form > .ws-card-head ~ .ws-fields > .ws-field:first-child > .ws-lbl { min-height: 20px; }
+.wb-tool .ws-cols { gap: 0; }
+.wb-tool .ws-out { --pane: color-mix(in srgb, var(--bg-surface) 60%, var(--bg-canvas)); --ws-surface: var(--pane); border-top: 1px solid var(--border-default); }
+/* Side by side, both columns are as tall as the window and scroll on their own. Narrower than this they stack and the page scrolls. */
+@container tool (min-width: 760px) {
+  .tool-columns:has(.ws-cols:not(.ws-cols-wide)), .tool-columns .ws-root:has(.ws-cols:not(.ws-cols-wide)) { height: 100%; }
+  .wb-tool .ws-cols:not(.ws-cols-wide) { height: 100%; grid-template: minmax(0, 1fr) / minmax(0, var(--tool-form)) minmax(0, var(--tool-result)); }
+  .wb-tool .ws-cols:not(.ws-cols-wide) > .ws-form { overflow-y: auto; scrollbar-width: thin; scrollbar-color: var(--border-strong) transparent; }
+  .wb-tool .ws-cols:not(.ws-cols-wide) > .ws-out { min-height: 0; border-top: 0; border-left: 1px solid var(--border-default); }
+}
+.wb-tool .ws-form-hist { overflow: hidden !important; }
+.wb-tool .ws-hist-pane { border-radius: 0; background: var(--pane); }
+.wb-tool .ws-btn-w { position: relative; }
+/* The main button stays in view at the foot of the form, however long the form is. */
+.wb-tool .ws-form > .ws-btn-w[type="submit"] { position: sticky; z-index: 2; bottom: 14px; flex: none; min-height: 40px; margin-top: auto; border-radius: 9px; font-size: 14px; font-weight: 600; box-shadow: 0 18px 0 0 var(--pane), 0 -14px 14px 0 var(--pane); }
+.wb-tool .ws-btn-w[type="submit"]:not(:disabled)::after { content: var(--run-keys); position: absolute; right: 14px; font-size: 11.5px; font-weight: 400; opacity: 0.6; }
+.wb-tool .ws-btn-w[type="submit"] > svg:last-child:not(.animate-spin) { display: none; }
+.wb-tool .ws-btn-w[type="submit"]:disabled { opacity: 1; background: color-mix(in srgb, var(--ws-dk) 45%, var(--pane)); }
+.wb-tool :is(.ws-btn, .ws-pill, .ws-icon-btn, .ws-fld, .ws-drop) { border-radius: 8px; transition: background 0.15s, border-color 0.15s; }
+.wb-tool :is(.ws-btn, .ws-pill):active:not(:disabled) { transform: none; }
+.wb-tool .ws-fld { font-size: 14px; }
+.wb-tool .ws-ta { font-size: 14.5px; line-height: 1.6; }
+.wb-tool .ws-form > .ws-fields > .ws-field:first-child .ws-ta { min-height: clamp(120px, 24vh, 260px); }
+.wb-tool .ws-btn:not(.ws-btn-w, .ws-hist-open) { min-height: 32px; font-size: 13px; }
+/* An empty result is a quiet place for one, not a picture. */
+.wb-tool .ws-empty { border: 1px dashed var(--border-default); border-radius: 12px; }
+.wb-tool .ws-empty img, .wb-tool .ws-link img { display: none; }
+.wb-tool .ws-empty p { font-size: 13px; }
+.wb-tool .ws-octo-load { border-radius: 0; background: var(--pane); backdrop-filter: none; animation: none; }
+.wb-tool .ws-octo-msg { font-size: 14px; }
+.wb-tool .ws-result { animation: none; }
+.wb-tool .ws-link { margin: 20px; border: 1px solid var(--border-default); border-radius: 12px; }
+@media (max-height: 560px) { .tool-head { padding-block: 7px; } }
