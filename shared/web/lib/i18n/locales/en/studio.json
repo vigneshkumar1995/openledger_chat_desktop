@@ -1,0 +1,464 @@
+{
+  "meta": {
+    "title": "Studio Canvas | HeyOpen",
+    "description": "Create, edit and generate AI images and audio with HeyOpen Studio."
+  },
+  "lightbox": {
+    "aria": "Media preview",
+    "previous": "Previous image",
+    "next": "Next image",
+    "close": "Close preview",
+    "generatedImage": "Generated image",
+    "zoomOut": "Zoom out",
+    "zoomIn": "Zoom in",
+    "resetZoom": "Reset zoom"
+  },
+  "preview": {
+    "audioUnavailable": "Audio generation isn't connected yet, so this result has no audio file.",
+    "sourceAlt": "The image this text was read from",
+    "expand": "Expand",
+    "example": {
+      "alt": "Example of what {{tool}} produces",
+      "badge": "Example",
+      "note": "An example of this tool's output. Yours will appear here."
+    },
+    "before": "Before",
+    "beforeAlt": "The image sent to this tool",
+    "after": "After",
+    "unchanged": "The model returned the image unchanged",
+    "source": "Source",
+    "result": "Result",
+    "transcription": "Output transcription",
+    "noAudioFile": "There is no audio file to download yet.",
+    "noImage": "No image",
+    "expandAria": {
+      "before": "Expand before image",
+      "after": "Expand after image",
+      "source": "Expand source image",
+      "result": "Expand result image"
+    },
+    "showcase": {
+      "image-enhancer": "Upscale resolution, restore subtle details, and increase clarity using advanced super-resolution neural models.",
+      "image-to-image": "Modify details and perfect your generated art using precise input references and creative prompts.",
+      "text-to-image": "Synthesize photorealistic imagery, artwork, and visual concept designs directly from descriptive text.",
+      "image-unblur": "Eliminate camera shake and motion blur to reveal crisp edges, facial features, and fine textures.",
+      "headshots": "Convert standard face photos into studio-grade executive portraits with corporate and creative lighting.",
+      "image-to-anime": "Reimagine portraits, landscapes, and scenes in captivating cel-shaded Japanese animation styles.",
+      "image-to-cartoon": "Transform photos into delightful 3D animated studio characters with expressive personality.",
+      "image-to-text": "Deeply analyze visual scenes, transcribe OCR text, and generate comprehensive semantic descriptions.",
+      "background-removal": "Instantly isolate subjects with pixel-accurate edge detection and transparent alpha background output.",
+      "text-to-speech": "Generate natural, lifelike voice synthesis with realistic prosody, inflection, and multiple studio voices.",
+      "text-to-music": "Compose full instrumental tracks, thematic melodies, and rhythmic beats from mood and genre prompts.",
+      "voice-to-text": "Transcribe voice memos, interviews, and spoken audio into clean, punctuation-accurate text transcripts.",
+      "default": "Create, edit, and transform high-fidelity generative visual media."
+    }
+  },
+  "storage": {
+    "evicted_one": "Storage was full, so {{count}} older result was removed to make room.",
+    "evicted_other": "Storage was full, so {{count}} older results were removed to make room.",
+    "unavailable": "History isn't being saved in this browser (a private window, or storage is blocked), so results won't be here after a refresh.",
+    "full": "This browser is out of storage, so new results aren't being saved.",
+    "notSaved": "That result couldn't be saved on this device, so it won't be here after a refresh."
+  },
+  "header": {
+    "lockedWhileGenerating": "Available when the current generation finishes",
+    "imageStudio": "Image Studio",
+    "audioStudio": "Audio Studio",
+    "topUp": "Top up credits",
+    "topUpAria": "Top up credits — balance {{credits}}",
+    "back": "Back to heyopen",
+    "upgradeForCredits": "Upgrade for more credits",
+    "upgradeForCreditsAria": "Upgrade for more credits — balance {{credits}}"
+  },
+  "drawer": {
+    "title": "Parameters & Settings"
+  },
+  "workspace": {
+    "fixedInstruction": "{{tool}} runs a fixed instruction — just add an image and press Generate.",
+    "promptPlaceholder": "Describe your creation...",
+    "uploadedAlt": "Uploaded",
+    "inputAttached": "Input image attached",
+    "add": "Add",
+    "generating": "Generating...",
+    "dismiss": "Dismiss",
+    "plan": {
+      "current": "You are on the {{plan}} plan.",
+      "top": "You have access to every model, the highest generation limits and private generations.",
+      "upsell": "Upgrade for access to all models, additional tokens, private generations, and much more!",
+      "upgrade": "Upgrade Plan"
+    }
+  },
+  "sidebar": {
+    "generate": "Generate",
+    "heroAlt": "Tool preview",
+    "enhancerSubtitle": "Increase image resolution",
+    "image": {
+      "label": "Image",
+      "uploadedAlt": "Uploaded target",
+      "change": "Change image",
+      "removeAria": "Remove image",
+      "upload": "Upload image or drag & drop",
+      "formats": "JPG, JPEG, PNG & WEBP · up to {{mb}}MB"
+    },
+    "remove": "Remove",
+    "headshots": {
+      "label": "Face Photos (4 required)",
+      "hint": "Clear lighting",
+      "photoAlt": "Photo {{n}}",
+      "removeAria": "Remove photo {{n}}",
+      "slot": "Slot {{n}}"
+    },
+    "prompt": {
+      "transformLabel": "Transformation Prompt",
+      "transformPlaceholder": "Describe the changes you want to see...",
+      "speakLabel": "Text to Speak",
+      "label": "Prompt",
+      "speakPlaceholder": "Enter the text you want the AI voice to speak...",
+      "musicPlaceholder": "Describe music genre, tempo, instruments, and mood...",
+      "imagePlaceholder": "e.g. A cat sitting on a wall, cinematic dynamic lighting..."
+    },
+    "audio": {
+      "inputLabel": "Audio Input",
+      "options": "Options",
+      "record": "Record",
+      "upload": "Upload",
+      "recording": "Recording: {{time}} (Click to Stop)",
+      "startRecording": "Click to Start Recording",
+      "recordHint": "Noise cancellation & auto-punctuation on",
+      "uploadPrompt": "Upload audio or drag & drop",
+      "formats": "MP3, WAV, M4A & OGG · up to 30MB",
+      "recordingOptions": "Recording Options",
+      "noiseSuppression": "Noise suppression",
+      "autoPunctuation": "Auto punctuation & caps"
+    },
+    "model": {
+      "label": "Select model",
+      "auto": "Auto — follow the quality setting"
+    },
+    "shape": {
+      "label": "Shape"
+    },
+    "quality": {
+      "label": "Quality",
+      "standard": "Standard",
+      "hdNote": "HD renders at 4K on a larger model — slower, and a much bigger file.",
+      "hdUnavailable": "This model renders at Standard only — pick Auto or a “· 4K” model for HD."
+    },
+    "parameters": {
+      "title": "Parameters",
+      "faceEnhance": "Face Enhance",
+      "faceEnhanceHint": "Restore facial features and eyes",
+      "negativePrompt": "Negative Prompt",
+      "negativePlaceholder": "blurry, distorted, bad anatomy, low quality…",
+      "negativeHint": "Added to the instruction as things to avoid. Treated as guidance by the model, not as a guarantee."
+    },
+    "duration": "Duration",
+    "speechSpeed": "Speech Speed",
+    "voice": {
+      "label": "AI Voice",
+      "rachel": "Rachel (Warm & Natural)",
+      "adam": "Adam (Deep & Authoritative)",
+      "emily": "Emily (Expressive & Calm)",
+      "sam": "Sam (Dynamic Commercial)"
+    },
+    "genre": {
+      "label": "Genre / Mood",
+      "synthwave": "80s Retro Synthwave",
+      "lofi": "Chill Lo-Fi Hip Hop",
+      "cinematic": "Epic Orchestral Cinematic",
+      "acoustic": "Acoustic Indie Folk",
+      "ambient": "Calm Ambient Meditation"
+    },
+    "language": {
+      "label": "Audio Language",
+      "auto": "Auto-Detect",
+      "en": "English",
+      "es": "Spanish",
+      "fr": "French",
+      "de": "German",
+      "ja": "Japanese"
+    },
+    "notWired": "This tool isn’t connected to a model yet."
+  },
+  "voice": {
+    "whisperReady": "Whisper ready",
+    "noMicrophone": "No microphone was available, so this clip has no audio.",
+    "reRecord": "Re-record",
+    "discard": "Discard audio",
+    "transcribing": "Transcribing Audio...",
+    "transcribe": "Transcribe Audio",
+    "paused": "Recording Paused",
+    "live": "Live Recording",
+    "liveHint": "Speak clearly into your microphone · Noise cancellation active",
+    "resume": "Resume",
+    "stopSave": "Stop & Save Audio",
+    "idle": {
+      "title": "Record Speech or Upload Audio",
+      "body": "Transcribe voice memos, interviews, or meetings with AI-powered punctuation and speaker identification."
+    },
+    "record": "Record Audio",
+    "upload": "Upload audio",
+    "options": "Record Options",
+    "optionsTitle": "Microphone & Transcription Options",
+    "device": {
+      "label": "Audio Input Device",
+      "default": "Default System Microphone",
+      "builtIn": "Built-in Microphone (CoreAudio)",
+      "external": "USB Headset / External Mic"
+    },
+    "language": {
+      "label": "Spoken Language",
+      "auto": "Auto-detect (100+ languages)",
+      "english": "English (US / UK)",
+      "spanish": "Spanish (Español)",
+      "french": "French (Français)",
+      "german": "German (Deutsch)",
+      "japanese": "Japanese (日本語)",
+      "mandarin": "Mandarin (中文)",
+      "hindi": "Hindi (हिन्दी)"
+    },
+    "toggles": {
+      "noise": "Noise Suppression",
+      "punctuation": "Auto Punctuation",
+      "speakers": "Detect Speakers"
+    }
+  },
+  "audioPlayer": {
+    "unavailable": "This clip has no playable audio.",
+    "pause": "Pause",
+    "noAudio": "No audio",
+    "cantPlay": "Can't play",
+    "play": "Play",
+    "undecodable": "This audio could not be decoded."
+  },
+  "time": {
+    "today": "Today",
+    "yesterday": "Yesterday",
+    "todayAt": "Today · {{time}}",
+    "yesterdayAt": "Yesterday · {{time}}"
+  },
+  "history": {
+    "recent": "Recent",
+    "count_one": "{{count}} generation",
+    "count_other": "{{count}} generations",
+    "copyPrompt": "Copy Prompt",
+    "feedback": {
+      "question": "How was this output?",
+      "good": "Good generation",
+      "poor": "Poor generation"
+    },
+    "expandSource": "Expand source image",
+    "expandImage": "Expand image",
+    "transcription": "Output Transcription",
+    "inputs": "Inputs ({{n}}):",
+    "refAlt": "Ref {{n}}",
+    "inputRef": "Input Ref:",
+    "referenceAlt": "Reference",
+    "copyResult": "Copy Result",
+    "loadingMore": "Loading more results…",
+    "showAll": "Show all history ({{n}})",
+    "showLess": "Show less",
+    "backToTop": "Back to top"
+  },
+  "delete": {
+    "titleAudio": "Delete this audio?",
+    "titleResult": "Delete this result?",
+    "titleImage": "Delete this image?",
+    "message": "This result will be permanently removed from your Studio history on this device. This action cannot be undone.",
+    "confirm": "Confirm Delete"
+  },
+  "generation": {
+    "progress": {
+      "working": "{{tool}} is working on your request.",
+      "processing": "Your request is being processed.",
+      "elapsed": "{{time}} elapsed"
+    },
+    "errors": {
+      "unreadableImage": "That image could not be read. Please re-upload it.",
+      "needsImage": "{{tool}} needs a source image — upload one first.",
+      "needsPrompt": "{{tool}} needs a prompt — describe what you want.",
+      "needsRecording": "{{tool}} needs a recording — upload or record one first.",
+      "noText": "The model returned no text. Please try again.",
+      "noAudio": "The model returned no audio. Please try again.",
+      "noImage": "The model returned no image. Please try again.",
+      "notConnected": "{{tool}} isn’t connected yet. Its settings work, but nothing can be generated until the service is live.",
+      "notConnectedThisTool": "This tool isn’t connected yet. Its settings work, but nothing can be generated until the service is live.",
+      "startFailed": "Couldn’t start that generation. Please try again."
+    },
+    "status": {
+      "starting": "Starting…",
+      "generating": "Generating…"
+    }
+  },
+  "results": {
+    "download": {
+      "transcript": "Download transcript",
+      "result": "Download result",
+      "failed": "We couldn’t download this file. Please try again."
+    },
+    "copy": {
+      "text": "Copy text",
+      "image": "Copy image",
+      "failed": "We couldn’t copy this. Please try again."
+    },
+    "delete": {
+      "aria": "Delete result",
+      "title": "Delete this result"
+    }
+  },
+  "planNotice": {
+    "upgradeMessage": "The Studio tools are included with the Pro plan and above. Upgrade to generate."
+  },
+  "gate": {
+    "backTo": "Back to {{appName}}",
+    "checking": "Checking your plan",
+    "signedOut": {
+      "title": "Sign in to use Studio",
+      "body": "Image and audio tools are part of Pro, Pro+ or Enterprise. Sign in to check your plan.",
+      "signIn": "Sign in"
+    },
+    "goTo": "Go to {{appName}}",
+    "seePlans": "See plans",
+    "error": {
+      "title": "Couldn’t check your plan",
+      "body": "We could not reach your subscription just now, so Studio is closed rather than open to the wrong account. Try again in a moment.",
+      "tryAgain": "Try again"
+    },
+    "unpaid": {
+      "title": "Studio is a paid feature",
+      "bodyFree": "Image and audio tools are available on Pro, Pro+ or Enterprise. You are currently on the Free plan.",
+      "bodyPlan": "Image and audio tools are available on Pro, Pro+ or Enterprise. You are currently on the {{plan}} plan.",
+      "upgrade": "Upgrade plan"
+    }
+  },
+  "catalogue": {
+    "text-to-image": {
+      "title": "Text to Image",
+      "subtitle": "Generate visuals from text prompts",
+      "panel": {
+        "subtitle": "Generate images from text prompts"
+      },
+      "menu": {
+        "subtitle": "Generate visuals from prompts"
+      }
+    },
+    "image-to-image": {
+      "title": "Image to Image",
+      "subtitle": "Transform existing images into new styles",
+      "panel": {
+        "subtitle": "Generate new images based on reference images"
+      },
+      "menu": {
+        "subtitle": "Transform existing images"
+      }
+    },
+    "image-enhancer": {
+      "title": "Image Upscale",
+      "shortTitle": "Upscale",
+      "subtitle": "Increase image resolution & clarity",
+      "panel": {
+        "title": "Image Enhancer",
+        "subtitle": "Upscale resolution, enhance details and clarity"
+      },
+      "menu": {
+        "title": "Image Enhancer",
+        "subtitle": "Upscale resolution and clarity"
+      }
+    },
+    "image-unblur": {
+      "title": "Image Unblur",
+      "shortTitle": "Unblur",
+      "subtitle": "Remove motion blur and sharpen details",
+      "panel": {
+        "subtitle": "Sharpen motion-blurred details and restore clarity"
+      },
+      "menu": {
+        "subtitle": "Sharpen motion-blurred details"
+      }
+    },
+    "image-to-anime": {
+      "title": "Image to Anime",
+      "shortTitle": "Anime",
+      "subtitle": "Convert photos into anime illustration style",
+      "menu": {
+        "subtitle": "Convert photos into anime style"
+      }
+    },
+    "image-to-cartoon": {
+      "title": "Image to Cartoon",
+      "shortTitle": "Cartoon",
+      "subtitle": "Turn portraits into 3D cartoon characters",
+      "panel": {
+        "subtitle": "Turn portraits into 3D animated cartoon characters"
+      },
+      "menu": {
+        "subtitle": "Turn portraits into 3D cartoons"
+      }
+    },
+    "image-to-text": {
+      "title": "Image to text",
+      "subtitle": "Analyze and extract descriptions from images",
+      "panel": {
+        "subtitle": "Analyze, transcribe and extract descriptions from images"
+      },
+      "menu": {
+        "subtitle": "Analyze and extract descriptions"
+      }
+    },
+    "headshots": {
+      "title": "Headshots",
+      "subtitle": "Studio-quality professional portrait photos",
+      "panel": {
+        "subtitle": "Create studio-quality professional portrait photos"
+      },
+      "menu": {
+        "subtitle": "Studio-quality portrait photos"
+      }
+    },
+    "background-removal": {
+      "title": "Background removal",
+      "shortTitle": "BG Remove",
+      "subtitle": "Instantly isolate subjects and cut out background",
+      "panel": {
+        "subtitle": "Instantly isolate subject and remove backgrounds"
+      },
+      "menu": {
+        "subtitle": "Isolate subjects instantly"
+      }
+    },
+    "text-to-speech": {
+      "title": "Text to speech",
+      "subtitle": "Natural AI voice synthesis",
+      "panel": {
+        "subtitle": "Convert written text into natural human voices"
+      }
+    },
+    "text-to-music": {
+      "title": "Text to Music",
+      "subtitle": "Compose original songs from text prompts",
+      "panel": {
+        "subtitle": "Compose original songs and soundtracks from prompts"
+      },
+      "menu": {
+        "subtitle": "Compose songs from text prompts"
+      }
+    },
+    "voice-to-text": {
+      "title": "Voice to text",
+      "subtitle": "Transcribe spoken audio into accurate text",
+      "panel": {
+        "subtitle": "Transcribe spoken voice audio into accurate text"
+      },
+      "menu": {
+        "subtitle": "Transcribe spoken audio into text"
+      }
+    }
+  },
+  "ratios": {
+    "square": "Square",
+    "portrait": "Portrait",
+    "landscape": "Landscape",
+    "story": "Story",
+    "widescreen": "Widescreen"
+  }
+}

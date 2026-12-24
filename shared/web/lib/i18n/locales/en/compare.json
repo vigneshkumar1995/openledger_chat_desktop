@@ -1,0 +1,134 @@
+{
+  "picker": {
+    "needsMore": "Select at least {{n}} models to continue.",
+    "kind": {
+      "aria": "What to compare",
+      "text": "Text",
+      "image": "Image"
+    },
+    "countOfMax": "{{n}} of {{max}} selected",
+    "noJudgeForImage": "A judge isn’t available for image comparisons.",
+    "columns": {
+      "model": "Model",
+      "judgeTip": "The judge evaluates each response, identifies the strongest answer, and generates a consolidated summary.",
+      "judge": "Judge",
+      "compareTip": "Select up to {{max}} models to answer side by side.",
+      "useInCompare": "Use in Compare",
+      "compare": "Compare"
+    },
+    "footer": {
+      "judgeModel": "Judge model",
+      "none": "None",
+      "modelsInCompare": "Models in Compare",
+      "selected": "{{n}} selected",
+      "start": "Start Compare"
+    },
+    "removeJudge": "Remove judge",
+    "row": {
+      "remove": "Remove {{model}}",
+      "add": "Add {{model}} to Compare",
+      "needsAge": "Needs a Pro plan with Mature content on",
+      "needsAgeAria": "{{model}} needs a Pro plan with Mature content on"
+    },
+    "judge": {
+      "blockedTip": "Already in Compare — pick a different judge",
+      "setTip": "Set as judge",
+      "isJudgeAria": "{{model}} is the judge",
+      "blockedAria": "{{model}} is in Compare and cannot be the judge",
+      "setAria": "Set {{model}} as judge"
+    },
+    "trigger": {
+      "title": "Choose the models for this comparison",
+      "count_one": "{{count}} model",
+      "count_other": "{{count}} models",
+      "empty": "Select Models"
+    }
+  },
+  "screen": {
+    "planNotice": "Compare is included with the Pro plan and above. Upgrade to compare models.",
+    "signIn": {
+      "title": "Sign in to use Compare",
+      "body": "Compare is available to members on the Pro plan and above.",
+      "action": "Sign in"
+    },
+    "placeholder": {
+      "needsPro": "Compare requires a Pro plan",
+      "contextLimited": "Start a new conversation to continue",
+      "expanded": "Ask Compare Mode a longer question…  (Press Enter for a new line. Press Ctrl+Enter, or ⌘+Enter on Mac, to send.)",
+      "default": "Ask Compare Mode…"
+    },
+    "inputAria": "Ask Compare Mode",
+    "mode": "Compare Mode",
+    "backToChat": "Back to standard chat",
+    "stopRecording": "Stop recording",
+    "voiceInput": "Voice input",
+    "stopAll": "Stop All",
+    "send": "Send",
+    "checkingPlan": "Checking your plan…",
+    "loading": "Loading…",
+    "hero": {
+      "title": "Multiple Models. One Verdict.",
+      "body": "Compare responses from multiple models. A judge model evaluates the results and brings the strongest insights together."
+    },
+    "jumpToLatest": "Jump to latest",
+    "notEnoughCredits": "This comparison could use up to {{required}}, which is {{shortfall}} more than you have left. Remove a model or add credits to continue.",
+    "viewPlans": "View plans"
+  },
+  "turn": {
+    "member": {
+      "aria": "{{model}} answer",
+      "judgesPick": "Judge’s Pick",
+      "answering": "Answering",
+      "failed": "Failed",
+      "stop": "Stop {{model}}",
+      "regenerate": "Regenerate {{model}}",
+      "copy": "Copy {{model}}'s answer",
+      "viewImage": "View {{model}}'s image full size",
+      "expand": "Expand {{model}}'s answer",
+      "collapseImage": "Collapse {{model}}'s image full size",
+      "collapse": "Collapse {{model}}'s answer",
+      "imageAlt": "{{model}} result"
+    },
+    "openImage": "Open image full size",
+    "judge": {
+      "judging": "Judging",
+      "stop": "Stop the judge",
+      "rerun": "Run the judge again",
+      "combined": "Combined Answer",
+      "copyCombined": "Copy combined answer",
+      "expandCombined": "Expand Combined Answer",
+      "collapseCombined": "Collapse Combined Answer",
+      "incomplete": "The judge couldn’t complete its review.",
+      "winner": "Winner:",
+      "analysis": "Judge’s Analysis",
+      "copyAnalysis": "Copy judge’s analysis",
+      "expandAnalysis": "Expand Judge’s Analysis",
+      "collapseAnalysis": "Collapse Judge’s Analysis"
+    }
+  },
+  "run": {
+    "errors": {
+      "noImage": "No image from this model.",
+      "noAnswer": "This model didn’t return an answer.",
+      "requestFailed": "Request failed."
+    },
+    "stopped": "Stopped.",
+    "judge": {
+      "noAnswers": "No model answered, so there is nothing to judge.",
+      "oneAnswer": "Only one model responded, so there is nothing to compare.",
+      "empty": "The judge returned nothing.",
+      "failed": "Judge failed."
+    }
+  },
+  "category": {
+    "wantUncensored": "Please select an Unsensor Model. All models in Compare Mode must belong to the same category.",
+    "wantNormal": "Please select a Normal Model. All models in Compare Mode must belong to the same category."
+  },
+  "stream": {
+    "errors": {
+      "requestFailedStatus": "Request failed ({{status}}).",
+      "empty": "Empty response.",
+      "incomplete": "The model could not complete this answer."
+    }
+  }
+}

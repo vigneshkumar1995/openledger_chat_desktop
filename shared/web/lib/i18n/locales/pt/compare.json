@@ -1,0 +1,134 @@
+{
+  "picker": {
+    "needsMore": "Selecione pelo menos {{n}} modelos para continuar.",
+    "kind": {
+      "aria": "O que comparar",
+      "text": "Texto",
+      "image": "Imagem"
+    },
+    "countOfMax": "{{n}} de {{max}} selecionados",
+    "noJudgeForImage": "O juiz não está disponível para comparações de imagens.",
+    "columns": {
+      "model": "Modelo",
+      "judgeTip": "O juiz avalia cada resposta, identifica a melhor e gera um resumo consolidado.",
+      "judge": "Juiz",
+      "compareTip": "Selecione até {{max}} modelos para responderem lado a lado.",
+      "useInCompare": "Usar em Comparar",
+      "compare": "Comparar"
+    },
+    "footer": {
+      "judgeModel": "Modelo juiz",
+      "none": "Nenhum",
+      "modelsInCompare": "Modelos em Comparar",
+      "selected": "{{n}} selecionados",
+      "start": "Iniciar comparação"
+    },
+    "removeJudge": "Remover juiz",
+    "row": {
+      "remove": "Remover {{model}}",
+      "add": "Adicionar {{model}} ao Comparar",
+      "needsAge": "Requer o plano Pro com o conteúdo adulto ativado",
+      "needsAgeAria": "{{model}} requer o plano Pro com o conteúdo adulto ativado"
+    },
+    "judge": {
+      "blockedTip": "Já está no Comparar — escolha outro juiz",
+      "setTip": "Definir como juiz",
+      "isJudgeAria": "{{model}} é o juiz",
+      "blockedAria": "{{model}} está no Comparar e não pode ser o juiz",
+      "setAria": "Definir {{model}} como juiz"
+    },
+    "trigger": {
+      "title": "Escolha os modelos desta comparação",
+      "count_one": "{{count}} modelo",
+      "count_other": "{{count}} modelos",
+      "empty": "Selecionar modelos"
+    }
+  },
+  "screen": {
+    "planNotice": "O Comparar está incluído no plano Pro e superiores. Faça upgrade para comparar modelos.",
+    "signIn": {
+      "title": "Entre para usar o Comparar",
+      "body": "O Comparar está disponível para membros do plano Pro e superiores.",
+      "action": "Entrar"
+    },
+    "placeholder": {
+      "needsPro": "O Comparar exige o plano Pro",
+      "contextLimited": "Inicie uma nova conversa para continuar",
+      "expanded": "Faça uma pergunta mais longa ao Modo Comparar…  (Enter para quebrar linha. Ctrl+Enter, ou ⌘+Enter no Mac, para enviar.)",
+      "default": "Pergunte ao Modo Comparar…"
+    },
+    "inputAria": "Pergunte ao Modo Comparar",
+    "mode": "Modo Comparar",
+    "backToChat": "Voltar ao chat padrão",
+    "stopRecording": "Parar gravação",
+    "voiceInput": "Entrada de voz",
+    "stopAll": "Parar tudo",
+    "send": "Enviar",
+    "checkingPlan": "Verificando seu plano…",
+    "loading": "Carregando…",
+    "hero": {
+      "title": "Vários modelos. Um veredito.",
+      "body": "Compare respostas de vários modelos. Um modelo juiz avalia os resultados e reúne os melhores insights."
+    },
+    "jumpToLatest": "Ir para o mais recente",
+    "notEnoughCredits": "Esta comparação pode usar até {{required}}, ou seja, {{shortfall}} a mais do que você tem. Remova um modelo ou adicione créditos para continuar.",
+    "viewPlans": "Ver planos"
+  },
+  "turn": {
+    "member": {
+      "aria": "Resposta do {{model}}",
+      "judgesPick": "Escolha do juiz",
+      "answering": "Respondendo",
+      "failed": "Falhou",
+      "stop": "Parar {{model}}",
+      "regenerate": "Gerar {{model}} de novo",
+      "copy": "Copiar resposta do {{model}}",
+      "viewImage": "Ver imagem do {{model}} em tamanho real",
+      "expand": "Expandir resposta do {{model}}",
+      "collapseImage": "Recolher imagem do {{model}} em tamanho real",
+      "collapse": "Recolher resposta do {{model}}",
+      "imageAlt": "Resultado do {{model}}"
+    },
+    "openImage": "Abrir imagem em tamanho real",
+    "judge": {
+      "judging": "Julgando",
+      "stop": "Parar o juiz",
+      "rerun": "Rodar o juiz de novo",
+      "combined": "Resposta combinada",
+      "copyCombined": "Copiar resposta combinada",
+      "expandCombined": "Expandir resposta combinada",
+      "collapseCombined": "Recolher resposta combinada",
+      "incomplete": "O juiz não conseguiu concluir a avaliação.",
+      "winner": "Vencedor:",
+      "analysis": "Análise do juiz",
+      "copyAnalysis": "Copiar análise do juiz",
+      "expandAnalysis": "Expandir análise do juiz",
+      "collapseAnalysis": "Recolher análise do juiz"
+    }
+  },
+  "run": {
+    "errors": {
+      "noImage": "Nenhuma imagem deste modelo.",
+      "noAnswer": "Este modelo não retornou resposta.",
+      "requestFailed": "A requisição falhou."
+    },
+    "stopped": "Interrompido.",
+    "judge": {
+      "noAnswers": "Nenhum modelo respondeu, então não há nada para julgar.",
+      "oneAnswer": "Só um modelo respondeu, então não há o que comparar.",
+      "empty": "O juiz não retornou nada.",
+      "failed": "O juiz falhou."
+    }
+  },
+  "category": {
+    "wantUncensored": "Selecione um modelo Unsensor. No modo Comparar, todos os modelos precisam ser da mesma categoria.",
+    "wantNormal": "Selecione um modelo normal. No modo Comparar, todos os modelos precisam ser da mesma categoria."
+  },
+  "stream": {
+    "errors": {
+      "requestFailedStatus": "A requisição falhou ({{status}}).",
+      "empty": "Resposta vazia.",
+      "incomplete": "O modelo não conseguiu concluir esta resposta."
+    }
+  }
+}

@@ -1,0 +1,246 @@
+{
+  "discover": {
+    "categories": {
+      "all": "Todo",
+      "development": "Desarrollo",
+      "research": "Investigación",
+      "finance": "Finanzas",
+      "trading": "Trading",
+      "crypto": "Cripto",
+      "education": "Educación",
+      "healthcare": "Salud",
+      "marketing": "Marketing",
+      "legal": "Legal",
+      "productivity": "Productividad",
+      "design": "Diseño",
+      "automation": "Automatización",
+      "productDesign": "Diseño de producto",
+      "coding": "Programación",
+      "posts": "{{posts}} publicaciones"
+    },
+    "popular": {
+      "deepseek": "Análisis de rendimiento de DeepSeek V3",
+      "cryptoDashboard": "Panel cripto con actualización automática",
+      "tailwindPrompts": "Mejores prompts para componentes de Tailwind CSS",
+      "claudeVsGpt": "Claude 3.5 Sonnet vs GPT-4o en programación"
+    },
+    "trending": {
+      "contentResearch": "Automaticé todo mi flujo de investigación de contenido con IA",
+      "financeAssistant": "Creando un asistente de finanzas personales con un sistema multiagente",
+      "saas": "Cómo creé y escalé mi SaaS con Next.js y Supabase",
+      "productivity": "Sistema de productividad con IA que me ahorró más de 20 h/semana"
+    },
+    "agents": {
+      "codeArchitect": {
+        "name": "Arquitecto de código",
+        "desc": "Revisa, refactoriza y mejora la calidad del código."
+      },
+      "researchAssistant": {
+        "name": "Asistente de investigación",
+        "desc": "Lee, analiza y resume información."
+      },
+      "startupAdvisor": {
+        "name": "Asesor de startups",
+        "desc": "Guía a startups en estrategia y crecimiento."
+      },
+      "uxReviewer": {
+        "name": "Revisor de UX",
+        "desc": "Revisa la UI/UX y mejora la usabilidad."
+      },
+      "launch": "Iniciar"
+    },
+    "workflows": {
+      "marketResearch": "Flujo de investigación de mercado",
+      "prd": "Generar PRD desde una idea",
+      "landingPage": "Creador de landing pages",
+      "competitor": "Análisis de competidores",
+      "byAuthor": "por @{{author}}",
+      "clone": "Clonar"
+    },
+    "recent": {
+      "rag": "Sistema RAG avanzado con búsqueda multivectorial",
+      "hoursAgo": "hace {{hours}} h",
+      "sql": "Generador de SQL con LLM y explicación",
+      "scraper": "Agente de IA que extrae y resume sitios web",
+      "notion": "De Notion a sitio web en 5 minutos con IA"
+    },
+    "viewAll": "Ver todo",
+    "title": "Descubrir",
+    "subtitle": "Explora conversaciones, agentes, prompts y flujos compartidos por la comunidad de {{appName}}.",
+    "searchPlaceholder": "Busca conversaciones, agentes, prompts...",
+    "sections": {
+      "popular": "Popular ahora",
+      "trendingConversations": "Conversaciones en tendencia",
+      "featuredAgents": "Agentes destacados",
+      "promptCollections": "Colecciones de prompts",
+      "communityWorkflows": "Flujos de trabajo de la comunidad",
+      "featuredCreators": "Creadores destacados",
+      "recentlyPublished": "Publicados recientemente",
+      "trendingCategories": "Categorías en tendencia"
+    },
+    "creators": {
+      "followers": "{{followers}} seguidores",
+      "follow": "Seguir"
+    }
+  },
+  "feed": {
+    "page": {
+      "title": "Feed de la comunidad",
+      "subtitle": "Explora las mejores creaciones de la comunidad de {{appName}}."
+    },
+    "card": {
+      "video": "Video",
+      "image": "Imagen",
+      "imageUnavailable": "Imagen no disponible",
+      "videoUnavailable": "Video no disponible",
+      "imageAlt": "Imagen generada"
+    },
+    "loading": "Cargando el feed…",
+    "error": {
+      "title": "No se pudo cargar el feed",
+      "detail": "Algo salió mal al obtener las creaciones publicadas. Inténtalo de nuevo en breve."
+    },
+    "loadingMore": "Cargando más…",
+    "loadMoreError": "No pudimos cargar más creaciones. Inténtalo de nuevo.",
+    "tryAgain": "Reintentar",
+    "caughtUp": "Estás al día.",
+    "actions": {
+      "signInToDownload": "Entra para descargar el contenido.",
+      "downloadFailed": "Error en la descarga",
+      "saved": "Guardado",
+      "linkCopied": "Enlace copiado",
+      "copyLink": "Copiar enlace",
+      "viewFullSize": "Ver en tamaño completo"
+    },
+    "video": {
+      "mute": "Silenciar vídeo",
+      "unmute": "Activar sonido del vídeo",
+      "exitFullscreen": "Salir de pantalla completa",
+      "seek": "Buscar posición"
+    }
+  },
+  "share": {
+    "chat": {
+      "tryApp": "Prueba {{appName}}",
+      "imageAlt": "Imagen generada",
+      "footer": "Compartido desde {{appName}}, un chat de IA privado y multimodelo."
+    },
+    "notFound": {
+      "title": "Enlace no encontrado",
+      "body": "Esta conversación compartida no existe o ya no está disponible."
+    },
+    "video": {
+      "unavailable": "Este video no está disponible en enlaces compartidos.",
+      "loading": "Cargando video"
+    },
+    "agentic": {
+      "metaTitle": "Chat compartido · {{appName}}"
+    },
+    "errors": {
+      "readFailed": "No pudimos leer este archivo ({{status}}).",
+      "unsupportedType": "{{type}} no se puede compartir en el Feed de la comunidad.",
+      "unsupportedUnknown": "Este tipo de archivo no se puede compartir en el Feed de la comunidad.",
+      "signIn": "Inicia sesión para compartir en la comunidad.",
+      "tooLarge": "El archivo es demasiado grande para compartirlo.",
+      "generic": "No se pudo compartir en la comunidad."
+    }
+  },
+  "home": {
+    "feed": {
+      "title": "Feed de la comunidad",
+      "viewAll": "Ver todo el feed"
+    },
+    "suggestions": {
+      "weather": {
+        "label": "Clima",
+        "prompt": "¿Qué tiempo hace hoy?"
+      },
+      "code": {
+        "label": "Código",
+        "prompt": "Ayúdame a escribir una función que"
+      },
+      "write": {
+        "label": "Escribir",
+        "prompt": "Ayúdame a escribir"
+      },
+      "analyze": {
+        "label": "Analizar",
+        "prompt": "Analiza los siguientes datos:"
+      },
+      "brainstorm": {
+        "label": "Ideas",
+        "prompt": "Ayúdame a generar ideas para"
+      }
+    },
+    "hero": {
+      "subtitle": "Una experiencia de IA privada y multimodelo, sin necesidad de cuenta para empezar.",
+      "tabs": {
+        "agents": "Agentes",
+        "studio": "Studio"
+      },
+      "openInChat": "Abrir en el chat",
+      "placeholder": "Envía un mensaje…",
+      "send": {
+        "aria": "Enviar mensaje"
+      },
+      "voiceInput": "Usar entrada de voz"
+    },
+    "pinned": {
+      "title": "Agentes fijados",
+      "byAuthor": "Por {{author}}",
+      "loading": "Cargando agentes fijados…"
+    },
+    "quickActions": {
+      "title": "Acciones rápidas",
+      "newChat": {
+        "title": "Nuevo chat",
+        "desc": "Explora más de 100 modelos de IA en un solo lugar.",
+        "badge": "CHAT RÁPIDO"
+      },
+      "launchAgent": {
+        "title": "Lanzar agente",
+        "desc": "Descubre agentes o crea el tuyo.",
+        "badge": "MERCADO DE AGENTES"
+      },
+      "generateImage": {
+        "title": "Generar imagen",
+        "desc": "Convierte tus ideas en imágenes con IA.",
+        "badge": "GENERACIÓN DE IMÁGENES"
+      },
+      "voiceChat": {
+        "title": "Chat de voz",
+        "desc": "Conversa de forma natural y en tiempo real.",
+        "comingSoon": "PRÓXIMAMENTE",
+        "comingSoonTitle": "El chat de voz llegará pronto.",
+        "realtime": "VOZ EN TIEMPO REAL",
+        "signIn": "Entra para usar el chat de voz"
+      }
+    },
+    "glance": {
+      "title": "Resumen de hoy",
+      "mostUsedModel": "Modelo más usado",
+      "costSaved": "Costo ahorrado",
+      "avgLatency": "Latencia media",
+      "tokens": "Tokens"
+    },
+    "tools": {
+      "categories": {
+        "popular": "Populares",
+        "image": "Estudio de imagen",
+        "audio": "Estudio de audio"
+      }
+    },
+    "trending": {
+      "title": "Modelos en tendencia"
+    }
+  },
+  "time": {
+    "justNow": "justo ahora",
+    "minutesAgo_one": "hace {{count}} min",
+    "minutesAgo_other": "hace {{count}} min",
+    "hoursAgo_one": "hace {{count}} h",
+    "hoursAgo_other": "hace {{count}} h",
+    "daysAgo_one": "hace {{count}} d",
+    "daysAgo_other": "hace {{count}} d"
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "picker": {
+    "needsMore": "请至少选择 {{n}} 个模型以继续。",
+    "kind": {
+      "aria": "对比内容",
+      "text": "文本",
+      "image": "图片"
+    },
+    "countOfMax": "已选 {{n}}/{{max}}",
+    "noJudgeForImage": "图片对比暂不支持评审。",
+    "columns": {
+      "model": "模型",
+      "judgeTip": "评审会评估每个回答，选出最佳答案，并生成综合总结。",
+      "judge": "评审",
+      "compareTip": "最多选择 {{max}} 个模型并排作答。",
+      "useInCompare": "用于对比",
+      "compare": "对比"
+    },
+    "footer": {
+      "judgeModel": "评审模型",
+      "none": "无",
+      "modelsInCompare": "对比模型",
+      "selected": "已选 {{n}} 个",
+      "start": "开始对比"
+    },
+    "removeJudge": "移除评审",
+    "row": {
+      "remove": "移除 {{model}}",
+      "add": "将 {{model}} 加入对比",
+      "needsAge": "需要 Pro 方案并开启成人内容",
+      "needsAgeAria": "{{model}} 需要 Pro 方案并开启成人内容"
+    },
+    "judge": {
+      "blockedTip": "已在对比中，请选择其他评审",
+      "setTip": "设为评审",
+      "isJudgeAria": "{{model}} 是评审",
+      "blockedAria": "{{model}} 已在对比中，无法作为评审",
+      "setAria": "将 {{model}} 设为评审"
+    },
+    "trigger": {
+      "title": "选择本次对比的模型",
+      "count_one": "{{count}} 个模型",
+      "count_other": "{{count}} 个模型",
+      "empty": "选择模型"
+    }
+  },
+  "screen": {
+    "planNotice": "Pro 及以上套餐包含对比功能。升级即可对比模型。",
+    "signIn": {
+      "title": "登录后使用对比",
+      "body": "Pro 及以上套餐的会员可使用对比功能。",
+      "action": "登录"
+    },
+    "placeholder": {
+      "needsPro": "对比功能需要 Pro 套餐",
+      "contextLimited": "请新建对话以继续",
+      "expanded": "向对比模式提出更长的问题…（按 Enter 换行，按 Ctrl+Enter 或 Mac 上的 ⌘+Enter 发送）",
+      "default": "向对比模式提问…"
+    },
+    "inputAria": "向对比模式提问",
+    "mode": "对比模式",
+    "backToChat": "返回标准聊天",
+    "stopRecording": "停止录音",
+    "voiceInput": "语音输入",
+    "stopAll": "全部停止",
+    "send": "发送",
+    "checkingPlan": "正在检查你的套餐…",
+    "loading": "加载中…",
+    "hero": {
+      "title": "多个模型，一个结论。",
+      "body": "对比多个模型的回答，由裁判模型评估结果，并汇总最有价值的观点。"
+    },
+    "jumpToLatest": "跳到最新",
+    "notEnoughCredits": "本次对比最多可能消耗 {{required}}，比你的剩余额度多出 {{shortfall}}。请移除一个模型或充值后继续。",
+    "viewPlans": "查看套餐"
+  },
+  "turn": {
+    "member": {
+      "aria": "{{model}} 的回答",
+      "judgesPick": "裁判之选",
+      "answering": "回答中",
+      "failed": "失败",
+      "stop": "停止 {{model}}",
+      "regenerate": "重新生成 {{model}}",
+      "copy": "复制 {{model}} 的回答",
+      "viewImage": "查看 {{model}} 的原尺寸图片",
+      "expand": "展开 {{model}} 的回答",
+      "collapseImage": "收起 {{model}} 的原尺寸图片",
+      "collapse": "收起 {{model}} 的回答",
+      "imageAlt": "{{model}} 的结果"
+    },
+    "openImage": "查看原尺寸图片",
+    "judge": {
+      "judging": "评判中",
+      "stop": "停止裁判",
+      "rerun": "重新运行裁判",
+      "combined": "综合回答",
+      "copyCombined": "复制综合回答",
+      "expandCombined": "展开综合回答",
+      "collapseCombined": "收起综合回答",
+      "incomplete": "裁判未能完成评审。",
+      "winner": "获胜者：",
+      "analysis": "裁判分析",
+      "copyAnalysis": "复制裁判分析",
+      "expandAnalysis": "展开裁判分析",
+      "collapseAnalysis": "收起裁判分析"
+    }
+  },
+  "run": {
+    "errors": {
+      "noImage": "该模型未返回图片。",
+      "noAnswer": "该模型未返回回答。",
+      "requestFailed": "请求失败。"
+    },
+    "stopped": "已停止。",
+    "judge": {
+      "noAnswers": "没有模型给出回答，无需评判。",
+      "oneAnswer": "只有一个模型作答，无法对比。",
+      "empty": "裁判未返回内容。",
+      "failed": "裁判评判失败。"
+    }
+  },
+  "category": {
+    "wantUncensored": "请选择 Unsensor 模型。对比模式下的所有模型必须属于同一类别。",
+    "wantNormal": "请选择普通模型。对比模式下的所有模型必须属于同一类别。"
+  },
+  "stream": {
+    "errors": {
+      "requestFailedStatus": "请求失败（{{status}}）。",
+      "empty": "响应为空。",
+      "incomplete": "模型未能完成此回答。"
+    }
+  }
+}

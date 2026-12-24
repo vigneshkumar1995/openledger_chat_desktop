@@ -1,0 +1,3464 @@
+{
+  "marketplace": {
+    "eyebrow": "마켓플레이스",
+    "title": "모든 에이전트를 한곳에서.",
+    "subtitle": "전문 AI 에이전트를 만나 보세요. 기능을 살펴보고 작업에 맞는 에이전트를 바로 실행해 보세요.",
+    "loading": "에이전트 불러오는 중…",
+    "error": {
+      "title": "에이전트를 불러오지 못했어요",
+      "detail": "마켓플레이스를 불러오는 중 문제가 생겼어요. 잠시 후 다시 시도해 주세요."
+    },
+    "empty": {
+      "title": "아직 에이전트가 없어요",
+      "detail": "게시된 에이전트가 여기에 표시돼요."
+    },
+    "card": {
+      "by": "제작: {{author}}"
+    }
+  },
+  "screen": {
+    "video": {
+      "sourceGone": "이 동영상의 이미지를 더 이상 사용할 수 없어요. 이미지를 다시 첨부한 후 동영상을 요청해 주세요."
+    },
+    "off": {
+      "title": "에이전틱 채팅은 잠시 쉬는 중이에요",
+      "body": "새 에이전틱 채팅이 현재 꺼져 있어요.",
+      "openChat": "채팅 열기",
+      "classic": "기존 에이전틱 채팅 사용하기"
+    },
+    "signIn": {
+      "title": "에이전틱 채팅을 쓰려면 로그인하세요",
+      "openApp": "heyOpen을 열어 로그인하기",
+      "button": "로그인",
+      "body": "로그인하거나 무료 계정을 만들어 에이전틱 채팅을 사용해 보세요."
+    },
+    "pro": {
+      "title": "에이전틱 채팅은 Pro 기능이에요",
+      "body": "에이전틱 채팅은 Pro 이상 요금제 회원이 사용할 수 있어요.",
+      "viewPlans": "요금제 보기"
+    },
+    "header": {
+      "openTab": "새 탭에서 열기"
+    },
+    "home": {
+      "projectTitle": "{{project}}에서 새 채팅",
+      "temporary": "임시 채팅: 아무것도 저장되지 않아요.",
+      "subtitle": "한 번만 물어보세요. 에이전트가 조사하고, 만들고, 일을 끝내 드립니다."
+    },
+    "soul": {
+      "placeholder": "{{name}}에게 메시지…",
+      "allSouls": "모든 Soul",
+      "about": "{{name}} 소개"
+    },
+    "loading": "불러오는 중…",
+    "error": {
+      "driverNotAllowed": "이 모델은 이 대화에서 답할 수 없어요. 다른 모델을 선택해 주세요.",
+      "matureOn": "성인 콘텐츠 켜기",
+      "viewPlans": "요금제 보기",
+      "dismiss": "닫기"
+    },
+    "laneNoticeText": "이 채팅은 필터 없음 모드였어요. 필터 없이 이어가려면 개인정보 보호에서 성인 콘텐츠를 켜 주세요.",
+    "laneNoticeOpen": "개인정보 보호 열기",
+    "page": {
+      "askSelection": "선택한 텍스트에 대해 물어보세요…",
+      "askPage": "이 페이지에 대해 물어보세요…",
+      "remove": "페이지 제거"
+    },
+    "footnote": {
+      "hostedModels": "에이전틱 채팅은 호스팅 모델을 사용해서 개인정보 보호 수준 설정이 적용되지 않아요.",
+      "souls": "Soul은 AI 캐릭터이며 실제 사람이 아닙니다."
+    },
+    "soulSoon": {
+      "title": "곧 만나요",
+      "bodyNamed": "{{name}}와(과)는 아직 채팅할 수 없어요.",
+      "body": "이 Soul과는 아직 채팅할 수 없어요.",
+      "browse": "Soul 둘러보기"
+    }
+  },
+  "allowanceNotice": {
+    "viewPlans": "요금제 보기"
+  },
+  "answerFooter": {
+    "readAloudFailed": "소리 내어 읽지 못했어요.",
+    "unfiltered": "언필터드",
+    "stopReadAloud": "읽기 중지",
+    "readAloud": "소리 내어 읽기",
+    "retryUnfiltered": "언필터드로 다시 시도",
+    "retryingUnfiltered": "언필터드로 다시 시도하는 중…",
+    "refusal": {
+      "policy": "콘텐츠 정책상 허용되지 않는 요청이라 답변할 수 없어요.",
+      "childSafety": "아동 안전 정책에 따라 차단된 요청이에요."
+    },
+    "followups": {
+      "aria": "추천 후속 질문",
+      "heading": "다음 질문"
+    },
+    "translate": {
+      "aria": "번역할 언어",
+      "option": "번역"
+    },
+    "rewrite": "다시 쓰기",
+    "create": {
+      "menu": "만들기",
+      "image": "이 답변으로 이미지 만들기",
+      "video": "이 답변으로 동영상 만들기"
+    },
+    "tryAnother": "다른 답변 시도",
+    "matureOff": {
+      "signIn": "로그인",
+      "turnOn": "성인 콘텐츠 켜기",
+      "bodyGuest": "로그인하면 성인 콘텐츠를 켜고 언필터드로 다시 시도할 수 있어요.",
+      "body": "켜면 언필터드로 다시 시도할 수 있어요.",
+      "bodyPlain": "개인정보 보호에서 성인 콘텐츠를 켜면 언필터드로 다시 시도할 수 있어요.",
+      "title": "이 요청에는 성인 콘텐츠가 꺼져 있어요",
+      "upgrade": "업그레이드",
+      "bodyPro": "성인 콘텐츠는 Pro 플랜에 포함돼요. 업그레이드해서 켜면 언필터드로 다시 시도할 수 있어요."
+    }
+  },
+  "assistantPicker": {
+    "button": {
+      "title": "어시스턴트 선택",
+      "label": "어시스턴트"
+    },
+    "list": {
+      "aria": "어시스턴트 목록"
+    },
+    "none": "어시스턴트 없음",
+    "loading": "불러오는 중…",
+    "yours": "내 어시스턴트",
+    "starters": "추천 시작 템플릿",
+    "manage": "어시스턴트 관리…"
+  },
+  "assistantsScreen": {
+    "error": {
+      "load": "어시스턴트를 불러오지 못했어요.",
+      "delete": "어시스턴트를 삭제하지 못했어요."
+    },
+    "title": "어시스턴트",
+    "subtitle": "자체 지침과 기능을 갖춘 즉시 쓸 수 있는 도우미예요.",
+    "new": "새 어시스턴트",
+    "yours": "내 어시스턴트",
+    "use": "사용",
+    "deleteAria": "{{name}} 삭제",
+    "empty": "아직 없어요. 아래 스타터로 시작하거나 직접 만들어 보세요.",
+    "starters": "스타터",
+    "customise": "맞춤 설정"
+  },
+  "assistantEditor": {
+    "error": {
+      "save": "어시스턴트를 저장하지 못했어요. 다시 시도해 주세요."
+    },
+    "title": {
+      "edit": "어시스턴트 편집"
+    },
+    "emoji": "이모지",
+    "name": "이름",
+    "description": {
+      "aria": "설명",
+      "placeholder": "어떤 일을 도와주나요?"
+    },
+    "instructions": {
+      "label": "지침",
+      "hint": "어떻게 행동할지 정해 주세요. 안전 규칙은 그대로 지켜요."
+    },
+    "starters": {
+      "legend": "스타터 프롬프트",
+      "item": "스타터 {{n}}"
+    },
+    "abilities": {
+      "legend": "할 수 있는 일"
+    },
+    "deep": "Deep 켜고 시작",
+    "memory": "메모리 사용"
+  },
+  "cards": {
+    "approval": {
+      "status": {
+        "approved": "승인됨",
+        "rejected": "거절됨",
+        "expired": "만료됨"
+      },
+      "editField": "{{field}} 편집",
+      "showLess": "간단히 보기",
+      "showMore": "더 보기",
+      "limitSaveFailed": "설정을 저장하지 못했어요. 이번 건은 그대로 승인할게요.",
+      "title": "이 단계를 승인할까요?",
+      "newPrice": "새 가격",
+      "estimatedCost": "예상 비용",
+      "priceChanged": "변경 사항 때문에 가격이 {{price}}(으)로 바뀌었어요. 다시 승인할까요?",
+      "newAmount": "새 금액",
+      "prompt": "프롬프트",
+      "editPrompt": "프롬프트 편집",
+      "length": "길이(초)",
+      "editLength": "길이 편집",
+      "aspect": "화면 비율",
+      "editAspect": "화면 비율 편집",
+      "expired": "요청이 만료됐어요. 다시 요청해 주세요.",
+      "approving": "승인 중…",
+      "approveWithChanges": "변경 사항으로 승인",
+      "approveNewPrice": "새 가격으로 승인",
+      "approve": "승인",
+      "rejecting": "거절 중…",
+      "reject": "거절",
+      "dontAskUnder": "{{amount}} 미만은 다시 묻지 않기",
+      "invalidInputs": "앱에서 사용할 수 없는 입력값이에요. 확인하고 다시 시도해 주세요.",
+      "invalidEdits": "사용할 수 없는 변경 사항이 있어요. 이메일 주소와 시간을 확인하고 다시 시도해 주세요.",
+      "task": {
+        "started": "시작됨",
+        "notNow": "나중에",
+        "title_one": "약 {{count}}분 걸립니다",
+        "title_other": "약 {{count}}분 걸립니다",
+        "starting": "시작하는 중…",
+        "start": "시작"
+      },
+      "gone": "이 요청은 더 이상 사용할 수 없어요. 다시 요청하면 새로 받을 수 있어요."
+    },
+    "send": {
+      "wait": "현재 답변이 끝날 때까지 기다린 후 보내 주세요.",
+      "notSent": "전송되지 않았어요. 다시 시도해 주세요."
+    },
+    "document": {
+      "unavailable": "지금은 이 파일을 사용할 수 없어요. 잠시 후 다시 시도해 주세요.",
+      "download": "{{format}} 다운로드",
+      "title": "문서",
+      "pages_one": "{{count}}페이지",
+      "pages_other": "{{count}}페이지",
+      "outline": "목차",
+      "spreadsheetTitle": "스프레드시트"
+    },
+    "error": {
+      "overloaded": "에이전트가 지금 바빠요.",
+      "threadBusy": "이 대화에서 아직 다른 요청에 답하는 중이에요.",
+      "userBusy": "실행 가능한 최대 개수에 이미 도달했어요.",
+      "noAccess": "현재 플랜에는 포함되지 않은 기능이에요.",
+      "agentUnavailable": "에이전트 서비스에 연결할 수 없어요.",
+      "timeout": "시간이 너무 오래 걸려 중단됐어요.",
+      "interrupted": "실행이 중단됐어요.",
+      "fatal": "실행에 실패했어요.",
+      "internal": "저희 쪽에서 문제가 발생했어요.",
+      "noCredits": "크레딧을 모두 사용했어요."
+    },
+    "image": {
+      "photoActions": "사진 작업",
+      "photo": "사진",
+      "newBackground": "새 배경",
+      "newBackgroundPlaceholder": "예: 황금빛 노을이 지는 화창한 해변",
+      "replaceBackground": "배경 바꾸기",
+      "style": "스타일…",
+      "animate": "애니메이션…",
+      "backToActions": "사진 작업으로 돌아가기",
+      "pickStyle": "스타일 선택",
+      "pickMotion": "모션 선택 · 영상은 먼저 승인해야 해요",
+      "good": "좋은 이미지",
+      "bad": "원하던 이미지가 아니에요",
+      "unsaved": "이 이미지는 종단 간 암호화 모델로 만들어서 저장되지 않았어요. 채팅이 열려 있는 동안에만 표시돼요.",
+      "altWithPrompt": "생성된 이미지: {{prompt}}",
+      "alt": "생성된 이미지",
+      "notSavedTitle": "종단 간 암호화 모델로 생성: 열려 있는 이 채팅에만 표시되며 기록에 저장되지 않아요.",
+      "notSaved": "저장 안 됨",
+      "editTitle": "@{{label}} 편집",
+      "useTitle": "메시지에 @{{label}} 태그하기",
+      "use": "사용",
+      "onDevice": "이 기기에 저장됨",
+      "onDeviceTitle": "이 브라우저에만 저장되고 계정에는 저장되지 않아요.",
+      "temporaryTitle": "임시 채팅: 이 이미지는 나가면 사라져요.",
+      "versions": "버전",
+      "original": "원본",
+      "version": "버전 {{number}}",
+      "openInStudio": "스튜디오에서 열기",
+      "missing": "이 사진을 저장하지 못했어요.",
+      "soulMissing": "사진이 전달되지 않았어요. 아직 원하시면 다시 요청해 주세요.",
+      "deviceMissing": "채팅이 닫히기 전에 이 이미지가 이 기기에 전달되지 않아 저장되지 않았어요.",
+      "temporaryMissing": "임시 채팅: 채팅을 나가면 이미지가 저장되지 않아요.",
+      "unavailable": "이 이미지는 더 이상 사용할 수 없습니다",
+      "unavailableHint": "라이브러리에서 삭제되었을 수 있습니다."
+    },
+    "itinerary": {
+      "title": "내 여행",
+      "dayCount_one": "{{count}}일",
+      "dayCount_other": "{{count}}일",
+      "days": "일정",
+      "day": "{{n}}일차",
+      "openStop": "{{name}} 열기",
+      "placesIn": "{{destination}}의 장소",
+      "places": "장소",
+      "budget": "예산",
+      "total": "합계",
+      "packing": "준비물",
+      "downloadAs": "{{format}}(으)로 다운로드"
+    },
+    "mealPlan": {
+      "title": "식단 계획",
+      "dayCount_one": "{{count}}일",
+      "dayCount_other": "{{count}}일",
+      "servings": "{{n}}인분",
+      "days": "일수",
+      "day": "{{n}}일차",
+      "minutes": "{{n}}분",
+      "calories": "{{n}}kcal",
+      "groceryList": "장보기 목록",
+      "copyList": "목록 복사"
+    },
+    "memory": {
+      "failed": "실패했어요. 다시 시도해 주세요.",
+      "unavailable": "여기서는 메모리를 사용할 수 없어요.",
+      "removed": "메모리에서 삭제했어요.",
+      "notSaved": "저장하지 않았어요.",
+      "saved": "메모리에 저장됨",
+      "kind": "메모리",
+      "undo": "실행 취소",
+      "propose": "이 내용을 메모리에 저장할까요?",
+      "dismiss": "닫기",
+      "replaces": "대체 대상: {{text}}",
+      "updated": "메모리 업데이트됨"
+    },
+    "plan": {
+      "title": "계획"
+    },
+    "post": {
+      "imageAlt": "게시물 이미지",
+      "platforms": "플랫폼",
+      "option": "옵션 {{n}}",
+      "characters": "{{n}}자",
+      "tooLong": "· 너무 길어요"
+    },
+    "quiz": {
+      "title": "연습 퀴즈",
+      "savedScore": "{{total}}문제 중 {{correct}}문제를 맞혔어요.",
+      "taken": "이 퀴즈를 풀었어요.",
+      "takeAgain": "다시 풀기",
+      "score": "{{total}}문제 중 {{correct}}문제를 맞혔어요.",
+      "allDone": "모두 완료했어요.",
+      "shortPending_one": "서술형 답안 {{count}}개를 아직 확인하지 않았어요.",
+      "shortPending_other": "서술형 답안 {{count}}개를 아직 확인하지 않았어요.",
+      "toPractise": "더 연습할 내용:",
+      "practiseWeak": "약한 부분 연습하기",
+      "checkWritten": "서술형 답안 확인하기",
+      "tryAgain": "다시 시도",
+      "progress": "{{total}}문제 중 {{n}}번",
+      "choices": "선택지",
+      "true": "참",
+      "false": "거짓",
+      "yourAnswer": "내 답변",
+      "writeAnswer": "답변을 입력하세요",
+      "correct": "정답이에요.",
+      "notQuite": "아쉬워요. 정답은 {{answer}}이에요.",
+      "finish": "완료",
+      "seeScore": "내 점수 보기"
+    },
+    "report": {
+      "downloadMarkdown": "Markdown으로 다운로드",
+      "downloadHtml": "웹 페이지로 다운로드",
+      "printTitle": "인쇄 또는 PDF로 저장",
+      "print": "인쇄 / PDF",
+      "sources_one": "출처 ({{count}})",
+      "sources_other": "출처 ({{count}})"
+    },
+    "schedule": {
+      "whenWithNext": "{{when}} · 다음: {{next}}",
+      "failed": "실패했어요. 다시 시도해 주세요.",
+      "deleteFailed": "삭제하지 못했어요. 다시 시도해 주세요.",
+      "noLonger": "더 이상 예약되어 있지 않아요.",
+      "deleted": "“{{title}}”을(를) 삭제했어요.",
+      "undo": "실행 취소",
+      "resume": "재개",
+      "pause": "일시정지",
+      "editTime": "시간 편집"
+    },
+    "scheduleList": {
+      "title": "내 알림과 작업",
+      "empty": "예약된 항목이 아직 없어요",
+      "manage": "관리",
+      "task": "작업",
+      "reminder": "알림"
+    },
+    "slides": {
+      "title": "프레젠테이션",
+      "count_one": "슬라이드 {{count}}장",
+      "count_other": "슬라이드 {{count}}장",
+      "aria": "슬라이드",
+      "more": "+{{n}}개 더"
+    },
+    "sources": {
+      "title": "출처"
+    },
+    "videoProposal": {
+      "expired": "동영상 생성이 너무 오래 걸려 만료됐어요. 다시 시도해 주세요.",
+      "cancelled": "동영상이 취소됐어요.",
+      "failed": "동영상 생성에 실패했어요.",
+      "chips": {
+        "audio": "오디오",
+        "aria": "동영상 설정",
+        "edited": "편집됨 · {{value}}",
+        "editedOnly": "편집됨"
+      },
+      "editAria": "동영상 편집",
+      "edit": {
+        "title": "동영상 편집",
+        "prompt": "프롬프트",
+        "duration": "길이",
+        "seconds": "{{n}}초",
+        "aspect": "화면 비율",
+        "resolution": "해상도",
+        "price": "가격: <b>{{price}}</b>",
+        "secondsShort": "{{n}}초",
+        "switched": "{{value}}에 맞춰 {{model}}(으)로 전환했습니다",
+        "topsOut": "{{model}}의 최대값은 {{value}}입니다",
+        "notOffered": "{{model}}은(는) {{wanted}}을(를) 지원하지 않아 {{value}}(으)로 설정했습니다"
+      },
+      "gone": "이 동영상은 더 이상 사용할 수 없어요.",
+      "notStarted": "동영상을 시작하지 못했어요.",
+      "refused": "이 설명으로는 동영상을 만들 수 없어요. 내용을 바꿔 보세요.",
+      "ready": "준비됨",
+      "skipped": "건너뜀",
+      "alreadyStarting": "이미 시작하는 중이에요…",
+      "started": "동영상 생성을 시작했어요. 완료되면 에셋 라이브러리에 나타나요.",
+      "tryAnotherModel": "다른 모델로 시도",
+      "tryAgain": "다시 시도",
+      "tryingAnother": "다른 모델로 시도 중…",
+      "fallback": {
+        "making": "{{wanted}}을(를) 사용할 수 없어 {{model}}(으)로 만들고 있어요",
+        "made": "{{wanted}}을(를) 사용할 수 없어 {{model}}(으)로 만들었어요"
+      },
+      "loadFailed": "영상을 불러오지 못했어요.",
+      "loadRetry": "다시 시도",
+      "loadRetrying": "영상을 준비하고 있어요…",
+      "generateVideo": "동영상 생성",
+      "lapsed": {
+        "expired": "이 동영상 제안이 만료됐어요. 다시 요청하면 새 제안을 받을 수 있어요. 요금은 청구되지 않았어요.",
+        "missing": "이 동영상 카드는 더 이상 시작할 수 없어요. 다시 요청하면 새 카드를 받을 수 있어요. 요금은 청구되지 않았어요."
+      }
+    },
+    "credits": {
+      "notEnough": "크레딧이 부족해요",
+      "topUp": "충전하기",
+      "upgrade": "업그레이드",
+      "upgradeHint": "계속하려면 플랜을 업그레이드하세요.",
+      "topUpHint": "계속하려면 크레딧을 충전하세요.",
+      "renewHint": "월간 크레딧은 플랜이 갱신될 때 다시 채워져요. 지금 업그레이드하고 계속하세요."
+    },
+    "askAgain": "다시 요청",
+    "audio": {
+      "op": {
+        "speech": "음성",
+        "music": "음악",
+        "podcast": "팟캐스트"
+      },
+      "title": "오디오",
+      "download": "다운로드",
+      "voiceOver": "보이스오버로 사용",
+      "openInStudio": "스튜디오에서 열기"
+    },
+    "mediaJob": {
+      "startFailed": "시작하지 못했어요. 다시 시도해 주세요.",
+      "quoteFailed": "가격을 계산하지 못했어요. 다시 시도해 주세요.",
+      "stopFailed": "중지하지 못했어요. 다시 시도해 주세요.",
+      "ready": "준비 완료",
+      "skipped": "건너뜀",
+      "stopped": "중지됨",
+      "thisCosts": "예상 비용:",
+      "smallAmount": "소액",
+      "atMost": "(최대 {{price}})",
+      "notCharged": "시작하기 전에는 요금이 청구되지 않아요.",
+      "requote": "제안된 이후 가격이 바뀌었어요. 새 가격으로 진행하려면 다시 시작해 주세요.",
+      "starting": "시작하는 중…",
+      "started": "시작했어요. 완료되면 라이브러리에 표시돼요.",
+      "skip": "건너뛰기",
+      "start": "시작",
+      "stop": "중지",
+      "openInStudio": "스튜디오에서 열기"
+    },
+    "panel": {
+      "sent": "전송됨",
+      "fillIn": "{{fields}}을(를) 입력해 주세요.",
+      "send": "보내기"
+    },
+    "diagram": {
+      "kind": {
+        "flowchart": "순서도",
+        "orgChart": "조직도",
+        "mindMap": "마인드맵",
+        "sankey": "흐름도"
+      },
+      "showDiagram": "다이어그램 보기",
+      "showAsText": "텍스트로 보기"
+    },
+    "verdict": {
+      "claim": "주장:",
+      "sources": "출처"
+    },
+    "sheet": {
+      "unavailable": "지금은 이 파일을 사용할 수 없어요. 잠시 후 다시 시도해 주세요.",
+      "untitled": "스프레드시트",
+      "tabs_one": "탭 {{count}}개: {{names}}",
+      "tabs_other": "탭 {{count}}개: {{names}}",
+      "errorCells_one": "셀 {{count}}개에 오류가 있어요: {{cells}}",
+      "errorCells_other": "셀 {{count}}개에 오류가 있어요: {{cells}}",
+      "droppedCharts_one": "셀 데이터로 차트를 그리지 못해 제외했어요: {{charts}}",
+      "droppedCharts_other": "셀 데이터로 차트 {{count}}개를 그리지 못해 제외했어요: {{charts}}",
+      "openInSheets": "Sheets에서 열기",
+      "download": "{{format}} 다운로드"
+    }
+  },
+  "composer": {
+    "mode": {
+      "synced": {
+        "label": "동기화됨",
+        "hint": "계정에 저장돼 모든 기기에서 볼 수 있어요."
+      },
+      "device": {
+        "label": "이 기기",
+        "hint": "이 브라우저에만 저장돼요. 답변은 저희 서버를 거쳐요."
+      },
+      "temporary": {
+        "label": "임시",
+        "hint": "저장되지 않아요. 나가면 사라져요."
+      }
+    },
+    "notice": {
+      "maxImages": "메시지당 새 이미지는 최대 {{max}}개예요.",
+      "syncedOnly": "파일은 동기화된 채팅에서만 추가할 수 있어요. 이 채팅의 내용은 업로드되지 않아요.",
+      "duplicates_one": "이미 첨부된 파일이에요.",
+      "duplicates_other": "해당 파일 중 {{count}}개는 이미 첨부되어 있어요.",
+      "imagesLeftOut_one": "메시지당 새 이미지는 최대 {{max}}개예요. 1개는 제외됐어요.",
+      "imagesLeftOut_other": "메시지당 새 이미지는 최대 {{max}}개예요. {{count}}개는 제외됐어요.",
+      "filesLeftOut_one": "메시지당 파일은 최대 {{max}}개예요. 1개는 제외됐어요.",
+      "filesLeftOut_other": "메시지당 파일은 최대 {{max}}개예요. {{count}}개는 제외됐어요.",
+      "templateNeedsPhoto": "이 템플릿에는 사진이 필요해요. 사진을 첨부하고 계속하세요.",
+      "tooLong": "메시지가 너무 길어서 보낼 수 없어요. {{max}}자 이내로 줄여 주세요. (현재 {{length}}자)",
+      "templateNeedsPhotoOrTag": "이 템플릿에는 사진이 필요해요. 사진을 첨부하거나 @로 태그하세요.",
+      "improveTooLong": "프롬프트가 너무 길어서 개선할 수 없어요. {{max}}자 이내로 줄여 주세요.",
+      "alreadyGood": "프롬프트가 이미 충분히 좋아요.",
+      "improveFailed": "프롬프트를 개선하지 못했어요.",
+      "more": "외 {{extra}}개 더 있어요.",
+      "textTooLong": "{{name}} 파일이 너무 길어서 첨부할 수 없어요. 파일은 {{max}}자 이하로 해주세요.",
+      "textEmpty": "{{name}} 파일이 비어 있어요.",
+      "textUnreadable": "{{name}} 파일을 읽을 수 없어요.",
+      "textLimit": "메시지당 텍스트 파일은 최대 {{files}}개, 총 {{chars}}자까지 가능해요. 일부는 제외됐어요."
+    },
+    "libraryImage": "라이브러리 이미지",
+    "removeTemplate": {
+      "aria": "템플릿 {{title}} 제거"
+    },
+    "preparing": "준비 중…",
+    "remove": {
+      "aria": "{{name}} 제거"
+    },
+    "untag": {
+      "aria": "@{{label}} 태그 해제"
+    },
+    "message": {
+      "aria": "메시지"
+    },
+    "placeholder": {
+      "withTags": "무엇이든 물어보세요… (/ 프롬프트, @ 이미지 태그)",
+      "default": "무엇이든 물어보세요… (/ 프롬프트)",
+      "soul": "무슨 말이든 해 보세요…"
+    },
+    "attach": {
+      "imagesOrFiles": "이미지 또는 파일 첨부",
+      "image": "이미지 첨부"
+    },
+    "tagImage": "이미지 태그",
+    "templates": "템플릿",
+    "deep": {
+      "title": "딥: 계획하고, 동시에 조사한 뒤 작성해요",
+      "label": "딥"
+    },
+    "chatMode": {
+      "aria": "채팅 모드"
+    },
+    "undo": "실행 취소",
+    "improve": "프롬프트 개선",
+    "dictation": {
+      "stop": "음성 입력 중지",
+      "start": "음성 입력",
+      "error": {
+        "notAllowed": "마이크가 차단되어 있어요. 음성 입력을 쓰려면 브라우저 사이트 설정에서 허용해 주세요.",
+        "noMic": "마이크를 찾을 수 없어요.",
+        "noSpeech": "음성이 들리지 않았어요. 마이크를 누른 뒤 말씀해 보세요.",
+        "unsupported": "이 브라우저에서는 음성 입력을 지원하지 않아요.",
+        "generic": "음성 입력이 중단됐어요. 다시 시도해 주세요."
+      }
+    },
+    "stop": "중지",
+    "send": "보내기",
+    "checkingPlan": "플랜 확인 중…",
+    "threadFiles": {
+      "count_one": "이 대화의 파일 {{count}}개",
+      "count_other": "이 대화의 파일 {{count}}개"
+    }
+  },
+  "connectorBrowse": {
+    "errors": {
+      "more": "더 불러오지 못했어요. 다시 시도해 주세요.",
+      "add": "{{title}}을(를) 추가하지 못했어요. 다시 시도해 주세요.",
+      "load": "커넥터를 불러오지 못했어요. 다시 시도해 주세요."
+    },
+    "unavailable": "아직 둘러보기를 사용할 수 없어요. 사용자 지정 커넥터에서 신뢰하는 서버를 추가할 수는 있어요.",
+    "search": "커넥터 검색",
+    "categories": "카테고리",
+    "all": "전체",
+    "loading": "불러오는 중…",
+    "empty": "일치하는 커넥터가 없어요. 다른 검색어를 입력해 보세요.",
+    "featured": "추천",
+    "community": "커뮤니티",
+    "loadMore": "더 보기",
+    "card": {
+      "keyInvalid": "액세스 키가 올바르지 않아요.",
+      "keyMissing": "추가하려면 액세스 키를 붙여넣어 주세요.",
+      "verified": "인증됨",
+      "unverified": "인증되지 않음",
+      "accessKey": "액세스 키",
+      "added": "추가됨",
+      "adding": "추가하는 중…",
+      "add": "추가"
+    }
+  },
+  "connectorSuggestion": {
+    "connect": "{{title}}을(를) 연결해서 여기서 사용해 보세요",
+    "dismiss": {
+      "aria": "{{title}} 추천 안 함",
+      "title": "추천 안 함"
+    }
+  },
+  "connectorsScreen": {
+    "tabs": {
+      "connected": "연결됨",
+      "browse": "둘러보기",
+      "aria": "커넥터 보기"
+    },
+    "state": {
+      "on": "연결됨",
+      "expired": "다시 연결 필요",
+      "off": "연결 안 됨",
+      "soon": "곧 출시"
+    },
+    "errors": {
+      "load": "커넥터를 불러오지 못했어요. 다시 시도해 주세요.",
+      "connectGoogle": "Google을 연결하지 못했어요. 다시 시도해 주세요.",
+      "disconnectGoogle": "Google 연결을 해제하지 못했어요. 다시 시도해 주세요.",
+      "toggle": "설정을 변경하지 못했어요. 다시 시도해 주세요.",
+      "saveWallet": "주소를 저장하지 못했어요. 다시 시도해 주세요.",
+      "removeWallet": "주소를 삭제하지 못했어요. 다시 시도해 주세요.",
+      "connectApp": "{{name}}을(를) 연결하지 못했어요. 다시 시도해 주세요.",
+      "disconnectApp": "{{name}} 연결을 해제하지 못했어요. 다시 시도해 주세요.",
+      "addCustom": "서버를 추가하지 못했어요. 다시 시도해 주세요.",
+      "removeCustom": "서버를 삭제하지 못했어요. 다시 시도해 주세요."
+    },
+    "loading": "불러오는 중…",
+    "unavailable": "지금은 사용할 수 없어요.",
+    "confirm": {
+      "google": {
+        "title": "Google 연결을 해제할까요?",
+        "body": "어시스턴트가 이메일, 드라이브, 캘린더를 더 이상 사용하지 않아요. 이미 저장된 초안과 일정은 Google 계정에 그대로 남아요."
+      },
+      "app": {
+        "title": "{{name}} 연결을 해제할까요?",
+        "body": "어시스턴트가 {{name}}을(를) 더 이상 사용하지 않아요. {{name}} 계정은 변경되지 않아요."
+      }
+    },
+    "title": "커넥터",
+    "subtitle": "어시스턴트가 대신 사용할 수 있는 계정이에요.",
+    "browseAdded": "{{title}}이(가) 연결되었어요. 저장된 채팅에서 자유롭게 물어보세요.",
+    "list": {
+      "aria": "커넥터"
+    },
+    "beta": "베타",
+    "details": {
+      "aria": "{{name}} 상세 정보"
+    },
+    "disconnect": "연결 해제",
+    "google": {
+      "connectedAs": "<b>{{account}}</b>(으)로 연결됨",
+      "yourAccount": "내 Google 계정",
+      "expired": "Google 연결이 만료되었어요. 계속 사용하려면 다시 연결해 주세요.",
+      "opening": "Google 여는 중…",
+      "reconnect": "Google 다시 연결",
+      "connect": "Google 연결"
+    },
+    "disconnecting": "연결 해제 중…",
+    "app": {
+      "connectedAs": "<b>{{account}}</b>(으)로 연결됨",
+      "expired": "{{name}} 연결이 만료됐어요. 계속 사용하려면 다시 연결해 주세요.",
+      "opening": "{{name}} 여는 중…",
+      "reconnect": "{{name}} 다시 연결",
+      "connect": "{{name}} 연결"
+    },
+    "wallet": {
+      "watching": "<addr>{{address}}</addr> 확인 중",
+      "label": "공개 지갑 주소"
+    },
+    "removing": "삭제 중…",
+    "remove": "삭제",
+    "saving": "저장 중…",
+    "custom": {
+      "listAria": "내 서버",
+      "verified": "인증됨",
+      "allowActions": "작업 허용",
+      "allowActionsFor": "{{name}} 작업 허용",
+      "name": "이름",
+      "namePlaceholder": "내 도구",
+      "url": "서버 주소",
+      "token": "액세스 토큰 (선택)",
+      "adding": "추가 중…",
+      "add": "서버 추가"
+    },
+    "notSetUp": "커넥터가 아직 설정되지 않았어요. 준비되기 전까지는 '곧 출시'로 표시돼요.",
+    "browseNotSetUp": "커넥터가 아직 설정되지 않아서 지금은 여기서 추가할 수 있는 항목이 없어요."
+  },
+  "imagePicker": {
+    "aria": "이미지 태그하기",
+    "tab": {
+      "thread": "이 채팅",
+      "library": "라이브러리"
+    },
+    "threadImages": "이 채팅의 이미지",
+    "onlySaved": "저장된 이미지만 태그할 수 있어요",
+    "noMatch": "일치하는 이미지가 없어요.",
+    "noneInChat": "이 채팅에는 아직 이미지가 없어요.",
+    "loading": "이미지를 불러오는 중…",
+    "loadFailed": "라이브러리를 불러오지 못했어요.",
+    "yourImages": "내 이미지",
+    "image": "이미지",
+    "libraryImage": "라이브러리 이미지",
+    "libraryEmpty": "라이브러리에 아직 이미지가 없어요.",
+    "close": "닫기"
+  },
+  "libraryScreen": {
+    "error": {
+      "load": "라이브러리를 불러오지 못했어요. 다시 시도해 주세요.",
+      "loadMore": "더 불러오지 못했어요. 다시 시도해 주세요.",
+      "delete": "삭제하지 못했어요. 다시 시도해 주세요."
+    },
+    "title": "라이브러리",
+    "subtitle": "에이전틱 채팅에서 만들거나 추가한 모든 항목이에요.",
+    "filter": {
+      "kind": "유형",
+      "source": "출처",
+      "chat": "채팅",
+      "anyChat": "모든 채팅",
+      "project": "프로젝트",
+      "anyProject": "모든 프로젝트"
+    },
+    "untitled": "제목 없음",
+    "search": {
+      "placeholder": "프롬프트 또는 제목으로 검색",
+      "aria": "라이브러리 검색"
+    },
+    "loading": "불러오는 중…",
+    "empty": "아직 아무것도 없어요.",
+    "item": {
+      "open": "{{title}} 열기"
+    },
+    "useInChat": "채팅에서 사용",
+    "loadMore": "더 보기",
+    "viewer": {
+      "uploaded": "업로드함",
+      "madeHere": "여기서 만듦",
+      "deleteForGood": "영구 삭제",
+      "versions": "버전",
+      "original": "원본",
+      "version": "버전 {{number}}",
+      "openInStudio": "스튜디오에서 열기"
+    },
+    "unfiltered": "필터 없음",
+    "confirmDelete": {
+      "title": "이 항목을 삭제할까요?",
+      "body": "“{{title}}” 항목이 라이브러리에서 영구적으로 삭제됩니다. 이 작업은 되돌릴 수 없습니다."
+    }
+  },
+  "memoryPanel": {
+    "errors": {
+      "load": "메모리를 불러오지 못했어요. 다시 시도해 주세요.",
+      "mode": "메모리 설정을 변경하지 못했어요.",
+      "add": "메모를 저장하지 못했어요.",
+      "edit": "변경 사항을 저장하지 못했어요.",
+      "pin": "메모를 고정하지 못했어요.",
+      "delete": "메모를 삭제하지 못했어요.",
+      "deleteAll": "메모리를 삭제하지 못했어요."
+    },
+    "intro": "다시 묻지 않도록 어시스턴트가 나에 대해 기억해 두는 메모예요. 남길 내용은 직접 정할 수 있어요.",
+    "mode": {
+      "title": "메모리 모드",
+      "label": "메모리 설정"
+    },
+    "loading": "불러오는 중…",
+    "add": {
+      "title": "메모 추가",
+      "placeholder": "메모 추가 (예: 저는 채식주의자예요)",
+      "aria": "새 메모",
+      "kind": "종류",
+      "button": "추가"
+    },
+    "saved": {
+      "title": "저장된 메모"
+    },
+    "deleteAll": "모두 삭제",
+    "confirmAll_one": "메모 {{count}}개를 모두 삭제할까요? 되돌릴 수 없어요.",
+    "confirmAll_other": "메모 {{count}}개를 모두 삭제할까요? 되돌릴 수 없어요.",
+    "empty": "아직 저장된 내용이 없어요.",
+    "edit": {
+      "aria": "메모 수정"
+    },
+    "autoSaved": {
+      "title": "채팅에서 자동으로 저장됨",
+      "label": "자동 저장"
+    },
+    "unpin": "고정 해제",
+    "pin": "고정",
+    "provenance": {
+      "private": "프라이빗 채팅에서 저장",
+      "chat": "채팅에서 저장",
+      "user": "직접 추가함"
+    }
+  },
+  "notificationBell": {
+    "loadFailed": "알림을 불러오지 못했어요.",
+    "updateFailed": "알림을 업데이트하지 못했어요.",
+    "unreadAria": "알림, 읽지 않음 {{unread}}개",
+    "title": "알림",
+    "markAllRead": "모두 읽음 처리",
+    "loading": "불러오는 중…",
+    "unread": "읽지 않음",
+    "empty": "아직 알림이 없어요. 리마인더와 예약된 답변이 여기에 표시돼요.",
+    "allowAlerts": "이 브라우저에서도 알림 표시"
+  },
+  "privacyPanel": {
+    "export": {
+      "failed": "내보내지 못했어요. 다시 시도해 주세요.",
+      "title": "내 데이터 모두 내보내기",
+      "help": "동기화된 채팅, 메모리, 어시스턴트, 프로젝트, 파일, 생성된 미디어가 담긴 ZIP 파일이에요. 이 기기에만 저장된 채팅은 포함되지 않아요.",
+      "download": "ZIP 다운로드",
+      "preparing": "내보내기 파일을 준비하는 중이에요…",
+      "start": "내보내기",
+      "linkExpiry": "링크는 1시간 동안 유효해요."
+    },
+    "paths": {
+      "title": "채팅이 저장되는 위치",
+      "media": "동기화된 채팅의 사진과 동영상은 내 계정에 저장돼요. 단, 종단 간 암호화 모델로 만든 것은 제외돼요. 이 기기에 보관되는 채팅에서는 이 브라우저에만 남고, 임시 채팅은 기록에 저장되지 않아요."
+    },
+    "mature": {
+      "title": "성인 콘텐츠",
+      "help": "필터링되지 않은 답변, 이미지, 영상을 허용해요. Pro 요금제 기능이며 기본값은 꺼짐이에요."
+    },
+    "saved": "저장됨",
+    "saveFailed": "저장하지 못했어요. 다시 시도해 주세요.",
+    "retention": {
+      "title": "동기화된 채팅 보관 기간",
+      "help": "기간이 지난 채팅은 파일, 생성된 이미지와 영상과 함께 매일 밤 삭제돼요. 고정한 채팅과 프로젝트 파일은 유지돼요."
+    },
+    "delete": {
+      "title": "내 데이터 모두 삭제",
+      "help": "동기화된 모든 채팅, 메모리 노트, 어시스턴트, 프로젝트, 파일, 생성된 이미지와 영상을 삭제해요. 되돌릴 수 없어요. 확인하려면 <b>{{phrase}}</b>를 입력하세요.",
+      "done": "모든 데이터를 삭제했어요.",
+      "inputAria": "확인 문구 입력",
+      "button": "모두 삭제",
+      "failed": "삭제하지 못했어요. 다시 시도해 주세요."
+    }
+  },
+  "projectsScreen": {
+    "error": {
+      "load": "프로젝트를 불러오지 못했어요."
+    },
+    "title": "프로젝트",
+    "subtitle": "공통 지침과 파일로 채팅을 묶어 관리해요.",
+    "new": "새 프로젝트",
+    "empty": "아직 프로젝트가 없어요.",
+    "pick": "프로젝트를 선택하거나 새로 만들어 보세요."
+  },
+  "projectEditor": {
+    "error": {
+      "save": "프로젝트를 저장하지 못했어요. 다시 시도해 주세요.",
+      "delete": "프로젝트를 삭제하지 못했어요."
+    },
+    "files": {
+      "tooMany_one": "한 번에 최대 {{max}}개까지 추가할 수 있어요. {{count}}개는 제외됐어요.",
+      "tooMany_other": "한 번에 최대 {{max}}개까지 추가할 수 있어요. {{count}}개는 제외됐어요.",
+      "title": "파일",
+      "add": "파일 추가",
+      "empty": "파일이 없어요. 어시스턴트는 이 프로젝트의 모든 채팅에서 준비된 파일을 읽어요.",
+      "processing": "처리 중…",
+      "removeFailed": "{{name}}을(를) 삭제하지 못했어요. 다시 시도해 주세요.",
+      "removeConfirm": "이 파일을 삭제할까요?",
+      "remove": "삭제",
+      "removeAria": "{{name}} 삭제"
+    },
+    "emoji": "이모지",
+    "name": "프로젝트 이름",
+    "instructions": {
+      "label": "지침",
+      "hint": "이 프로젝트의 모든 채팅에서 어시스턴트가 알아야 하거나 해야 할 내용을 적어 주세요. 안전 규칙은 그대로 따라요.",
+      "over_one": "제한보다 {{count}}자 초과",
+      "over_other": "제한보다 {{count}}자 초과",
+      "left_one": "{{count}}자 남음",
+      "left_other": "{{count}}자 남음"
+    },
+    "create": "프로젝트 만들기",
+    "newChat": "이 프로젝트에서 새 채팅",
+    "saved": "저장됨",
+    "chats": {
+      "title": "채팅",
+      "empty": "아직 채팅이 없어요.",
+      "untitled": "제목 없음"
+    },
+    "delete": {
+      "confirm": "이 프로젝트를 삭제할까요? 프로젝트 안의 채팅은 삭제되지 않고 밖으로 이동해요.",
+      "button": "프로젝트 삭제"
+    }
+  },
+  "promptLibrary": {
+    "aria": "프롬프트 라이브러리",
+    "categories": "카테고리",
+    "all": "전체",
+    "prompts": "프롬프트",
+    "noMatch": "“{{query}}”와 일치하는 프롬프트가 없어요.",
+    "close": "닫기"
+  },
+  "publicShareView": {
+    "try": "{{appName}} 사용해 보기",
+    "notFound": {
+      "title": "링크를 찾을 수 없어요",
+      "body": "공유된 채팅이 없거나 링크가 꺼져 있어요."
+    },
+    "sharedOn": "{{date}}에 공유됨",
+    "madeWith": "{{appName}}로 만들었어요"
+  },
+  "scheduleEditor": {
+    "notify": {
+      "inApp": "앱 내 알림",
+      "email": "이메일도 받기",
+      "legend": "알림 방법"
+    },
+    "errors": {
+      "save": "저장하지 못했어요. 다시 시도해 주세요."
+    },
+    "kind": {
+      "aria": "예약할 항목"
+    },
+    "title": {
+      "label": "제목",
+      "placeholderRun": "아침 AI 뉴스",
+      "placeholderReminder": "엄마에게 전화하기"
+    },
+    "prompt": {
+      "label": "무엇을 할까요?",
+      "placeholder": "주요 AI 뉴스를 다섯 줄로 알려 줘."
+    },
+    "repeat": "반복",
+    "date": "날짜",
+    "dayOfMonth": "매월 날짜",
+    "everyHours": "간격(시간)",
+    "time": "시간",
+    "days": "요일",
+    "timezone": "시간대",
+    "saveChanges": "변경 사항 저장",
+    "modal": {
+      "changeTime": "시간 변경",
+      "editTask": "작업 수정",
+      "editReminder": "리마인더 수정",
+      "new": "새 리마인더 또는 작업"
+    }
+  },
+  "scheduledScreen": {
+    "last": {
+      "failed": "마지막 실행이 완료되지 않았어요.",
+      "skipped": "마지막 실행을 건너뛰었어요.",
+      "ran": "마지막 실행: {{when}}"
+    },
+    "errors": {
+      "load": "리마인더와 작업을 불러오지 못했어요. 다시 시도해 주세요.",
+      "action": "처리하지 못했어요. 다시 시도해 주세요."
+    },
+    "title": "예약됨",
+    "subtitle": "리마인더와 자동으로 실행되는 작업이에요.",
+    "new": "새로 만들기",
+    "filters": {
+      "aria": "보기"
+    },
+    "loading": "불러오는 중…",
+    "empty": {
+      "filtered": "항목이 없어요.",
+      "none": "아직 예약된 항목이 없어요. 채팅에서 “오후 6시에 엄마에게 전화하라고 알려 줘”처럼 요청하거나 새로 만들기를 눌러 보세요."
+    },
+    "next": "다음: {{when}}",
+    "seeAnswer": "답변 보기",
+    "resume": "다시 시작",
+    "pause": "일시중지",
+    "runStarted": "시작했어요. 답변은 알림으로 도착해요.",
+    "runNow": "지금 실행",
+    "confirm": {
+      "title": "“{{title}}”을(를) 삭제할까요?",
+      "run": "다시 실행되지 않아요.",
+      "reminder": "더 이상 알림을 받지 않아요."
+    }
+  },
+  "shareDialog": {
+    "privateNotShareable": "비공개 채팅은 공유할 수 없어요.",
+    "createFailed": "링크를 만들지 못했어요. 다시 시도해 주세요.",
+    "revokeFailed": "링크를 해제하지 못했어요. 다시 시도해 주세요.",
+    "copyFallback": "입력란에서 링크를 복사해 주세요.",
+    "exportFailed": "채팅을 내보내지 못했어요. 다시 시도해 주세요.",
+    "title": "공유 및 내보내기",
+    "shareLink": "공유 링크",
+    "explainer": "링크가 있는 사람은 로그인 없이 이 채팅의 현재 내용을 볼 수 있어요. 메모리, 파일, 계정 정보는 포함되지 않아요.",
+    "copyLink": "링크 복사",
+    "revoke": "링크 해제",
+    "createNew": "새 링크 만들기",
+    "create": "링크 만들기",
+    "export": {
+      "title": "이 채팅 내보내기",
+      "syncedOnly": "동기화된 채팅만 내보낼 수 있어요.",
+      "download": "{{format}} 다운로드"
+    }
+  },
+  "soulInfo": {
+    "close": "닫기",
+    "personality": "성격",
+    "goodFor": "이럴 때 좋아요",
+    "note": "Soul은 AI 캐릭터이며 실제 사람이 아닙니다.",
+    "newChat": "{{name}}와 새 채팅"
+  },
+  "sidebarThreads": {
+    "error": {
+      "rename": "채팅 이름을 바꾸지 못했어요.",
+      "delete": "채팅을 삭제하지 못했어요.",
+      "restore": "채팅을 복원하지 못했어요.",
+      "move": "채팅을 이동하지 못했어요.",
+      "pin": "채팅을 고정하지 못했어요.",
+      "archive": "채팅을 보관하지 못했어요.",
+      "deleteFolder_one": "폴더의 채팅 {{count}}개를 삭제하지 못했어요.",
+      "deleteFolder_other": "폴더의 채팅 {{count}}개를 삭제하지 못했어요.",
+      "renameFolder": "일부 채팅을 이름이 바뀐 폴더로 옮기지 못했어요.",
+      "moveProject": "대화를 해당 프로젝트로 이동할 수 없어요."
+    },
+    "view": {
+      "chats": "채팅",
+      "archived": "보관됨"
+    },
+    "archivedEmpty": "보관된 채팅이 없어요.",
+    "section": {
+      "pinned": "고정된 메시지",
+      "folders": "폴더",
+      "recent": "최근"
+    },
+    "toast": {
+      "deleted": "채팅을 삭제했어요",
+      "undo": "실행 취소"
+    },
+    "row": {
+      "titleInput": "채팅 제목",
+      "folderInput": "폴더 이름",
+      "onDevice": "{{title}} — 이 기기에 있음",
+      "options": "{{title}} 옵션"
+    },
+    "menu": {
+      "rename": "이름 바꾸기",
+      "unpin": "고정 해제",
+      "pin": "고정",
+      "move": "폴더로 이동",
+      "unarchive": "보관 해제",
+      "archive": "보관",
+      "removeFromFolder": "폴더에서 빼기",
+      "newFolder": "새 폴더…",
+      "moveProject": "프로젝트로 이동…"
+    },
+    "folder": {
+      "deleteTitle": "\"{{name}}\" 폴더를 삭제할까요?",
+      "deleteBody_one": "이 폴더에 있는 채팅 {{count}}개와 모든 메시지도 영구적으로 삭제돼요. 이 작업은 되돌릴 수 없어요.",
+      "deleteBody_other": "이 폴더에 있는 채팅 {{count}}개와 모든 메시지도 영구적으로 삭제돼요. 이 작업은 되돌릴 수 없어요.",
+      "deleteConfirm": "폴더 삭제",
+      "options": "{{name}} 폴더 옵션",
+      "delete": "폴더 삭제",
+      "exists": "같은 이름의 폴더가 이미 있어요.",
+      "newName": "새 폴더 이름",
+      "deleteBodyEmpty": "빈 폴더예요. 폴더만 삭제돼요.",
+      "renameLabel": "폴더 이름",
+      "rename": "폴더 이름 변경",
+      "empty": "비어 있어요. 채팅의 … 메뉴에서 이 폴더로 옮길 수 있어요."
+    },
+    "loadingMore": "불러오는 중…",
+    "showMore": "이전 대화 보기",
+    "projects": {
+      "loading": "프로젝트 불러오는 중…",
+      "loadFailed": "프로젝트를 불러올 수 없어요.",
+      "none": "아직 프로젝트가 없어요.",
+      "untitled": "프로젝트",
+      "noProject": "프로젝트 없음"
+    }
+  },
+  "stepTimeline": {
+    "status": {
+      "failed": "실패",
+      "refused": "허용되지 않음",
+      "limit": "건너뜀",
+      "stopped": "중지됨",
+      "awaitingApproval": "승인 대기 중"
+    },
+    "working": "작업 중…",
+    "switchedApproach": "방식을 변경했어요",
+    "mediaAgent": "미디어 에이전트",
+    "researchAgent": "리서치 에이전트",
+    "header": {
+      "worked_one": "{{duration}} 작업 · {{count}}단계",
+      "worked_other": "{{duration}} 작업 · {{count}}단계",
+      "steps_one": "{{count}}단계",
+      "steps_other": "{{count}}단계"
+    }
+  },
+  "stylesScreen": {
+    "video": {
+      "title": "사진을 영상으로",
+      "subtitle": "사진에 생명을 불어넣어 보세요. 가격을 확인하고 승인한 후에 영상이 만들어져요.",
+      "note": "영상은 5초이고 사진의 비율을 따라요. 채팅에서 가격을 먼저 보여드리고, 승인하기 전에는 아무것도 만들어지지 않아요."
+    },
+    "styles": {
+      "title": "사진 스타일",
+      "subtitle": "사진을 새로운 분위기로 바꿔 보세요. 인물도 포즈도 그대로, 스타일만 새롭게.",
+      "note": "얼굴은 알아볼 수 있게 유지되고 텍스트나 워터마크는 추가되지 않아요. 스타일마다 새 채팅에서 이미지 한 장을 만들어요."
+    },
+    "gallery": {
+      "aria": "갤러리"
+    }
+  },
+  "photoChooser": {
+    "error": {
+      "notImage": "사진을 선택해 주세요 (JPEG, PNG, WebP, GIF).",
+      "unavailable": "지금은 업로드할 수 없어요.",
+      "unreadable": "사진을 열 수 없어요. 다른 사진을 선택해 주세요."
+    },
+    "title": "{{style}}: 사진 선택",
+    "intro": {
+      "video": "새 채팅을 열고 가격을 보여드려요. 승인하신 후에만 영상이 만들어져요.",
+      "style": "새 채팅을 열고 바로 사진 스타일을 바꿔드려요."
+    },
+    "uploading": "업로드 중…",
+    "upload": "사진 업로드",
+    "recent": {
+      "title": "또는 최근 사진을 선택하세요",
+      "loading": "사진을 불러오는 중…",
+      "error": "사진을 불러오지 못했어요. 직접 업로드할 수 있어요.",
+      "aria": "최근 사진",
+      "picture": "사진",
+      "alt": "사진: {{prompt}}",
+      "altEmpty": "내 사진",
+      "empty": "아직 사진이 없어요. 업로드해서 시작해 보세요."
+    }
+  },
+  "templateGallery": {
+    "aria": "템플릿",
+    "search": "템플릿 검색",
+    "close": "템플릿 닫기",
+    "groups": "템플릿 그룹",
+    "all": "전체",
+    "list": "템플릿 목록",
+    "photo": "사진",
+    "noMatch": "“{{query}}”와(과) 일치하는 템플릿이 없어요."
+  },
+  "threadView": {
+    "attachedImage": "첨부한 이미지",
+    "editImage": "@{{label}} 편집",
+    "useImage": "@{{label}} 사용"
+  },
+  "toolsScreen": {
+    "all": "전체",
+    "title": "전체 도구",
+    "subtitle": "하나를 선택해 시작하거나 그냥 요청하세요. 에이전트가 알맞은 도구를 알아서 골라요.",
+    "search": "도구 검색",
+    "groups": {
+      "aria": "도구 그룹"
+    },
+    "noMatch": "“{{query}}”와(과) 일치하는 도구가 없어요. 대신 채팅으로 요청해 보세요.",
+    "alwaysOn": "항상 켜짐: 크레딧이 드는 작업은 먼저 물어보고, 이미지마다 알맞은 이미지 모델을 고르며, 종단 간 암호화 모델이나 임시 채팅의 이미지는 저장하지 않아요.",
+    "pages": {
+      "title": "바로 쓰는 도구",
+      "subtitle": "각 도구는 한 가지 작업에 맞춘 채팅을 시작합니다."
+    }
+  },
+  "turnBody": {
+    "reconnecting": "다시 연결하는 중…",
+    "thinking": "생각하는 중…",
+    "stopped": "중지됨",
+    "fileSources": {
+      "aria": "파일 출처"
+    },
+    "budget": {
+      "paused": "답변이 너무 길어지지 않도록 여기서 멈췄어요.",
+      "stillToDo": "남은 작업:"
+    },
+    "soulWait": "{{name}}이(가) 답장을 쓰는 중…",
+    "soulWaitFallback": "답장을 쓰는 중…",
+    "soulWaitPic": "{{name}}이(가) 사진을 보내는 중…",
+    "soulWaitPicFallback": "사진을 보내는 중…",
+    "soulWaitLook": "{{name}}이(가) 살펴보는 중…",
+    "soulWaitLookFallback": "살펴보는 중…"
+  },
+  "usagePanel": {
+    "approval": {
+      "aria": "승인 기준 금액(달러)",
+      "saving": "저장 중…",
+      "saved": "저장됨",
+      "invalid": "$0에서 $5 사이의 금액을 선택하세요.",
+      "failed": "저장하지 못했어요. 다시 시도해 주세요.",
+      "invalidCredits": "0부터 {{max}}까지의 정수로 크레딧을 입력해 주세요.",
+      "invalidDecimals": "소수점은 0.55처럼 최대 2자리까지 쓸 수 있어요.",
+      "ariaCredits": "승인 기준 크레딧",
+      "unitCredits": "크레딧",
+      "helpCoverage": "이번 실행에서 예상 비용이 기준 금액 이하인 코드 작업, 커넥터 작업, Google 작업은 묻지 않고 진행해요. 0이면 매번 먼저 확인해요. 이미지는 확인 없이 진행하고, 동영상은 항상 가격을 보여드리니 확인해 주세요.",
+      "helpCoverageUsd": "이번 실행에서 예상 비용이 기준 금액 이하인 코드 작업, 커넥터 작업, Google 작업은 묻지 않고 진행해요. $0이면 매번 먼저 확인해요. 이미지는 확인 없이 진행하고, 동영상은 항상 가격을 보여드리니 확인해 주세요.",
+      "product": "에이전틱 채팅",
+      "askCredits": "한 단계의 비용이 다음 금액을 넘기 전에 확인",
+      "askUsd": "한 단계의 비용이 다음 금액($)을 넘기 전에 확인"
+    }
+  },
+  "v2Page": {
+    "gate": {
+      "signInTitle": "로그인하고 계속하세요",
+      "signIn": "로그인",
+      "proTitle": "에이전틱 채팅은 Pro 기능이에요",
+      "viewPlans": "요금제 보기"
+    },
+    "checkingPlan": "요금제를 확인하는 중…",
+    "back": "에이전틱 채팅"
+  },
+  "voiceMode": {
+    "phase": {
+      "connecting": "마이크를 시작하는 중…",
+      "listening": "듣는 중…",
+      "transcribing": "텍스트로 변환하는 중…",
+      "thinking": "생각하는 중…",
+      "speaking": "말하는 중…"
+    },
+    "turnFailed": "죄송해요, 처리하지 못했어요. 다시 시도해 주세요.",
+    "end": {
+      "aria": "음성 모드 종료"
+    },
+    "label": "음성 모드",
+    "start": {
+      "title": "음성 모드: 에이전트와 대화하기"
+    },
+    "stopped": "음성 모드가 종료되었어요.",
+    "dismiss": "닫기",
+    "endShort": "종료"
+  },
+  "comingSoon": {
+    "badge": "출시 예정"
+  },
+  "launch": {
+    "signInAll": "로그인하고 에이전트 실행하기",
+    "signInOne": "로그인하고 이 에이전트 실행하기",
+    "button": "실행"
+  },
+  "lib": {
+    "allowance": {
+      "left": {
+        "chats_one": "오늘 채팅 {{count}}회 남았어요",
+        "chats_other": "오늘 채팅 {{count}}회 남았어요",
+        "images_one": "오늘 이미지 {{count}}개 남았어요",
+        "images_other": "오늘 이미지 {{count}}개 남았어요",
+        "videos_one": "오늘 동영상 {{count}}개 남았어요",
+        "videos_other": "오늘 동영상 {{count}}개 남았어요"
+      },
+      "usedUp": {
+        "chatsReset": "오늘 채팅 한도에 도달했어요. {{reset}} 초기화돼요.",
+        "chats": "오늘 채팅 한도에 도달했어요.",
+        "imagesReset": "오늘 이미지를 모두 사용했어요. {{reset}} 추가돼요.",
+        "images": "오늘 이미지를 모두 사용했어요.",
+        "videosReset": "오늘 동영상을 모두 사용했어요. {{reset}} 추가돼요.",
+        "videos": "오늘 동영상을 모두 사용했어요."
+      },
+      "kind": {
+        "chats": "채팅",
+        "images": "이미지",
+        "videos": "동영상"
+      },
+      "resetAt": "{{time}}에",
+      "resetOn": "{{day}} {{time}}에",
+      "noneLeftReset": "오늘 {{list}} 사용 가능 횟수를 모두 썼어요. {{reset}} 추가돼요.",
+      "noneLeft": "오늘 {{list}} 사용 가능 횟수를 모두 썼어요."
+    },
+    "answerMeta": {
+      "otherModel": "기타",
+      "quick": {
+        "shorter": "더 짧게",
+        "longer": "더 길게",
+        "simpler": "더 쉽게",
+        "formal": "더 격식 있게",
+        "grammar": "문법 수정"
+      },
+      "reportTitle": "리서치 리포트",
+      "sourcesHeading": "출처"
+    },
+    "approvalParams": {
+      "field": {
+        "model": "모델",
+        "prompt": "프롬프트",
+        "query": "주제",
+        "seconds": "길이",
+        "aspect": "화면 비율",
+        "resolution": "해상도",
+        "size": "크기",
+        "n": "이미지",
+        "count": "개수",
+        "audio": "오디오"
+      },
+      "typed": {
+        "to": "받는 사람",
+        "cc": "참조",
+        "subject": "제목",
+        "body": "메시지",
+        "title": "제목",
+        "start": "시작",
+        "end": "종료",
+        "timezone": "시간대",
+        "location": "장소",
+        "attendees": "참석자",
+        "description": "상세 내용",
+        "arguments": "입력값"
+      },
+      "app": "앱",
+      "action": "작업",
+      "on": "대상",
+      "problem": {
+        "badEmail": "“{{address}}”은(는) 이메일 주소가 아니에요.",
+        "tooMany": "{{field}}에는 주소를 최대 {{max}}개까지 추가할 수 있어요.",
+        "inputsLong": "입력값이 너무 길어요.",
+        "inputsJson": "입력값을 {\"name\": \"value\"}처럼 JSON 객체로 작성해 주세요.",
+        "pickTime": "{{field}}의 날짜와 시간을 선택해 주세요.",
+        "tooLong": "{{field}}이(가) 너무 길어요.",
+        "title": "이벤트 제목을 입력해 주세요.",
+        "endBeforeStart": "종료 시간은 시작 시간보다 늦어야 해요.",
+        "prompt": "프롬프트를 입력해 주세요.",
+        "lengthOneOf": "길이는 {{list}}초 중 하나여야 해요.",
+        "lengthRange": "길이는 {{min}}~{{max}}초여야 해요.",
+        "aspect": "화면 비율을 선택해 주세요."
+      }
+    },
+    "assistants": {
+      "errors": {
+        "name": "어시스턴트 이름을 입력해 주세요.",
+        "nameLong": "이름은 최대 {{max}}자까지 입력할 수 있어요.",
+        "instructionsLong": "지침은 최대 {{max}}자까지 입력할 수 있어요.",
+        "descriptionLong": "설명은 최대 {{max}}자까지 입력할 수 있어요.",
+        "startersMany": "시작 프롬프트는 최대 {{max}}개까지 추가할 수 있어요."
+      },
+      "defaultName": "어시스턴트"
+    },
+    "souls": {
+      "defaultName": "Soul"
+    },
+    "connectorCatalog": {
+      "authHint": {
+        "oauth": "로그인",
+        "token": "액세스 키 필요",
+        "none": "로그인 불필요"
+      },
+      "category": {
+        "productivity": "생산성",
+        "developerTools": "개발자 도구",
+        "data": "데이터 및 분석",
+        "finance": "금융 및 크립토",
+        "marketing": "마케팅 및 영업",
+        "communication": "커뮤니케이션",
+        "design": "디자인 및 미디어",
+        "search": "검색 및 웹",
+        "other": "기타"
+      },
+      "communityWarning": "커뮤니티 커넥터는 저희가 검증하지 않았어요. 신뢰할 수 있는 것만 추가하세요."
+    },
+    "connectors": {
+      "google": {
+        "blurb": "Gmail, 드라이브, 캘린더",
+        "what": "어시스턴트가 이메일, 드라이브 파일, 캘린더를 검색하고 읽을 수 있어요. 승인하면 Gmail 임시 보관 초안을 저장하거나 일정을 추가해요.",
+        "steps": {
+          "1": "Google로 로그인하고 접근을 허용하세요.",
+          "2": "이메일, 드라이브, 캘린더 도구를 Agentic Chat에 추가해요.",
+          "3": "채팅에서 요청해 보세요. 예: “항공편 관련 이메일 찾아줘”"
+        },
+        "note": "초안이나 일정을 승인하지 않으면 읽기 전용이에요. 임시 채팅에서는 사용하지 않아요."
+      },
+      "github": {
+        "blurb": "저장소, 이슈, 풀 리퀘스트",
+        "what": "내 저장소, 이슈, 풀 리퀘스트를 읽어요.",
+        "steps": {
+          "1": "GitHub로 로그인하고 접근을 허용하세요.",
+          "2": "읽기 전용 GitHub 도구를 Agentic Chat에 추가해요.",
+          "3": "채팅에서 요청해 보세요. 예: “내 저장소의 열린 풀 리퀘스트를 요약해줘”"
+        },
+        "note": "읽기 전용이에요. 임시 채팅에서는 사용하지 않아요."
+      },
+      "base": {
+        "blurb": "지갑 잔액과 내역",
+        "what": "Coinbase Wallet의 잔액, 포트폴리오, 내역을 확인해요.",
+        "steps": {
+          "1": "Coinbase Wallet으로 로그인하고 접근을 허용해요.",
+          "2": "Agentic Chat에 읽기 전용 지갑 도구를 추가해요.",
+          "3": "채팅에서 \"내 지갑에 뭐가 있어?\"처럼 물어보세요."
+        },
+        "note": "읽기 전용이에요. 전송, 스왑, 서명은 사용할 수 없어요. 임시 채팅에서는 사용되지 않아요."
+      },
+      "hyperliquid": {
+        "blurb": "가격, 포지션, 주문",
+        "what": "가격, 내 포지션, 미체결 주문, 최근 체결 내역을 확인해요.",
+        "note": "읽기 전용이에요. 거래나 송금은 할 수 없어요."
+      },
+      "robinhoodChain": {
+        "blurb": "잔액과 거래 내역",
+        "what": "내 잔액, 토큰, 최근 거래 내역을 확인해요.",
+        "note": "읽기 전용이에요. 거래나 송금은 할 수 없어요."
+      },
+      "custom": {
+        "name": "커스텀 커넥터",
+        "blurb": "신뢰하는 서버 추가",
+        "what": "주소로 원격 도구 서버를 추가해요.",
+        "note": "신뢰하는 서버만 추가하세요. 작업을 켜기 전에는 읽기 전용이며, 모든 작업은 실행 전에 먼저 확인해요."
+      },
+      "wallet": {
+        "secretRefusal": "개인 키나 복구 문구는 절대 공유하지 마세요. 대신 지갑의 공개 주소(0x…)를 붙여넣어 주세요.",
+        "badAddress": "지갑 주소가 아니에요. 0x로 시작하고 뒤에 영문과 숫자 40자가 이어지는 공개 주소를 붙여넣어 주세요."
+      },
+      "customProblem": {
+        "name": "서버 이름을 입력해 주세요.",
+        "nameLong": "이름은 {{max}}자 이내로 입력해 주세요.",
+        "url": "https://로 시작하는 서버 주소를 입력해 주세요.",
+        "token": "액세스 토큰이 올바르지 않아요."
+      },
+      "connected": {
+        "google": "Google이 연결됐어요. 저장된 채팅에서 이메일, Drive, 캘린더에 대해 물어보세요.",
+        "github": "GitHub가 연결됐어요. 저장된 채팅에서 저장소, 이슈, 풀 리퀘스트에 대해 물어보세요.",
+        "base": "Base가 연결됐어요. 저장된 채팅에서 내 지갑에 대해 물어보세요.",
+        "custom": "서버가 연결됐어요. 저장된 채팅에서 서버에 대해 물어보세요."
+      },
+      "connectFailed": "연결하지 못했어요. 다시 시도해 주세요."
+    },
+    "documents": {
+      "slide": "슬라이드 {{number}}",
+      "csvSheet": "CSV · {{sheet}}",
+      "sheets_one": "시트 {{count}}개",
+      "sheets_other": "시트 {{count}}개",
+      "rows_one": "{{n}}행",
+      "rows_other": "{{n}}행"
+    },
+    "embed": {
+      "selectionFrom": "{{title}}에서 선택한 내용"
+    },
+    "files": {
+      "kind": {
+        "document": "문서",
+        "spreadsheet": "스프레드시트",
+        "video": "동영상",
+        "audio": "오디오"
+      },
+      "thatFile": "해당 파일",
+      "tooLarge": {
+        "document": "{{name}}의 용량이 문서 한도인 {{max}}MB를 넘어요. (현재 {{size}}MB)",
+        "spreadsheet": "{{name}}의 용량이 스프레드시트 한도인 {{max}}MB를 넘어요. (현재 {{size}}MB)",
+        "audio": "{{name}}의 용량이 오디오 파일 한도인 {{max}}MB를 넘어요. (현재 {{size}}MB)",
+        "video": "{{name}}의 용량이 동영상 한도인 {{max}}MB를 넘어요. (현재 {{size}}MB)",
+        "picture": "{{name}}의 용량이 사진 한도인 {{max}}MB를 넘어요. (현재 {{size}}MB)"
+      },
+      "thisFile": "이 파일",
+      "empty": "{{name}}이(가) 비어 있어요.",
+      "about": "{{name}}: {{sentence}}",
+      "heic": "HEIC 사진(iPhone 형식)은 아직 첨부할 수 없어요. JPEG나 PNG로 저장하거나 카메라를 '호환성 우선'으로 설정한 뒤 다시 시도해 주세요.",
+      "unsupportedTip": {
+        "doc": "예전 Word 파일(.doc)은 읽을 수 없어요. .docx나 PDF로 저장해서 업로드해 주세요.",
+        "xls": "예전 Excel 파일(.xls)은 읽을 수 없어요. .xlsx나 CSV로 저장해서 업로드해 주세요.",
+        "ppt": "이전 PowerPoint 파일(.ppt)은 읽을 수 없어요. .pptx 또는 PDF로 저장해서 업로드해 주세요.",
+        "key": "Keynote 파일은 읽을 수 없어요. PDF로 내보내서 업로드해 주세요.",
+        "pages": "Pages 파일은 읽을 수 없어요. PDF나 .docx로 내보내서 업로드해 주세요.",
+        "numbers": "Numbers 파일은 읽을 수 없어요. .xlsx나 CSV로 내보내서 업로드해 주세요.",
+        "rtf": "RTF 파일은 읽을 수 없어요. .docx, PDF 또는 TXT로 저장한 뒤 업로드해 주세요.",
+        "zip": "zip 압축 파일은 읽을 수 없어요. 안에 있는 파일을 하나씩 업로드해 주세요."
+      },
+      "unknownKindNamed": "{{name}} 파일의 종류를 알 수 없어요. 지원 파일: {{supported}}.",
+      "unknownKind": "파일 종류를 알 수 없어요. 지원 파일: {{supported}}.",
+      "unsupportedType": "{{name}}은(는) 지원하지 않는 형식이에요. 지원 파일: {{supported}}.",
+      "svg": "SVG 이미지는 첨부할 수 없어요. PNG나 JPEG를 사용해 주세요.",
+      "notPicture": "{{name}}은(는) 사용할 수 없는 이미지예요. JPEG, PNG, WebP, GIF 중에서 첨부해 주세요.",
+      "detected": {
+        "pdf": "PDF 파일",
+        "zip": "zip 압축 파일",
+        "cfb": "구형 또는 암호로 보호된 Office 파일",
+        "png": "PNG 이미지",
+        "jpeg": "JPEG 이미지",
+        "gif": "GIF 이미지",
+        "webp": "WebP 이미지",
+        "heic": "HEIC 사진",
+        "avif": "AVIF 이미지",
+        "bmp": "BMP 이미지",
+        "wav": "WAV 파일",
+        "ogg": "OGG 파일",
+        "flac": "FLAC 파일",
+        "ebml": "WebM 파일",
+        "isobmff": "MP4, MOV 또는 M4A 파일",
+        "mp3": "MP3 파일",
+        "exe": "프로그램 파일",
+        "archive": "압축 파일"
+      },
+      "notTextLooksLike": "{{name}} 파일은 텍스트 파일이 아닌 것 같아요. {{what}}처럼 보여요. 파일이 손상되었거나 다른 형식으로 저장되었을 수 있어요.",
+      "notText": "{{name}} 파일은 텍스트 파일이 아닌 것 같아요. 파일이 손상되었거나 다른 형식으로 저장되었을 수 있어요.",
+      "oldPowerPoint": "{{name}} 파일은 비밀번호로 보호되어 있거나 이전 PowerPoint 형식(.ppt)으로 저장되어 있어요. 비밀번호를 해제하거나 .pptx로 저장한 뒤 다시 업로드해 주세요.",
+      "oldOffice": "{{name}} 파일은 비밀번호로 보호되어 있거나 이전 Office 형식(.doc / .xls)으로 저장되어 있어요. 비밀번호를 해제하거나 .docx / .xlsx로 저장한 뒤 다시 업로드해 주세요.",
+      "mismatchLooksLike": "{{name}} 파일이 형식과 맞지 않아요. {{what}}처럼 보여요. 지원되는 형식으로 저장한 뒤 다시 시도해 주세요.",
+      "mismatch": "{{name}} 파일이 이름에 표시된 형식과 다른 것 같아요. 파일이 손상되었거나 다른 형식으로 저장되었을 수 있어요.",
+      "notPictureLooksLike": "{{name}}은(는) 사용할 수 없는 사진이에요. {{what}}처럼 보여요. JPEG, PNG, WebP 또는 GIF 파일을 첨부해 주세요.",
+      "notPictureDamaged": "{{name}}은(는) 사진이 아닌 것 같아요. 파일이 손상되었을 수 있어요. JPEG, PNG, WebP 또는 GIF 파일을 첨부해 주세요.",
+      "thisPicture": "이 사진",
+      "upload": {
+        "timeout": "{{name}} 업로드가 너무 오래 걸려 중단되었어요. 연결 상태를 확인하고 다시 시도해 주세요.",
+        "cancelledNamed": "{{name}} 업로드가 취소되었어요.",
+        "cancelled": "업로드가 취소되었어요.",
+        "offline": "{{name}} 업로드를 완료하지 못했어요. 연결 상태를 확인하고 다시 시도해 주세요.",
+        "largerThan": "{{name}} 파일이 {{max}}MB보다 커요.",
+        "tooLarge": "{{name}} 파일이 너무 커서 업로드할 수 없어요.",
+        "unsupportedImage": "지원하지 않는 사진 형식이에요. JPEG 또는 PNG를 사용해 주세요.",
+        "unsupportedVideo": "사용할 수 없는 동영상이에요. MP4, MOV 또는 WebM 동영상을 업로드해 주세요.",
+        "typeMismatch": "내용이 파일 형식과 맞지 않아요. 파일이 손상되었거나 다른 형식으로 저장되었을 수 있어요.",
+        "passwordProtected": "비밀번호로 보호된 파일이에요. 비밀번호를 해제한 뒤 다시 업로드해 주세요.",
+        "incomplete": "{{name}} 파일이 완전히 업로드되지 않았어요. 다시 시도해 주세요.",
+        "unreadable": "파일을 읽을 수 없어요.",
+        "unsupportedFile": "지원하지 않는 파일 형식이에요. 지원 파일: {{supported}}",
+        "dailyLimit": "오늘의 업로드 한도에 도달했어요. 내일 다시 시도해 주세요.",
+        "pending": "진행 중인 다른 업로드가 끝난 뒤 다시 시도해 주세요.",
+        "busy": "지금 업로드가 너무 많아요. 잠시 후 다시 시도해 주세요.",
+        "signedOut": "파일을 업로드하려면 다시 로그인해 주세요.",
+        "linkExpired": "업로드 링크가 만료되어 {{name}}을(를) 업로드하지 못했어요. 다시 시도해 주세요.",
+        "notPicture": "사용할 수 없는 이미지예요. JPEG, PNG, WebP, GIF 파일을 첨부해 주세요.",
+        "serverError": "서버 문제로 {{name}}을(를) 업로드하지 못했어요. 잠시 후 다시 시도해 주세요.",
+        "failedNamed": "{{name}}을(를) 업로드하지 못했어요. 다시 시도해 주세요.",
+        "failed": "이 파일을 업로드하지 못했어요. 다시 시도해 주세요."
+      },
+      "status": {
+        "uploading": "업로드 중…",
+        "transcribing": "텍스트 변환 중…",
+        "watching": "영상 확인 중…",
+        "reading": "읽는 중…",
+        "failed": "이 파일을 읽지 못했어요.",
+        "minutes_one": "{{count}}분",
+        "minutes_other": "{{count}}분",
+        "pages_one": "{{count}}페이지",
+        "pages_other": "{{count}}페이지",
+        "ready": "준비 완료"
+      },
+      "slow": "파일을 읽는 데 너무 오래 걸려요. 파일을 삭제한 후 다시 업로드해 주세요.",
+      "gone": "이 파일이 없어졌어요.",
+      "source": {
+        "page": "{{page}}쪽",
+        "rows": "{{sheet}} {{from}}–{{to}}행",
+        "file": "파일"
+      },
+      "warning": {
+        "ocr": "일부 페이지나 이미지를 읽지 못했어요.",
+        "truncated": "앞부분만 읽었어요."
+      }
+    },
+    "friendlyError": {
+      "limit": "지금은 한도에 도달했어요. 요금제를 확인하거나 나중에 다시 시도해 주세요.",
+      "generic": "문제가 발생했어요. 다시 시도해 주세요.",
+      "offline": "오프라인 상태인 것 같아요. 연결을 확인하고 다시 시도해 주세요.",
+      "busy": "지금은 요청이 많아요. 잠시 후 다시 시도해 주세요.",
+      "notFound": "찾을 수 없어요. 삭제되었을 수 있어요.",
+      "signedOut": "계속하려면 다시 로그인해 주세요.",
+      "code": {
+        "tooLarge": "용량이 너무 커서 보낼 수 없어요. 사진이나 파일을 줄이거나 더 작은 것으로 시도해 보세요.",
+        "invalidJson": "요청을 읽을 수 없었어요. 페이지를 새로고침하고 다시 시도해 주세요.",
+        "fileTooLarge": "파일이 너무 커서 업로드할 수 없어요.",
+        "emptyFile": "비어 있는 파일이에요.",
+        "unsupportedFile": "지원하지 않는 파일 형식이에요.",
+        "unsupportedImage": "지원하지 않는 이미지 형식이에요. JPEG나 PNG를 사용해 주세요.",
+        "unsupportedVideo": "사용할 수 없는 동영상이에요. MP4, MOV, WebM 동영상을 업로드해 주세요.",
+        "fileTypeMismatch": "파일 내용이 형식과 맞지 않아요. 파일이 손상되었거나 다른 형식으로 저장되었을 수 있어요.",
+        "passwordProtected": "비밀번호로 보호된 파일이에요. 비밀번호를 해제하고 다시 업로드해 주세요.",
+        "fileUnreadable": "파일을 읽을 수 없었어요.",
+        "uploadQuota": "지금은 업로드 한도에 도달했어요. 나중에 다시 시도해 주세요.",
+        "videoRefused": "이 설명으로는 동영상을 만들 수 없어요. 설명을 바꿔 보세요.",
+        "videoNotFound": "이 동영상은 더 이상 사용할 수 없어요.",
+        "videoInProgress": "이 동영상은 이미 시작되었어요. 잠시 후에 표시돼요.",
+        "uncensoredNotShareable": "프라이빗 채팅은 공유할 수 없어요.",
+        "driverNotAllowed": "이 대화에서는 해당 모델이 답변할 수 없어요.",
+        "priceChanged": "가격이 변경되었어요. 확인한 후 다시 승인해 주세요.",
+        "expired": "요청이 만료되었어요. 다시 요청해 주세요.",
+        "approvalNotFound": "이 요청은 더 이상 사용할 수 없어요.",
+        "threadNotFound": "해당 대화가 더 이상 존재하지 않아요.",
+        "runNotFound": "해당 답변은 더 이상 사용할 수 없어요.",
+        "connectorUnavailable": "이 커넥터는 아직 사용할 수 없어요.",
+        "sensitive": "개인 정보로 보여서 저장하지 않아요.",
+        "timeout": "시간이 너무 오래 걸려 중단되었어요. 다시 시도해 주세요.",
+        "exportCooldown": "데이터 내보내기는 하루에 한 번만 가능해요. 내일 다시 시도해 주세요."
+      }
+    },
+    "imagePrepare": {
+      "tooLargeSource": "{{name}}: 사진이 너무 커요 (50MB 초과).",
+      "svg": "{{name}}: SVG 사진은 첨부할 수 없어요. PNG나 JPEG를 사용해 주세요.",
+      "cantOpen": "{{name}} 파일을 열 수 없어요. JPEG나 PNG로 저장한 뒤 다시 시도해 주세요.",
+      "cantShrink": "{{name}} 파일을 전송할 수 있을 만큼 줄이지 못했어요. 더 작은 사진으로 시도해 주세요."
+    },
+    "itinerary": {
+      "markerName": "{{day}}일차: {{name}}",
+      "actions": {
+        "addDay": "하루 추가",
+        "cheaper": "더 저렴하게"
+      }
+    },
+    "library": {
+      "kinds": {
+        "all": "전체",
+        "image": "이미지",
+        "video": "동영상",
+        "document": "문서",
+        "file": "파일"
+      },
+      "sources": {
+        "any": "모든 출처",
+        "generated": "여기서 만듦",
+        "upload": "업로드함"
+      },
+      "kind": {
+        "image": "이미지",
+        "video": "동영상",
+        "document": "문서",
+        "file": "파일",
+        "item": "항목"
+      }
+    },
+    "mealPlan": {
+      "slot": {
+        "breakfast": "아침",
+        "lunch": "점심",
+        "dinner": "저녁",
+        "snack": "간식",
+        "meal": "식사"
+      },
+      "otherSection": "기타",
+      "actions": {
+        "document": "PDF로 저장",
+        "reminder": "장보기 알림 받기",
+        "swap": "식사 바꾸기"
+      }
+    },
+    "mediaFormat": {
+      "aspect": {
+        "square": "정사각형",
+        "portrait": "세로형",
+        "landscape": "가로형"
+      },
+      "video": "동영상"
+    },
+    "memory": {
+      "mode": {
+        "auto": {
+          "label": "자동 저장",
+          "hint": "어시스턴트가 유용한 내용을 기억하고 그때마다 알려줘요. 되돌릴 수도 있어요."
+        },
+        "ask": {
+          "label": "먼저 물어보기",
+          "hint": "어시스턴트가 기억할 내용을 제안해요. 동의하기 전에는 아무것도 저장되지 않아요."
+        },
+        "off": {
+          "label": "끄기",
+          "hint": "아무것도 저장하지 않고, 저장된 메모도 사용하지 않아요."
+        }
+      },
+      "kind": {
+        "fact": "내 정보",
+        "preference": "선호",
+        "project": "프로젝트"
+      },
+      "errors": {
+        "empty": "기억할 내용을 입력해 주세요.",
+        "tooLong": "메모는 최대 {{max}}자까지 쓸 수 있어요.",
+        "sensitive": "비밀번호, 번호, 키 같은 개인 정보로 보여서 저장하지 않아요."
+      }
+    },
+    "notifications": {
+      "justNow": "방금 전",
+      "minAgo_one": "{{count}}분 전",
+      "minAgo_other": "{{count}}분 전",
+      "hAgo_one": "{{count}}시간 전",
+      "hAgo_other": "{{count}}시간 전",
+      "dAgo_one": "{{count}}일 전",
+      "dAgo_other": "{{count}}일 전"
+    },
+    "photoActions": {
+      "removeBackground": "배경 제거",
+      "replaceBackground": "배경 바꾸기…",
+      "restore": "복원",
+      "enhance": "화질 개선",
+      "colorize": "컬러화",
+      "upscale": "업스케일",
+      "operation": {
+        "removeBackground": "배경 제거됨",
+        "replaceBackground": "새 배경",
+        "restore": "복원됨",
+        "enhance": "화질 개선됨",
+        "colorize": "컬러화됨",
+        "upscale": "업스케일됨",
+        "restyle": "스타일 변경됨"
+      },
+      "restyledAs": "스타일 변경: {{style}}"
+    },
+    "photoStyles": {
+      "styles": {
+        "anime": {
+          "title": "애니메이션",
+          "blurb": "굵은 선과 선명한 셀 셰이딩"
+        },
+        "cartoon3d": {
+          "title": "3D 카툰",
+          "blurb": "부드럽고 둥근 애니메이션 영화 느낌"
+        },
+        "plushToy": {
+          "title": "봉제 인형",
+          "blurb": "폭신한 봉제 인형으로 변신"
+        },
+        "caricature": {
+          "title": "캐리커처",
+          "blurb": "놀리지 않고 유쾌하게 과장한 특징"
+        },
+        "watercolor": {
+          "title": "수채화",
+          "blurb": "질감 있는 종이에 자유롭게 번지는 물감"
+        },
+        "oilPainting": {
+          "title": "유화",
+          "blurb": "풍성한 붓 터치, 클래식 초상화 조명"
+        },
+        "pencilSketch": {
+          "title": "연필 스케치",
+          "blurb": "흑연 선과 음영"
+        },
+        "comicBook": {
+          "title": "만화책",
+          "blurb": "잉크 선, 망점, 선명한 색감"
+        },
+        "pixelArt": {
+          "title": "픽셀 아트",
+          "blurb": "레트로 16비트 게임 스프라이트"
+        },
+        "claymation": {
+          "title": "클레이 애니메이션",
+          "blurb": "수제 점토 인형, 스튜디오 조명"
+        },
+        "storybook": {
+          "title": "동화책",
+          "blurb": "손으로 그린 듯 부드러운 동화책 일러스트"
+        },
+        "vintageFilm": {
+          "title": "빈티지 필름",
+          "blurb": "따뜻한 1970년대 필름 입자와 바랜 색감"
+        },
+        "neonCyberpunk": {
+          "title": "네온 시티",
+          "blurb": "빛나는 네온 야경 색감"
+        },
+        "studioHeadshot": {
+          "title": "스튜디오 프로필 사진",
+          "blurb": "깔끔한 프로페셔널 인물 사진, 부드러운 배경"
+        },
+        "sticker": {
+          "title": "스티커",
+          "blurb": "흰색 테두리가 있는 다이컷 스티커"
+        }
+      },
+      "motions": {
+        "gentleMotion": {
+          "title": "잔잔한 움직임",
+          "blurb": "은은하고 자연스러운 움직임, 카메라는 거의 고정"
+        },
+        "slowZoom": {
+          "title": "천천히 줌인",
+          "blurb": "피사체를 향해 천천히 다가가요"
+        },
+        "waveHello": {
+          "title": "손 흔들며 인사",
+          "blurb": "인물이 카메라를 향해 손을 흔들며 미소 지어요"
+        },
+        "smileBlink": {
+          "title": "미소와 눈 깜빡임",
+          "blurb": "자연스러운 미소와 눈 깜빡임"
+        },
+        "hairWind": {
+          "title": "산들바람",
+          "blurb": "가벼운 바람에 머리카락과 옷이 흔들려요"
+        },
+        "cinematicPan": {
+          "title": "시네마틱 패닝",
+          "blurb": "깊이감 있게 카메라가 천천히 옆으로 움직여요"
+        },
+        "parallax3d": {
+          "title": "3D 사진",
+          "blurb": "깊이 효과로 전경이 배경에서 떠올라요"
+        },
+        "fallingSnow": {
+          "title": "내리는 눈",
+          "blurb": "포근한 눈이 장면 위로 내려요"
+        },
+        "livingPortrait": {
+          "title": "살아 있는 초상화",
+          "blurb": "은은한 숨결, 눈의 움직임, 살짝 돌아가는 고개"
+        }
+      },
+      "presetRestyle": "@{{label}} 스타일 변경 · {{title}}",
+      "presetAnimate": "@{{label}} 애니메이션 · {{title}}",
+      "tabs": {
+        "styles": "사진 스타일",
+        "video": "사진을 동영상으로"
+      }
+    },
+    "posts": {
+      "post": "게시"
+    },
+    "privacy": {
+      "retention": {
+        "days30": "30일",
+        "days90": "90일",
+        "year": "1년",
+        "forever": "영구"
+      },
+      "paths": {
+        "synced": {
+          "title": "동기화된 채팅",
+          "body": "계정에 저장되어 어떤 기기에서든 열 수 있어요. 추가한 메시지, 사진, 동영상, 파일은 직접 삭제하거나 보관 기간 설정에 따라 삭제될 때까지 유지돼요."
+        },
+        "device": {
+          "title": "이 기기에",
+          "body": "이 브라우저에만 저장돼요. 계정에는 업로드되지 않아서 브라우저 데이터를 지우면 사라져요. 채팅하는 동안 답변은 여전히 저희 서비스에서 작성돼요."
+        },
+        "temporary": {
+          "title": "임시 채팅",
+          "body": "어디에도 저장되지 않아요. 페이지를 나가면 채팅이 사라져요. 메모리는 사용되거나 업데이트되지 않아요."
+        },
+        "memory": {
+          "title": "메모리",
+          "body": "이름이나 취향처럼 어시스턴트가 나에 대해 기억하는 짧은 메모예요. 모든 메모는 메모리에서 확인하고 수정하고 삭제할 수 있어요."
+        }
+      },
+      "exportNotStarted": "내보내기를 시작하지 못했어요.",
+      "exportSlow": "내보내기가 예상보다 오래 걸려요. 나중에 다시 시도해 주세요."
+    },
+    "projects": {
+      "errors": {
+        "name": "프로젝트 이름을 입력해 주세요.",
+        "nameLong": "이름은 최대 {{max}}자까지 가능해요.",
+        "instructionsLong": "지침은 최대 {{max}}자까지 가능해요."
+      }
+    },
+    "quiz": {
+      "true": "참",
+      "false": "거짓"
+    },
+    "readAloud": {
+      "failed": "소리 내어 읽지 못했어요.",
+      "playFailed": "오디오를 재생하지 못했어요."
+    },
+    "reportHtml": {
+      "sources": "출처",
+      "sourceCount_one": "출처 {{count}}개",
+      "sourceCount_other": "출처 {{count}}개",
+      "footer": "Agentic Chat으로 생성되었어요."
+    },
+    "scheduled": {
+      "days": {
+        "mon": "월",
+        "tue": "화",
+        "wed": "수",
+        "thu": "목",
+        "fri": "금",
+        "sat": "토",
+        "sun": "일"
+      },
+      "repeat": {
+        "once": "한 번",
+        "daily": "매일",
+        "weekdays": "평일",
+        "weekly": "매주",
+        "monthly": "매월",
+        "interval": "몇 시간마다"
+      },
+      "kind": {
+        "reminder": "리마인더",
+        "run": "작업"
+      },
+      "when": {
+        "today": "오늘 {{time}}",
+        "tomorrow": "내일 {{time}}",
+        "date": "{{date}} {{time}}"
+      },
+      "words": {
+        "onceAt": "한 번 · {{when}}",
+        "daily": "매일 {{time}}",
+        "weekdays": "평일 {{time}}",
+        "weekly": "매주 {{days}} {{time}}",
+        "monthly_ordinal_few": "매월 {{count}}일 {{time}}",
+        "monthly_ordinal_one": "매월 {{count}}일 {{time}}",
+        "monthly_ordinal_other": "매월 {{count}}일 {{time}}",
+        "monthly_ordinal_two": "매월 {{count}}일 {{time}}",
+        "interval_one": "1시간마다",
+        "interval_other": "{{count}}시간마다"
+      },
+      "status": {
+        "paused": "일시중지됨",
+        "done": "완료",
+        "failed": "중단됨",
+        "on": "켜짐"
+      },
+      "filters": {
+        "all": "전체",
+        "reminder": "리마인더",
+        "run": "작업",
+        "paused": "일시중지됨"
+      },
+      "errors": {
+        "title": "제목을 입력해 주세요.",
+        "titleLong": "제목은 {{max}}자 이내로 입력해 주세요.",
+        "prompt": "작업 내용을 입력해 주세요.",
+        "promptLong": "{{max}}자 이내로 입력해 주세요.",
+        "timezone": "시간대를 선택해 주세요.",
+        "repeat": "반복 주기를 선택해 주세요.",
+        "reminderInterval": "리마인더는 몇 시간마다 반복할 수 없어요.",
+        "hours": "1~24시간 중에서 선택해 주세요.",
+        "time": "시간을 선택해 주세요.",
+        "date": "날짜를 선택해 주세요.",
+        "tooSoon": "지금부터 1분 이후로 선택해 주세요.",
+        "tooFar": "1년 이내의 날짜를 선택해 주세요.",
+        "days": "요일을 하나 이상 선택해 주세요.",
+        "day": "1일부터 28일 중에서 선택해 주세요."
+      },
+      "untitled": "제목 없음",
+      "card": {
+        "runCancelled": "작업이 취소되었어요",
+        "reminderCancelled": "리마인더가 취소되었어요",
+        "runUpdated": "작업이 업데이트되었어요",
+        "reminderUpdated": "리마인더가 업데이트되었어요",
+        "runCreated": "작업이 예약되었어요",
+        "reminderCreated": "알림을 설정했어요"
+      }
+    },
+    "share": {
+      "format": {
+        "word": "Word"
+      },
+      "deviceOnly": "이 채팅은 이 기기에만 있어서 공유할 수 없어요.",
+      "temporary": "임시 채팅은 공유할 수 없어요.",
+      "empty": "먼저 메시지를 보낸 뒤 채팅을 공유하세요."
+    },
+    "sidebar": {
+      "untitled": "제목 없음"
+    },
+    "stepDetails": {
+      "tool": {
+        "webSearch": "웹 검색 중",
+        "newsSearch": "뉴스 검색 중",
+        "searchNews": "뉴스 검색 중",
+        "deepResearch": "심층 조사 중",
+        "readUrl": "페이지 읽는 중",
+        "fetchUrl": "페이지 읽는 중",
+        "readPage": "페이지 읽는 중",
+        "calculate": "계산 중",
+        "generateImage": "이미지 만드는 중",
+        "editImage": "이미지 편집 중",
+        "lookAtImage": "이미지 살펴보는 중",
+        "proposeVideo": "동영상 구상 중",
+        "searchFiles": "내 파일 검색 중",
+        "readFile": "파일 읽는 중",
+        "videoTranscript": "동영상 자막 읽는 중",
+        "marketData": "시장 데이터 확인 중",
+        "remember": "메모리에 저장 중",
+        "createDocument": "문서 작성 중",
+        "createSlides": "슬라이드 만드는 중",
+        "getDocument": "문서 여는 중",
+        "photoEdit": "사진 편집 중",
+        "makeQuiz": "퀴즈 작성 중",
+        "makeItinerary": "여행 계획 짜는 중",
+        "makePost": "게시물 작성 중",
+        "hyperliquidPrices": "Hyperliquid 가격 확인 중",
+        "hyperliquidAccount": "Hyperliquid 계정 확인 중",
+        "hyperliquidFills": "최근 거래 확인 중",
+        "chainBalances": "지갑 잔액 확인 중",
+        "chainTransactions": "지갑 내역 확인 중",
+        "createSpreadsheet": "스프레드시트 만드는 중"
+      },
+      "appTool": "연결된 앱 사용 중",
+      "working": "작업 중",
+      "withPreview": "{{label}}: {{preview}}",
+      "showWorking": "작업 과정 보기",
+      "showPage": "페이지 보기",
+      "results_one": "결과 {{count}}개",
+      "results_other": "결과 {{count}}개"
+    },
+    "threadController": {
+      "lostConnection": "이 실행과의 연결이 끊어졌어요.",
+      "runGone": "이 실행은 더 이상 사용할 수 없어요.",
+      "threadGone": "이 대화는 더 이상 존재하지 않아요.",
+      "loadFailed": "대화를 불러오지 못했어요.",
+      "sendFailed": "실행을 시작하지 못했어요.",
+      "continueFailed": "이어서 진행하지 못했어요.",
+      "cancelFailed": "실행을 중지하지 못했어요.",
+      "approvalFailed": "선택을 기록하지 못했어요.",
+      "loadEarlierFailed": "이전 메시지를 불러오지 못했습니다."
+    },
+    "threadRepository": {
+      "interrupted": "답변이 중단되었어요.",
+      "failed": "답변을 만들지 못했어요."
+    },
+    "toolCatalog": {
+      "groups": {
+        "ask": {
+          "name": "질문 및 리서치",
+          "blurb": "출처가 있는 답변"
+        },
+        "create": {
+          "name": "만들기",
+          "blurb": "이미지, 동영상, 글쓰기"
+        },
+        "life": {
+          "name": "공부와 일상",
+          "blurb": "실생활에 필요한 도움"
+        },
+        "files": {
+          "name": "내 파일",
+          "blurb": "내 자료로 시작하기"
+        },
+        "auto": {
+          "name": "자동화",
+          "blurb": "자리를 비워도 알아서 실행돼요"
+        },
+        "you": {
+          "name": "나만의 공간",
+          "blurb": "개인적이고 비공개"
+        }
+      },
+      "tools": {
+        "webSearch": {
+          "title": "웹 검색",
+          "blurb": "링크와 함께 최신 답변",
+          "prompt": "[알고 싶은 내용]을 웹에서 검색해 줘"
+        },
+        "deepResearch": {
+          "title": "딥 리서치",
+          "blurb": "여러 출처를 담은 전체 보고서",
+          "prompt": "[주제]를 깊이 조사해서 출처가 있는 보고서를 작성해 줘."
+        },
+        "readLink": {
+          "title": "링크 읽기",
+          "blurb": "페이지 요약 또는 질문",
+          "prompt": "이 페이지를 요약해 줘: [링크 붙여넣기]"
+        },
+        "youtube": {
+          "title": "YouTube 요약",
+          "blurb": "동영상 링크의 핵심 내용",
+          "prompt": "이 YouTube 영상을 요약해 줘: [링크 붙여넣기]"
+        },
+        "compare": {
+          "title": "옵션 비교",
+          "blurb": "나란히 비교하고 추천까지",
+          "prompt": "[필요한 용도]에 맞춰 [옵션 A]와 [옵션 B]를 표로 비교하고, 하나를 추천해 줘."
+        },
+        "maths": {
+          "title": "수학과 숫자",
+          "blurb": "정확한 계산, 단위, 금액",
+          "prompt": "[계산할 내용]을 계산해 줘"
+        },
+        "chart": {
+          "title": "차트",
+          "blurb": "숫자를 차트로 만들어요",
+          "prompt": "[숫자]로 차트를 만들어 줘"
+        },
+        "markets": {
+          "title": "시세와 뉴스",
+          "blurb": "오늘의 주식과 암호화폐",
+          "prompt": "[코인 또는 주식]의 현재 시세와 최신 뉴스를 알려줘."
+        },
+        "lookPhoto": {
+          "title": "사진 보기",
+          "blurb": "글자 읽기, 설명, 해설",
+          "prompt": "이 사진에 뭐가 있어?"
+        },
+        "image": {
+          "title": "이미지 만들기",
+          "blurb": "사진, 아트, 글자 포함 이미지",
+          "prompt": "[보고 싶은 장면] 이미지를 만들어 줘"
+        },
+        "logo": {
+          "title": "로고 또는 디자인",
+          "blurb": "깔끔한 브랜드 마크와 포스터",
+          "prompt": "[업종] 브랜드 [이름]의 심플한 로고를 디자인해 줘."
+        },
+        "editPhoto": {
+          "title": "사진 편집",
+          "blurb": "배경, 조명, 크기, 스타일",
+          "prompt": "이 사진에서 배경을 지워 줘."
+        },
+        "video": {
+          "title": "동영상 만들기",
+          "blurb": "글로 만들고, 먼저 확인해요",
+          "prompt": "[어떤 장면인지] 짧은 동영상을 만들어 줘요"
+        },
+        "animate": {
+          "title": "사진 움직이기",
+          "blurb": "사진에 생명을 불어넣어요",
+          "prompt": "이 사진을 움직이게 해 줘요: [움직일 부분]"
+        },
+        "photoStyles": {
+          "title": "사진 스타일",
+          "blurb": "애니메이션, 수채화, 클레이 등"
+        },
+        "photoToVideo": {
+          "title": "사진을 동영상으로",
+          "blurb": "손 흔들기, 줌, 눈 효과, 먼저 확인해요"
+        },
+        "document": {
+          "title": "문서",
+          "blurb": "Word나 PDF로 바로 다운로드",
+          "prompt": "[문서 종류]를 [주제]에 대해 작성해서 다운로드할 수 있게 해 줘요."
+        },
+        "slides": {
+          "title": "슬라이드",
+          "blurb": "주제나 메모로 만드는 발표 자료",
+          "prompt": "[대상]을 위한 [주제] 슬라이드를 만들어 줘요."
+        },
+        "social": {
+          "title": "소셜 게시물",
+          "blurb": "앱마다 길이에 맞춘 캡션",
+          "prompt": "[Instagram, LinkedIn 또는 X]에 올릴 [주제] 게시물을 써 줘요."
+        },
+        "story": {
+          "title": "이야기·대본",
+          "blurb": "단편 소설, 대본, 개요",
+          "prompt": "[소재]를 바탕으로 짧은 이야기를 써 줘요."
+        },
+        "homework": {
+          "title": "숙제 도우미",
+          "blurb": "문제를 찍으면 단계별로 알려줘요",
+          "prompt": "이 문제를 단계별로 풀 수 있게 도와줘요."
+        },
+        "quiz": {
+          "title": "퀴즈 내줘",
+          "blurb": "점수가 나오는 연습 문제",
+          "prompt": "[주제]에 대해 5문제로 퀴즈를 내줘."
+        },
+        "explain": {
+          "title": "쉽게 설명해줘",
+          "blurb": "어려운 개념을 쉬운 말로",
+          "prompt": "[개념]을 쉬운 말로 설명해줘."
+        },
+        "mealPlan": {
+          "title": "식단 짜기",
+          "blurb": "일주일 식단과 장보기 목록",
+          "prompt": "[대상]을 위한 [식단 유형] [일수]일치 식단을 짜고 장보기 목록도 만들어줘."
+        },
+        "fridge": {
+          "title": "냉장고 털이 요리",
+          "blurb": "재료 사진으로 요리 계획 만들기",
+          "prompt": "가진 재료예요. 이걸로 식단을 짜줘."
+        },
+        "trip": {
+          "title": "여행 플래너",
+          "blurb": "하루하루 짜인 여행 일정",
+          "prompt": "[대상]과 함께 [장소]로 떠나는 [일수]일 여행 일정을 짜줘."
+        },
+        "email": {
+          "title": "이메일 쓰기",
+          "blurb": "명확하고 친근하게, 알맞은 길이로",
+          "prompt": "[받는 사람]에게 [내용]에 대해 짧고 친근한 이메일을 써줘."
+        },
+        "polish": {
+          "title": "글 다듬기",
+          "blurb": "어조, 문법, 흐름을 매끄럽게",
+          "prompt": "의미는 바꾸지 말고 이 글을 더 명확하고 자연스럽게 다듬어줘: [여기에 글 붙여넣기]"
+        },
+        "askDoc": {
+          "title": "문서에 질문하기",
+          "blurb": "PDF, Word, 슬라이드, 시트",
+          "prompt": "이 파일을 요약하고 핵심 내용을 정리해줘."
+        },
+        "videoFile": {
+          "title": "동영상 이해하기",
+          "blurb": "시간대별 대사와 장면",
+          "prompt": "이 동영상에서 무슨 일이 일어나나요?"
+        },
+        "transcribe": {
+          "title": "오디오 받아쓰기",
+          "blurb": "타임스탬프가 포함된 텍스트",
+          "prompt": "이 녹음을 텍스트로 옮겨 주세요."
+        },
+        "meetingNotes": {
+          "title": "회의록",
+          "blurb": "녹음에서 뽑은 결정 사항과 할 일",
+          "prompt": "이 녹음을 회의록으로 만들어 주세요. 짧은 요약, 결정 사항, 담당자가 있는 실행 항목을 포함해 주세요."
+        },
+        "searchEmail": {
+          "title": "내 이메일 검색",
+          "blurb": "Google 연결 후 Gmail 검색",
+          "prompt": "지난 한 달간 [주제]에 관한 이메일을 찾아 주세요."
+        },
+        "checkCalendar": {
+          "title": "내 캘린더 확인",
+          "blurb": "내 Google 캘린더 일정",
+          "prompt": "[이번 주] 캘린더에 어떤 일정이 있나요?"
+        },
+        "myGithub": {
+          "title": "내 GitHub",
+          "blurb": "GitHub 연결 후 사용 가능",
+          "prompt": "[저장소]의 열린 풀 리퀘스트를 요약해 주세요."
+        },
+        "myPortfolio": {
+          "title": "내 포트폴리오",
+          "blurb": "지갑 주소 추가 후 사용 가능",
+          "prompt": "내 Hyperliquid 포지션과 오늘 시세를 보여 주세요."
+        },
+        "voice": {
+          "title": "음성으로 대화",
+          "blurb": "말하면 답변을 음성으로 들려줘요"
+        },
+        "dailyBrief": {
+          "title": "데일리 브리핑",
+          "blurb": "매일 아침 관심 주제의 뉴스",
+          "prompt": "매일 아침 [시간]에 [주제]의 주요 뉴스를 보내 주세요."
+        },
+        "reminder": {
+          "title": "리마인더",
+          "blurb": "한 번 또는 반복",
+          "prompt": "[언제] [무엇]을 하라고 알려줘."
+        },
+        "scheduled": {
+          "title": "예약 작업",
+          "blurb": "실행 일정 확인 및 변경"
+        },
+        "assistants": {
+          "title": "어시스턴트",
+          "blurb": "튜터, 식단 플래너, 나만의 어시스턴트"
+        },
+        "projects": {
+          "title": "프로젝트",
+          "blurb": "채팅과 파일을 한곳에 모아요"
+        },
+        "library": {
+          "title": "라이브러리",
+          "blurb": "모든 사진, 동영상, 문서"
+        },
+        "connectors": {
+          "title": "커넥터",
+          "blurb": "Google, GitHub, 지갑 등"
+        },
+        "memory": {
+          "title": "메모리",
+          "blurb": "나에 대해 기억하는 내용"
+        },
+        "temporary": {
+          "title": "임시 채팅",
+          "blurb": "아무것도 저장되지 않아요"
+        },
+        "yourData": {
+          "title": "내 데이터",
+          "blurb": "전체 내보내기 또는 삭제"
+        }
+      }
+    },
+    "voice": {
+      "micBlocked": "마이크 접근이 차단되어 있어요. 음성 채팅을 사용하려면 브라우저 설정에서 마이크 접근을 허용해 주세요.",
+      "noMic": "마이크를 찾을 수 없어요. 마이크를 연결한 후 다시 시도해 주세요.",
+      "micBusy": "다른 앱에서 마이크를 사용 중이에요. 해당 앱을 닫고 다시 시도해 주세요.",
+      "startFailed": "음성 채팅을 시작하지 못했어요. 다시 시도해 주세요.",
+      "transcribeFailed": "음성을 텍스트로 변환하지 못했어요. 다시 시도해 주세요.",
+      "network": "음성 채팅 중 네트워크 문제가 발생했어요.",
+      "unsupported": "이 브라우저에서는 음성 채팅을 지원하지 않아요."
+    },
+    "adapt": {
+      "untitled": "제목 없는 에이전트"
+    },
+    "videoEdit": {
+      "videoModel": "동영상 모델",
+      "promptTooShort": "동영상을 몇 단어로 설명해 주세요."
+    },
+    "sandbox": {
+      "minutesUsed_one": "오늘 {{shown}}분 사용",
+      "minutesUsed_other": "오늘 {{shown}}분 사용",
+      "minutesUsedOf_one": "오늘 {{count}}분 중 {{shown}}분 사용",
+      "minutesUsedOf_other": "오늘 {{count}}분 중 {{shown}}분 사용",
+      "running": "{{limit}}개 중 {{active}}개 실행 중",
+      "starting": "시작하는 중",
+      "stepOf": "{{total}}단계 중 {{step}}단계",
+      "step": "{{step}}단계",
+      "stop": {
+        "stopped": "중지됨",
+        "finished": "완료됨",
+        "outOfTime": "시간이 초과되어 중지됐어요",
+        "limit": "오늘 한도에 도달해 중지됐어요",
+        "problem": "문제가 생겨 중지됐어요"
+      },
+      "openInLibrary": "라이브러리에서 열기",
+      "kind": {
+        "document": "문서",
+        "slides": "슬라이드",
+        "sheet": "스프레드시트",
+        "image": "이미지",
+        "chart": "차트",
+        "audio": "오디오",
+        "video": "동영상",
+        "file": "파일"
+      }
+    },
+    "money": {
+      "underCredits": "0.01 크레딧 미만",
+      "credits_one": "{{amount}} 크레딧",
+      "credits_other": "{{amount}} 크레딧"
+    },
+    "mediaRunner": {
+      "quoteUnavailable": "가격을 계산하지 못했어요. 다시 시도해 주세요.",
+      "jobFailed": "시작하지 못했어요. 다시 시도해 주세요."
+    },
+    "media": {
+      "aspect": {
+        "square": "정사각형",
+        "landscape43": "가로 4:3",
+        "wide": "와이드",
+        "portrait34": "세로 3:4",
+        "tall": "세로로 길게",
+        "landscape": "가로",
+        "portrait": "세로"
+      },
+      "quality": {
+        "draft": "초안",
+        "draftHint": "빠르고 이미지당 몇 십 원",
+        "best": "최고 품질",
+        "bestHint": "느리지만 더 선명해요"
+      },
+      "op": {
+        "imageGenerate": "이미지",
+        "edit": "편집",
+        "removeBackground": "배경 제거됨",
+        "replaceBackground": "새 배경",
+        "upscale": "업스케일됨",
+        "restore": "얼굴 복원됨",
+        "colorize": "컬러 변환됨",
+        "restyle": "스타일 변경됨",
+        "videoGenerate": "동영상",
+        "trim": "자르기 완료",
+        "captions": "자막",
+        "addAudio": "소리 추가됨",
+        "speech": "음성",
+        "music": "음악",
+        "podcast": "팟캐스트",
+        "media": "미디어"
+      },
+      "error": {
+        "providerFailed": "이번에는 만들지 못했어요. 다시 시도해 주세요.",
+        "timeout": "시간이 너무 오래 걸려 중단됐어요. 다시 시도해 주세요.",
+        "refused": "이 설명으로는 만들 수 없어요. 내용을 바꿔 보세요.",
+        "notAvailable": "이 사진은 아직 지원되지 않아요. 요금은 청구되지 않았어요.",
+        "inputTooLarge": "파일이 너무 커서 사용할 수 없어요.",
+        "cancelled": "취소했어요."
+      },
+      "status": {
+        "quoted": "승인 대기 중",
+        "queued": "시작 대기 중",
+        "runningProgress": "작업 중… {{progress}}%",
+        "running": "작업 중…",
+        "done": "완료",
+        "cancelled": "취소됨",
+        "failed": "이번에는 잘 안 됐어요. 다시 시도해 주세요."
+      },
+      "free": "무료"
+    },
+    "panel": {
+      "verdict": {
+        "true": "사실",
+        "false": "거짓",
+        "partlyTrue": "일부 사실",
+        "unclear": "불분명"
+      },
+      "diagramDropped": "다이어그램을 그리지 못했어요. 다시 요청하면 단계 목록으로 보여 드려요.",
+      "verdictDropped": "팩트체크를 표시하지 못했어요. 다시 요청하면 판정과 출처를 보여 드려요.",
+      "yes": "예",
+      "no": "아니요"
+    },
+    "rooms": {
+      "everyone": "룸의 모든 사람",
+      "sendFailed": "전송하지 못했어요."
+    },
+    "sheetsApi": {
+      "meetingNotes": "회의록",
+      "uploadFailed": "녹음 파일을 업로드하지 못했어요. 다시 시도해 주세요.",
+      "stopped": "중지했어요.",
+      "fileSlow": "녹음 파일을 읽는 데 시간이 오래 걸려요. 몇 분 후에 다시 시도해 주세요.",
+      "fileFailed": "이 녹음을 읽을 수 없어요. 다른 파일로 시도해 주세요.",
+      "runFailed": "노트를 시작할 수 없어요. 다시 시도해 주세요."
+    },
+    "sheets": {
+      "format": {
+        "general": "자동",
+        "number": "숫자 (1,234.56)",
+        "integer": "정수",
+        "percent": "퍼센트",
+        "date": "날짜",
+        "datetime": "날짜 및 시간",
+        "text": "일반 텍스트",
+        "currency": "통화 ({{code}})"
+      },
+      "chartType": {
+        "bar": "막대",
+        "column": "세로 막대",
+        "line": "선",
+        "area": "영역",
+        "pie": "원형",
+        "doughnut": "도넛",
+        "scatter": "분산형",
+        "stackedColumn": "누적 세로 막대",
+        "stackedBar": "누적 막대"
+      },
+      "seriesN": "계열 {{number}}",
+      "rowN": "{{number}}행"
+    }
+  },
+  "projectFiles": {
+    "count_one": "프로젝트 파일 {{count}}개",
+    "count_other": "프로젝트 파일 {{count}}개",
+    "hint": "이 프로젝트의 모든 대화에서 이 파일을 읽어요."
+  },
+  "matureToggle": {
+    "label": "성인",
+    "proOnly": "Pro 요금제에 포함돼요"
+  },
+  "office": {
+    "sheet": {
+      "title": "시트",
+      "loadFailed": "이 시트를 불러올 수 없어요. 다시 시도해 주세요.",
+      "fileUnavailable": "지금은 이 파일을 사용할 수 없어요. 잠시 후 다시 시도해 주세요.",
+      "opening": "시트를 여는 중…",
+      "cellContents": "셀 내용",
+      "tabs": "탭"
+    },
+    "askAgent": {
+      "title": "에이전트에게 댓글 반영 요청하기",
+      "intro": "이 메시지는 새 채팅의 에이전트에게 전달돼요. 에이전트가 댓글을 읽고 수정한 뒤 새 버전을 보여 드려요. 직접 열어서 저장하기 전에는 여기에서 바뀌는 건 없어요.",
+      "messageLabel": "에이전트에게 보낼 메시지",
+      "open": "에이전트 채팅에서 열기",
+      "copy": "메시지 복사",
+      "copied": "복사했어요.",
+      "opened": "메시지 입력창에 내용이 채워진 새 채팅이 열렸어요. 확인하고 보내 주세요.",
+      "openedCopied": "새 채팅이 열렸어요. 복사한 메시지를 붙여넣고 보내 주세요.",
+      "copyFailed": "복사하지 못했어요. 텍스트를 선택해서 직접 복사해 주세요."
+    },
+    "commentsPanel": {
+      "block": {
+        "thisOne": "이 블록",
+        "pick": "댓글을 남길 블록을 선택해 주세요.",
+        "onlyThis": "이 블록만",
+        "noneHere": "이 블록에는 아직 댓글이 없어요.",
+        "removed": "삭제된 블록"
+      },
+      "slide": {
+        "thisOne": "이 슬라이드",
+        "pick": "댓글을 남길 슬라이드를 선택해 주세요.",
+        "onlyThis": "이 슬라이드만",
+        "noneHere": "이 슬라이드에는 아직 댓글이 없어요.",
+        "removed": "삭제된 슬라이드"
+      },
+      "error": {
+        "load": "댓글을 불러올 수 없어요.",
+        "notYours": "댓글을 작성한 사람만 할 수 있어요.",
+        "add": "댓글을 추가할 수 없어요. 다시 시도해 주세요.",
+        "resolve": "해결 처리할 수 없어요. 다시 시도해 주세요.",
+        "reopen": "다시 열 수 없어요. 다시 시도해 주세요.",
+        "delete": "삭제할 수 없어요. 다시 시도해 주세요."
+      },
+      "someone": "누군가",
+      "you": "나",
+      "deleteComment": "댓글 삭제",
+      "send": "보내기",
+      "on": "대상:",
+      "addComment": "댓글 추가",
+      "showResolved": "해결됨 보기 ({{n}})",
+      "loading": "불러오는 중…",
+      "none": "아직 댓글이 없어요.",
+      "reply": "답글",
+      "resolve": "해결",
+      "reopen": "다시 열기",
+      "askAgent": "에이전트에게 댓글 반영 요청하기"
+    },
+    "docBlock": {
+      "type": {
+        "paragraph": "텍스트",
+        "heading": "제목",
+        "bullets": "글머리 기호 목록",
+        "numbers": "번호 목록",
+        "quote": "인용",
+        "table": "표",
+        "image": "이미지",
+        "pageBreak": "페이지 나누기"
+      },
+      "chartSource": "출처: {{source}}",
+      "bold": "굵게",
+      "italic": "기울임꼴",
+      "link": "링크",
+      "linkAddress": "링크 주소",
+      "addLink": "추가",
+      "selectBlock": "{{block}} {{n}} 선택",
+      "blockFallback": "블록",
+      "changeTo": "변경",
+      "changeToOption": "다음으로 변경…",
+      "headingSize": "제목 크기",
+      "headingLarge": "크게",
+      "headingMedium": "중간",
+      "headingSmall": "작게",
+      "commentsCount": "댓글 ({{n}})",
+      "comment": "댓글",
+      "moveUp": "위로 이동",
+      "moveDown": "아래로 이동",
+      "addBelow": "아래에 추가",
+      "addBelowOption": "아래에 추가…",
+      "deleteBlock": "블록 삭제",
+      "openComments_one": "열린 댓글 {{count}}개",
+      "openComments_other": "열린 댓글 {{count}}개",
+      "headingText": "제목 텍스트",
+      "writeSomething": "내용을 입력하세요",
+      "noPicture": "아직 사진이 없어요",
+      "changePicture": "사진 변경",
+      "pickPicture": "사진 선택",
+      "captionOptional": "캡션 (선택)",
+      "caption": "캡션",
+      "listItem": "목록 항목",
+      "itemN": "항목 {{n}}",
+      "removeColumn": "{{n}}열 삭제",
+      "headerN": "머리글 {{n}}",
+      "cellN": "{{row}}행 {{col}}열",
+      "removeRow": "{{n}}행 삭제",
+      "addRow": "행",
+      "addColumn": "열",
+      "headerRow": "머리글 행"
+    },
+    "docs": {
+      "rewriteNeedsSave": "새 블록이나 빈 블록은 저장하기 전에는 다시 쓸 수 없어요.",
+      "rewriteChangedSinceSave": "마지막으로 저장한 이후 일부를 수정했어요. 다시 쓰기는 저장된 내용을 기준으로 하므로, 적용하면 수정한 내용이 바뀌어요.",
+      "rewriteFailed": "이번에는 다시 쓰기에 실패했어요. 다시 시도해 주세요.",
+      "titleLabel": "문서 제목",
+      "rewriteCount_one": "다시 쓰기 ({{count}})",
+      "rewriteCount_other": "다시 쓰기 ({{count}})",
+      "rewrite": "다시 쓰기",
+      "subtitle": "부제목",
+      "emptyEditable": "비어 있는 문서예요. 블록을 추가해 시작해 보세요.",
+      "addLabel": "추가:",
+      "downloadsLastSaved": "다운로드는 마지막으로 저장한 버전이에요.",
+      "comments": "댓글",
+      "saveFirstToComment": "새 블록에 댓글을 달려면 먼저 저장해 주세요.",
+      "rewriteWithAi": "AI로 다시 쓰기",
+      "title": "문서",
+      "empty": "비어 있는 문서예요."
+    },
+    "common": {
+      "openInSheets": "시트에서 열기",
+      "openInSlides": "슬라이드에서 열기",
+      "olderVersion": "지금 버전 {{version}}을(를) 보고 있어요. 더 새로운 버전 {{newer}}이(가) 있어요.",
+      "openNewest": "최신 버전 열기",
+      "loading": "불러오는 중…",
+      "cancel": "취소",
+      "tryAgain": "다시 시도",
+      "openInDocs": "문서에서 열기"
+    },
+    "viewer": {
+      "versions": "버전",
+      "untitled": "제목 없음",
+      "viewOnly": "보기 전용",
+      "askForChanges": "수정 요청"
+    },
+    "editorChrome": {
+      "saving": "저장 중…",
+      "unsaved": "저장되지 않은 변경 사항 (이 기기에 보관됨)",
+      "allSaved": "모든 변경 사항 저장됨",
+      "untitled": "제목 없음",
+      "commentsCount": "댓글 ({{n}})",
+      "comments": "댓글",
+      "versions": "버전",
+      "saveTitle": "새 버전으로 저장 (Ctrl+S)",
+      "save": "저장",
+      "conflict": {
+        "presentationVersion": "프레젠테이션을 연 이후 내용이 바뀌었어요. 지금은 버전 {{version}}이에요. 내가 수정한 내용은 그대로 남아 있어요.",
+        "presentation": "이 프레젠테이션은 열어 본 이후에 변경됐어요. 내가 수정한 내용은 그대로 남아 있어요.",
+        "documentVersion": "이 문서는 열어 본 이후에 변경됐어요(현재 버전 {{version}}). 내가 수정한 내용은 그대로 남아 있어요.",
+        "document": "이 문서는 열어 본 이후에 변경됐어요. 내가 수정한 내용은 그대로 남아 있어요."
+      },
+      "reloadLatest": "최신 버전 불러오기",
+      "saveAsCopy": "내 수정본을 새 사본으로 저장",
+      "draftRestored": "저장하지 않은 변경 내용을 복원했어요.",
+      "discardDraft": "삭제하기",
+      "newerVersion": "지금 보고 있는 건 버전 {{current}}이에요. 더 새로운 버전(버전 {{newer}})이 있어요.",
+      "openNewest": "최신 버전 열기",
+      "close": "닫기",
+      "opening": "여는 중…",
+      "tryAgain": "다시 시도",
+      "wrongKind": "이 파일은 다른 편집기에서 열려요."
+    },
+    "notes": {
+      "cantRecord": "이 브라우저에서는 녹음할 수 없어요. 휴대폰이나 컴퓨터에서 녹음한 뒤 파일을 업로드해 주세요.",
+      "micUnavailable": "마이크를 사용할 수 없어요. 이 사이트의 마이크 접근을 허용한 뒤 다시 시도해 주세요.",
+      "sizeLimit": "녹음이 크기 제한에 도달해서 중지됐어요.",
+      "nothingRecorded": "녹음된 내용이 없어요. 마이크를 확인한 뒤 다시 시도해 주세요.",
+      "timeLimit": "녹음이 2시간에 도달해서 중지됐어요.",
+      "reminder": "시작하기 전에 회의 참석자 모두에게 녹음 중임을 알려 주세요.",
+      "recording": "녹음 중",
+      "stop": "녹음 중지",
+      "waitingForMic": "마이크를 기다리는 중…",
+      "start": "녹음 시작"
+    },
+    "notesScreen": {
+      "stage": {
+        "uploading": "녹음 파일을 업로드하는 중…",
+        "reading": "녹음 파일을 읽는 중…",
+        "starting": "노트를 시작하는 중…"
+      },
+      "pickRecording": "오디오 또는 비디오 녹음 파일을 선택해 주세요 (MP3, M4A, WAV, OGG, WebM, MP4, MOV).",
+      "startFailed": "노트를 시작할 수 없어요. 다시 시도해 주세요.",
+      "title": "회의록",
+      "subtitle": "회의를 녹음하거나 녹음 파일을 업로드하세요. 요약, 결정 사항, 담당자와 기한이 있는 할 일, 미해결 질문을 정리해 드려요.",
+      "newNotes": "새 회의록",
+      "recordHere": "여기서 녹음",
+      "orUpload": "또는 녹음 파일 업로드",
+      "chooseFile": "파일 선택",
+      "sizeLimits": "오디오는 최대 25MB, 비디오는 최대 100MB예요.",
+      "fileSizeMb": "{{size}}MB",
+      "removeRecording": "이 녹음 삭제",
+      "titleOptional": "제목 (선택)",
+      "titlePlaceholder": "주간 팀 회의",
+      "attendeesOptional": "참석자 (선택)",
+      "attendeesPlaceholder": "아샤, 벤, 카를로스",
+      "longRecordingPrice": "20분이 넘는 녹음은 결제 전에 가격을 먼저 보여 드려요.",
+      "make": "회의록 만들기",
+      "earlierNotesLabel": "이전 회의록",
+      "earlierNotes": "이전 노트",
+      "loading": "불러오는 중…",
+      "loadFailed": "이전 노트를 불러올 수 없어요. 페이지를 새로고침한 뒤 다시 시도해 주세요.",
+      "empty": "아직 회의록이 없어요."
+    },
+    "openAsSheet": {
+      "failed": "이 파일을 시트로 열 수 없어요. 다시 시도해 주세요.",
+      "label": "{{name}}을(를) 시트에서 열기"
+    },
+    "picturePicker": {
+      "loadFailed": "사진을 불러올 수 없어요. 다시 시도해 주세요.",
+      "loadMoreFailed": "더 불러올 수 없어요. 다시 시도해 주세요.",
+      "title": "사진 선택",
+      "empty": "라이브러리에 아직 사진이 없어요. 먼저 에이전트 채팅에서 만들거나 업로드해 주세요.",
+      "use": "{{name}} 사용",
+      "loadMore": "더 보기"
+    },
+    "present": {
+      "presenting": "발표 중",
+      "previous": "이전 슬라이드",
+      "next": "다음 슬라이드",
+      "stop": "발표 종료"
+    },
+    "slides": {
+      "slideOf": "슬라이드 {{number}} / {{total}}",
+      "speakerNotes": "발표자 노트",
+      "slideN": "슬라이드 {{number}}",
+      "present": "발표",
+      "title": "슬라이드",
+      "slideNTitled": "슬라이드 {{number}}: {{title}}",
+      "slidePreview": "슬라이드 {{number}} 미리보기"
+    },
+    "rewritePanel": {
+      "preset": {
+        "shorter": "더 짧게",
+        "longer": "더 길게",
+        "simpler": "더 쉽게",
+        "formal": "더 격식 있게",
+        "grammar": "문법 고치기"
+      },
+      "noChange": "다시 쓰기로 적용할 수 있는 변경 사항이 없어요.",
+      "before": "이전",
+      "after": "이후",
+      "keep": "유지",
+      "discard": "버리기",
+      "keepHint": "유지하면 초안에 반영돼요. 저장하면 새 버전이 만들어져요.",
+      "intro": {
+        "slide_one": "선택한 슬라이드 다시 쓰기:",
+        "slide_other": "선택한 슬라이드 {{count}}개 다시 쓰기:",
+        "slideNone": "다시 쓸 슬라이드를 선택하세요.",
+        "block_one": "선택한 블록 다시 쓰기:",
+        "block_other": "선택한 블록 {{count}}개 다시 쓰기:",
+        "blockNone": "다시 쓸 블록을 선택하세요."
+      },
+      "translate": "번역",
+      "intoLanguage": "어떤 언어로 번역할까요?",
+      "language": "언어",
+      "ownPlaceholder": "또는 원하는 방식을 입력하세요. 예: “더 친근하게”",
+      "ownInstruction": "직접 입력한 지시",
+      "rewrite": "다시 쓰기",
+      "rewriting": "다시 쓰는 중…",
+      "creditsHint": "다시 쓰기는 플랜의 AI 크레딧을 사용해요."
+    },
+    "charts": {
+      "badRange": "A1:C10 같은 범위를 입력하세요.",
+      "scatterNeedsX": "분산형 차트는 첫 번째 열에도 숫자가 필요해요. 막대 또는 선 차트를 사용해 보세요.",
+      "noNumbersInRange": "이 범위에는 아직 그릴 숫자가 없어요.",
+      "title": "차트",
+      "limit_one": "최대 {{count}}개 차트",
+      "limit_other": "최대 {{count}}개 차트",
+      "addChart": "차트 추가",
+      "type": "유형",
+      "cells": "셀",
+      "titleOptional": "제목 (선택)",
+      "add": "추가",
+      "empty": "숫자가 있는 셀을 선택한 다음 차트를 추가해 주세요.",
+      "chart": "차트",
+      "remove": "차트 {{name}} 삭제",
+      "noNumbersIn": "{{range}}에 아직 숫자가 없어요."
+    },
+    "sheetEditor": {
+      "format": {
+        "general": "자동",
+        "number": "숫자 (1,234.56)",
+        "integer": "정수",
+        "percent": "백분율",
+        "date": "날짜",
+        "datetime": "날짜 및 시간",
+        "text": "일반 텍스트",
+        "currency": "통화 ({{code}})"
+      },
+      "loadFailed": "이 시트를 불러올 수 없어요. 다시 시도해 주세요.",
+      "draftNotKept": "변경 내용이 화면에는 있지만 이 브라우저에 보관하지 못했어요. 가능한 한 빨리 저장해 주세요.",
+      "cellTooLong": "셀에는 최대 {{max}}자까지 입력할 수 있어요.",
+      "tooManyCells": "시트에는 채워진 셀을 최대 {{max}}개까지 담을 수 있어요.",
+      "savedAsVersion": "버전 {{version}}(으)로 저장했어요.",
+      "savedDot": "저장했어요.",
+      "saveFailed": "시트를 저장하지 못했어요. 다시 시도해 주세요.",
+      "fileUnavailable": "지금은 이 파일을 사용할 수 없어요. 잠시 후 다시 시도해 주세요.",
+      "tryAgain": "다시 시도",
+      "opening": "시트를 여는 중…",
+      "saving": "저장 중…",
+      "updatingResults": "결과 업데이트 중…",
+      "unsaved": "저장되지 않은 변경 사항",
+      "saved": "저장됨",
+      "save": "저장",
+      "downloadsSaved": "마지막으로 저장한 버전을 다운로드해요",
+      "draftRestored": "이전에 저장하지 않은 변경 사항을 복구했어요.",
+      "discardDraft": "삭제하기",
+      "conflictVersion": "시트를 연 이후 내용이 바뀌었어요. 현재 버전은 {{version}}이에요.",
+      "conflict": "시트를 연 이후 내용이 바뀌었어요.",
+      "openNewest": "최신 버전 열기",
+      "saveAnyway": "내 변경 사항을 최신 버전으로 저장",
+      "computeBusy": "잠시 후 결과가 업데이트돼요.",
+      "computeFailed": "결과를 업데이트하지 못했어요. 저장하면 업데이트돼요.",
+      "tools": "시트 도구",
+      "formatLabel": "서식",
+      "tooManyToFormat": "한 번에 서식을 적용할 셀을 줄여 주세요.",
+      "sortAscTitle": "{{col}}열 기준 오름차순 정렬",
+      "sortAsc": "가나다순 정렬",
+      "sortDescTitle": "큰 값부터",
+      "sortDesc": "가나다 역순 정렬",
+      "unfreeze": "첫 행 고정 해제",
+      "freeze": "첫 행 고정",
+      "cellContents": "셀 내용",
+      "cellPlaceholder": "값을 입력하거나 =로 수식을 입력하세요",
+      "tabs": "탭",
+      "addATab": "탭 추가하기",
+      "addTab": "탭 추가"
+    },
+    "slidesEditor": {
+      "layout": {
+        "title": "제목",
+        "section": "섹션",
+        "bullets": "글머리 기호",
+        "twoColumn": "2단",
+        "image": "이미지",
+        "quote": "인용문"
+      },
+      "aspect": {
+        "wide": "와이드 (16:9)",
+        "square": "정사각형 (1:1)",
+        "portrait": "세로형 (4:5)"
+      },
+      "theme": {
+        "light": "라이트 테마",
+        "dark": "다크 테마",
+        "brand": "브랜드 테마"
+      },
+      "onePointPerLine": "한 줄에 한 가지씩 입력",
+      "slideN": "슬라이드 {{n}}",
+      "slideNamed": "슬라이드 {{n}}: {{name}}",
+      "rewriteSaveFirst": "새 슬라이드로 다시 쓰려면 먼저 저장해 주세요.",
+      "rewriteNoNotes": "이 슬라이드에는 저장된 발표자 노트가 아직 없어요.",
+      "rewriteChanged": "마지막으로 저장한 뒤 이 슬라이드를 수정했어요. 다시 쓰기는 저장된 버전에서 시작하며, 적용하면 수정한 내용이 바뀌어요.",
+      "rewriteFailed": "이번에는 다시 쓰지 못했어요. 다시 시도해 주세요.",
+      "slides": "슬라이드",
+      "openComments_one": "열린 댓글 {{count}}개",
+      "openComments_other": "열린 댓글 {{count}}개",
+      "openInSheets": "시트에서 열기",
+      "openInDocs": "문서에서 열기",
+      "presentationTitle": "프레젠테이션 제목",
+      "slideShape": "슬라이드 모양",
+      "themeLabel": "테마",
+      "customColours": "사용자 지정 색상",
+      "themeNamed": "{{name}} 테마",
+      "rewrite": "다시 쓰기",
+      "present": "발표",
+      "addSlide": "슬라이드 추가",
+      "slideOf": "슬라이드 {{n}} / {{total}}",
+      "layoutLabel": "레이아웃",
+      "moveUp": "슬라이드 위로 이동",
+      "moveDown": "슬라이드 아래로 이동",
+      "addAfter": "이 슬라이드 뒤에 추가",
+      "duplicate": "슬라이드 복제",
+      "commentsOnSlide": "이 슬라이드의 댓글",
+      "delete": "슬라이드 삭제",
+      "slidePreview": "슬라이드 {{n}} 미리보기",
+      "quoteWho": "말한 사람 (아래 줄이 없으면 인용문)",
+      "titleOptional": "제목 (선택)",
+      "title": "제목",
+      "slideTitle": "슬라이드 제목",
+      "points": "요점",
+      "subtitleLines": "부제목 줄 (선택)",
+      "leftColumn": "왼쪽 열",
+      "rightColumn": "오른쪽 열",
+      "pictureBeside": "요점 옆 사진 (선택)",
+      "changePicture": "사진 변경",
+      "pickPicture": "사진 선택",
+      "removePicture": "사진 삭제",
+      "speakerNotes": "발표자 노트",
+      "notesPlaceholder": "이 슬라이드에서 할 말 (나에게만 보여요)",
+      "downloadsSaved": "다운로드는 마지막으로 저장한 버전이에요.",
+      "comments": "댓글",
+      "commentSaveFirst": "새 슬라이드에 댓글을 달려면 먼저 저장해 주세요.",
+      "versions": "버전",
+      "rewriteWithAi": "AI로 다시 쓰기",
+      "whatToRewrite": "다시 쓸 대상",
+      "partSlide": "슬라이드",
+      "partNotes": "발표자 노트"
+    },
+    "versions": {
+      "cantShow": "이 버전은 표시할 수 없어요.",
+      "loadFailed": "이 버전을 불러올 수 없어요.",
+      "loading": "버전을 불러오는 중…",
+      "versionN": "버전 {{version}}",
+      "open": "열기",
+      "edited": "수정됨",
+      "byAgent": "에이전트 작성",
+      "restoreConfirmDirty": "저장하지 않은 변경 사항은 사라져요. 버전 {{version}}을(를) 복사해 새 버전을 만들어요.",
+      "restoreConfirm": "버전 {{version}}을(를) 복사해 새 버전을 만들어요.",
+      "restore": "복원",
+      "restoreThis": "이 버전 복원",
+      "openIt": "열기"
+    },
+    "askChanges": {
+      "introSlides": "이 프레젠테이션에서 바꿀 내용을 알려 주세요.",
+      "introSheet": "이 스프레드시트에서 바꿀 내용을 알려 주세요.",
+      "introDocument": "이 문서에서 바꿀 내용을 알려 주세요.",
+      "opensNewChat": "요청이 입력된 새 채팅이 열려요. 바로 보내기만 하면 돼요.",
+      "opensMadeInChat": "이 파일을 만든 채팅이 열리고 요청이 입력돼 있어요. 바로 보내기만 하면 돼요.",
+      "outcome": "에이전트가 수정해서 새 버전으로 저장하고, 현재 버전은 버전 목록에 그대로 남아요.",
+      "placeholderSlides": "예: 3번 슬라이드 제목을 더 짧게 바꾸고 지역별 매출 차트를 추가해 줘",
+      "placeholderSheet": "예: 지난달 대비 성장률 열을 추가해 줘",
+      "placeholderDocument": "예: 요약을 더 짧게 줄이고 위험 요소 섹션을 추가해 줘",
+      "inputLabel": "변경할 내용",
+      "openInChat": "채팅에서 열기",
+      "opened": "요청이 입력된 채팅이 열렸어요. 확인하고 보내 주세요.",
+      "copied": "채팅이 열렸어요. 복사된 요청을 붙여넣고 보내 주세요.",
+      "failed": "요청을 전달하지 못했어요. 입력란에서 복사해 채팅에 붙여넣어 주세요."
+    },
+    "docModel": {
+      "problem": {
+        "noTitle": "문서 제목을 입력해 주세요.",
+        "titleTooLong": "제목이 너무 길어요.",
+        "tooManyBlocks": "문서에는 블록을 최대 {{n}}개까지 넣을 수 있어요.",
+        "blockTooLong": "이 블록이 너무 길어요.",
+        "tooManyRows": "표에는 행을 최대 {{n}}개까지 넣을 수 있어요."
+      },
+      "rewrite": {
+        "pickBlocks": "다시 쓸 부분을 선택해 주세요.",
+        "tooMany": "한 번에 최대 {{n}}개 부분까지 선택할 수 있어요.",
+        "pickPreset": "다시 쓰는 방식을 하나 선택해 주세요.",
+        "whichLanguage": "어떤 언어로 할까요?",
+        "languageTooLong": "언어 이름만 입력해 주세요.",
+        "noInstruction": "어떻게 다시 쓸지 알려 주세요.",
+        "instructionTooLong": "지시 내용은 {{n}}자 이내로 입력해 주세요."
+      }
+    },
+    "document": {
+      "notEditable": "이 파일은 편집기에서 열 수 없어요.",
+      "unavailable": "이 문서를 사용할 수 없어요. 삭제되었을 수 있어요.",
+      "loadFailed": "이 문서를 불러올 수 없어요. 다시 시도해 주세요.",
+      "saveFailed": "저장할 수 없어요. 다시 시도해 주세요.",
+      "savedDropped_one": "저장했어요. 빈 부분 1개는 제외했어요.",
+      "savedDropped_other": "저장했어요. 빈 부분 {{count}}개는 제외했어요.",
+      "saved": "저장했어요.",
+      "invalidPart": "일부를 저장할 수 없어요. 강조된 부분을 확인하고 다시 시도해 주세요.",
+      "saveFailedKept": "저장할 수 없어요. 변경 내용은 여기에 그대로 있으니 다시 시도해 주세요.",
+      "noNewest": "최신 버전을 찾을 수 없어요. 페이지를 새로고침해 주세요.",
+      "restored": "버전 {{version}}을(를) 새 버전으로 복원했어요.",
+      "restoreFailed": "해당 버전을 복원할 수 없어요. 다시 시도해 주세요."
+    }
+  },
+  "media": {
+    "jobs": {
+      "progress": "진행률",
+      "empty": "실행 중인 작업이 없어요.",
+      "label": "내 작업",
+      "stop": "중지",
+      "open": "열기"
+    },
+    "library": {
+      "recent": "최근",
+      "loading": "불러오는 중…",
+      "empty": "아직 아무것도 없어요."
+    },
+    "price": {
+      "title": "가격 확인",
+      "thisCosts": "이 작업의 비용은",
+      "smallAmount": "소액이에요",
+      "atMost": "(최대 {{price}})",
+      "note": "확인하기 전에는 요금이 청구되지 않아요. 사용량에 합산돼요.",
+      "confirm": "확인",
+      "cancel": "취소"
+    },
+    "nav": {
+      "image": "이미지",
+      "video": "비디오",
+      "audio": "오디오",
+      "label": "스튜디오",
+      "classic": "클래식 스튜디오"
+    }
+  },
+  "plan": {
+    "check": {
+      "title": "플랜을 확인하지 못했어요",
+      "body": "대개 일시적인 연결 문제예요. 계속 다시 시도할게요.",
+      "retry": "다시 시도"
+    },
+    "upgrade": {
+      "guest": {
+        "body": "계속하려면 로그인하세요. 무료예요.",
+        "creditsUsed": "오늘의 무료 크레딧을 모두 사용했어요",
+        "needsAccount": "계정이 필요해요"
+      },
+      "allowance": {
+        "includes_one": "무료 플랜은 하루 {{count}}회 실행할 수 있어요.",
+        "includes_other": "무료 플랜은 하루 {{count}}회 실행할 수 있어요.",
+        "includesSome": "무료 플랜은 하루 일정 횟수까지 실행할 수 있어요.",
+        "used": "오늘 {{limit}}회 중 {{used}}회를 사용했어요.",
+        "moreAt": "{{reset}}에 더 사용할 수 있어요.",
+        "moreTomorrow": "내일 더 사용할 수 있어요.",
+        "proNoLimit": "Pro는 하루 실행 횟수 제한이 없어요.",
+        "title": "오늘의 무료 실행을 모두 사용했어요"
+      },
+      "pro": {
+        "toolTitle": "{{tool}}은(는) Pro 플랜이 필요해요",
+        "title": "Pro 플랜이 필요해요",
+        "body": "Pro로 업그레이드하면 이 기능은 물론 모든 도구와 모델을 사용할 수 있어요."
+      },
+      "soon": {
+        "title": "곧 만나요",
+        "body": "이 Soul은 아직 대화할 수 없어요. 이미 열린 Soul을 둘러보거나 나중에 다시 확인해 주세요."
+      },
+      "locked": {
+        "titleUpgrade": "이 Soul은 업그레이드가 필요해요",
+        "titleAccount": "이 Soul은 계정이 필요해요",
+        "bodyUpgrade": "Sam, Atlas, Zoe는 3번까지 무료로 미리 대화할 수 있어요. 다른 Soul과 대화하고 사진을 보내려면 업그레이드하세요.",
+        "bodyAccount": "대화하려면 로그인하세요. 이미 크레딧이 있다면 이 Soul이 열려요."
+      },
+      "trial": {
+        "picturesUpgrade": "사진은 업그레이드가 필요해요",
+        "picturesAccount": "사진은 계정이 필요해요",
+        "usedTitle": "무료 Soul 대화 3회를 모두 사용했어요",
+        "picturesBodyUpgrade": "무료 미리보기는 텍스트만 지원해요. 업그레이드하면 사진을 주고받고 모든 Soul과 대화할 수 있어요.",
+        "picturesBodyAccount": "사진을 보내려면 로그인하세요. 이미 크레딧이 있다면 여기서도 사용할 수 있어요.",
+        "usedBodyUpgrade": "업그레이드하고 사진과 함께 모든 Soul과 계속 대화해 보세요.",
+        "usedBodyAccount": "계속 대화하려면 로그인하세요. 이미 크레딧이 있다면 여기서 이어갈 수 있어요."
+      },
+      "noCredits": {
+        "title": "크레딧을 모두 사용했어요",
+        "body": "충전하거나 업그레이드하고 계속 이용하세요."
+      }
+    },
+    "actions": {
+      "notNow": "나중에",
+      "browseSouls": "Soul 둘러보기",
+      "seePlansAndPrices": "플랜 및 가격 보기",
+      "signIn": "로그인",
+      "seePlans": "플랜 보기"
+    }
+  },
+  "rooms": {
+    "board": {
+      "status": {
+        "open": "열림",
+        "claimed": "담당 지정됨",
+        "inProgress": "진행 중",
+        "blocked": "막힘",
+        "done": "완료",
+        "cancelled": "취소됨"
+      },
+      "errors": {
+        "save": "변경 사항을 저장하지 못했어요.",
+        "delete": "작업을 삭제하지 못했어요.",
+        "add": "작업을 추가하지 못했어요."
+      },
+      "title": "보드",
+      "addPlaceholder": "작업 추가",
+      "newTask": "새 작업",
+      "add": "추가",
+      "loading": "보드 불러오는 중…",
+      "empty": "아직 작업이 없어요. HeyOpen에 큰 작업을 요청하면 여기에 계획해 드려요. 직접 추가해도 좋아요.",
+      "assigneeLabel": "작업 {{number}} 담당자",
+      "unassigned": "담당자 없음",
+      "statusLabel": "작업 {{number}} 상태",
+      "openThreadLabel": "작업 {{number}} 스레드 열기",
+      "openThread": "스레드 열기",
+      "deleteLabel": "작업 {{number}} 삭제"
+    },
+    "members": {
+      "replyMode": {
+        "mentions": "멘션될 때",
+        "all": "모든 메시지",
+        "owner": "내 메시지만"
+      },
+      "errors": {
+        "generic": "작동하지 않았어요. 다시 시도해 주세요."
+      },
+      "title": "멤버",
+      "lead": "리드",
+      "remove": "{{name}} 삭제",
+      "replies": "답변",
+      "repliesLabel": "{{name}}이(가) 답변하는 경우",
+      "model": "모델",
+      "modelLabel": "{{name}}의 모델",
+      "automatic": "자동",
+      "currentModel": "현재 모델",
+      "added": "추가됨",
+      "noAssistants": "아직 만든 어시스턴트가 없어요.",
+      "full": "HeyOpen 외에 에이전트 최대 {{max}}개",
+      "add": "에이전트 추가"
+    },
+    "roles": "역할",
+    "loading": "로딩 중…",
+    "yourAssistants": "내 어시스턴트",
+    "messages": {
+      "attachedImage": "첨부 이미지",
+      "file": "파일",
+      "notice": "알림",
+      "you": "나",
+      "agent": "에이전트",
+      "sharedRequest": "팀 누구에게나 요청함",
+      "takenBy": "@{{handle}}님이 담당",
+      "pinned": "고정됨",
+      "edited": "(수정됨)",
+      "discard": "삭제",
+      "replyInThread": "스레드에 답글 달기",
+      "unpin": "고정 해제",
+      "pin": "고정",
+      "working": "에이전트 작업 중",
+      "queued": "차례를 기다리는 중",
+      "thinking": "생각 중",
+      "showEarlier": "이전 메시지 보기",
+      "listLabel": "메시지",
+      "jumpNew_one": "새 메시지 {{count}}개 — 최신으로 이동",
+      "jumpNew_other": "새 메시지 {{count}}개 — 최신으로 이동",
+      "jumpLatest": "최신으로 이동",
+      "sendingImage": "보내는 중인 이미지"
+    },
+    "anyone": "누구나",
+    "thread": {
+      "replyCount_one": "답글 {{count}}개",
+      "replyCount_other": "답글 {{count}}개",
+      "title": "스레드",
+      "repliesLabel": "답글",
+      "placeholder": "스레드에 답글 달기…"
+    },
+    "newRoomDialog": {
+      "errors": {
+        "noTitle": "팀 채팅 제목을 입력해 주세요.",
+        "create": "팀 채팅을 만들지 못했어요."
+      },
+      "titleLabel": "제목",
+      "titlePlaceholder": "커피 브랜드 론칭",
+      "lead": "<name>HeyOpen</name><note>이 모든 팀 채팅을 이끌며, 큰 작업을 계획하고 나눠 맡겨요</note>",
+      "picked": "에이전트 {{max}}명 중 {{picked}}명을 선택했어요. 에이전트는 나중에 추가하거나 제거할 수 있어요.",
+      "create": "만들기"
+    },
+    "newRoom": "새 팀 채팅",
+    "composer": {
+      "tooLong": "메시지는 {{max}}자 이내로 입력해 주세요.",
+      "tooManyFiles": "한 번에 최대 {{max}}개까지 첨부할 수 있어요.",
+      "attachFailed": "{{name}}을(를) 첨부하지 못했어요.",
+      "mentionList": "멘션할 대상",
+      "removeFile": "{{name}} 삭제",
+      "placeholder": "팀에게 메시지 보내기 — @를 입력해 에이전트를 멘션하세요",
+      "inputLabel": "메시지",
+      "attach": "이미지 또는 파일 첨부",
+      "anyoneHint": "팀 전체에 질문해요. 가장 먼저 맡은 에이전트가 답하고, 나머지는 기다려요",
+      "stopping": "팀을 중지하는 중",
+      "stop": "팀 중지",
+      "stopHint": "이 작업을 하는 모든 에이전트를 중지해요",
+      "send": "보내기"
+    },
+    "gate": {
+      "signInTitle": "로그인하고 계속하기",
+      "signIn": "로그인",
+      "checking": "요금제를 확인하는 중…",
+      "proTitle": "팀 채팅은 Pro 기능이에요",
+      "viewPlans": "요금제 보기"
+    },
+    "errors": {
+      "decision": "결정을 기록하지 못했어요.",
+      "loadMessages": "메시지를 불러오지 못했어요.",
+      "openRoom": "이 팀 채팅을 열지 못했어요.",
+      "send": "메시지를 보내지 못했어요.",
+      "stop": "팀을 중지하지 못했어요.",
+      "loadOlder": "이전 메시지를 불러오지 못했어요.",
+      "openThread": "스레드를 열지 못했어요.",
+      "pin": "고정을 변경하지 못했어요.",
+      "deleteMessage": "메시지를 삭제하지 못했어요.",
+      "saveChange": "변경 사항을 저장하지 못했어요."
+    },
+    "live": {
+      "anAgent": "에이전트",
+      "announce": "{{who}}: {{text}}"
+    },
+    "gone": {
+      "title": "이 팀 채팅은 더 이상 없어요",
+      "back": "Agentic Chat으로 돌아가기"
+    },
+    "header": {
+      "fallbackTitle": "팀 채팅",
+      "agentCount_one": "에이전트 {{count}}명",
+      "agentCount_other": "에이전트 {{count}}명",
+      "signInAgain": "새 메시지를 보려면 다시 로그인하세요",
+      "reconnecting": "다시 연결 중…",
+      "pinnedMessages": "고정된 메시지",
+      "pinnedMessage": "고정된 메시지"
+    },
+    "dismiss": "닫기",
+    "empty": {
+      "title": "팀이 준비됐어요",
+      "write": "<b>그냥 입력</b>하면 리드인 HeyOpen이 답하거나, 큰 작업은 계획을 세워 보드에서 나눠 맡겨요.",
+      "mentionExample": "<b>@를 입력</b>해 에이전트 한 명에게 물어보거나(예: @{{handle}}), <b>@all</b>로 모두에게 물어보세요.",
+      "mention": "<b>@를 입력</b>해 에이전트 한 명에게 물어보거나, <b>@all</b>로 모두에게 물어보세요.",
+      "anyone": "<b>누구나</b>를 켜면 먼저 여유가 생긴 에이전트가 질문을 맡아요.",
+      "threads": "메시지에 답장하면 옆에 스레드가 열려요. 결정 사항을 고정하면 모든 에이전트가 기억해요.",
+      "stop": "<b>중지</b>를 누르면 모든 에이전트가 한 번에 멈춰요."
+    },
+    "index": {
+      "title": "팀 채팅",
+      "subtitle": "HeyOpen이 이끄는 한 대화 속 여러 에이전트."
+    },
+    "sidebar": {
+      "title": "팀 채팅",
+      "empty": "팀 채팅을 시작해 보세요. 여러 에이전트와 한 대화에서 함께해요.",
+      "errors": {
+        "rename": "이름을 바꾸지 못했어요.",
+        "archive": "보관하지 못했어요.",
+        "delete": "삭제하지 못했어요."
+      },
+      "titleLabel": "팀 채팅 제목",
+      "options": "{{title}} 옵션",
+      "rename": "이름 바꾸기",
+      "archive": "보관",
+      "deleteTitle": "이 팀 채팅을 삭제할까요?",
+      "deleteBody": "이 팀 채팅의 메시지, 보드, 고정 항목이 모두 삭제돼요. 되돌릴 수 없어요."
+    }
+  },
+  "studio": {
+    "audio": {
+      "tabs": {
+        "speech": "음성",
+        "music": "음악",
+        "podcast": "팟캐스트"
+      },
+      "errors": {
+        "noWords": "먼저 읽을 내용을 입력해 주세요.",
+        "noMusic": "먼저 음악을 설명해 주세요.",
+        "noDocument": "먼저 문서를 선택해 주세요.",
+        "noTopic": "팟캐스트 주제를 입력해 주세요.",
+        "noText": "먼저 텍스트를 붙여넣어 주세요."
+      },
+      "what": {
+        "speech": "음성",
+        "music_one": "{{count}}초 트랙",
+        "music_other": "{{count}}초 트랙",
+        "podcast_one": "{{count}}분 팟캐스트",
+        "podcast_other": "{{count}}분 팟캐스트"
+      },
+      "title": "오디오 스튜디오",
+      "subtitle": "음성, 음악, 두 명이 나누는 팟캐스트까지. 모든 결과는 라이브러리에 저장돼요.",
+      "form": "오디오 만들기",
+      "whatToMake": "만들 콘텐츠",
+      "speech": {
+        "label": "읽을 내용",
+        "paid": "긴 음성은 소액이 부과돼요",
+        "free": "{{n}}까지 무료"
+      },
+      "voice": "음성",
+      "music": {
+        "label": "음악 설명",
+        "placeholder": "예: 밝고 경쾌한 우쿨렐레 징글",
+        "length": "길이: {{n}}초",
+        "instrumental": "연주곡 (보컬 없음)"
+      },
+      "podcast": {
+        "source": {
+          "topic": "주제",
+          "text": "내 텍스트",
+          "document": "문서"
+        },
+        "topic": "주제",
+        "topicPlaceholder": "예: 하늘이 파란 이유",
+        "text": "텍스트",
+        "document": "문서",
+        "pickDocument": "문서 선택",
+        "noDocuments": "라이브러리에 문서가 아직 없어요",
+        "length": "길이: {{n}}분",
+        "voice1": "첫 번째 음성",
+        "voice2": "두 번째 음성"
+      },
+      "makeSpeech": "음성 만들기",
+      "seePrice": "가격 보기",
+      "library": "내 오디오",
+      "loading": "불러오는 중…",
+      "empty": "만든 음성, 음악, 팟캐스트가 여기에 표시돼요.",
+      "download": "다운로드",
+      "voiceOver": "보이스오버로 사용"
+    },
+    "image": {
+      "ops": {
+        "removeBackground": "배경 제거",
+        "replaceBackground": "배경 바꾸기",
+        "upscale2": "2× 업스케일",
+        "upscale4": "4× 업스케일",
+        "restore": "얼굴 복원",
+        "colorize": "컬러화",
+        "restyle": "스타일 변경",
+        "edit": "지시로 편집"
+      },
+      "errors": {
+        "load": "이미지를 불러오지 못했어요. 다시 시도해 주세요.",
+        "noPrompt": "먼저 이미지를 설명해 주세요.",
+        "noStyle": "스타일을 선택해 주세요.",
+        "noBackground": "새 배경을 설명해 주세요.",
+        "noInstruction": "바꿀 내용을 입력해 주세요."
+      },
+      "what": {
+        "pictures_one": "이미지 {{count}}장",
+        "pictures_other": "이미지 {{count}}장",
+        "variations_one": "변형 {{count}}개",
+        "variations_other": "변형 {{count}}개"
+      },
+      "title": "이미지 스튜디오",
+      "subtitle": "이미지를 만들고 다듬어 보세요. 모든 결과는 라이브러리에 저장돼요.",
+      "form": "이미지 만들기",
+      "prompt": "이미지 설명",
+      "placeholder": "예: 새벽 절벽 위의 등대, 옅은 안개",
+      "quality": "품질",
+      "shape": "비율",
+      "howMany": "개수",
+      "style": "스타일",
+      "styles": "스타일",
+      "styleNone": "없음",
+      "make_one": "이미지 만들기",
+      "make_other": "이미지 {{count}}장 만들기",
+      "canvas": "캔버스",
+      "canvasEmpty": "이미지를 만들거나 라이브러리에서 선택해 주세요.",
+      "tools": "이미지 도구",
+      "variationsHint": "같은 설명으로 새로운 이미지 4장",
+      "variationsOnlyPrompt": "설명으로 만든 이미지에만 사용할 수 있어요",
+      "variations": "변형",
+      "pickStyle": "스타일 선택",
+      "newBackground": "새 배경",
+      "whatToChange": "바꿀 내용",
+      "backgroundPlaceholder": "예: 황금빛 노을이 지는 화창한 해변",
+      "instructionPlaceholder": "예: 하늘을 폭풍우 치는 모습으로 바꿔 줘",
+      "download": "다운로드",
+      "useInChat": "채팅에서 사용",
+      "animate": "애니메이션",
+      "versions": "버전",
+      "original": "원본",
+      "versionN": "버전 {{n}}",
+      "jobs": "작업",
+      "library": "내 이미지",
+      "libraryEmpty": "내 이미지가 여기에 표시돼요.",
+      "version": {
+        "removeBackground": "배경 제거됨",
+        "replaceBackground": "새 배경",
+        "upscale": "업스케일됨",
+        "restore": "얼굴 복원됨",
+        "colorize": "컬러 적용됨",
+        "restyle": "스타일 변경됨",
+        "edit": "편집됨",
+        "generate": "변형",
+        "fallback": "버전"
+      }
+    },
+    "video": {
+      "errors": {
+        "describe": "만들 영상을 간단히 설명해 주세요.",
+        "pickPhoto": "움직일 사진을 선택해 주세요.",
+        "trimShort": "끝 지점은 시작 지점보다 0.5초 이상 뒤여야 해요.",
+        "noCaptions": "먼저 자막을 입력해 주세요.",
+        "noSound": "먼저 라이브러리에서 사운드를 선택해 주세요."
+      },
+      "what": {
+        "video_one": "{{count}}초 영상",
+        "video_other": "{{count}}초 영상",
+        "trim": "자르기",
+        "captions": "자막",
+        "addSound": "사운드 추가"
+      },
+      "title": "비디오 스튜디오",
+      "subtitle": "짧은 영상을 만들고 완성해 보세요. 페이지를 닫아도 영상 작업은 계속돼요.",
+      "form": "동영상 만들기",
+      "startFrom": "시작 방식",
+      "mode": {
+        "text": "설명으로 만들기",
+        "photo": "사진으로 만들기"
+      },
+      "photoAlt": "움직일 사진",
+      "changePhoto": "사진 변경",
+      "pickPhoto": "사진 선택",
+      "motion": "모션",
+      "motions": "모션",
+      "promptPhoto": "추가할 내용 (선택)",
+      "promptText": "동영상 설명",
+      "placeholderPhoto": "예: 배경은 그대로 유지",
+      "placeholderText": "예: 해질녘 해변으로 밀려오는 파도",
+      "length": "길이",
+      "seconds": "{{n}}초",
+      "quality": "화질",
+      "shape": "비율",
+      "seePrice": "가격 보기",
+      "clip": "클립",
+      "clipEmpty": "완성된 클립을 선택하면 자르기, 자막, 사운드 추가를 할 수 있어요.",
+      "jobs": "작업",
+      "jobsHeading": "제작 중인 동영상",
+      "jobsEmpty": "제작 중인 동영상이 없어요.",
+      "clips": "내 클립",
+      "clipsEmpty": "완성된 동영상이 여기에 표시돼요.",
+      "chooser": {
+        "title": "사진을 영상으로",
+        "intro": "생생하게 만들 사진을 선택하세요. 만들기 전에 가격을 먼저 확인할 수 있어요."
+      },
+      "tools": {
+        "trim": "자르기",
+        "captions": "자막",
+        "addSound": "소리 추가"
+      },
+      "download": "다운로드",
+      "finishingTools": "마무리 도구",
+      "trim": {
+        "start": "시작 (초)",
+        "end": "종료 (초)"
+      },
+      "captions": {
+        "type": "직접 입력",
+        "speech": "클립 음성에서 추출",
+        "burn": "영상에 삽입",
+        "file": "별도 파일",
+        "label": "자막",
+        "placeholder": "자막당 한 줄씩 입력"
+      },
+      "sound": {
+        "label": "내 라이브러리의 소리",
+        "pick": "소리 선택",
+        "picked": "선택한 소리",
+        "mix": "영상 소리와 함께 재생",
+        "replace": "기존 소리 대체"
+      },
+      "go": {
+        "trim": "자르기",
+        "captions": "자막 추가",
+        "addSound": "소리 추가"
+      }
+    }
+  },
+  "taskPanel": {
+    "code": {
+      "lang": "코드",
+      "run": "실행 {{n}}",
+      "label": "코드, 실행 {{n}} (읽기 전용)",
+      "fold": "실행한 코드"
+    },
+    "time": "시간 {{time}}",
+    "cost": "비용 {{cost}}",
+    "steps": "단계",
+    "output": {
+      "empty": "아직 출력이 없어요.",
+      "hidden": "이전 출력은 숨겨져 있어요.",
+      "label": "출력 (읽기 전용)",
+      "fold": "출력"
+    },
+    "files": {
+      "label": "생성된 파일",
+      "downloadNamed": "{{name}} 다운로드",
+      "download": "다운로드"
+    },
+    "title": {
+      "stopped": "중지됨",
+      "working": "작업 중",
+      "finished": "완료"
+    },
+    "stopping": "중지하는 중…",
+    "label": "코드 작업",
+    "stopTask": "이 작업 중지",
+    "stop": "중지",
+    "stopFailed": "중지하지 못했어요. 다시 시도해 주세요.",
+    "long": {
+      "label": "이 채팅에서 실행 중인 작업",
+      "queued": "작업이 시작을 기다리고 있어요",
+      "waiting": "작업이 회원님을 기다리고 있어요",
+      "running": "작업을 실행 중이에요",
+      "steps_one": "{{count}}단계",
+      "steps_other": "{{count}}단계"
+    }
+  },
+  "souls": {
+    "comingSoon": "출시 예정",
+    "card": {
+      "soonLabel": "{{name}}, {{role}}. 출시 예정",
+      "openLabel": "{{name}}, {{role}}. 프로필 열기",
+      "viewProfile": "프로필 보기",
+      "linkCopied": "링크를 복사했어요",
+      "copyLink": "링크 복사"
+    },
+    "continue": {
+      "title": "이어하기",
+      "slider": "최근 소울 채팅"
+    },
+    "continueWith": "{{name}}와(과) 이어서 대화하기",
+    "slider": {
+      "previous": "이전 {{label}}",
+      "next": "다음 {{label}}"
+    },
+    "featured": {
+      "title": "추천",
+      "slider": "추천 소울"
+    },
+    "talkTo": "{{name}}와(과) 대화하기",
+    "hero": {
+      "title": "나만의 AI 소울을 찾아보세요.",
+      "subtitle": "친구, 튜터, 코치, 이야기꾼까지. 저마다 다른 말투로 대화해요."
+    },
+    "errors": {
+      "load": "소울을 불러오지 못했어요."
+    },
+    "catalog": {
+      "title": "모든 소울",
+      "search": "이름, 역할, 주제로 검색",
+      "all": "전체",
+      "loadingMore": "불러오는 중…",
+      "showMore": "더 보기",
+      "noMatch": "검색과 일치하는 소울이 없어요.",
+      "none": "아직 이용할 수 있는 소울이 없어요.",
+      "loading": "소울을 불러오는 중…",
+      "disclaimer": "소울은 AI 캐릭터이며 실존 인물이 아니에요."
+    },
+    "profile": {
+      "close": "프로필 닫기",
+      "personality": "성격",
+      "goodFor": "이럴 때 좋아요",
+      "startWith": "이렇게 시작해 보세요",
+      "sampleChat": "대화 예시",
+      "wellnessNote": "친근한 AI 캐릭터예요. 의료, 정신 건강, 운동에 대한 조언이 아니에요.",
+      "comingSoonNote": "{{name}}은(는) 곧 출시돼요."
+    },
+    "newChatWith": "{{name}}와(과) 새 채팅"
+  }
+}

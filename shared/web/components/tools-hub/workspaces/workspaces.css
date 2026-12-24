@@ -1,0 +1,2210 @@
+.ws-root {
+  --ws-bg: var(--bg, #fdfcfc);
+  --ws-surface: var(--surface, #ffffff);
+  --ws-inset: var(--inset, #fbfaf8);
+  --ws-soft: var(--soft, #f4f3f1);
+  --ws-well: var(--well, var(--ws-soft));
+  --ws-ink: var(--ink, #0a0a0a);
+  --ws-ink2: var(--ink2, #57534e);
+  --ws-ink3: var(--ink3, #756f69);
+  --ws-line: var(--line, rgba(0, 0, 0, 0.08));
+  --ws-pill-line: var(--pill-line, rgba(0, 0, 0, 0.1));
+  --ws-accent: var(--accent, #f97316);
+  --ws-peach: var(--peach, #fcefe5);
+  --ws-gate-bg: var(--router-bg, #fbf3ec);
+  --ws-gate-ink: var(--router-ink, #7c3a14);
+  --ws-dk: var(--btn-dk, #0a0a0a);
+  --ws-dk-ink: var(--btn-dk-ink, #ffffff);
+  --ws-dk-hover: var(--btn-dk-hover, #2a2825);
+  --ws-card: var(--card, 0 0 0 0.5px rgba(0, 0, 0, 0.14), 0 2px 4px rgba(0, 0, 0, 0.03), 0 30px 60px -40px rgba(0, 0, 0, 0.18));
+  --ws-display: var(--display, "Inter Tight", Inter, -apple-system, "Segoe UI", Roboto, sans-serif);
+  --ws-spring: var(--spring, cubic-bezier(0.34, 1.56, 0.64, 1));
+  --ws-hover: color-mix(in srgb, var(--ws-ink) 7%, var(--ws-well));
+  --ws-track: color-mix(in srgb, var(--ws-ink) 12%, var(--ws-surface));
+  --ws-ring: color-mix(in srgb, var(--ws-ink) 16%, transparent);
+  --ws-danger: #d92d20;
+  --ws-danger-ink: color-mix(in srgb, var(--ws-danger) 72%, var(--ws-ink));
+  --ws-danger-bg: color-mix(in srgb, var(--ws-danger) 12%, var(--ws-surface));
+  --ws-warn: #e8622c;
+  --ws-warn-ink: color-mix(in srgb, var(--ws-warn) 75%, var(--ws-ink));
+  --ws-fam-bg: rgba(var(--rgb, 36, 95, 136), 0.14);
+  --ws-fam-fg: color-mix(in srgb, var(--tone, #245f88) 72%, var(--ws-ink));
+  --ws-scrim: rgba(10, 10, 10, 0.68);
+  --ws-on-scrim: #ffffff;
+  --ws-code-bg: #1c1b1a;
+  --ws-code-ink: #f4f3f1;
+  --ws-paper: #ffffff;
+  --ws-on-accent: #ffffff;
+  --ws-spark: #ffa257;
+  --ws-media-bg: #000000;
+  container: ws / inline-size;
+  color: var(--ws-ink);
+  font-size: 15px;
+  line-height: 1.5;
+}
+.ws-root *,
+.ws-root *::before,
+.ws-root *::after {
+  min-width: 0;
+}
+.ws-root [hidden] {
+  display: none !important;
+}
+.ws-root :focus-visible {
+  outline: 2px solid var(--ws-accent);
+  outline-offset: 2px;
+}
+/* Text fields show no focus outline or ring, by request (see tools-hub.css). */
+.ws-root :is(
+  textarea,
+  select,
+  input:not([type="checkbox"], [type="radio"], [type="range"], [type="file"], [type="button"], [type="submit"], [type="reset"], [type="image"], [type="color"])
+):is(:focus, :focus-visible) {
+  outline: none;
+}
+
+.ws-cols {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 6px;
+  align-items: start;
+}
+@container ws (min-width: 760px) {
+  .ws-cols {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr);
+  }
+}
+
+/* Wide layout (catalog `layout: "wide"`, shell.jsx): the form spans the page with the result card
+   below it. Inside the form the picture tiles (.ws-wide-side) sit on the left, the other fields and
+   the run button (.ws-wide-main) on the right. One column (phones): the first field (the photo) comes
+   first, then the tiles, the remaining fields and the run button. */
+.ws-cols-wide {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 12px;
+}
+.ws-cols-wide .ws-out {
+  min-height: 280px;
+}
+.ws-form-wide .ws-wide-main,
+.ws-form-wide .ws-wide-side {
+  display: contents;
+}
+.ws-form-wide .ws-wide-main > .ws-fields > * {
+  order: 3;
+}
+.ws-form-wide .ws-wide-main > .ws-fields > :first-child {
+  order: 1;
+}
+.ws-form-wide .ws-wide-side > .ws-fields > * {
+  order: 2;
+}
+.ws-form-wide .ws-wide-main > :not(.ws-fields) {
+  order: 4;
+}
+@container ws (min-width: 760px) {
+  /* .ws-form (later in this file) sets display: flex; the doubled class outranks it. */
+  .ws-form.ws-form-wide {
+    display: grid;
+    grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr);
+    column-gap: 28px;
+    align-items: stretch;
+    /* 15px, not 20px, above the headings row (below), so it lines up with the History button. */
+    padding-top: 15px;
+  }
+  .ws-form-wide .ws-wide-main,
+  .ws-form-wide .ws-wide-side {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    min-width: 0;
+  }
+  /* The right column is as tall as the tiles: the photo box takes the spare height (empty or filled,
+     so uploading never moves anything), which keeps the run button level with the last row of tiles. */
+  .ws-form-wide .ws-wide-main > .ws-fields > .ws-field:first-child {
+    flex: 1 1 auto;
+  }
+  .ws-form-wide .ws-wide-main > .ws-fields > .ws-field:first-child > .ws-drop {
+    flex: 1 1 auto;
+    height: auto;
+    min-height: 170px;
+  }
+  /* A text box in that first place (the card tool's greeting) takes the spare height the same way. */
+  .ws-form-wide .ws-wide-main > .ws-fields > .ws-field:first-child > .ws-ta {
+    flex: 1 1 auto;
+    min-height: 140px;
+    resize: none;
+  }
+  .ws-form-wide .ws-wide-main > .ws-btn-w {
+    margin-top: auto;
+  }
+  /* Three tiles a row; the rest scroll. The grid is at least three rows tall (--ws-tiles-max, their
+     measured height: field.jsx, useTileRowsHeight) and otherwise as tall as the right column, so both
+     columns end level whichever holds more. The 3px padding keeps the chosen tile's ring from being clipped. */
+  .ws-form-wide .ws-wide-side > .ws-fields > .ws-field {
+    flex: 1 1 auto;
+    min-height: 0;
+  }
+  .ws-form-wide .ws-wide-side .ws-tiles {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    /* Rows keep their content height: a grid with a set height would otherwise squeeze them. */
+    grid-auto-rows: max-content;
+    align-content: start;
+    gap: 12px;
+    flex: 1 1 0;
+    min-height: var(--ws-tiles-max, 360px);
+    overflow-y: auto;
+    padding: 3px;
+    margin: -3px;
+    scrollbar-width: thin;
+    scrollbar-color: var(--ws-ring) transparent;
+  }
+  /* Both columns' headings share one 30px row with the History button in the card's top right corner:
+     the button is centred on that row, and the right column's heading stops short of it, so nothing
+     under the headings (the tiles, the photo box) runs beneath the button. */
+  .ws-form-wide > .ws-card-head {
+    top: 15px;
+  }
+  .ws-form-wide .ws-fields > .ws-field:first-child > .ws-lbl {
+    display: flex;
+    align-items: center;
+    min-height: 30px;
+  }
+  .ws-form-wide > .ws-card-head ~ .ws-wide-main > .ws-fields > .ws-field:first-child > .ws-lbl {
+    padding-inline-end: var(--ws-hist-room, 116px);
+  }
+  /* The result card sits under the form and grows with its result, instead of the fixed-height,
+     self-scrolling box of the side-by-side layout. */
+  .ws-cols.ws-cols-wide > .ws-out {
+    contain: none;
+    overflow: visible;
+  }
+  .ws-cols.ws-cols-wide > .ws-out > .ws-fit {
+    flex: none;
+    min-height: 0;
+    container-type: normal;
+  }
+  .ws-cols.ws-cols-wide > .ws-out .ws-fit {
+    --ws-fit-max: 70svh;
+  }
+}
+/* One column: the photo's label is the card's first line, so it stops short of the History button. */
+@container ws (max-width: 759px) {
+  .ws-form-wide > .ws-card-head ~ .ws-wide-main > .ws-fields > .ws-field:first-child > .ws-lbl {
+    padding-inline-end: var(--ws-hist-room, 116px);
+  }
+}
+
+.ws-card {
+  background: var(--ws-surface);
+  border-radius: 24px;
+  box-shadow: var(--ws-card);
+}
+.ws-pad {
+  padding: 20px 22px;
+}
+@container ws (max-width: 600px) {
+  .ws-pad {
+    padding: 18px;
+  }
+}
+.ws-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* The form's fields (FormFields). No box of its own, so the form's gap still
+   spaces them; disabled while a run is in progress, which locks every control. */
+.ws-fields {
+  display: contents;
+}
+.ws-fields:disabled .ws-fld,
+.ws-fields:disabled .ws-seg-opt span,
+.ws-fields:disabled .ws-drop,
+.ws-fields:disabled .ws-thumb,
+.ws-fields:disabled .ws-file-chip,
+.ws-fields:disabled .ws-mask-stage,
+.ws-fields:disabled .ws-toggle,
+.ws-fields:disabled .ws-check {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+.ws-fields:disabled .ws-drop .ws-btn,
+.ws-fields:disabled .ws-mask-canvas {
+  opacity: 1;
+  cursor: not-allowed;
+}
+.ws-fields:disabled .ws-seg-opt span:hover {
+  color: var(--ws-ink2);
+}
+.ws-fields:disabled .ws-seg-opt input:checked + span {
+  color: var(--ws-ink);
+}
+
+.ws-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  border: 0;
+  margin: 0;
+  padding: 0;
+}
+.ws-lbl {
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--ws-ink3);
+  padding: 0;
+}
+.ws-optional {
+  font-weight: 400;
+}
+.ws-help,
+.ws-note {
+  font-size: 12.5px;
+  color: var(--ws-ink3);
+}
+.ws-field-error {
+  font-size: 12.5px;
+  color: var(--ws-danger-ink);
+}
+/* Under a textarea: its error on the left and the counter on the right, on one row (the error wraps on narrow screens). */
+.ws-field-foot {
+  display: flex;
+  align-items: baseline;
+  gap: 4px 12px;
+}
+.ws-field-foot .ws-field-error {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+.ws-field-foot .ws-counter {
+  align-self: baseline;
+}
+.ws-counter {
+  margin-left: auto;
+  flex: none;
+  align-self: flex-end;
+  font-size: 12px;
+  color: var(--ws-ink3);
+  font-variant-numeric: tabular-nums;
+}
+.ws-counter-near {
+  color: var(--ws-warn-ink);
+}
+.ws-counter-over {
+  color: var(--ws-danger-ink);
+}
+
+.ws-fld {
+  width: 100%;
+  border: 0;
+  border-radius: 12px;
+  background: var(--ws-well);
+  padding: 10px 12px;
+  font: inherit;
+  font-size: 15.5px;
+  color: var(--ws-ink);
+  outline: none;
+  transition: box-shadow 0.15s;
+}
+.ws-fld::placeholder {
+  color: var(--ws-ink3);
+}
+select.ws-fld {
+  min-height: 44px;
+  cursor: pointer;
+}
+.ws-fld[aria-invalid="true"] {
+  box-shadow: 0 0 0 1px var(--ws-danger);
+}
+/* Dropdowns: the browser's own arrow ignores padding and sat on the field's
+   right edge, so it is hidden and our chevron is drawn 14px in instead. Right
+   padding keeps long option names ("…") clear of it. */
+.ws-select {
+  position: relative;
+}
+.ws-select > select.ws-fld {
+  appearance: none;
+  -webkit-appearance: none;
+  padding-right: 42px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color 0.15s, box-shadow 0.15s;
+}
+.ws-select > select.ws-fld:hover {
+  background-color: var(--ws-hover);
+}
+.ws-select-icon {
+  position: absolute;
+  top: 50%;
+  right: 14px;
+  width: 16px;
+  height: 16px;
+  transform: translateY(-50%);
+  color: var(--ws-ink3);
+  pointer-events: none;
+  transition: color 0.15s;
+}
+.ws-select:hover .ws-select-icon {
+  color: var(--ws-ink2);
+}
+/* The open option list is drawn by the browser: tell it the field is dark. */
+.dark .ws-select > select.ws-fld {
+  color-scheme: dark;
+}
+.ws-ta {
+  resize: vertical;
+  min-height: 120px;
+  font-size: 16px;
+  line-height: 1.75;
+}
+.ws-ta-tall {
+  min-height: 320px;
+}
+.ws-fld-num {
+  max-width: 140px;
+}
+
+/* Picture choices (a select with display: "tiles", form/field.jsx): a grid of
+   photo cards; the chosen one gets the family ring and a tick. */
+.ws-tiles {
+  /* Positioned so each tile's offsetTop is measured from the grid (field.jsx counts rows with it). */
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(132px, 100%), 1fr));
+  gap: 10px;
+}
+.ws-tile {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border-radius: 14px;
+  background: var(--ws-soft);
+  box-shadow: 0 0 0 0.5px var(--ws-ring);
+  cursor: pointer;
+  transition: box-shadow 0.15s, transform 0.15s;
+}
+.ws-tile:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 0 0 1px var(--ws-ring), 0 4px 14px rgba(0, 0, 0, 0.12);
+}
+.ws-tile-img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+.ws-tile-label {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  padding: 8px 11px 9px;
+  font-size: 13px;
+  line-height: 1.25;
+  color: var(--ws-ink2);
+}
+.ws-tile:has(input:checked) {
+  box-shadow: 0 0 0 2px var(--ws-fam-fg);
+}
+.ws-tile:has(input:checked) .ws-tile-label {
+  color: var(--ws-ink);
+  font-weight: 600;
+}
+.ws-tile:has(input:checked)::after {
+  content: "";
+  position: absolute;
+  top: 7px;
+  right: 7px;
+  width: 20px;
+  height: 20px;
+  border-radius: 999px;
+  background: var(--ws-fam-fg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E") center / 12px no-repeat;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+}
+.ws-tile:has(input:focus-visible) {
+  outline: 2px solid var(--ws-fam-fg);
+  outline-offset: 2px;
+}
+.ws-fields:disabled .ws-tile {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Pill groups (segmented choices): a rounded-rectangle track that spans the
+   form; each row's options share its width, so a wrapped row (or a lone last
+   option) stays even instead of hanging off a full-round pill. */
+.ws-seg,
+.ws-seg-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  padding: 4px;
+  border-radius: 14px;
+  background: var(--ws-soft);
+  width: 100%;
+  max-width: 100%;
+}
+.ws-seg-opt {
+  /* Anchors the sr-only radio inside its own label: unpositioned, it sat
+     against a far ancestor and focusing it on click scrolled the page. */
+  position: relative;
+  display: flex;
+  flex: 1 1 auto;
+  min-width: 0;
+}
+.ws-seg-opt span {
+  display: inline-flex;
+  flex: 1 1 auto;
+  align-items: center;
+  justify-content: center;
+  min-height: 34px;
+  padding: 6px 14px;
+  border-radius: 10px;
+  font-size: 13.5px;
+  line-height: 1.25;
+  text-align: center;
+  cursor: pointer;
+  color: var(--ws-ink2);
+  transition: background 0.15s, color 0.15s;
+}
+.ws-seg-opt span:hover {
+  color: var(--ws-ink);
+}
+.ws-seg-opt input:checked + span {
+  background: var(--ws-surface);
+  color: var(--ws-ink);
+  box-shadow: 0 0 0 0.5px var(--ws-pill-line), 0 1px 2px rgba(0, 0, 0, 0.08);
+}
+/* Dark: --ws-surface (#1c1c1d) is DARKER than the track (#232326), so the
+   chosen option sank into it. Lift it above the track instead. */
+.dark .ws-seg-opt input:checked + span {
+  background: color-mix(in srgb, var(--ws-ink) 16%, var(--ws-soft));
+  box-shadow: 0 0 0 1px var(--ws-pill-line), 0 1px 3px rgba(0, 0, 0, 0.45);
+}
+.ws-seg-opt input:focus-visible + span {
+  outline: 2px solid var(--ws-accent);
+  outline-offset: 1px;
+}
+.ws-seg:has(> .ws-seg-opt:nth-child(5)) {
+  gap: 6px;
+  padding: 0;
+  border-radius: 0;
+  background: none;
+}
+.ws-seg:has(> .ws-seg-opt:nth-child(5)) .ws-seg-opt span {
+  min-height: 32px;
+  padding: 4px 13px;
+  background: var(--ws-well);
+}
+.ws-seg:has(> .ws-seg-opt:nth-child(5)) .ws-seg-opt span:hover {
+  background: var(--ws-hover);
+}
+.ws-seg:has(> .ws-seg-opt:nth-child(5)) .ws-seg-opt input:checked + span {
+  background: var(--ws-dk);
+  color: var(--ws-dk-ink);
+  box-shadow: none;
+}
+
+.ws-toggle,
+.ws-check {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  cursor: pointer;
+}
+.ws-sw {
+  appearance: none;
+  flex: none;
+  width: 38px;
+  height: 22px;
+  border-radius: 99px;
+  background: var(--ws-track);
+  position: relative;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+.ws-sw::after {
+  content: "";
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: var(--ws-surface);
+  transition: transform 0.25s var(--ws-spring);
+}
+.ws-sw:checked {
+  background: var(--ws-dk);
+}
+.ws-sw:checked::after {
+  background: var(--ws-dk-ink);
+  transform: translateX(16px);
+}
+.ws-checkbox {
+  flex: none;
+  width: 18px;
+  height: 18px;
+  accent-color: var(--ws-dk);
+}
+
+.ws-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 42px;
+  padding: 0 16px;
+  border-radius: 99px;
+  border: 0;
+  background: var(--ws-surface);
+  box-shadow: 0 0 0 0.5px var(--ws-ring), 0 1px 1px rgba(0, 0, 0, 0.04);
+  color: var(--ws-ink);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 0.2s var(--ws-spring), background 0.15s;
+}
+.ws-btn:hover {
+  background: var(--ws-soft);
+}
+.ws-btn:active {
+  transform: scale(0.97);
+}
+.ws-btn:disabled {
+  opacity: 0.5;
+  cursor: default;
+  transform: none;
+}
+.ws-btn:not(.ws-btn-dk):disabled:hover {
+  background: var(--ws-surface);
+}
+.ws-btn-dk:disabled:hover {
+  background: var(--ws-dk);
+}
+.ws-btn-sm {
+  min-height: 36px;
+  padding: 0 12px;
+  font-size: 13px;
+}
+.ws-btn-dk {
+  background: var(--ws-dk);
+  color: var(--ws-dk-ink);
+  box-shadow: none;
+}
+.ws-btn-dk:hover {
+  background: var(--ws-dk-hover);
+}
+.ws-btn-w {
+  width: 100%;
+}
+.ws-pro-tag {
+  border-radius: 99px;
+  background: var(--ws-accent);
+  color: var(--ws-on-accent);
+  font-size: 11px;
+  font-weight: 600;
+  padding: 1px 7px;
+}
+.ws-icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border: 0;
+  border-radius: 99px;
+  background: transparent;
+  color: var(--ws-ink2);
+  cursor: pointer;
+}
+.ws-icon-btn:hover {
+  background: var(--ws-hover);
+  color: var(--ws-ink);
+}
+
+.ws-pill {
+  display: inline-flex;
+  align-items: center;
+  max-width: 100%;
+  min-height: 34px;
+  padding: 0 14px;
+  border: 0;
+  border-radius: 99px;
+  background: var(--ws-well);
+  color: var(--ws-ink);
+  font: inherit;
+  font-size: 13.5px;
+  cursor: pointer;
+  transition: transform 0.2s var(--ws-spring), background 0.15s;
+}
+.ws-pill:hover {
+  background: var(--ws-hover);
+}
+.ws-pill:active {
+  transform: scale(0.96);
+}
+.ws-pill:disabled {
+  opacity: 0.5;
+  cursor: default;
+  transform: none;
+}
+.ws-pill:disabled:hover {
+  background: var(--ws-well);
+}
+.ws-pill-s {
+  min-height: 30px;
+  padding: 0 12px;
+}
+/* Example suggestions under the main input: plain text links, not buttons. */
+.ws-examples {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 14px;
+  margin-top: -4px;
+  font-size: 13px;
+  color: var(--ink2);
+}
+.ws-examples button {
+  padding: 2px 0;
+  border: 0;
+  background: none;
+  color: var(--ws-ink);
+  font: inherit;
+  text-decoration: underline;
+  text-decoration-color: var(--ws-ring);
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+.ws-examples button:hover:not(:disabled) {
+  text-decoration-color: currentColor;
+}
+.ws-examples button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+/* "Pairs well with": the full row under the workspace, three tools across. */
+.ws-below {
+  margin-top: 28px;
+}
+.ws-below > .th-rel {
+  margin: 0;
+  padding: 0;
+}
+@media (min-width: 768px) {
+  .ws-below .th-rel-g {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.ws-drop {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  min-height: 170px;
+  justify-content: center;
+  padding: 18px;
+  text-align: center;
+  border: 1.5px dashed var(--ws-ring);
+  border-radius: 18px;
+  background: var(--ws-inset);
+  transition: background 0.15s, border-color 0.15s;
+}
+.ws-drop-compact {
+  min-height: 0;
+  flex-direction: row;
+  flex-wrap: wrap;
+  padding: 10px 12px;
+}
+.ws-drop:hover {
+  border-color: color-mix(in srgb, var(--ws-ink) 28%, transparent);
+}
+/* The whole zone opens the file picker (drop-zone.jsx). */
+.ws-drop {
+  cursor: pointer;
+}
+.ws-drop-over {
+  border-color: var(--ws-accent);
+  background: var(--ws-peach);
+}
+.ws-drop-icon {
+  width: 22px;
+  height: 22px;
+  color: var(--ws-fam-fg);
+}
+.ws-drop-title {
+  font-weight: 500;
+}
+.ws-drop-note {
+  font-size: 12.5px;
+  color: var(--ws-ink3);
+}
+.ws-drop-compact .ws-drop-note {
+  display: none;
+}
+/* A picked photo shown inside the zone (image fields with preview: "inline"): the zone keeps the
+   empty state's height, the whole photo shows over a blurred copy of itself, and the replace button
+   and remove cross sit on top. Dropping another photo on it still replaces it. */
+.ws-drop-filled {
+  height: 170px;
+  min-height: 170px;
+  justify-content: flex-end;
+  padding: 10px;
+  overflow: hidden;
+  border-style: solid;
+}
+.ws-drop-filled .ws-drop-backdrop,
+.ws-drop-filled .ws-drop-photo {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.ws-drop-backdrop {
+  object-fit: cover;
+  filter: blur(18px) brightness(0.55);
+  transform: scale(1.15);
+}
+.ws-drop-photo {
+  object-fit: contain;
+}
+.ws-drop-filled > .ws-btn {
+  position: relative;
+  gap: 6px;
+  background: var(--ws-scrim);
+  color: var(--ws-on-scrim);
+  backdrop-filter: blur(6px);
+}
+.ws-drop-filled > .ws-thumb-x {
+  z-index: 1;
+}
+.ws-thumbs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+  padding: 0;
+}
+.ws-thumb {
+  position: relative;
+  width: 112px;
+  height: 112px;
+  border-radius: 14px;
+  overflow: hidden;
+  background: var(--ws-soft);
+}
+/* One photo: a slightly larger, centred preview. */
+.ws-thumbs-one {
+  justify-content: center;
+}
+.ws-thumbs-one .ws-thumb {
+  width: 11.25rem;
+  height: 11.25rem;
+}
+.ws-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.ws-thumb-x:hover {
+  background: var(--ws-ink);
+  color: var(--ws-surface);
+}
+.ws-thumb-x {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  display: inline-flex;
+  width: 28px;
+  height: 28px;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  border-radius: 99px;
+  background: var(--ws-scrim);
+  color: var(--ws-on-scrim);
+  cursor: pointer;
+}
+.ws-file-chip {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 6px 6px 12px;
+  border-radius: 12px;
+  background: var(--ws-well);
+  font-size: 14px;
+}
+.ws-file-size {
+  margin-left: auto;
+  flex: none;
+  font-size: 12.5px;
+  color: var(--ws-ink3);
+}
+
+.ws-mask-stage {
+  position: relative;
+  border-radius: 14px;
+  overflow: hidden;
+  background: var(--ws-soft);
+}
+.ws-mask-stage img {
+  display: block;
+  width: 100%;
+  height: auto;
+  user-select: none;
+  pointer-events: none;
+}
+.ws-mask-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0.55;
+  cursor: crosshair;
+  touch-action: none;
+}
+.ws-mask-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.ws-mask-size {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 1 1 180px;
+  font-size: 13px;
+  color: var(--ws-ink2);
+}
+.ws-mask-size input {
+  flex: 1;
+  accent-color: var(--ws-accent);
+}
+
+.ws-gate {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 12px 14px;
+  border-radius: 16px;
+  background: var(--ws-gate-bg);
+  color: var(--ws-gate-ink);
+  font-size: 14px;
+}
+
+.ws-out {
+  position: relative;
+  min-height: 360px;
+  padding: 20px 22px;
+  outline: none;
+}
+.ws-out-auto {
+  min-height: 0;
+}
+@container ws (max-width: 759px) {
+  .ws-out {
+    min-height: 0;
+  }
+  .ws-out .ws-empty {
+    min-height: 200px;
+  }
+  /* Stacked (phones), the result box has no height of its own, so the
+     loader, absolutely placed over it, spilled out over the Run button and
+     the page below (user, 2026-12-14). Here it sits in the box's flow and
+     the box grows around it. */
+  .ws-out > .ws-octo-load {
+    position: relative;
+    inset: auto;
+    min-height: 300px;
+    background: none;
+    backdrop-filter: none;
+  }
+}
+/* Two columns (desktop): the result box is as tall as the options box beside
+   it, never taller (360px floor above still applies), and a long result
+   scrolls inside it. `contain: size` stops its content from sizing the grid
+   row, so the row's height comes from the form; `align-self: stretch` then
+   fills that row. Stacked (narrower than 760px of workspace) it grows with its content as before. */
+@container ws (min-width: 760px) {
+  /* No overscroll-behavior here: `contain` stopped the mouse wheel from
+     scrolling the page whenever the pointer was over this box, even with
+     nothing in it to scroll. A long result scrolls itself first, then the
+     page carries on, as browsers do by default. */
+  .ws-cols > .ws-out {
+    display: flex;
+    flex-direction: column;
+    align-self: stretch;
+    /* 12px, not 20px, under the footer row (and the sticky bar below rests on it). */
+    padding-bottom: 12px;
+    contain: size;
+    overflow-y: auto;
+  }
+  /* Both cards share the row's height: a short form (one box and Run) is
+     otherwise shorter than the result box's 360px floor. */
+  .ws-cols > .ws-form {
+    align-self: stretch;
+  }
+  /* The empty state fills the box, so the mascot and its line sit in the
+     middle of it, like the loader. */
+  .ws-cols > .ws-out > .ws-empty {
+    flex: 1 1 auto;
+  }
+  /* Image results take the space left in the box (and become the size
+     container for it), so the picture scales down to fit and its Download /
+     Continue in chat actions stay in view without scrolling. */
+  .ws-cols > .ws-out > .ws-fit {
+    flex: 1 1 0;
+    min-height: 280px;
+    container-type: size;
+  }
+  .ws-cols > .ws-out .ws-fit {
+    --ws-fit-max: calc(100cqh - var(--ws-fit-chrome));
+  }
+  /* The pictures take the height left above the footer row and sit in its
+     middle, so a picture shorter than the box is centred vertically too. */
+  .ws-cols > .ws-out .ws-fit > .ws-grid {
+    flex: 1 1 auto;
+    align-content: center;
+  }
+  /* Several pictures sit side by side even in a narrow box (two per row at
+     ~380px), instead of stacking one per row and pushing later Download
+     buttons out of view. auto-fit lets one or two pictures use the width. */
+  .ws-cols > .ws-out .ws-fit .ws-grid:not(.ws-grid-one) {
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  }
+  /* The result footer (.ws-bar) stays pinned to the bottom of the box while a
+     long result scrolls under it. Sticky stops at the box's 12px bottom padding,
+     so the bar rests exactly where it sits at the end of the result and never
+     moves. Its background (side margins cancel the box's 22px padding) and
+     ::after (that 12px strip below it) hide the text scrolling beneath; the
+     ::before fade softens the top edge. The -10px/10px pair leaves the layout
+     unchanged. Stacked (mobile) the page scrolls instead, so the bar stays in
+     the flow there. */
+  .ws-cols > .ws-out .ws-bar {
+    position: sticky;
+    bottom: 0;
+    z-index: 1;
+    margin: -10px -22px 0;
+    padding: 10px 22px 0;
+    background: var(--ws-surface);
+  }
+  .ws-cols > .ws-out .ws-bar::before,
+  .ws-cols > .ws-out .ws-bar::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    pointer-events: none;
+  }
+  .ws-cols > .ws-out .ws-bar::before {
+    bottom: 100%;
+    height: 12px;
+    background: linear-gradient(to bottom, transparent, var(--ws-surface));
+  }
+  .ws-cols > .ws-out .ws-bar::after {
+    top: 100%;
+    height: 12px;
+    background: var(--ws-surface);
+  }
+}
+@media (max-width: 640px) {
+  .ws-out {
+    padding: 18px;
+  }
+}
+.ws-result {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  animation: ws-rise 0.5s var(--ws-spring);
+}
+.ws-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.ws-empty {
+  display: flex;
+  min-height: 320px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  color: var(--ws-ink3);
+  text-align: center;
+}
+.ws-empty img {
+  opacity: 0.9;
+}
+.ws-empty p {
+  max-width: 300px;
+  font-size: 14px;
+}
+.ws-error {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  margin-top: 12px;
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: var(--ws-danger-bg);
+  color: var(--ws-danger-ink);
+  font-size: 14px;
+}
+.ws-working {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+  font-size: 13px;
+  color: var(--ws-ink2);
+}
+
+.ws-sources ol {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 6px;
+  list-style: none;
+  padding: 0;
+}
+.ws-sources a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 10px;
+  border-radius: 12px;
+  background: var(--ws-well);
+  color: var(--ws-ink);
+  font-size: 13.5px;
+  text-decoration: none;
+}
+.ws-sources a:hover {
+  background: var(--ws-hover);
+}
+.ws-src-n {
+  display: inline-flex;
+  flex: none;
+  width: 20px;
+  height: 20px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 99px;
+  background: var(--ws-surface);
+  font-size: 11.5px;
+  font-weight: 600;
+}
+
+.ws-variants {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
+  gap: 12px;
+}
+/* The `cards` output (text-output.jsx): options one below another. */
+.ws-variants-stack {
+  grid-template-columns: 1fr;
+}
+
+.ws-variant {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 14px;
+  border-radius: 20px;
+  box-shadow: 0 0 0 0.5px var(--ws-ring);
+}
+.ws-variant > :last-child {
+  margin-top: auto;
+  align-self: flex-start;
+}
+.ws-variant-on {
+  box-shadow: 0 0 0 2px var(--ws-fam-fg);
+}
+
+.ws-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(200px, 100%), 1fr));
+  gap: 12px;
+  list-style: none;
+  padding: 0;
+}
+.ws-grid-one {
+  grid-template-columns: minmax(0, 1fr);
+}
+.ws-shot {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.ws-shot-frame {
+  border-radius: 16px;
+  overflow: hidden;
+  background: var(--ws-soft);
+}
+.ws-shot-frame img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.ws-shot-on .ws-shot-frame {
+  box-shadow: 0 0 0 2px var(--ws-accent);
+}
+/* Fitted image results (.ws-fit): the frame hugs the picture and the picture
+   is capped at --ws-fit-max, keeping its proportions. Desktop sets the cap to
+   the result box's free height (minus this result's own actions), stacked
+   layouts to 60% of the screen. --ws-fit-chrome is what sits under a picture
+   inside the result: a per-picture actions row, gaps and the footer row (.ws-bar). */
+.ws-fit {
+  --ws-fit-max: 60svh;
+  --ws-fit-chrome: 96px;
+}
+.ws-fit .ws-shot-frame {
+  /* The frame hugs the picture and sits centred in the result area; the
+     footer row (Download, Continue in chat) stays bottom-left (user, 12-14). */
+  width: fit-content;
+  max-width: 100%;
+  margin-inline: auto;
+}
+/* Several pictures: each one's own Download sits centred under it. */
+.ws-fit .ws-actions {
+  justify-content: center;
+}
+.ws-fit .ws-compare-stage {
+  height: clamp(16rem, var(--ws-fit-max), 40rem);
+}
+.ws-fit .ws-shot-frame img {
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: var(--ws-fit-max);
+}
+.ws-fit-edit {
+  --ws-fit-chrome: 136px;
+}
+/* A single result folds its Download into the footer row, so only that one
+   row (and the gap above it) sits under the picture. */
+.ws-fit:not(:has(.ws-actions)) {
+  --ws-fit-chrome: 56px;
+}
+.ws-fit-edit:not(:has(.ws-actions)) {
+  --ws-fit-chrome: 96px;
+}
+.ws-checker {
+  --ws-check: color-mix(in srgb, var(--ws-ink) 13%, var(--ws-surface));
+  background-color: var(--ws-surface);
+  background-image: linear-gradient(45deg, var(--ws-check) 25%, transparent 25%), linear-gradient(-45deg, var(--ws-check) 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, var(--ws-check) 75%), linear-gradient(-45deg, transparent 75%, var(--ws-check) 75%);
+  background-size: 18px 18px;
+  background-position: 0 0, 0 9px, 9px -9px, -9px 0;
+}
+
+.ws-compare-stage {
+  position: relative;
+  height: clamp(16rem, 50svh, 32rem);
+  border-radius: 1rem;
+  overflow: hidden;
+  box-shadow: inset 0 0 0 0.0625rem var(--ws-line);
+}
+/* A fixed 1:1 tool (config.aspect, image-edit-workspace.jsx): the before/after is a centred square,
+   and both pictures fill it so they still line up under the divide. */
+.ws-fit-square .ws-compare-stage {
+  width: min(100%, 36rem);
+  height: auto;
+  aspect-ratio: 1 / 1;
+  margin-inline: auto;
+}
+.ws-fit-square .ws-compare-after,
+.ws-fit-square .ws-compare-before {
+  object-fit: cover;
+}
+/* Both pictures share the stage's box (contain, centred), so they line up
+   under the divide whatever their size; each is clipped to its own side so
+   a see-through result shows the checker, not the old photo. */
+.ws-compare-after,
+.ws-compare-before {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+[data-compare] .ws-compare-after {
+  clip-path: inset(0 0 0 var(--split));
+}
+.ws-compare-before {
+  clip-path: inset(0 calc(100% - var(--split)) 0 0);
+}
+.ws-compare-line {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: var(--split);
+  width: 0.125rem;
+  margin-left: -0.0625rem;
+  background: var(--ws-on-scrim);
+  box-shadow: 0 0 0.5rem rgba(0, 0, 0, 0.35);
+  pointer-events: none;
+}
+.ws-compare-grip {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  background: var(--ws-scrim);
+  box-shadow: 0 0 0 0.125rem var(--ws-on-scrim), 0 0.25rem 0.75rem rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(0.375rem);
+}
+/* ‹ › drawn as two rotated borders. */
+.ws-compare-grip::before,
+.ws-compare-grip::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: 0.375rem;
+  height: 0.375rem;
+  border: solid var(--ws-on-scrim);
+  border-width: 0 0 0.125rem 0.125rem;
+}
+.ws-compare-grip::before {
+  left: 0.6875rem;
+  transform: translateY(-50%) rotate(45deg);
+}
+.ws-compare-grip::after {
+  right: 0.6875rem;
+  transform: translateY(-50%) rotate(-135deg);
+}
+.ws-compare-stage:has(.ws-compare-range:focus-visible) .ws-compare-grip {
+  box-shadow: 0 0 0 0.125rem var(--ws-on-scrim), 0 0 0 0.3125rem var(--ws-accent);
+}
+.ws-compare-tag {
+  position: absolute;
+  bottom: 0.75rem;
+  padding: 0.125rem 0.625rem;
+  border-radius: 99px;
+  background: var(--ws-scrim);
+  color: var(--ws-on-scrim);
+  font-size: 0.75rem;
+  pointer-events: none;
+  transition: opacity 0.2s ease;
+}
+.ws-compare-tag[data-hide] {
+  opacity: 0;
+}
+.ws-compare-tag-l {
+  left: 0.75rem;
+}
+.ws-compare-tag-r {
+  right: 0.75rem;
+}
+/* The range is an invisible layer over the whole picture: drag anywhere. */
+.ws-compare-range {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: ew-resize;
+  touch-action: pan-y;
+}
+@media (prefers-reduced-motion: reduce) {
+  .ws-compare-tag {
+    transition: none;
+  }
+}
+.ws-edit-result {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.ws-passport {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 14px;
+  border-radius: 18px;
+  background: var(--ws-inset);
+}
+.ws-passport-preview {
+  width: min(220px, 100%);
+  height: auto;
+  border-radius: 6px;
+  background: var(--ws-paper);
+  box-shadow: 0 0 0 0.5px var(--ws-ring), 0 6px 18px -8px rgba(0, 0, 0, 0.35);
+}
+
+.ws-meme {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.ws-meme-canvas {
+  width: 100%;
+  height: auto;
+  border-radius: 16px;
+  background: var(--ws-soft);
+}
+.ws-meme-fields {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr));
+  gap: 10px;
+}
+
+.ws-video {
+  width: 100%;
+  max-height: 70vh;
+  border-radius: 16px;
+  background: var(--ws-media-bg);
+}
+.ws-audio {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+.ws-audio audio {
+  flex: 1 1 260px;
+}
+.ws-script summary {
+  cursor: pointer;
+  margin-bottom: 8px;
+}
+
+.ws-code {
+  max-height: 480px;
+  overflow: auto;
+  padding: 14px 16px;
+  border-radius: 14px;
+  background: var(--ws-code-bg);
+  color: var(--ws-code-ink);
+  box-shadow: 0 0 0 0.5px var(--ws-line);
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 13px;
+  line-height: 1.6;
+  white-space: pre;
+}
+.ws-diagram {
+  overflow: auto;
+  padding: 12px;
+  border-radius: 14px;
+  background: var(--ws-paper);
+  box-shadow: 0 0 0 0.5px var(--ws-ring);
+}
+.ws-diagram svg {
+  max-width: 100%;
+  height: auto;
+}
+.ws-html-frame {
+  width: 100%;
+  height: 480px;
+  border: 0;
+  border-radius: 14px;
+  background: var(--ws-paper);
+  box-shadow: 0 0 0 0.5px var(--ws-ring);
+}
+
+.ws-row-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.ws-stats {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin-bottom: 18px;
+}
+.ws-stat {
+  padding: 12px 14px;
+  border-radius: 20px;
+  background: var(--ws-well);
+}
+.ws-stat dt {
+  font-size: 12.5px;
+  color: var(--ws-ink3);
+}
+.ws-stat dd {
+  margin: 0;
+  font-family: var(--ws-display);
+  font-weight: 330;
+  font-size: 30px;
+  line-height: 1.15;
+  font-variant-numeric: tabular-nums;
+}
+.ws-limits {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 8px 0 18px;
+  list-style: none;
+  padding: 0;
+}
+.ws-limit-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 13.5px;
+}
+.ws-limit-head span:last-child {
+  color: var(--ws-ink3);
+  font-variant-numeric: tabular-nums;
+}
+.ws-meter {
+  display: block;
+  height: 6px;
+  margin-top: 4px;
+  border-radius: 99px;
+  background: var(--ws-track);
+  overflow: hidden;
+}
+.ws-meter span {
+  display: block;
+  height: 100%;
+  border-radius: 99px;
+  background: var(--ws-fam-fg);
+  transition: width 0.4s;
+}
+.ws-over .ws-meter span {
+  background: var(--ws-warn);
+}
+.ws-over .ws-limit-head span:last-child {
+  color: var(--ws-warn-ink);
+}
+.ws-kw {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 6px;
+  list-style: none;
+  padding: 0;
+}
+.ws-kw li {
+  padding: 4px 10px;
+  border-radius: 99px;
+  background: var(--ws-fam-bg);
+  color: var(--ws-fam-fg);
+  font-size: 13px;
+}
+.ws-kw span {
+  opacity: 0.7;
+}
+
+.ws-link {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+}
+.ws-link-title {
+  font-family: var(--ws-display);
+  font-size: 22px;
+  font-weight: 400;
+}
+.ws-handoff {
+  max-width: 760px;
+}
+
+.ws-octo-load {
+  position: absolute;
+  inset: 0;
+  z-index: 6;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border-radius: 24px;
+  /* The card's own colour, so it follows the theme (--bg is not set in the
+     hub any more, which left this near-white in dark mode). */
+  background: color-mix(in srgb, var(--ws-surface) 95%, transparent);
+  backdrop-filter: blur(6px);
+  animation: ws-fade 0.25s ease;
+  text-align: center;
+  padding: 16px;
+}
+.ws-octo-stage {
+  position: relative;
+  width: 176px;
+  height: 166px;
+}
+.ws-octo-img {
+  position: relative;
+  width: 176px;
+  height: 166px;
+  filter: drop-shadow(0 18px 14px rgba(150, 70, 20, 0.22));
+  animation: ws-bob 1.8s ease-in-out infinite;
+}
+.ws-octo-shadow {
+  position: absolute;
+  bottom: -6px;
+  left: 38px;
+  width: 100px;
+  height: 14px;
+  border-radius: 50%;
+  background: rgba(150, 70, 20, 0.25);
+  filter: blur(4px);
+  animation: ws-shadow 1.8s ease-in-out infinite;
+}
+.ws-spark {
+  position: absolute;
+  top: 40px;
+  right: 18px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--ws-accent);
+  animation: ws-spark 1.8s ease-out infinite;
+}
+.ws-spark-2 {
+  background: var(--ws-spark);
+  animation-delay: 0.6s;
+}
+.ws-spark-3 {
+  width: 6px;
+  height: 6px;
+  animation-delay: 1.2s;
+}
+.ws-octo-msg {
+  font-size: 15.5px;
+  font-weight: 500;
+}
+.ws-octo-sub {
+  font-size: 12.5px;
+  color: var(--ws-ink3);
+}
+.ws-dots {
+  display: inline-flex;
+  gap: 3px;
+  margin-left: 6px;
+  vertical-align: middle;
+}
+.ws-dots i {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: var(--ws-accent);
+  animation: ws-dot 1s ease-in-out infinite;
+}
+.ws-dots i:nth-child(2) {
+  animation-delay: 0.15s;
+}
+.ws-dots i:nth-child(3) {
+  animation-delay: 0.3s;
+}
+.ws-lbar {
+  width: 220px;
+  max-width: 80%;
+  height: 6px;
+  border-radius: 99px;
+  background: var(--ws-track);
+  overflow: hidden;
+}
+.ws-lbar span {
+  display: block;
+  height: 100%;
+  border-radius: 99px;
+  background: linear-gradient(90deg, var(--ws-accent), var(--ws-spark));
+  transition: width 0.4s;
+}
+.ws-lbar-indeterminate span {
+  width: 40%;
+  animation: ws-slide 1.6s ease-in-out infinite;
+}
+
+.ws-toast-host {
+  position: fixed;
+  left: 50%;
+  bottom: 24px;
+  z-index: 60;
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+.ws-toast {
+  padding: 10px 16px;
+  border-radius: 99px;
+  background: var(--ws-dk);
+  color: var(--ws-dk-ink);
+  font-size: 14px;
+  animation: ws-rise 0.3s var(--ws-spring);
+}
+
+@keyframes ws-bob {
+  50% {
+    transform: translateY(-8px) rotate(-1.5deg);
+  }
+}
+@keyframes ws-shadow {
+  50% {
+    transform: scaleX(0.8);
+    opacity: 0.55;
+  }
+}
+@keyframes ws-spark {
+  0% {
+    transform: translate(0, 0);
+    opacity: 1;
+  }
+  100% {
+    transform: translate(18px, -40px);
+    opacity: 0;
+  }
+}
+@keyframes ws-dot {
+  50% {
+    transform: translateY(-3px);
+  }
+}
+@keyframes ws-slide {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(250%);
+  }
+}
+@keyframes ws-fade {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes ws-rise {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ws-root *,
+  .ws-root *::before,
+  .ws-root *::after,
+  .ws-toast {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+.ws-drop-invalid {
+  border-color: var(--ws-danger);
+}
+
+.ws-placeholder {
+  min-height: 360px;
+}
+.ws-agent-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+/* The one-row result footer (parts/result-bar.jsx): the output's buttons and
+   Continue in chat. It replaced four stacked rows — buttons, "Answered by", a
+   divider, Continue in chat and a sentence under it (~170px) — with one ~36px
+   row. Tool results never show the model name (2026-12-10). */
+.ws-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.ws-bar:empty {
+  display: none;
+}
+/* The footer's buttons: compact (30px tall, 14px icons) with a full 1px
+   outline drawn INSIDE the pill. The shared .ws-btn ring is 0.5px and sits
+   outside, where it was faint on dark cards and the sticky bar's ::after
+   painted over its bottom edge. Other .ws-btn uses keep their look. */
+.ws-bar .ws-btn {
+  min-height: 30px;
+  padding: 0 10px;
+  gap: 5px;
+  font-size: 12.5px;
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--ws-ink) 22%, transparent);
+}
+.ws-bar .ws-btn:not(:disabled):hover {
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--ws-ink) 34%, transparent);
+}
+.ws-bar .ws-btn svg {
+  width: 14px;
+  height: 14px;
+}
+.ws-root a.ws-btn {
+  color: var(--ws-ink);
+}
+.ws-root a.ws-btn-dk {
+  color: var(--ws-dk-ink);
+}
+
+/* Recent history: the button on the form card, the list in its place, the strip over a saved
+   result. One look for every tool (shell.jsx and the agent tools, parts/history-panel.jsx). */
+.ws-form {
+  position: relative;
+}
+/* History sits over the card's top right corner and adds no height, so both cards keep their size. */
+.ws-card-head {
+  position: absolute;
+  top: 12px;
+  right: 14px;
+  z-index: 1;
+}
+/* The first field's label stops short of the button, so a long one wraps instead of running under it. */
+.ws-form > .ws-card-head ~ .ws-fields > .ws-field:first-child > .ws-lbl {
+  padding-inline-end: var(--ws-hist-room, 116px);
+}
+.ws-hist-open.ws-btn-sm {
+  gap: 6px;
+  min-height: 30px;
+  padding: 0 10px;
+  font-size: 12.5px;
+}
+.ws-hist-count {
+  min-width: 18px;
+  padding: 0 5px;
+  border-radius: 99px;
+  background: var(--ws-soft);
+  color: var(--ws-ink2);
+  font-size: 11.5px;
+  font-weight: 600;
+  line-height: 18px;
+  text-align: center;
+}
+
+/* The list is laid over the form, which keeps its space (hidden), so the card never changes size. */
+.ws-form-hist > :not(.ws-hist-pane) {
+  visibility: hidden;
+}
+.ws-hist-pane {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  padding: 18px 20px 20px;
+  border-radius: 24px;
+  background: var(--ws-surface);
+  animation: ws-hist-in 0.18s ease-out;
+}
+@keyframes ws-hist-in {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.ws-hist {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  gap: 12px;
+  min-height: 0;
+}
+.ws-hist-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.ws-hist-title {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  font-size: 14.5px;
+  font-weight: 600;
+  color: var(--ws-ink);
+}
+.ws-hist-clear {
+  margin-left: auto;
+  padding: 6px 10px;
+  border: 0;
+  border-radius: 10px;
+  background: none;
+  color: var(--ws-ink3);
+  font: inherit;
+  font-size: 12.5px;
+  font-weight: 500;
+  cursor: pointer;
+}
+.ws-hist-clear:hover {
+  background: var(--ws-danger-bg);
+  color: var(--ws-danger-ink);
+}
+.ws-hist-confirm {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 12px;
+  padding: 10px 10px 10px 14px;
+  border-radius: 14px;
+  background: var(--ws-danger-bg);
+  color: var(--ws-danger-ink);
+  font-size: 13px;
+  animation: ws-hist-in 0.18s ease-out;
+}
+.ws-hist-confirm p {
+  margin: 0;
+}
+.ws-hist-confirm-actions {
+  display: inline-flex;
+  gap: 6px;
+}
+.ws-root .ws-hist-clear-yes {
+  border-color: transparent;
+  background: var(--ws-danger);
+  color: #ffffff;
+}
+.ws-root .ws-hist-clear-yes:hover {
+  background: color-mix(in srgb, var(--ws-danger) 86%, #000000);
+}
+.ws-hist-undo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 6px 6px 6px 14px;
+  border-radius: 12px;
+  background: var(--ws-soft);
+  color: var(--ws-ink2);
+  font-size: 13px;
+  animation: ws-hist-in 0.18s ease-out;
+}
+.ws-hist-undo-btn {
+  flex: none;
+  padding: 5px 10px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--ws-surface);
+  color: var(--ws-ink);
+  font: inherit;
+  font-weight: 600;
+  box-shadow: 0 0 0 1px var(--ws-line);
+  cursor: pointer;
+}
+.ws-hist-undo-btn:hover {
+  background: var(--ws-hover);
+}
+
+.ws-hist-scroll {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  gap: 14px;
+  min-height: 0;
+  margin: 0 -6px;
+  padding: 0 6px 4px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+.ws-hist-group {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.ws-hist-day {
+  margin: 0 0 2px;
+  padding-left: 6px;
+  color: var(--ws-ink3);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.ws-hist-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.ws-hist-row {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+.ws-hist-item {
+  position: relative;
+  display: flex;
+  flex: 1 1 auto;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+  padding: 8px 46px 8px 8px;
+  border: 0;
+  border-radius: 14px;
+  background: transparent;
+  color: var(--ws-ink);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+.ws-hist-item:hover {
+  background: var(--ws-hover);
+}
+/* The run on the result card: a tint and an accent bar. */
+.ws-hist-item[aria-current="true"] {
+  background: color-mix(in srgb, var(--ws-accent) 10%, var(--ws-surface));
+}
+.ws-hist-item[aria-current="true"]::before {
+  content: "";
+  position: absolute;
+  top: 10px;
+  bottom: 10px;
+  left: 0;
+  width: 3px;
+  border-radius: 3px;
+  background: var(--ws-accent);
+}
+.ws-hist-thumb {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  overflow: hidden;
+  border-radius: 12px;
+  background: var(--ws-soft);
+  color: var(--ws-ink2);
+  box-shadow: inset 0 0 0 1px var(--ws-line);
+}
+.ws-hist-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.ws-hist-thumb-image {
+  background: color-mix(in srgb, var(--ws-accent) 12%, var(--ws-surface));
+  color: color-mix(in srgb, var(--ws-accent) 75%, var(--ws-ink));
+}
+.ws-hist-thumb-audio {
+  background: color-mix(in srgb, #7c5cff 14%, var(--ws-surface));
+  color: color-mix(in srgb, #7c5cff 75%, var(--ws-ink));
+}
+.ws-hist-thumb-video {
+  background: color-mix(in srgb, #e0457b 13%, var(--ws-surface));
+  color: color-mix(in srgb, #e0457b 75%, var(--ws-ink));
+}
+.ws-hist-thumb-agent {
+  background: color-mix(in srgb, #2b7de9 13%, var(--ws-surface));
+  color: color-mix(in srgb, #2b7de9 75%, var(--ws-ink));
+}
+.ws-hist-main {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+.ws-hist-text {
+  display: -webkit-box;
+  overflow: hidden;
+  font-size: 13.5px;
+  font-weight: 500;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+.ws-hist-time {
+  overflow: hidden;
+  color: var(--ws-ink3);
+  font-size: 12px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+/* Delete shows on hover or focus (always on touch screens), over the row's right end. */
+.ws-hist-del {
+  position: absolute;
+  top: 50%;
+  right: 6px;
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border: 0;
+  border-radius: 99px;
+  background: transparent;
+  color: var(--ws-ink3);
+  opacity: 0;
+  cursor: pointer;
+  transform: translateY(-50%);
+  transition:
+    opacity 0.15s ease,
+    background-color 0.15s ease,
+    color 0.15s ease;
+}
+.ws-hist-row:hover .ws-hist-del,
+.ws-hist-row:focus-within .ws-hist-del {
+  opacity: 1;
+}
+@media (hover: none) {
+  .ws-hist-del {
+    opacity: 1;
+  }
+}
+.ws-hist-del:hover {
+  background: var(--ws-danger-bg);
+  color: var(--ws-danger-ink);
+}
+.ws-hist-empty {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 24px 12px;
+  text-align: center;
+}
+.ws-hist-empty-icon {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  margin-bottom: 4px;
+  border-radius: 99px;
+  background: var(--ws-soft);
+  color: var(--ws-ink2);
+}
+.ws-hist-empty-title {
+  margin: 0;
+  color: var(--ws-ink);
+  font-size: 14px;
+  font-weight: 600;
+}
+.ws-hist-empty-text {
+  max-width: 30ch;
+  margin: 0;
+  color: var(--ws-ink3);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* Over a saved result: where it came from, "Use this prompt" (with its tooltip) and Close. */
+.ws-hist-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 12px;
+  margin-bottom: 14px;
+  padding: 8px 8px 8px 10px;
+  border-radius: 16px;
+  background: color-mix(in srgb, var(--ws-accent) 7%, var(--ws-soft));
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--ws-accent) 20%, transparent);
+  color: var(--ws-ink2);
+  font-size: 12.5px;
+  animation: ws-hist-in 0.18s ease-out;
+}
+.ws-hist-banner-info {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+.ws-hist-banner-icon {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 99px;
+  background: var(--ws-surface);
+  color: var(--ws-accent);
+  box-shadow: 0 0 0 1px var(--ws-line);
+}
+.ws-hist-banner-label {
+  color: var(--ws-ink);
+  font-weight: 600;
+}
+.ws-hist-banner-actions {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-left: auto;
+}
+.ws-hist-use,
+.ws-hist-close {
+  gap: 6px;
+}
+
+/* A saved result's media that no longer loads. */
+.ws-gone {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 10px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: var(--ws-soft);
+  color: var(--ws-ink2);
+  font-size: 13px;
+}
+
+.ws-hist-open:focus-visible,
+.ws-hist-back:focus-visible,
+.ws-hist-item:focus-visible,
+.ws-hist-del:focus-visible,
+.ws-hist-clear:focus-visible,
+.ws-hist-undo-btn:focus-visible {
+  outline: 2px solid var(--ws-ring);
+  outline-offset: 2px;
+}
+.ws-hist-del:focus-visible {
+  opacity: 1;
+}
+
+@container ws (max-width: 600px) {
+  .ws-hist-pane {
+    padding: 16px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ws-hist-pane,
+  .ws-hist-banner,
+  .ws-hist-undo,
+  .ws-hist-confirm {
+    animation: none;
+  }
+  .ws-hist-item,
+  .ws-hist-del {
+    transition: none;
+  }
+}
+
+.ws-out { scroll-margin-top: 72px; }
+
+/* Phones: tighter option padding; the "Try:" examples stay on one swipeable line. */
+@media (max-width: 560px) {
+  .ws-seg-opt span { padding: 6px 8px; }
+  .ws-examples {
+    flex-wrap: nowrap;
+    margin-right: -4px;
+    overflow-x: auto;
+    scrollbar-width: none;
+    white-space: nowrap;
+  }
+  .ws-examples::-webkit-scrollbar { display: none; }
+  .ws-examples > * { flex: none; }
+}

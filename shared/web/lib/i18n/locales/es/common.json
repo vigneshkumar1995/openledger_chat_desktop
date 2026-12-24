@@ -1,0 +1,111 @@
+{
+  "language": {
+    "menuLabel": "Idioma: {{language}}. Cambiar idioma"
+  },
+  "nav": {
+    "models": "Modelos",
+    "memory": "Memoria",
+    "privateAi": "IA privada",
+    "compare": "Comparar",
+    "pricing": "Precios",
+    "token": "Token",
+    "comingSoon": "Próximamente",
+    "home": "Inicio",
+    "mainAria": "Navegación principal",
+    "closeMenu": "Cerrar menú de navegación",
+    "openMenu": "Abrir menú de navegación",
+    "backHome": "← Inicio"
+  },
+  "cta": {
+    "startChat": "Iniciar chat",
+    "getApiKey": "Obtener clave API"
+  },
+  "footer": {
+    "cta": {
+      "badge": "Empieza",
+      "title": "No deberías tener que apostar por un solo modelo.",
+      "subtitle": "Úsalos todos.",
+      "note": "Empieza gratis · Sin tarjeta · Nada se guarda"
+    },
+    "tagline": "Una capa privada para todos los modelos. Chatea donde quieras, conserva tu memoria y no dejes rastro.",
+    "social": {
+      "ariaLabel": "HeyOpen en {{platform}} (se abre en una pestaña nueva)",
+      "title": "HeyOpen en {{platform}}"
+    },
+    "columns": {
+      "product": "Producto",
+      "platform": "Plataforma"
+    },
+    "links": {
+      "models": "Modelos",
+      "compare": "Comparar",
+      "universalMemory": "Memoria universal",
+      "privateAi": "IA privada",
+      "pricing": "Precios",
+      "api": "API"
+    },
+    "copyright": "© {{year}} HeyOpen. Todos los derechos reservados."
+  },
+  "legal": {
+    "privacyDescription": "Qué datos recopila HeyOpen, cuáles salen de nuestro servicio y cuáles puedes eliminar.",
+    "termsDescription": "Las condiciones que se aplican cuando usas HeyOpen.",
+    "draftNote": "Nota de redacción: no publicar",
+    "onThisPage": "En esta página",
+    "effective": "En vigor desde: {{date}}",
+    "updated": "{{label}}: {{date}}",
+    "lastUpdated": "Última actualización",
+    "englishGoverns": "Esta traducción se ofrece por comodidad. Si difiere de la versión en inglés, prevalece la versión en inglés.",
+    "pending": "Estamos ultimando la redacción de este documento. Si lo necesitas antes de que se publique aquí, escríbenos y te enviaremos la versión actual."
+  },
+  "actions": {
+    "copied": "Copiado",
+    "copy": "Copiar",
+    "cancel": "Cancelar",
+    "share": "Compartir",
+    "edit": "Editar",
+    "save": "Guardar",
+    "done": "Listo",
+    "retry": "Reintentar",
+    "next": "Siguiente",
+    "download": "Descargar",
+    "delete": "Eliminar",
+    "close": "Cerrar",
+    "continue": "Continuar",
+    "back": "Atrás",
+    "upgrade": "Mejorar plan",
+    "confirm": "Confirmar"
+  },
+  "leaveWarning": {
+    "title": {
+      "image": "Tu imagen aún se está generando",
+      "video": "Tu video aún se está generando",
+      "text": "Tu texto aún se está generando"
+    },
+    "body": {
+      "image": "Actualmente, si cierras la aplicación mientras se procesa tu solicitud de imagen o la imagen aún se está generando, el renderizado de la imagen se detendrá, pero los créditos consumidos no se reembolsarán.",
+      "video": "Actualmente, si cierras la aplicación mientras se procesa tu solicitud de video o el video aún se está generando, el renderizado del video se detendrá, pero los créditos consumidos no se reembolsarán.",
+      "text": "Actualmente, si cierras la aplicación mientras se procesa tu solicitud de texto o el texto aún se está generando, el renderizado del texto se detendrá, pero los créditos consumidos no se reembolsarán."
+    },
+    "ok": "Entendido"
+  },
+  "dictation": {
+    "recording": "Grabando…"
+  },
+  "settings": {
+    "usage": {
+      "history": {
+        "titleQuoted": "\"{{title}}\"",
+        "messages_one": "{{count}} mensaje",
+        "messages_other": "{{count}} mensajes",
+        "today": "Hoy {{time}}",
+        "yesterday": "Ayer {{time}}"
+      }
+    }
+  },
+  "privacyPanel": {
+    "mature": {
+      "under18": "El contenido para adultos es solo para mayores de 18 años."
+    },
+    "saveFailed": "No se pudo guardar. Inténtalo de nuevo."
+  }
+}

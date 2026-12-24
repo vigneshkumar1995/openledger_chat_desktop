@@ -1,0 +1,260 @@
+{
+  "meta": {
+    "title": "HeyOpen ウェイトリストキャンペーン | トップAIモデルに無料でアクセス",
+    "description": "HeyOpenの次のステージに参加しましょう。ソーシャルクエストをクリアしてポイントを集め、リーダーボードを駆け上がって、トップクラスのフロンティアAIモデルへの無料アクセスを手に入れるチャンスをつかみましょう。"
+  },
+  "topbar": {
+    "sections": {
+      "quests": "クエスト",
+      "rewards": "報酬とルール"
+    },
+    "sectionsAria": "セクション",
+    "homeAria": "HeyOpen ホーム",
+    "yourPoints": "あなたのポイント",
+    "loadingPoints": "ポイントを読み込み中",
+    "ptsUnit_one": "pt",
+    "ptsUnit_other": "pt"
+  },
+  "account": {
+    "join": "キャンペーンに参加",
+    "signingIn": "サインイン中…",
+    "reownOff": "サインインを有効にするには NEXT_PUBLIC_REOWN_PROJECT_ID を設定してください",
+    "loading": "アカウントを読み込み中",
+    "logOut": "ログアウト"
+  },
+  "footer": {
+    "rights": "© {{year}} HeyOpen. All rights reserved.",
+    "terms": "利用規約",
+    "socialAria": "{{name}}のHeyOpen（新しいタブで開きます）",
+    "socialTitle": "{{name}}のHeyOpen"
+  },
+  "banner": {
+    "aria": "ウェイトリストに参加",
+    "alt": "AIごとに課金するのはもうやめましょう — トップクラスのフロンティアモデルに無料でアクセス。プライベート、無検閲、統合メモリ。ChatGPT、Claude、Gemini、Grok、DeepSeek、Midjourney、Llamaを含む100以上のフロンティアAIモデルを1つのプランで：合計月額$200が今なら無料。ウェイトリスト受付中。"
+  },
+  "terms": {
+    "eyebrow": "HeyOpen ウェイトリストキャンペーン",
+    "title": "利用規約",
+    "lastUpdated": "最終更新日：{{date}}"
+  },
+  "shared": {
+    "close": "閉じる",
+    "copy": "コピー",
+    "copied": "コピーしました",
+    "pointsPlus_one": "+{{count}} pt",
+    "pointsPlus_other": "+{{count}} pt"
+  },
+  "countdown": {
+    "aria": "キャンペーン終了までの残り時間",
+    "ended": "キャンペーン終了",
+    "left": "残り{{d}}日{{h}}時間{{m}}分",
+    "short": {
+      "d": "日",
+      "h": "時",
+      "m": "分",
+      "s": "秒"
+    },
+    "days": "日",
+    "hrs": "時間",
+    "hours": "時間",
+    "min": "分",
+    "sec": "秒"
+  },
+  "dashboard": {
+    "waysToEarn": "ポイントの獲得方法",
+    "plusEach": "1件ごとに+{{points}}",
+    "processing": "処理中",
+    "rewardPool": "報酬プール",
+    "rewardHeadline": "トップフロンティアモデルの無料AIクレジット",
+    "rewardBody": "クエストをクリアしてポイントを獲得し、フロンティアモデルで使える<accent> $200</accent>相当の無料AIクレジットを手に入れましょう。",
+    "campaignEndsIn": "キャンペーン終了まで",
+    "live": "開催中",
+    "totalPoints": "合計ポイント",
+    "rulesAria": "キャンペーンのルール",
+    "rules": "ルール",
+    "yourTasks": "あなたのタスク",
+    "tasksIntro": "タスクを完了してポイントを獲得しましょう。ルールは i をタップして確認できます。",
+    "updatingTasks": "タスクを更新中",
+    "loadError": "タスクを読み込めませんでした。もう一度お試しください。",
+    "retry": "再試行",
+    "loadingTasks": "タスクを読み込み中",
+    "noTasks": "現在タスクはありません。しばらくしてからまた確認してください。",
+    "lock": {
+      "both": "このタスクを解除するには、先にXアカウントを連携し、メールアドレスを送信してください。",
+      "x": "このタスクを解除するには、先にXアカウントを連携してください。",
+      "email": "このタスクを解除するには、先にメールアドレスを送信してください。"
+    },
+    "card": {
+      "title": "Alpha Passを見せびらかそう",
+      "alt": "HeyOpen Alpha Pass",
+      "generateHint": "Post Twitter Card タスクで生成してください。",
+      "signInHint": "サインインしてカードを生成"
+    }
+  },
+  "rules": {
+    "oneAccount": "参加者1人につきXアカウント1つ、ウォレット1つまでです。",
+    "wallet": "ウォレットは報酬配布前ならいつでも連携できます。",
+    "public": "認証が完了するまで、クエスト関連の投稿はすべて公開のままにしてください。",
+    "spam": "スパム、コピー、無効な提出にはポイントが付与されません。",
+    "fake": "偽の登録や重複した紹介登録は失格となります。",
+    "regional": "地域ごとの参加資格は法的審査の対象となります。"
+  },
+  "verification": {
+    "connect": {
+      "title": "Xアカウントを連携",
+      "text": "まずはXアカウントをキャンペーンプロフィールに連携しましょう。"
+    },
+    "email": {
+      "title": "メールアドレスを連携",
+      "text": "メールアドレスを送信し、認証手続きを完了してください。"
+    },
+    "follow": {
+      "title": "Xで@HeyOpenAIをフォロー",
+      "text": "送信後にフォロー状況を確認します。"
+    },
+    "card": {
+      "title": "Alpha Passを受け取る",
+      "text": "指定のキャプションを使ってXで公開シェアしてください。"
+    },
+    "video": {
+      "title": "デイリーパルス",
+      "text": "対象となるには投稿が公開されている必要があります。対象となる投稿は1日1件までです。"
+    },
+    "invite": {
+      "title": "友達を招待",
+      "text": "あなた専用の紹介リンクをシェアしましょう。招待した友達が参加し、Follow HeyOpen クエストを完了すると紹介としてカウントされます。"
+    }
+  },
+  "rewards": {
+    "eyebrow": "報酬とルール",
+    "title": "報酬プールと獲得方法",
+    "totalPool": "報酬プール総額",
+    "poolHeadline": "トップフロンティアモデルに無料でアクセス",
+    "poolBody": "トップクラスのフロンティアAIモデルで画像を作り、動画を生成し、アイデアを形にしましょう。",
+    "rulesTitle": "ルールとフェアプレー",
+    "verifyTitle": "各クエストの認証方法",
+    "faqTitle": "よくある質問",
+    "faq": {
+      "rewardsQ": "報酬はどのように決まりますか？",
+      "rewardsA": "報酬はタスクの達成状況に基づきます。リーダーボードの上位100名のみが無料AIアクセスの対象となります。",
+      "verifyQ": "クエストはどのように認証されますか？",
+      "verifyA": "各クエストはそれぞれの条件に照らして確認されます。提出内容が有効であること、X の投稿が認証完了まで公開されていることを確認してください。",
+      "referralQ": "紹介はいつカウントされますか？",
+      "referralA_one": "友達があなたの紹介リンクから参加し、Follow HeyOpen クエストを完了すると紹介としてカウントされ、{{count}}ポイントを獲得できます。",
+      "referralA_other": "友達があなたの紹介リンクから参加し、Follow HeyOpen クエストを完了すると紹介としてカウントされ、{{count}}ポイントを獲得できます。",
+      "accountsQ": "複数のXアカウントを使えますか？",
+      "accountsA": "いいえ、参加者1人につきXアカウントは1つまでです。複数アカウントの使用は失格となる場合があります。"
+    }
+  },
+  "quest": {
+    "connectSignIn": "先にサインインしてから、Xアカウントを連携してください。",
+    "followAccount": "{{account}}をフォロー",
+    "followed": "フォロー済み",
+    "follow": "フォロー",
+    "submitForReview": "審査に提出",
+    "followedCount": "{{done}} / {{total}} フォロー済み",
+    "socialsHint": "それぞれをフォローしてから提出してください。ステータスは提出から数時間後に更新されます。",
+    "presetCaption": "指定のキャプション",
+    "cardSignIn": "サインインしてカードを生成してください。",
+    "cardGenerateError": "カードを生成できませんでした。もう一度お試しください。",
+    "generating": "生成中…",
+    "generateCard": "カードを生成してウェイトリストに参加",
+    "connectXForCard": "カードを生成するにはXを連携してください。",
+    "usernameUnavailable": "ユーザー名をまだ取得できません。",
+    "cardCheckError": "現在カードを確認できません。しばらくしてからもう一度お試しください。",
+    "postOnXAria": "Xに投稿",
+    "postOn": "<x></x>に投稿",
+    "copyText": "テキストをコピー",
+    "videoBy": "{{handle}}の動画投稿",
+    "watchOnX": "Xで見る",
+    "openPostAria": "Xで投稿を開く",
+    "openPostOn": "<x></x>で投稿を開く",
+    "emailRequired": "メールアドレスを入力してください。",
+    "emailInvalid": "name@example.com のような有効なメールアドレスを入力してください。",
+    "yourEmail": "メールアドレス",
+    "emailPlaceholder": "name@example.com",
+    "saving": "保存中…",
+    "submit": "送信",
+    "emailSignIn": "サインインしてメールアドレスを送信してください。",
+    "offSignIn": "サインインするとこのタスクが解除されます。",
+    "offLocked": "このタスクを解除するには、先に上のタスクを完了してください。",
+    "verifySignIn": "サインインしてこのタスクを認証してください。",
+    "notCompleted": "まだ完了していません。タスクを終えてから、もう一度認証してください。",
+    "alreadyCompleted": "完了済みです。ここに反映されるまで少し時間がかかる場合があります。",
+    "alreadyCompletedRefresh": "完了済みです。ページを再読み込みして確認してください。",
+    "verifyError": "現在認証できません。もう一度お試しください。",
+    "emailSaved": "メールアドレスを保存しました。完了と表示されるまで少し時間がかかる場合があります。",
+    "emailError": "現在メールアドレスを保存できません。もう一度お試しください。",
+    "verified": "認証済み",
+    "submittedNote": "提出しました。認証後にポイントが付与されます。",
+    "processing": "処理中",
+    "doThisNow": "今すぐ実行",
+    "taskNumber": "タスク{{n}}",
+    "checking": "確認中…",
+    "perInvite_one": "招待ごとに+{{count}}",
+    "perInvite_other": "招待ごとに+{{count}}",
+    "points_one": "{{count}} pt",
+    "points_other": "{{count}} pt",
+    "locked": "ロック中",
+    "verify": "認証",
+    "howWeVerify": "認証方法",
+    "connectYourXAria": "Xを連携",
+    "connecting": "連携中…",
+    "connectYour": "<x></x>を連携",
+    "finishLinking": "Xのタブで連携を完了してください。この画面は自動で更新されます。"
+  },
+  "referral": {
+    "signIn": "サインインして紹介リンクを取得",
+    "unavailable": "現在紹介リンクを利用できません。しばらくしてからもう一度お試しください。",
+    "loading": "読み込み中…",
+    "linkAria": "あなたの紹介リンク",
+    "copyLink": "紹介リンクをコピー",
+    "shareLink": "紹介リンクをシェア",
+    "copiedLink": "紹介リンクをコピーしました",
+    "notQualified": "対象外",
+    "waiting": "待機中",
+    "title": "仲間を招待しよう",
+    "intro_one": "友達をHeyOpenに招待して、紹介が成立するたびに+{{count}}ポイントを獲得しましょう。",
+    "intro_other": "友達をHeyOpenに招待して、紹介が成立するたびに+{{count}}ポイントを獲得しましょう。",
+    "friendsJoined": "参加した友達",
+    "pointsEarned": "獲得ポイント",
+    "loadError": "現在紹介情報を読み込めません。",
+    "step1": "リンクをシェア",
+    "step2": "友達がリンクから参加",
+    "step3": "友達がFollowクエストを完了すると+{{points}}",
+    "inviteAria": "Xで招待",
+    "needLink": "シェアするには紹介リンクが必要です",
+    "inviteOn": "<x></x>で招待",
+    "fakeNote": "* 偽の登録や重複登録は失格となります。",
+    "friend": "友達"
+  },
+  "card": {
+    "altWithRef": "あなたのHeyOpenカード {{ref}}",
+    "alt": "あなたのHeyOpenカード",
+    "altFor": "@{{handle}}のHeyOpenカード",
+    "postCard": "カードを投稿",
+    "downloadPng": "PNGをダウンロード",
+    "savedNote": "カードを保存しました。投稿にPNGを添付してください。",
+    "joinedTitle": "ウェイトリストに参加しました",
+    "joinedBody": "HeyOpenカードの準備ができました。Xに投稿して+10ポイントを獲得しましょう。",
+    "joinedBodyNumber": "HeyOpenカードの準備ができました（<mono>{{number}}</mono>）。Xに投稿して+10ポイントを獲得しましょう。",
+    "done": "完了",
+    "generateFailed": "カードを生成できませんでした。"
+  },
+  "xConnect": {
+    "emailVerified": "メール認証済み",
+    "title": "<accent>あと少し</accent>です！",
+    "body": "Xアカウントを連携してクエストをクリアすると、HeyOpenのアーリーアクセスを得られる可能性が高まります。",
+    "connecting": "連携中…",
+    "connectContinue": "<x></x>を連携して続ける",
+    "maybeLater": "あとで",
+    "error": "Xアカウントを連携できませんでした。もう一度お試しください。",
+    "noTask": "現在X連携を利用できません。しばらくしてからもう一度お試しください。",
+    "noSession": "セッションの有効期限が切れました。もう一度サインインしてからXを連携してください。",
+    "linkFailed": "Xの連携を確認できませんでした。もう一度お試しください。"
+  },
+  "store": {
+    "videoLinkInvalid": "https://x.com/yourname/status/123… のような、あなたの投稿のリンクを貼り付けてください。",
+    "videoLinkOriginal": "それは元の動画投稿です。あなた自身の投稿のリンクを貼り付けてください。"
+  }
+}

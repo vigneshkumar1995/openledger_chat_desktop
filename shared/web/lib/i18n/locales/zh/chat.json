@@ -1,0 +1,1147 @@
+{
+  "agentic": {
+    "errors": {
+      "start": "无法启动智能体，请重试。",
+      "saveFailed": "无法在本地保存此回答，刷新后将会丢失。",
+      "generic": "出了点问题。"
+    },
+    "composer": {
+      "placeholder": {
+        "signedOut": "登录后即可使用智能体聊天提问",
+        "notAllowed": "智能体聊天需要 Pro 套餐",
+        "followUpExpanded": "继续提问…（按 Enter 换行，按 Ctrl+Enter 发送，Mac 上为 ⌘+Enter）",
+        "followUp": "继续提问…",
+        "firstExpanded": "提出需要深入研究的问题…（按 Enter 换行，按 Ctrl+Enter 发送，Mac 上为 ⌘+Enter）",
+        "first": "提出需要深入研究的问题…"
+      },
+      "aria": "向智能体聊天提问"
+    },
+    "chip": "智能体聊天",
+    "backToChat": "返回标准聊天",
+    "dictate": {
+      "stop": "停止录音"
+    },
+    "stop": "停止",
+    "send": "发送",
+    "gate": {
+      "signIn": {
+        "title": "登录后使用智能体聊天",
+        "body": "智能体聊天仅限已登录且订阅 Pro 及以上套餐的 {{appName}} 会员使用。",
+        "action": "登录"
+      },
+      "checkingPlan": "正在检查你的套餐…",
+      "pro": {
+        "title": "智能体聊天为 Pro 专属功能",
+        "body": "Pro 及以上套餐的会员可使用智能体聊天。",
+        "action": "查看套餐"
+      }
+    },
+    "hero": {
+      "title": "提出问题，看智能体协同工作。",
+      "body": "路由器会挑选解答问题所需的专家智能体。它们并行研究，再将结果汇总为一份完整回答。"
+    },
+    "graph": {
+      "status": {
+        "running": "运行中",
+        "done": "已完成",
+        "failed": "失败"
+      },
+      "skipped_one": "{{count}} 个智能体无需参与",
+      "skipped_other": "{{count}} 个智能体无需参与",
+      "routedTo_one": "已分配给 {{count}} 个智能体",
+      "routedTo_other": "已分配给 {{count}} 个智能体",
+      "aria": "此回答的生成过程",
+      "hide": "隐藏"
+    },
+    "nodes": {
+      "router": "正在分配你的问题",
+      "general": "通用推理",
+      "webResearch": "网络搜索研究",
+      "cryptoResearch": "加密货币行情数据",
+      "news": "最新资讯",
+      "marketSentiment": "市场情绪",
+      "synthesizer": "正在撰写回答"
+    }
+  },
+  "composer": {
+    "dictate": {
+      "start": "语音输入",
+      "stop": "停止录音"
+    },
+    "collapse": "收起输入框",
+    "expand": "展开输入框",
+    "disclaimer": "{{appName}} 可能会出错，请核实重要信息。",
+    "reuse": {
+      "videoGone": "该视频已无法再次使用，请上传视频后继续。",
+      "imageGone": "该图片已无法再次使用，请上传图片后继续。"
+    },
+    "credits_one": "免费额度还剩 {{count}}（共 {{allowance}}）",
+    "credits_other": "免费额度还剩 {{count}}（共 {{allowance}}）",
+    "placeholder": {
+      "contextLimited": "请开始新对话以继续",
+      "guestLimited": "今日聊天次数已用完",
+      "guestCredits": "你的免费积分已用完",
+      "guestInsufficient": "免费积分不足以完成此请求",
+      "expanded": "输入更长的提示词…（按 Enter 换行，按 Ctrl+Enter 发送，Mac 上为 ⌘+Enter）",
+      "default": "发送消息…"
+    },
+    "attach": {
+      "video": {
+        "aria": "添加源视频",
+        "title": "添加要编辑的视频，然后发送提示词"
+      },
+      "image": {
+        "aria": "添加参考图片",
+        "title": "添加要生成动画的参考图片（必填）"
+      },
+      "file": {
+        "aria": "添加文件",
+        "title": "添加文件或图片"
+      },
+      "failed": "无法添加该文件。"
+    },
+    "agentChip": {
+      "title": "正在与 {{name}} 聊天"
+    },
+    "attachment": {
+      "video": "已附加视频",
+      "image": "已附加图片",
+      "remove": "移除附件"
+    },
+    "stopGenerating": "停止生成",
+    "voiceChat": {
+      "end": "结束语音聊天",
+      "start": "开始语音聊天",
+      "title": "语音聊天"
+    },
+    "send": "发送消息",
+    "sendBlocked": {
+      "contextLimit": "已达到聊天记忆上限。",
+      "guestLimit": "今日聊天次数已用完。",
+      "noModel": "没有可用于发送的模型，请点击上方“重试”重新加载模型列表。",
+      "audioMissing": "请先附加或录制要转写的音频。",
+      "privacy": "{{filter}}隐私过滤器不允许使用 {{model}}，请选择其他模型，或在顶部调低过滤级别。",
+      "mode": "{{model}} 在{{mode}}下不可用，请选择其他模型，或将速度模式切换为“默认”。"
+    },
+    "mediaJobs": {
+      "atLimit": "此聊天中已有 {{running}}/{{max}} 个生成任务在运行，请等待其中一个完成",
+      "running": "此聊天中有 {{running}}/{{max}} 个生成任务在运行"
+    }
+  },
+  "account": {
+    "guest": "访客",
+    "logOut": "退出登录",
+    "signingIn": "正在登录…",
+    "authenticating": "正在验证",
+    "menu": "账户菜单",
+    "remainingCredits": "剩余额度",
+    "address": {
+      "copied": "地址已复制",
+      "copy": "复制钱包地址"
+    },
+    "plansAndPricing": "套餐与价格",
+    "settings": "设置",
+    "manageSubscription": "管理订阅",
+    "upgradePlan": "升级套餐",
+    "topUp": "充值额度",
+    "referralLink": "推荐链接",
+    "reownMissing": "请设置 NEXT_PUBLIC_REOWN_PROJECT_ID 以启用钱包连接",
+    "learnMore": {
+      "home": "{{appName}} 首页",
+      "discord": "加入 Discord",
+      "x": "在 X 上关注我们",
+      "telegram": "加入我们的 Telegram",
+      "instagram": "在 Instagram 上关注我们",
+      "comingSoon": "链接即将上线",
+      "label": "了解更多"
+    },
+    "planBudget": "{{plan}} 剩余 {{remaining}} 额度",
+    "language": "语言",
+    "email": {
+      "copy": "复制邮箱",
+      "copied": "邮箱已复制"
+    },
+    "xHandle": {
+      "copy": "复制 X 账号",
+      "copied": "X 账号已复制"
+    }
+  },
+  "answer": {
+    "copy": "复制回答",
+    "copyWhat": "复制{{what}}"
+  },
+  "thread": {
+    "regenerate": "重新生成",
+    "media": {
+      "viewFullSize": "查看原图",
+      "imageFailed": "无法加载此图片。",
+      "videoGone": "此视频已不可用。生成的视频仅在服务商处保存一段时间。",
+      "generatedImage": "生成的图片",
+      "downloadFile": "下载 {{name}}",
+      "fileFallback": "文件"
+    },
+    "generateImage": "生成图片",
+    "generateVideo": "生成视频",
+    "regenerateWith": "使用 {{model}} 重新生成",
+    "deleteResponse": {
+      "title": "删除此回答？",
+      "body": "这将从对话中移除该回答，且无法撤销。"
+    }
+  },
+  "screen": {
+    "notFound": {
+      "title": "未找到该对话。",
+      "body": "此对话为空或已不可用。",
+      "newChat": "新对话"
+    }
+  },
+  "checkout": {
+    "noLink": "结账未返回支付链接。",
+    "signInToContinue": "登录后继续",
+    "connectToContinue": "连接钱包后继续",
+    "redirecting": "正在跳转到 Stripe…",
+    "dismiss": "关闭",
+    "dialogLabel": "结账 — {{plan}}",
+    "heading": "结账",
+    "paymentMethod": "支付方式",
+    "methods": {
+      "card": "银行卡",
+      "crypto": "加密货币"
+    },
+    "card": {
+      "title": "通过 Stripe 安全结账",
+      "body": "您将跳转到 Stripe 完成支付。",
+      "pay": "支付 {{price}}"
+    },
+    "preparing": "正在准备结账…",
+    "footer": "由 Stripe 提供安全支付支持",
+    "upi": {
+      "title": "通过 Stripe 使用 UPI 支付",
+      "body": "您将跳转到 Stripe，请在 UPI 应用中确认支付。",
+      "noteRecurring": "将以印度卢比（INR）扣款，具体金额以 Stripe 页面显示为准。UPI 支付每月自动续订。二维码 5 分钟后失效。",
+      "noteOneTime": "将以印度卢比（INR）扣款，具体金额以 Stripe 页面显示为准。此为一次性支付。二维码 5 分钟后失效。",
+      "pay": "使用 UPI 支付 {{price}}"
+    },
+    "crypto": {
+      "select": "选择加密货币支付方式",
+      "viaStripe": "通过 Stripe",
+      "comingSoon": "即将推出",
+      "redirect": "您将跳转到 Stripe，安全完成稳定币支付。",
+      "noRenew": "加密货币支付不会自动续订，您需要每月手动续订。",
+      "pay": "使用 USDC / USDT 支付 {{price}}",
+      "unavailable": "{{note}} 请使用<b>银行卡</b>立即升级。"
+    }
+  },
+  "code": {
+    "lines_one": "{{count}} 行",
+    "lines_other": "{{count}} 行",
+    "copied": "代码已复制",
+    "copy": "复制代码",
+    "showLess": "收起",
+    "showAll_one": "显示全部 {{count}} 行",
+    "showAll_other": "显示全部 {{count}} 行"
+  },
+  "audioPanel": {
+    "remove": "移除此录音",
+    "attachFailed": "无法添加该文件。",
+    "notAudio": "该文件不是音频文件。",
+    "skipped_one": "已跳过 {{count}} 个非音频文件。",
+    "skipped_other": "已跳过 {{count}} 个非音频文件。",
+    "recordingFailed": "无法添加该录音。",
+    "stop": {
+      "aria": "停止录音",
+      "title": "停止录音并添加音频片段",
+      "label": "停止"
+    },
+    "drop": "将音频文件拖放到此处",
+    "attach": "添加音频",
+    "chooseFile": "选择文件",
+    "record": {
+      "aria": "录制音频",
+      "label": "录音"
+    }
+  },
+  "contactSales": {
+    "errors": {
+      "email": "请输入有效的邮箱地址。",
+      "descriptionMissing": "请告诉我们您的需求。",
+      "descriptionShort": "请补充更多细节（至少 {{min}} 个字符）。"
+    },
+    "title": "联系销售",
+    "eyebrow": "企业版",
+    "subtitle": "请介绍一下您的组织，我们的团队会尽快与您联系。",
+    "email": {
+      "label": "工作邮箱",
+      "hint": "我们将回复到此邮箱。"
+    },
+    "description": {
+      "label": "我们能为您的组织提供什么帮助？",
+      "placeholder": "请说明团队规模、所需的模型或智能体，以及安全或合规方面的要求…"
+    },
+    "sending": "发送中…",
+    "submit": "发送请求"
+  },
+  "contextLimit": {
+    "newChat": "新建聊天"
+  },
+  "credits": {
+    "topUp": "充值",
+    "outVideo": "您的额度已用完，请充值后继续生成视频",
+    "outImage": "您的额度已用完，请充值后继续生成图片。",
+    "outText": "您的额度已用完，请充值后继续对话。",
+    "needHave": "此操作需要 {{need}} 额度，您当前有 {{have}}。",
+    "upgrade": "升级",
+    "outVideoFree": "您的额度已用完，请升级套餐后继续生成视频。",
+    "outImageFree": "您的额度已用完，请升级套餐后继续生成图片。",
+    "outTextFree": "您的额度已用完，请升级套餐后继续对话。"
+  },
+  "creditBlock": {
+    "needHave": "额度不足，无法发送：需要 {{need}}，您当前有 {{have}}。",
+    "generic": "额度不足，无法发送此消息。"
+  },
+  "loader": {
+    "loadingImage": "正在加载图片",
+    "loadingVideo": "正在加载视频",
+    "octa": {
+      "image": {
+        "notice": "请保持此窗口打开，关闭可能会中断生成。",
+        "aria": "HeyOpen 负责创作，你来玩！请保持此窗口打开。正在生成你请求的内容。关闭此窗口可能会中断生成，已使用的额度不予退还。可选小游戏：点击“开始”，按住空格键下潜，按 X 键开启护盾。",
+        "subtitle": "HeyOpen 正在生成你的作品，先来玩个小游戏吧。",
+        "noticeTitle": "请保持此窗口打开",
+        "noticeBody": "正在生成你请求的内容。关闭此窗口可能会中断生成，已使用的额度不予退还。"
+      },
+      "video": {
+        "notice": "请保持此窗口打开，关闭可能会中断生成。",
+        "aria": "HeyOpen 负责创作，你来玩！请保持此窗口打开。正在生成你请求的内容。关闭此窗口可能会中断生成，已使用的额度不予退还。可选小游戏：点击“开始”，按住空格键下潜，按 X 键开启护盾。",
+        "subtitle": "HeyOpen 正在生成你的作品，先来玩个小游戏吧。",
+        "noticeTitle": "请保持此窗口打开",
+        "noticeBody": "正在生成你请求的内容。关闭此窗口可能会中断生成，已使用的额度不予退还。"
+      },
+      "play": "开始",
+      "metres": "{{metres}} 米",
+      "title": "HeyOpen 负责创作，你来玩！",
+      "playAgain": "再玩一次",
+      "spottedTitle": "被发现了！",
+      "newBest": "新纪录！",
+      "inkFull": "墨水已满！双击开启护盾",
+      "hint": "按住下潜 · 松开上浮",
+      "recordDive": "你下潜了 {{metres}} 米，没人发现你。",
+      "scoreDive": "你下潜了 {{metres}} 米 · 最佳 {{best}} 米"
+    },
+    "image": {
+      "finishing": "即将完成",
+      "creating": "正在生成图片",
+      "notice": "正在生成你请求的内容。关闭此窗口可能会中断生成，已使用的额度不予退还。",
+      "downloading": "正在加载图片",
+      "queued": "等待开始"
+    },
+    "video": {
+      "creating": "正在生成视频"
+    }
+  },
+  "blockedCard": {
+    "refund": "别担心！如果生成失败扣除了积分，系统会自动退回到你的账户。",
+    "flavour": {
+      "sensored": "有审核",
+      "unsensored": "无审核"
+    },
+    "tryFor": "如需{{flavour}}内容，请试试",
+    "tryInstead": "换用",
+    "contentBlocked": {
+      "video": "{{model}} 拦截了此内容。该模型因内容限制无法生成你的视频。",
+      "image": "{{model}} 因内容限制无法生成此图片。",
+      "text": "{{model}} 因内容限制无法回答此内容。"
+    },
+    "failed": {
+      "video": "{{model}} 无法生成你的视频。模型未能完成此请求。",
+      "image": "{{model}} 无法生成此图片。模型未能完成此请求。"
+    },
+    "upstreamUnavailable": "{{model}} 目前不可用，其服务商拒绝了网关的凭证。这与你的账户、套餐或积分无关。"
+  },
+  "notices": {
+    "dismiss": "关闭",
+    "catalogFailure": {
+      "retry": "重试",
+      "body": "无法加载模型列表，因此没有可发送的模型。"
+    },
+    "privacyConflict": "{{filter}}隐私过滤器不允许使用 {{model}}。请选择其他模型，或在顶部调低过滤级别。",
+    "modeConflict": "{{mode}}下无法使用 {{model}}。请选择其他模型，或将速度模式切换回默认。",
+    "contextLimit": "已达到对话记忆上限。请开启新对话继续。",
+    "e2eeRedaction": "此前的加密消息不会共享给该模型。",
+    "slowResponse": "响应时间比预期更长，请稍候。"
+  },
+  "progress": {
+    "failedAria": "生成失败，请重试。",
+    "creatingAria": "正在创建内容",
+    "failed": "出了点问题，请重试。",
+    "remainingSeconds": "约剩 {{seconds}} 秒",
+    "remainingMinutes": "约剩 {{minutes}} 分钟"
+  },
+  "mediaJobs": {
+    "stopped": "已停止生成。",
+    "stillWaiting": "仍在等待服务商响应，可能需要一些时间。",
+    "retry": "重试",
+    "referenceImage": "参考图",
+    "cancel": "取消生成",
+    "failed": "此次生成未能完成。",
+    "generatedImageN": "生成的图片 {{n}}",
+    "generatedImage": "生成的图片",
+    "viewFullSize": "查看原图",
+    "imagesReady": "已完成 {{ready}}/{{expected}} 张图片…",
+    "noImage": "生成已完成，但未返回图片，请重试。"
+  },
+  "mediaActions": {
+    "downloadVideo": "下载视频",
+    "downloadImage": "下载图片",
+    "downloadFailed": "无法下载此文件，请重试。",
+    "imageCopied": "图片已复制",
+    "copyImage": "复制图片",
+    "copyFailed": "无法复制此图片，请重试。",
+    "copiedHint": "图片已复制，可粘贴到消息框。",
+    "copyHint": "复制图片，用于发送消息",
+    "shareExternal": "分享到其他应用",
+    "shareUnavailable": "此设备不支持分享。"
+  },
+  "memoryToggle": {
+    "settings": "记忆设置",
+    "label": "记忆",
+    "on": "记忆已开启，助手可以使用你已保存的记忆。",
+    "off": "记忆已关闭，不会使用已保存的记忆，也不会保存新的记忆。",
+    "extraction": {
+      "title": "从聊天中保存记忆",
+      "description": "聊天时自动保存与你有关的实用信息。",
+      "needsMemory": "需先开启“使用记忆”"
+    },
+    "use": {
+      "title": "使用记忆",
+      "description": "允许助手在新聊天中使用你已保存的记忆。"
+    }
+  },
+  "modePill": {
+    "label": "请求模式",
+    "triggerAria": "请求模式：{{mode}}"
+  },
+  "modelInfo": {
+    "size": "尺寸",
+    "upTo": "最高 {{max}}",
+    "sizes": "尺寸：{{sizes}}",
+    "duration": "时长",
+    "capabilities": "能力",
+    "plan": "套餐",
+    "about": "关于 {{model}}",
+    "costFrom": "{{price}} 起",
+    "costPerImage": "每张费用",
+    "costPerSecondAt": "{{resolution}} 每秒费用",
+    "costPerSecond": "每秒费用",
+    "inputCost": "输入 / 每 100 万 token",
+    "outputCost": "输出 / 每 100 万 token"
+  },
+  "picker": {
+    "lock": {
+      "signIn": "登录",
+      "signInTitle": "登录后即可使用此模型",
+      "planTitle": "{{plan}} 套餐可用"
+    },
+    "visibility": {
+      "aria": "可见性：{{filter}}",
+      "title": "按可见性筛选"
+    },
+    "capability": {
+      "aria": "生成类型：{{filter}}",
+      "title": "按类型筛选",
+      "notYet": "暂不可用"
+    },
+    "sort": {
+      "nameAsc": {
+        "label": "名称（A 到 Z）",
+        "short": "A 到 Z",
+        "aria": "按名称排序（A 到 Z）"
+      },
+      "nameDesc": {
+        "label": "名称（Z 到 A）",
+        "short": "Z 到 A",
+        "aria": "按名称排序（Z 到 A）"
+      },
+      "cost": {
+        "label": "费用",
+        "aria": "按费用排序"
+      },
+      "time": {
+        "label": "时间",
+        "aria": "按时间排序"
+      },
+      "rating": {
+        "label": "评分",
+        "aria": "按评分排序"
+      },
+      "soon": "即将推出"
+    },
+    "close": "关闭模型选择器",
+    "search": {
+      "placeholder": "搜索模型…",
+      "clear": "清除搜索"
+    },
+    "favourites": {
+      "showingOnly": "仅显示收藏",
+      "showOnly": "仅显示收藏",
+      "unavailable": "此模型暂不可用，无法添加到收藏。",
+      "remove": "取消收藏",
+      "add": "添加到收藏"
+    },
+    "tabs": {
+      "favoriteAria": "收藏",
+      "favourite": "收藏",
+      "all": "全部",
+      "offers": "优惠",
+      "text": "文本",
+      "textImage": "文生图",
+      "imageImage": "图生图",
+      "textVideo": "文生视频",
+      "imageVideo": "图生视频",
+      "videoVideo": "视频生视频",
+      "audio": "音频",
+      "image": "图片",
+      "video": "视频"
+    },
+    "empty": {
+      "favourites": "还没有收藏。点按星标即可添加。",
+      "search": "没有符合搜索条件的模型。",
+      "loading": "正在加载模型…",
+      "error": "无法加载模型列表。请检查网络后重试。",
+      "none": "暂无可用模型。",
+      "retry": "重试"
+    },
+    "row": {
+      "unavailable": {
+        "label": "不可用",
+        "title": "此模型暂时不可用。"
+      },
+      "modeBlocked": {
+        "label": "不支持{{mode}}",
+        "title": "此模型不支持{{mode}}速度模式。请切换到默认模式，或选择其他模型。"
+      },
+      "privacyBlocked": {
+        "label": "不属于{{filter}}隐私级别",
+        "title": "此模型未标记为{{filter}}隐私筛选项。请在聊天顶部降低筛选级别，或选择其他模型。"
+      }
+    },
+    "pill": {
+      "loading": "正在加载模型",
+      "select": "选择模型"
+    },
+    "filters": {
+      "allImages": "全部图片",
+      "allVideos": "全部视频",
+      "all": "全部",
+      "textToImage": "文生图",
+      "imageToImage": "图生图",
+      "textToVideo": "文生视频",
+      "imageToVideo": "图生视频",
+      "videoToVideo": "视频生视频"
+    },
+    "comingSoon": "这些模型即将上线。",
+    "price": {
+      "imageFrom": "{{price}}起 / 张",
+      "image": "{{price}} / 张",
+      "videoAt": "{{resolution}}：{{price}} / 秒",
+      "perMessage": "每条消息约 {{price}}",
+      "perMessageUnder": "每条消息低于 {{price}}"
+    },
+    "promo": {
+      "off": "立减 {{percent}}%",
+      "was": "原价 {{price}}"
+    },
+    "pricePerSecond": "每秒 {{price}}",
+    "provider": {
+      "other": "其他",
+      "aria": "按提供商筛选"
+    }
+  },
+  "planNotice": {
+    "upgrade": "升级套餐",
+    "amount_one": "{{shown}} 点额度",
+    "amount_other": "{{shown}} 点额度",
+    "low": "你的额度余额不足，仅剩 <amount>{{amount}}</amount>。请及时充值，以免服务中断。",
+    "freePlan": "你当前使用的是免费套餐。升级即可获得更多额度。"
+  },
+  "privacy": {
+    "triggerAria": "隐私过滤：{{level}}",
+    "label": "隐私",
+    "filter": "隐私过滤",
+    "levels": {
+      "min": {
+        "label": "低",
+        "description": "所有模型，不论标签。"
+      },
+      "mid": {
+        "label": "中",
+        "description": "仅限私密、TEE 和 E2EE 模型。"
+      },
+      "max": {
+        "label": "高",
+        "description": "仅限 TEE 和 E2EE 模型，提示词受硬件保护。"
+      }
+    }
+  },
+  "promptImprove": {
+    "requestFailed": "请求失败（{{status}}）",
+    "noSuggestions": "暂无建议，请尝试换种方式描述提示词。",
+    "failed": "无法优化此提示词，请重试。",
+    "title": "推荐提示词",
+    "close": "关闭建议",
+    "loading": "正在优化提示词…",
+    "retry": "重试"
+  },
+  "login": {
+    "reownMissing": "请设置 NEXT_PUBLIC_REOWN_PROJECT_ID 以启用登录",
+    "configureAppKit": "{{label}}（配置 AppKit）",
+    "manage": "管理",
+    "methods": "钱包 · Google"
+  },
+  "request": {
+    "attachmentAlt": "附件",
+    "copyImage": "复制图片",
+    "copyRequest": "复制请求",
+    "editRequest": "编辑消息",
+    "editInput": "编辑你的消息",
+    "editSend": "发送"
+  },
+  "search": {
+    "groups": {
+      "today": "今天",
+      "yesterday": "昨天",
+      "previous7Days": "过去 7 天",
+      "older": "更早"
+    },
+    "dialogLabel": "搜索对话",
+    "placeholder": "搜索对话...",
+    "close": "关闭搜索",
+    "searching": "搜索中…",
+    "noMatches": "未找到匹配的对话。",
+    "empty": "暂无对话。开始新对话后会显示在这里。",
+    "untitled": "新对话",
+    "newCompare": "对比新对话",
+    "newAgentic": "智能体新对话",
+    "newQuick": "快速新对话"
+  },
+  "share": {
+    "shared": "已分享到社区动态",
+    "aria": "分享到社区动态",
+    "title": "将此内容发布到社区动态",
+    "sharing": "分享中…",
+    "label": "分享到社区"
+  },
+  "sidebar": {
+    "nav": {
+      "compare": "对比模式",
+      "agenticChat": "智能体聊天",
+      "soul": "Soul",
+      "home": "首页",
+      "agents": "智能体",
+      "feed": "社区动态",
+      "discover": "发现",
+      "projects": "项目",
+      "tokenDashboard": "代币仪表盘",
+      "modelFactory": "模型工坊",
+      "quickChat": "快速聊天",
+      "library": "资料库"
+    },
+    "badge": {
+      "new": "新"
+    },
+    "studio": {
+      "image": {
+        "title": "图像工坊",
+        "description": "用 AI 创作、编辑和转换图像"
+      },
+      "audio": {
+        "title": "音频工坊",
+        "description": "生成语音、音乐并进行转录"
+      },
+      "toolCount_one": "{{count}} 个工具",
+      "toolCount_other": "{{count}} 个工具",
+      "closeMenu": "关闭菜单"
+    },
+    "dock": {
+      "settings": "设置",
+      "network": "网络",
+      "apiKeys": "API 密钥",
+      "memory": "记忆"
+    },
+    "expand": "展开侧边栏",
+    "homeLink": "{{appName}} 首页",
+    "collapse": "收起侧边栏",
+    "search": {
+      "aria": "搜索聊天",
+      "placeholder": "搜索聊天…"
+    },
+    "sections": {
+      "workspace": "工作区",
+      "aiStudio": "AI 工坊",
+      "aiTools": "AI 工具",
+      "history": "历史记录"
+    },
+    "section": {
+      "collapse": "收起分组",
+      "expand": "展开分组"
+    },
+    "more": "更多",
+    "newChat": "新建聊天",
+    "empty": "暂无聊天。开始新聊天后会显示在这里。",
+    "history": {
+      "agentTitle": "{{title}} — {{agent}}",
+      "agentChat": "智能体聊天",
+      "compareTitle_one": "{{title}} · 对比 · {{count}} 个模型",
+      "compareTitle_other": "{{title}} · 对比 · {{count}} 个模型",
+      "agenticTitle": "{{title}} — 智能体聊天",
+      "untitled": "未命名",
+      "deleteTitle": "删除“{{title}}”？",
+      "deleteBody": "此聊天及其所有消息将被永久删除，且无法恢复。",
+      "kind": {
+        "compare": "对比",
+        "agentic": "智能体聊天",
+        "agent": "智能体聊天",
+        "quick": "快速聊天"
+      }
+    },
+    "storage": {
+      "evicted_one": "存储空间已满，已删除 {{count}} 条较早的聊天以腾出空间。",
+      "evicted_other": "存储空间已满，已删除 {{count}} 条较早的聊天以腾出空间。",
+      "unavailable": "此浏览器无法保存历史记录（可能是无痕窗口，或存储被禁用）。",
+      "full": "此浏览器存储空间已满，新消息无法保存。"
+    },
+    "aiTools": {
+      "all": "AI 工具",
+      "uncensored": "无审查 AI"
+    },
+    "newFolder": "新建文件夹"
+  },
+  "citations": {
+    "count_one": "{{count}} 个来源",
+    "count_other": "{{count}} 个来源",
+    "citedBy": "{{total}} 个模型中有 {{shared}} 个引用"
+  },
+  "theme": {
+    "label": "主题",
+    "light": "浅色",
+    "dark": "深色",
+    "switchToLight": "切换到浅色模式",
+    "switchToDark": "切换到深色模式"
+  },
+  "suggestions": {
+    "weather": {
+      "label": "天气",
+      "prompt": "今天天气怎么样？"
+    },
+    "code": {
+      "label": "代码",
+      "prompt": "帮我写一个函数，用来"
+    },
+    "write": {
+      "label": "写作",
+      "prompt": "帮我写"
+    },
+    "analyze": {
+      "label": "分析",
+      "prompt": "分析以下数据："
+    },
+    "brainstorm": {
+      "label": "头脑风暴",
+      "prompt": "帮我头脑风暴，想想关于以下内容的点子："
+    }
+  },
+  "welcome": {
+    "title": "HeyOpen.",
+    "subtitle": "私密的多模型 AI 体验，无需账号即可开始。"
+  },
+  "errors": {
+    "creditsNeededGenerate": "额度不足，无法生成。"
+  },
+  "voiceChat": {
+    "status": {
+      "connecting": "连接中…",
+      "listening": "正在聆听…",
+      "transcribing": "转写中…",
+      "thinking": "思考中…",
+      "speaking": "正在说话…"
+    },
+    "label": "语音聊天",
+    "stopped": "语音聊天已停止",
+    "retry": "重试",
+    "hint": "随时开口即可打断，点击 ✕ 结束。"
+  },
+  "widgets": {
+    "alert": {
+      "info": "提示",
+      "success": "成功",
+      "warning": "警告",
+      "error": "错误"
+    },
+    "titles": {
+      "news": "新闻",
+      "searchResults": "搜索结果",
+      "products": "商品",
+      "restaurants": "餐厅",
+      "hotels": "酒店",
+      "vehicles": "车辆",
+      "chart": "图表",
+      "weather": "天气",
+      "markets": "市场",
+      "location": "位置",
+      "places": "地点",
+      "diagram": "示意图",
+      "checklist": "清单",
+      "schedule": "日程",
+      "terminal": "终端",
+      "toolResult": "工具结果",
+      "audio": "音频",
+      "calculation": "计算",
+      "form": "表单",
+      "list": "列表",
+      "timeline": "时间线",
+      "table": "表格",
+      "comparison": "对比",
+      "structure": "结构",
+      "dataPreview": "数据预览",
+      "time": "时间",
+      "confirm": "确认"
+    },
+    "chart": {
+      "droppedSeries_one": "另有 {{count}} 个数据系列未显示",
+      "droppedSeries_other": "另有 {{count}} 个数据系列未显示",
+      "downloaded": {
+        "aria": "图表已下载",
+        "title": "已下载"
+      },
+      "download": {
+        "aria": "将图表下载为 PNG",
+        "title": "下载图表"
+      },
+      "showChart": "显示图表",
+      "showTable": "以表格显示",
+      "table": {
+        "item": "项目",
+        "value": "数值"
+      },
+      "ariaWithTitle": "{{type}}图：{{title}}",
+      "aria": "{{type}}图",
+      "xAxis": "X 轴",
+      "yAxis": "Y 轴"
+    },
+    "weather": {
+      "fetching": "正在获取当前天气…",
+      "feelsLike": "体感温度",
+      "humidity": "湿度",
+      "wind": "风力",
+      "precipitation": "降水量"
+    },
+    "map": {
+      "openInMaps": "在地图中打开",
+      "openPlace": "在 Google 地图中打开{{name}}",
+      "openArea": "打开地图区域"
+    },
+    "location": {
+      "hours": "营业时间",
+      "phone": "电话",
+      "category": "类别"
+    },
+    "document": {
+      "pages": "{{pages}} 页"
+    },
+    "unsourced": "未经验证。以下信息由助手提供，可能已过时或不准确。",
+    "checklist": {
+      "progress": "已完成 {{completed}}/{{total}}"
+    },
+    "calendar": {
+      "eventCount_one": "{{count}} 个日程",
+      "eventCount_other": "{{count}} 个日程"
+    },
+    "terminal": {
+      "exited": "已退出 {{code}}"
+    },
+    "audio": {
+      "unsupported": "您的浏览器不支持此音频格式。"
+    },
+    "calculator": {
+      "total": "总计"
+    },
+    "form": {
+      "copied": "已复制，粘贴即可发送",
+      "copyAnswers": "复制答案",
+      "hint": "您的答案已复制到剪贴板，可粘贴到下一条消息中。"
+    },
+    "table": {
+      "sortBy": "按{{column}}排序"
+    },
+    "preview": {
+      "label": "预览",
+      "rowCount_one": "{{count}} 行",
+      "rowCount_other": "{{count}} 行",
+      "truncated": "共 {{total}} 行，仅显示前 50 行。"
+    },
+    "confirm": {
+      "yes": "是",
+      "no": "否",
+      "copied": "已复制“{{choice}}”，作为下一条消息发送即可回答。",
+      "hint": "你的选择已复制到剪贴板，可作为下一条消息发送。"
+    },
+    "videoSuggestion": {
+      "generated": "视频已生成",
+      "generating": "生成中…",
+      "generate": "生成视频",
+      "signIn": "登录"
+    },
+    "frame": {
+      "copyData": "复制数据"
+    },
+    "skeleton": {
+      "table": "表格",
+      "comparison": "对比",
+      "list": "列表",
+      "timeline": "时间线",
+      "tree": "树状图",
+      "preview": "预览",
+      "chart": "图表",
+      "stats": "统计",
+      "markets": "行情",
+      "weather": "天气",
+      "news": "新闻",
+      "results": "结果",
+      "places": "地点",
+      "map": "地图",
+      "products": "商品",
+      "restaurants": "餐厅",
+      "hotels": "酒店",
+      "vehicles": "车辆",
+      "terminal": "终端",
+      "toolResult": "工具结果",
+      "diagram": "示意图",
+      "audio": "音频",
+      "document": "文档",
+      "profile": "个人资料",
+      "link": "链接",
+      "checklist": "清单",
+      "schedule": "日程",
+      "calculation": "计算",
+      "form": "表单",
+      "confirm": "确认",
+      "time": "时间",
+      "alert": "提醒",
+      "loading": "加载中",
+      "titleLoading": "{{title}}加载中"
+    },
+    "cards": {
+      "resultCount_one": "{{count}} 条结果",
+      "resultCount_other": "{{count}} 条结果"
+    },
+    "tree": {
+      "items_one": "{{count}} 项",
+      "items_other": "{{count}} 项",
+      "keys_one": "{{count}} 个键",
+      "keys_other": "{{count}} 个键"
+    }
+  },
+  "workTrace": {
+    "summary_one": "已工作 {{duration}} · {{count}} 个步骤",
+    "summary_other": "已工作 {{duration}} · {{count}} 个步骤",
+    "thought": "已思考",
+    "calculated": "已计算 {{expression}}",
+    "checkedTime": "已查看时间",
+    "used": "已使用 {{name}}"
+  },
+  "audio": {
+    "voicePickerPending": {
+      "label": "语音选择即将推出",
+      "title": "该模型可朗读文本，但快速聊天暂不支持选择语音。请改用工具画布中的文字转语音。"
+    },
+    "transcription": {
+      "placeholder": "添加或录制音频以转录…",
+      "hintPlaceholder": "提示词有助于提高准确度，如人名、术语（可选）",
+      "attachLabel": "添加音频",
+      "attachTitle": "添加要转录的音频文件"
+    },
+    "speech": {
+      "placeholder": "输入要朗读的文字…",
+      "attachLabel": "添加文件",
+      "attachTitle": "添加文件"
+    }
+  },
+  "generationOptions": {
+    "imageCount": "{{count}} 张图片"
+  },
+  "visibility": {
+    "incognito": {
+      "description": "模型提供方可能会保留你的提示词数据，但这些数据不会与你的身份关联。",
+      "label": "隐身"
+    },
+    "tee": {
+      "description": "提示词在安全的可信执行环境（TEE）中处理，模型提供方无法访问你的数据。"
+    },
+    "anonymous": {
+      "description": "你的请求将不附带任何账号或身份信息发送给提供方。",
+      "label": "匿名"
+    },
+    "web": {
+      "description": "该模型可以搜索网络，因此你的部分提示词可能会分享给搜索提供方。",
+      "label": "网络"
+    },
+    "uncensored": {
+      "description": "该模型几乎不做内容过滤，回复可能包含露骨或冒犯性内容。",
+      "label": "无审查"
+    },
+    "vision": {
+      "label": "视觉"
+    },
+    "all": "全部模型"
+  },
+  "modes": {
+    "lazy": {
+      "label": "省钱",
+      "description": "优先选择最便宜的提供方。"
+    },
+    "mid": {
+      "label": "均衡",
+      "description": "兼顾速度与成本。"
+    },
+    "boost": {
+      "label": "加速",
+      "description": "优先选择最快的提供方。"
+    }
+  },
+  "attachments": {
+    "readFailed": "无法读取该文件。",
+    "imageNotAccepted": "该模型不支持图片。请选择支持图片的模型，或移除附件。",
+    "notVideo": "{{name}} 不是视频。该模型用于编辑视频，请附上 .mp4、.webm 或 .mov 文件。",
+    "thatFile": "该文件",
+    "videoTooLarge": "该视频大小为 {{size}}，上限为 {{limit}}MB。请裁剪或以较低分辨率导出后重新附上。"
+  },
+  "guestLimit": {
+    "fallback": "你今天的请求次数已达上限。请明天再试，或创建账号以获得更高的每日请求上限。",
+    "scope": {
+      "guest": "（访客）",
+      "plan": "（{{plan}} 套餐）",
+      "currentPlan": "当前"
+    },
+    "reached": "你今天的请求次数已达上限{{scope}}（{{perDay}} 次/天）。请明天再试，或创建账号以获得更高的每日请求上限。",
+    "credits": "你已用完全部免费访客额度。请登录或创建账户以继续聊天。",
+    "insufficient": "你的免费访客积分不足以完成此请求。请登录或创建账户以继续聊天。"
+  },
+  "media": {
+    "shareTitle": "由 OpenLedger 生成"
+  },
+  "modelLock": {
+    "freeModelFallback": "免费模型",
+    "guest": "升级订阅即可使用该模型。如需免费聊天，请选择 {{model}}。",
+    "upgrade": "升级订阅即可使用该模型。如需免费聊天，请选择 Auto 模型。",
+    "action": {
+      "signUp": "注册"
+    }
+  },
+  "requiredInput": {
+    "video": "此视频转视频模型需要视频。请上传视频后继续。",
+    "imageForVideo": "此模型需要输入图片。请上传图片以开始生成视频。",
+    "image": "此模型需要输入图片。请上传图片以开始。"
+  },
+  "stages": {
+    "routing": "正在路由你的请求",
+    "thinking": "思考中",
+    "slow": "仍在思考",
+    "writing": "正在撰写回答",
+    "searching": "正在搜索网络",
+    "searched": "已搜索网络",
+    "waiting": "等待中…",
+    "reasoning": "推理中",
+    "image": "正在生成图片…",
+    "video": "正在生成视频…",
+    "tool": {
+      "calculating": "计算中",
+      "checkingTime": "正在查看时间",
+      "using": "正在使用 {{name}}"
+    },
+    "reading_one": "正在阅读 {{count}} 个来源",
+    "reading_other": "正在阅读 {{count}} 个来源",
+    "searchedFor": "已搜索“{{query}}”",
+    "calculatedExpr": "已计算 {{expression}}",
+    "calculated": "已计算",
+    "checkedTime": "已查看时间",
+    "used": "已使用 {{name}}",
+    "sourceCount_one": "{{count}} 个来源",
+    "sourceCount_other": "{{count}} 个来源"
+  },
+  "voice": {
+    "errors": {
+      "micBlocked": "麦克风权限已被禁用。请在浏览器设置中允许使用麦克风，以使用语音聊天。",
+      "noMic": "未检测到麦克风。请连接麦克风后重试。",
+      "micBusy": "麦克风正被其他应用占用。请关闭该应用后重试。",
+      "startFailed": "无法启动语音聊天，请重试。",
+      "transcribeFailed": "无法转写这段语音。",
+      "network": "语音聊天时出现网络问题。",
+      "unsupported": "此浏览器不支持语音聊天。"
+    }
+  },
+  "e2ee": {
+    "unverified": "无法验证 E2EE 模型。",
+    "hardwareUnverified": "无法验证 E2EE 模型的硬件，因此未发送任何内容。"
+  },
+  "memory": {
+    "errors": {
+      "signIn": "登录后即可使用记忆。",
+      "unsupportedFile": "不支持的文件类型。请上传 PDF、.txt 或 .md 文件。",
+      "fileTooLarge": "文件过大（{{size}} MB），最大支持 {{max}} MB。",
+      "noText": "该文件中未找到可读取的文本。",
+      "embedFailed": "无法嵌入该文件的内容。"
+    }
+  },
+  "toolsHub": {
+    "ask": {
+      "kicker": "向 HeyOpen 提问"
+    }
+  },
+  "mediaCost": {
+    "cancel": "取消",
+    "unknown": "暂无此项的价格，你仍可继续生成。",
+    "autoApprove": "低于 {{amount}} 时不再询问",
+    "title": "确认生成",
+    "leftAfter": "此次之后剩余 {{amount}}",
+    "generateVideo": "生成视频",
+    "generateImage": "生成图片",
+    "checking": "正在查询价格…",
+    "priceUnknown": "暂无价格",
+    "aboutUpTo": "约 {{price}} · 最高 {{max}}",
+    "about": "约 {{price}}",
+    "images_one": "{{count}} 张图片",
+    "images_other": "{{count}} 张图片",
+    "seconds_one": "{{count}} 秒",
+    "seconds_other": "{{count}} 秒",
+    "generateImages": "生成图片"
+  },
+  "backgroundAnswer": {
+    "pending": "回答仍在生成中，完成后会显示在这里。"
+  },
+  "videoFailureNote": {
+    "refund": "此视频生成失败。如已扣除积分，将发起退款。",
+    "notCharged": "此视频生成失败，未对你扣费。"
+  },
+  "matureConsent": {
+    "thisModel": "此模型",
+    "pro": {
+      "title": "成人内容需要 Pro",
+      "body": "无审查模型包含在 Pro 方案中。",
+      "viewPlans": "查看方案"
+    },
+    "notNow": "暂不",
+    "turnOn": {
+      "title": "开启成人内容？",
+      "body": "{{model}} 可提供未经过滤的回答、图片和视频。开启成人内容后即可使用。你可随时在“设置”→“隐私”中关闭。",
+      "confirm": "开启"
+    },
+    "saveFailed": "保存失败，请重试。",
+    "under18": "成人内容仅限 18 岁及以上用户使用。"
+  },
+  "generationCard": {
+    "video": "视频",
+    "image": "图片",
+    "chat": "聊天",
+    "notEnough": "额度不足"
+  }
+}

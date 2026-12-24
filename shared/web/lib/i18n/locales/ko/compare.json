@@ -1,0 +1,134 @@
+{
+  "picker": {
+    "needsMore": "계속하려면 모델을 {{n}}개 이상 선택해 주세요.",
+    "kind": {
+      "aria": "비교할 항목",
+      "text": "텍스트",
+      "image": "이미지"
+    },
+    "countOfMax": "{{max}}개 중 {{n}}개 선택됨",
+    "noJudgeForImage": "이미지 비교에서는 심사 모델을 사용할 수 없어요.",
+    "columns": {
+      "model": "모델",
+      "judgeTip": "심사 모델이 각 답변을 평가하고 가장 좋은 답변을 골라 종합 요약을 만들어요.",
+      "judge": "심사",
+      "compareTip": "최대 {{max}}개 모델을 선택해 답변을 나란히 비교해 보세요.",
+      "useInCompare": "비교에 사용",
+      "compare": "비교"
+    },
+    "footer": {
+      "judgeModel": "심사 모델",
+      "none": "없음",
+      "modelsInCompare": "비교할 모델",
+      "selected": "{{n}}개 선택됨",
+      "start": "비교 시작"
+    },
+    "removeJudge": "심사 모델 해제",
+    "row": {
+      "remove": "{{model}} 제거",
+      "add": "{{model}}을(를) 비교에 추가",
+      "needsAge": "Pro 플랜에서 성인 콘텐츠를 켜야 해요",
+      "needsAgeAria": "{{model}}은(는) Pro 플랜에서 성인 콘텐츠를 켜야 해요"
+    },
+    "judge": {
+      "blockedTip": "이미 비교에 포함됨 — 다른 심사 모델을 선택해 주세요",
+      "setTip": "심사 모델로 지정",
+      "isJudgeAria": "{{model}}은(는) 심사 모델이에요",
+      "blockedAria": "{{model}}은(는) 비교에 포함되어 있어 심사 모델로 지정할 수 없어요",
+      "setAria": "{{model}}을(를) 심사 모델로 지정"
+    },
+    "trigger": {
+      "title": "이번 비교에 사용할 모델 선택",
+      "count_one": "모델 {{count}}개",
+      "count_other": "모델 {{count}}개",
+      "empty": "모델 선택"
+    }
+  },
+  "screen": {
+    "planNotice": "비교는 Pro 플랜 이상에 포함돼 있어요. 모델을 비교하려면 업그레이드하세요.",
+    "signIn": {
+      "title": "비교를 사용하려면 로그인하세요",
+      "body": "비교는 Pro 플랜 이상 회원이 사용할 수 있어요.",
+      "action": "로그인"
+    },
+    "placeholder": {
+      "needsPro": "비교는 Pro 플랜이 필요해요",
+      "contextLimited": "새 대화를 시작해 계속하세요",
+      "expanded": "비교 모드에 긴 질문을 해보세요…  (Enter는 줄바꿈, Ctrl+Enter 또는 Mac에서 ⌘+Enter는 전송이에요.)",
+      "default": "비교 모드에 질문해 보세요…"
+    },
+    "inputAria": "비교 모드에 질문하기",
+    "mode": "비교 모드",
+    "backToChat": "일반 채팅으로 돌아가기",
+    "stopRecording": "녹음 중지",
+    "voiceInput": "음성 입력",
+    "stopAll": "모두 중지",
+    "send": "보내기",
+    "checkingPlan": "플랜 확인 중…",
+    "loading": "로딩 중…",
+    "hero": {
+      "title": "여러 모델, 하나의 결론",
+      "body": "여러 모델의 답변을 비교해 보세요. 심사 모델이 결과를 평가하고 가장 좋은 인사이트를 하나로 모아 줘요."
+    },
+    "jumpToLatest": "최신으로 이동",
+    "notEnoughCredits": "이번 비교에 최대 {{required}}이(가) 필요할 수 있어 남은 크레딧보다 {{shortfall}} 부족해요. 모델을 빼거나 크레딧을 충전하고 계속하세요.",
+    "viewPlans": "플랜 보기"
+  },
+  "turn": {
+    "member": {
+      "aria": "{{model}} 답변",
+      "judgesPick": "심사 모델의 선택",
+      "answering": "답변 중",
+      "failed": "실패",
+      "stop": "{{model}} 중지",
+      "regenerate": "{{model}} 다시 생성",
+      "copy": "{{model}}의 답변 복사",
+      "viewImage": "{{model}}의 이미지 크게 보기",
+      "expand": "{{model}}의 답변 펼치기",
+      "collapseImage": "{{model}}의 이미지 크게 보기 닫기",
+      "collapse": "{{model}}의 답변 접기",
+      "imageAlt": "{{model}} 결과"
+    },
+    "openImage": "이미지 크게 보기",
+    "judge": {
+      "judging": "심사 중",
+      "stop": "심사 중지",
+      "rerun": "심사 다시 실행",
+      "combined": "종합 답변",
+      "copyCombined": "종합 답변 복사",
+      "expandCombined": "종합 답변 펼치기",
+      "collapseCombined": "종합 답변 접기",
+      "incomplete": "심사 모델이 검토를 완료하지 못했어요.",
+      "winner": "우승:",
+      "analysis": "심사 모델의 분석",
+      "copyAnalysis": "심사 모델의 분석 복사",
+      "expandAnalysis": "심사 모델의 분석 펼치기",
+      "collapseAnalysis": "심사 모델의 분석 접기"
+    }
+  },
+  "run": {
+    "errors": {
+      "noImage": "이 모델이 이미지를 생성하지 않았어요.",
+      "noAnswer": "이 모델이 답변을 보내지 않았어요.",
+      "requestFailed": "요청에 실패했어요."
+    },
+    "stopped": "중지됨",
+    "judge": {
+      "noAnswers": "답변한 모델이 없어서 심사할 수 없어요.",
+      "oneAnswer": "응답한 모델이 하나뿐이라 비교할 수 없어요.",
+      "empty": "심사 모델이 아무 결과도 보내지 않았어요.",
+      "failed": "심사에 실패했어요."
+    }
+  },
+  "category": {
+    "wantUncensored": "무검열 모델을 선택해 주세요. 비교 모드에서는 모든 모델이 같은 카테고리여야 해요.",
+    "wantNormal": "일반 모델을 선택해 주세요. 비교 모드에서는 모든 모델이 같은 카테고리여야 해요."
+  },
+  "stream": {
+    "errors": {
+      "requestFailedStatus": "요청에 실패했어요. ({{status}})",
+      "empty": "응답이 비어 있어요.",
+      "incomplete": "모델이 답변을 완료하지 못했어요."
+    }
+  }
+}

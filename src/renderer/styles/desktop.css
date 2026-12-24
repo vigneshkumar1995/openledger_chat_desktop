@@ -1,0 +1,33 @@
+/* The web app gets these from next/font. The fonts ship with the app, so they work offline. */
+:root {
+  --font-geist: "Geist Variable";
+  --font-fraunces: "Fraunces Variable";
+  --font-roboto-mono: "Roboto Mono Variable";
+  /* Korean, Japanese and Chinese: every supported OS ships a good system face. */
+  --font-noto-kr: "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans CJK KR", "Noto Sans KR";
+  --font-noto-jp: "Hiragino Sans", "Yu Gothic UI", "Noto Sans CJK JP", "Noto Sans JP";
+  --font-noto-sc: "PingFang SC", "Microsoft YaHei UI", "Noto Sans CJK SC", "Noto Sans SC";
+  --font-geist-cyrillic: "Geist Variable";
+}
+
+/* A window is not a page: no rubber-band scroll, and chrome text does not select. */
+html,
+body {
+  overflow: hidden;
+  overscroll-behavior: none;
+}
+aside,
+nav,
+button {
+  user-select: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

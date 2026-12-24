@@ -1,0 +1,2 @@
+/* Keyframes for components/marketing/lp-kit.jsx (the landing's eyebrow ping). */
+@keyframes lpk-ping { 0% { box-shadow: 0 0 0 0 rgba(249,115,22,.5); } 70%, 100% { box-shadow: 0 0 0 8px rgba(249,115,22,0); } }

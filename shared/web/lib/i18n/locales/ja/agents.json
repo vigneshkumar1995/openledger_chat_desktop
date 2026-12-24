@@ -1,0 +1,3464 @@
+{
+  "marketplace": {
+    "eyebrow": "マーケットプレイス",
+    "title": "すべてのエージェントを、ここに。",
+    "subtitle": "専門特化したAIエージェントを探して、機能を確認し、目的に合ったエージェントをすぐに起動できます。",
+    "loading": "エージェントを読み込み中…",
+    "error": {
+      "title": "エージェントを読み込めませんでした",
+      "detail": "マーケットプレイスの取得中に問題が発生しました。しばらくしてからもう一度お試しください。"
+    },
+    "empty": {
+      "title": "エージェントはまだありません",
+      "detail": "公開されたエージェントがここに表示されます。"
+    },
+    "card": {
+      "by": "作成者: {{author}}"
+    }
+  },
+  "screen": {
+    "video": {
+      "sourceGone": "この動画の元画像は利用できなくなりました。もう一度画像を添付して、動画を依頼してください。"
+    },
+    "off": {
+      "title": "エージェントチャットは一時休止中です",
+      "body": "新しいエージェントチャットは現在オフになっています。",
+      "openChat": "チャットを開く",
+      "classic": "従来のエージェントチャットを使う"
+    },
+    "signIn": {
+      "title": "エージェントチャットを使うにはログインしてください",
+      "openApp": "heyOpenを開いてログイン",
+      "button": "ログイン",
+      "body": "エージェントチャットを使うには、ログインするか無料アカウントを作成してください。"
+    },
+    "pro": {
+      "title": "エージェントチャットはProの機能です",
+      "body": "エージェントチャットは、Pro以上のプランのメンバーがご利用いただけます。",
+      "viewPlans": "プランを見る"
+    },
+    "header": {
+      "openTab": "タブで開く"
+    },
+    "home": {
+      "projectTitle": "{{project}}で新しいチャット",
+      "temporary": "一時チャット:内容は保存されません。",
+      "subtitle": "一度聞くだけ。エージェントが調べて、作って、やり遂げます。"
+    },
+    "soul": {
+      "placeholder": "{{name}}にメッセージ…",
+      "allSouls": "すべてのソウル",
+      "about": "{{name}}について"
+    },
+    "loading": "読み込み中…",
+    "error": {
+      "driverNotAllowed": "このモデルはこの会話では回答できません。別のモデルを選んでください。",
+      "matureOn": "成人向けコンテンツをオンにする",
+      "viewPlans": "プランを見る",
+      "dismiss": "閉じる"
+    },
+    "laneNoticeText": "このチャットはフィルターなしでした。フィルターなしで続けるには、プライバシー設定で成人向けコンテンツをオンにしてください。",
+    "laneNoticeOpen": "プライバシーを開く",
+    "page": {
+      "askSelection": "選択したテキストについて質問…",
+      "askPage": "このページについて質問…",
+      "remove": "ページを削除"
+    },
+    "footnote": {
+      "hostedModels": "エージェントチャットはホスト型モデルを使用するため、プライバシーレベルの設定は適用されません。",
+      "souls": "ソウルはAIキャラクターで、実在の人物ではありません。"
+    },
+    "soulSoon": {
+      "title": "近日公開",
+      "bodyNamed": "{{name}}はまだチャットできません。",
+      "body": "このSoulはまだチャットできません。",
+      "browse": "Soulを見る"
+    }
+  },
+  "allowanceNotice": {
+    "viewPlans": "プランを見る"
+  },
+  "answerFooter": {
+    "readAloudFailed": "読み上げできませんでした。",
+    "unfiltered": "Unfiltered",
+    "stopReadAloud": "読み上げを停止",
+    "readAloud": "読み上げ",
+    "retryUnfiltered": "Unfilteredで再試行",
+    "retryingUnfiltered": "Unfilteredで再試行中…",
+    "refusal": {
+      "policy": "このリクエストはコンテンツポリシーにより許可されていないため、回答できません。",
+      "childSafety": "児童の安全に関するポリシーにより、ブロックされました。"
+    },
+    "followups": {
+      "aria": "おすすめのフォローアップ",
+      "heading": "次の質問"
+    },
+    "translate": {
+      "aria": "翻訳先",
+      "option": "翻訳"
+    },
+    "rewrite": "書き直す",
+    "create": {
+      "menu": "作成",
+      "image": "この回答から画像を作成",
+      "video": "この回答から動画を作成"
+    },
+    "tryAnother": "別の回答を試す",
+    "matureOff": {
+      "signIn": "ログイン",
+      "turnOn": "成人向けコンテンツをオンにする",
+      "bodyGuest": "ログインすると成人向けコンテンツをオンにして、Unfilteredで再試行できます。",
+      "body": "オンにすると、Unfilteredで再試行できます。",
+      "bodyPlain": "プライバシー設定で成人向けコンテンツをオンにすると、Unfilteredで再試行できます。",
+      "title": "このリクエストでは成人向けコンテンツがオフになっています",
+      "upgrade": "アップグレード",
+      "bodyPro": "成人向けコンテンツはProプランの機能です。アップグレードしてオンにすると、Unfilteredで再試行できます。"
+    }
+  },
+  "assistantPicker": {
+    "button": {
+      "title": "アシスタントを選択",
+      "label": "アシスタント"
+    },
+    "list": {
+      "aria": "アシスタント"
+    },
+    "none": "アシスタントなし",
+    "loading": "読み込み中…",
+    "yours": "マイアシスタント",
+    "starters": "スターター",
+    "manage": "アシスタントを管理…"
+  },
+  "assistantsScreen": {
+    "error": {
+      "load": "アシスタントを読み込めませんでした。",
+      "delete": "アシスタントを削除できませんでした。"
+    },
+    "title": "アシスタント",
+    "subtitle": "独自の指示と機能を備えた、すぐに使えるヘルパーです。",
+    "new": "新規アシスタント",
+    "yours": "マイアシスタント",
+    "use": "使う",
+    "deleteAria": "{{name}}を削除",
+    "empty": "まだありません。下のスターターから始めるか、自分で作成しましょう。",
+    "starters": "スターター",
+    "customise": "カスタマイズ"
+  },
+  "assistantEditor": {
+    "error": {
+      "save": "アシスタントを保存できませんでした。もう一度お試しください。"
+    },
+    "title": {
+      "edit": "アシスタントを編集"
+    },
+    "emoji": "絵文字",
+    "name": "名前",
+    "description": {
+      "aria": "説明",
+      "placeholder": "何をサポートするか"
+    },
+    "instructions": {
+      "label": "指示",
+      "hint": "どのように振る舞うかを指定します。安全ルールは引き続き適用されます。"
+    },
+    "starters": {
+      "legend": "スタータープロンプト",
+      "item": "スターター{{n}}"
+    },
+    "abilities": {
+      "legend": "できること"
+    },
+    "deep": "Deepをオンにして開始",
+    "memory": "メモリーを使用"
+  },
+  "cards": {
+    "approval": {
+      "status": {
+        "approved": "承認済み",
+        "rejected": "却下",
+        "expired": "期限切れ"
+      },
+      "editField": "{{field}}を編集",
+      "showLess": "閉じる",
+      "showMore": "もっと見る",
+      "limitSaveFailed": "設定を保存できませんでした。今回のみ承認します。",
+      "title": "このステップを承認しますか？",
+      "newPrice": "新しい価格",
+      "estimatedCost": "見積もり費用",
+      "priceChanged": "変更により価格が{{price}}になりました。もう一度承認しますか？",
+      "newAmount": "新しい金額",
+      "prompt": "プロンプト",
+      "editPrompt": "プロンプトを編集",
+      "length": "長さ（秒）",
+      "editLength": "長さを編集",
+      "aspect": "アスペクト比",
+      "editAspect": "アスペクト比を編集",
+      "expired": "このリクエストは期限切れです。もう一度お試しください。",
+      "approving": "承認中…",
+      "approveWithChanges": "変更して承認",
+      "approveNewPrice": "新しい価格で承認",
+      "approve": "承認",
+      "rejecting": "却下中…",
+      "reject": "却下",
+      "dontAskUnder": "{{amount}}未満は今後確認しない",
+      "invalidInputs": "アプリでその入力は使用できません。内容を確認して、もう一度お試しください。",
+      "invalidEdits": "使用できない変更があります。メールアドレスと時刻を確認して、もう一度お試しください。",
+      "task": {
+        "started": "開始済み",
+        "notNow": "今はしない",
+        "title_one": "約{{count}}分かかります",
+        "title_other": "約{{count}}分かかります",
+        "starting": "開始中…",
+        "start": "開始"
+      },
+      "gone": "このリクエストは利用できなくなりました。もう一度依頼すると、新しいリクエストが届きます。"
+    },
+    "send": {
+      "wait": "現在の回答が完了するまでお待ちいただいてから送信してください。",
+      "notSent": "送信できませんでした。もう一度お試しください。"
+    },
+    "document": {
+      "unavailable": "このファイルは現在ご利用いただけません。しばらくしてからもう一度お試しください。",
+      "download": "{{format}}をダウンロード",
+      "title": "ドキュメント",
+      "pages_one": "{{count}}ページ",
+      "pages_other": "{{count}}ページ",
+      "outline": "アウトライン",
+      "spreadsheetTitle": "スプレッドシート"
+    },
+    "error": {
+      "overloaded": "エージェントは現在混み合っています。",
+      "threadBusy": "この会話は別の処理に応答中です。",
+      "userBusy": "実行中の処理が上限に達しています。",
+      "noAccess": "ご契約のプランではご利用いただけません。",
+      "agentUnavailable": "エージェントサービスに接続できません。",
+      "timeout": "時間がかかりすぎたため停止しました。",
+      "interrupted": "この実行は中断されました。",
+      "fatal": "この実行は失敗しました。",
+      "internal": "当社側で問題が発生しました。",
+      "noCredits": "クレジットが不足しています。"
+    },
+    "image": {
+      "photoActions": "写真のアクション",
+      "photo": "写真",
+      "newBackground": "新しい背景",
+      "newBackgroundPlaceholder": "例：夕暮れのゴールデンアワーの海辺",
+      "replaceBackground": "背景を置き換え",
+      "style": "スタイル…",
+      "animate": "動かす…",
+      "backToActions": "写真のアクションに戻る",
+      "pickStyle": "スタイルを選択",
+      "pickMotion": "動きを選択 · 動画は先に承認が必要です",
+      "good": "良い画像",
+      "bad": "イメージと違う",
+      "unsaved": "この画像はエンドツーエンド暗号化モデルで作成されたため、保存されていません。チャットを開いている間のみ表示されます。",
+      "altWithPrompt": "生成画像：{{prompt}}",
+      "alt": "生成画像",
+      "notSavedTitle": "エンドツーエンド暗号化モデルで作成：この開いているチャットにのみ表示され、履歴には保存されません。",
+      "notSaved": "未保存",
+      "editTitle": "@{{label}}を編集",
+      "useTitle": "メッセージで@{{label}}をタグ付け",
+      "use": "使用",
+      "onDevice": "このデバイス内",
+      "onDeviceTitle": "このブラウザーにのみ保存され、アカウントには保存されません。",
+      "temporaryTitle": "一時チャット：この画像は退出すると削除されます。",
+      "versions": "バージョン",
+      "original": "元の画像",
+      "version": "バージョン {{number}}",
+      "openInStudio": "スタジオで開く",
+      "missing": "この画像を保存できませんでした。",
+      "soulMissing": "画像が届きませんでした。まだ必要なら、もう一度頼んでください。",
+      "deviceMissing": "チャットが閉じられる前にこの画像がこの端末に届かなかったため、保存されませんでした。",
+      "temporaryMissing": "一時チャット：画像は退出すると保存されません。",
+      "unavailable": "この画像は利用できなくなりました",
+      "unavailableHint": "ライブラリから削除された可能性があります。"
+    },
+    "itinerary": {
+      "title": "旅行プラン",
+      "dayCount_one": "{{count}}日",
+      "dayCount_other": "{{count}}日間",
+      "days": "日程",
+      "day": "{{n}}日目",
+      "openStop": "{{name}}を開く",
+      "placesIn": "{{destination}}のスポット",
+      "places": "スポット",
+      "budget": "予算",
+      "total": "合計",
+      "packing": "持ち物",
+      "downloadAs": "{{format}}でダウンロード"
+    },
+    "mealPlan": {
+      "title": "食事プラン",
+      "dayCount_one": "{{count}}日",
+      "dayCount_other": "{{count}}日間",
+      "servings": "{{n}}人分",
+      "days": "日数",
+      "day": "{{n}}日目",
+      "minutes": "{{n}}分",
+      "calories": "{{n}} kcal",
+      "groceryList": "買い物リスト",
+      "copyList": "リストをコピー"
+    },
+    "memory": {
+      "failed": "うまくいきませんでした。もう一度お試しください。",
+      "unavailable": "ここではメモリーを利用できません。",
+      "removed": "メモリーから削除しました。",
+      "notSaved": "保存されませんでした。",
+      "saved": "メモリーに保存しました",
+      "kind": "メモリー",
+      "undo": "元に戻す",
+      "propose": "これをメモリーに保存しますか？",
+      "dismiss": "閉じる",
+      "replaces": "置き換え対象: {{text}}",
+      "updated": "メモリーを更新しました"
+    },
+    "plan": {
+      "title": "プラン"
+    },
+    "post": {
+      "imageAlt": "投稿用の画像",
+      "platforms": "プラットフォーム",
+      "option": "案{{n}}",
+      "characters": "{{n}}文字",
+      "tooLong": "· 文字数超過"
+    },
+    "quiz": {
+      "title": "練習クイズ",
+      "savedScore": "{{total}}問中{{correct}}問正解でした。",
+      "taken": "このクイズは受験済みです。",
+      "takeAgain": "もう一度受ける",
+      "score": "{{total}}問中{{correct}}問正解です。",
+      "allDone": "すべて完了しました。",
+      "shortPending_one": "記述式の回答があと{{count}}件、未チェックです。",
+      "shortPending_other": "記述式の回答があと{{count}}件、未チェックです。",
+      "toPractise": "復習ポイント：",
+      "practiseWeak": "苦手分野を練習",
+      "checkWritten": "記述式の回答をチェック",
+      "tryAgain": "もう一度試す",
+      "progress": "{{total}}問中{{n}}問目",
+      "choices": "選択肢",
+      "true": "正しい",
+      "false": "誤り",
+      "yourAnswer": "あなたの回答",
+      "writeAnswer": "回答を入力",
+      "correct": "正解です。",
+      "notQuite": "残念、不正解です。答えは{{answer}}です。",
+      "finish": "終了",
+      "seeScore": "スコアを見る"
+    },
+    "report": {
+      "downloadMarkdown": "Markdownでダウンロード",
+      "downloadHtml": "Webページとしてダウンロード",
+      "printTitle": "印刷またはPDFで保存",
+      "print": "印刷 / PDF",
+      "sources_one": "情報源（{{count}}）",
+      "sources_other": "ソース（{{count}}）"
+    },
+    "schedule": {
+      "whenWithNext": "{{when}} · 次回：{{next}}",
+      "failed": "うまくいきませんでした。もう一度お試しください。",
+      "deleteFailed": "削除できませんでした。もう一度お試しください。",
+      "noLonger": "スケジュールは解除されました。",
+      "deleted": "「{{title}}」を削除しました。",
+      "undo": "元に戻す",
+      "resume": "再開",
+      "pause": "一時停止",
+      "editTime": "時間を編集"
+    },
+    "scheduleList": {
+      "title": "リマインダーとタスク",
+      "empty": "予定はまだありません",
+      "manage": "管理",
+      "task": "タスク",
+      "reminder": "リマインダー"
+    },
+    "slides": {
+      "title": "プレゼンテーション",
+      "count_one": "{{count}}枚のスライド",
+      "count_other": "{{count}}枚のスライド",
+      "aria": "スライド",
+      "more": "他{{n}}件"
+    },
+    "sources": {
+      "title": "ソース"
+    },
+    "videoProposal": {
+      "expired": "動画の生成に時間がかかり、期限切れになりました。もう一度お試しください。",
+      "cancelled": "動画はキャンセルされました。",
+      "failed": "動画の生成に失敗しました。",
+      "chips": {
+        "audio": "音声",
+        "aria": "動画の設定",
+        "edited": "編集済み · {{value}}",
+        "editedOnly": "編集済み"
+      },
+      "editAria": "動画を編集",
+      "edit": {
+        "title": "動画を編集",
+        "prompt": "プロンプト",
+        "duration": "長さ",
+        "seconds": "{{n}}秒",
+        "aspect": "アスペクト比",
+        "resolution": "解像度",
+        "price": "料金: <b>{{price}}</b>",
+        "secondsShort": "{{n}} 秒",
+        "switched": "{{value}} のため {{model}} に切り替えました",
+        "topsOut": "{{model}} の上限は {{value}} です",
+        "notOffered": "{{model}} は {{wanted}} に対応していないため、{{value}} に設定しました"
+      },
+      "gone": "この動画は利用できなくなりました。",
+      "notStarted": "動画を開始できませんでした。",
+      "refused": "この説明では動画を作成できません。内容を変更してお試しください。",
+      "ready": "完了",
+      "skipped": "スキップ済み",
+      "alreadyStarting": "すでに開始しています…",
+      "started": "動画の生成を開始しました。完成するとアセットライブラリに表示されます。",
+      "tryAnotherModel": "別のモデルを試す",
+      "tryAgain": "もう一度試す",
+      "tryingAnother": "別のモデルを試しています…",
+      "fallback": {
+        "making": "{{wanted}} が利用できなかったため、{{model}} で作成しています",
+        "made": "{{wanted}} が利用できなかったため、{{model}} で作成しました"
+      },
+      "loadFailed": "動画を読み込めませんでした。",
+      "loadRetry": "再試行",
+      "loadRetrying": "動画を準備しています…",
+      "generateVideo": "動画を生成",
+      "lapsed": {
+        "expired": "この動画の提案は期限切れです。もう一度依頼すると新しい提案が届きます。料金は発生していません。",
+        "missing": "この動画カードはもう開始できません。もう一度依頼すると新しいカードが届きます。料金は発生していません。"
+      }
+    },
+    "credits": {
+      "notEnough": "クレジットが不足しています",
+      "topUp": "チャージ",
+      "upgrade": "アップグレード",
+      "upgradeHint": "続けるにはプランをアップグレードしてください。",
+      "topUpHint": "続けるにはクレジットをチャージしてください。",
+      "renewHint": "月間クレジットはプランの更新時に補充されます。今すぐアップグレードして続けましょう。"
+    },
+    "askAgain": "もう一度依頼する",
+    "audio": {
+      "op": {
+        "speech": "音声",
+        "music": "音楽",
+        "podcast": "ポッドキャスト"
+      },
+      "title": "オーディオ",
+      "download": "ダウンロード",
+      "voiceOver": "ナレーションに使う",
+      "openInStudio": "スタジオで開く"
+    },
+    "mediaJob": {
+      "startFailed": "開始できませんでした。もう一度お試しください。",
+      "quoteFailed": "料金を算出できませんでした。もう一度お試しください。",
+      "stopFailed": "停止できませんでした。もう一度お試しください。",
+      "ready": "完了",
+      "skipped": "スキップ済み",
+      "stopped": "停止済み",
+      "thisCosts": "必要な料金:",
+      "smallAmount": "わずかな金額",
+      "atMost": "(最大{{price}})",
+      "notCharged": "開始するまで料金は発生しません。",
+      "requote": "提案時から料金が変わりました。新しい料金で進めるには、もう一度開始してください。",
+      "starting": "開始中…",
+      "started": "開始しました。完了するとライブラリに表示されます。",
+      "skip": "スキップ",
+      "start": "開始",
+      "stop": "停止",
+      "openInStudio": "スタジオで開く"
+    },
+    "panel": {
+      "sent": "送信済み",
+      "fillIn": "{{fields}}を入力してください。",
+      "send": "送信"
+    },
+    "diagram": {
+      "kind": {
+        "flowchart": "フローチャート",
+        "orgChart": "組織図",
+        "mindMap": "マインドマップ",
+        "sankey": "フロー図"
+      },
+      "showDiagram": "図を表示",
+      "showAsText": "テキストで表示"
+    },
+    "verdict": {
+      "claim": "主張：",
+      "sources": "情報源"
+    },
+    "sheet": {
+      "unavailable": "このファイルは現在利用できません。しばらくしてからもう一度お試しください。",
+      "untitled": "スプレッドシート",
+      "tabs_one": "{{count}}個のタブ：{{names}}",
+      "tabs_other": "{{count}}個のタブ：{{names}}",
+      "errorCells_one": "{{count}}個のセルにエラーがあります：{{cells}}",
+      "errorCells_other": "{{count}}個のセルにエラーがあります：{{cells}}",
+      "droppedCharts_one": "セルからグラフを描画できなかったため、除外しました：{{charts}}",
+      "droppedCharts_other": "{{count}}個のグラフをセルから描画できなかったため、除外しました：{{charts}}",
+      "openInSheets": "スプレッドシートで開く",
+      "download": "{{format}}をダウンロード"
+    }
+  },
+  "composer": {
+    "mode": {
+      "synced": {
+        "label": "同期済み",
+        "hint": "アカウントに保存され、どのデバイスでも見られます。"
+      },
+      "device": {
+        "label": "このデバイス",
+        "hint": "このブラウザにのみ保存。回答は当社サーバーを経由します。"
+      },
+      "temporary": {
+        "label": "一時的",
+        "hint": "何も保存されません。離れると消えます。"
+      }
+    },
+    "notice": {
+      "maxImages": "1回のメッセージで追加できる新しい画像は最大{{max}}枚です。",
+      "syncedOnly": "ファイルを追加できるのは同期済みのチャットのみです。このチャットの内容はアップロードされません。",
+      "duplicates_one": "そのファイルはすでに添付されています。",
+      "duplicates_other": "それらのうち{{count}}件のファイルはすでに添付されています。",
+      "imagesLeftOut_one": "1回のメッセージで追加できる新しい画像は最大{{max}}枚です。1枚は除外されました。",
+      "imagesLeftOut_other": "1回のメッセージで追加できる新しい画像は最大{{max}}枚です。{{count}}枚は除外されました。",
+      "filesLeftOut_one": "1回のメッセージで添付できるファイルは最大{{max}}件です。1件は除外されました。",
+      "filesLeftOut_other": "1回のメッセージで添付できるファイルは最大{{max}}件です。{{count}}件は除外されました。",
+      "templateNeedsPhoto": "このテンプレートには写真が必要です。写真を添付して続行してください。",
+      "tooLong": "メッセージが長すぎて送信できません。{{max}}文字以内にしてください（現在{{length}}文字）。",
+      "templateNeedsPhotoOrTag": "このテンプレートには写真が必要です。写真を添付するか、@でタグ付けしてください。",
+      "improveTooLong": "プロンプトが長すぎて改善できません。{{max}}文字以内にしてください。",
+      "alreadyGood": "このプロンプトはすでに十分わかりやすい内容です。",
+      "improveFailed": "プロンプトを改善できませんでした。",
+      "more": "ほか{{extra}}件。",
+      "textTooLong": "{{name}}は長すぎて添付できません。ファイルは{{max}}文字以内にしてください。",
+      "textEmpty": "{{name}}は空です。",
+      "textUnreadable": "{{name}}を読み込めませんでした。",
+      "textLimit": "1回のメッセージで添付できるテキストファイルは最大{{files}}件、合計{{chars}}文字までです。一部は除外されました。"
+    },
+    "libraryImage": "ライブラリの画像",
+    "removeTemplate": {
+      "aria": "テンプレート「{{title}}」を削除"
+    },
+    "preparing": "準備中…",
+    "remove": {
+      "aria": "{{name}}を削除"
+    },
+    "untag": {
+      "aria": "@{{label}}のタグを解除"
+    },
+    "message": {
+      "aria": "メッセージ"
+    },
+    "placeholder": {
+      "withTags": "何でも聞いてください…（/ でプロンプト、@ で画像をタグ付け）",
+      "default": "何でも聞いてください…（/ でプロンプト）",
+      "soul": "何か話しかけてみて…"
+    },
+    "attach": {
+      "imagesOrFiles": "画像またはファイルを添付",
+      "image": "画像を添付"
+    },
+    "tagImage": "画像をタグ付け",
+    "templates": "テンプレート",
+    "deep": {
+      "title": "Deep：計画し、並行してリサーチし、執筆します",
+      "label": "Deep"
+    },
+    "chatMode": {
+      "aria": "チャットモード"
+    },
+    "undo": "元に戻す",
+    "improve": "プロンプトを改善",
+    "dictation": {
+      "stop": "音声入力を停止",
+      "start": "音声入力",
+      "error": {
+        "notAllowed": "マイクがブロックされています。音声入力するには、ブラウザのサイト設定で許可してください。",
+        "noMic": "マイクが見つかりませんでした。",
+        "noSpeech": "音声が聞き取れませんでした。マイクを押してから話して、もう一度お試しください。",
+        "unsupported": "このブラウザは音声入力に対応していません。",
+        "generic": "音声入力が停止しました。もう一度お試しください。"
+      }
+    },
+    "stop": "停止",
+    "send": "送信",
+    "checkingPlan": "プランを確認中…",
+    "threadFiles": {
+      "count_one": "このチャットに{{count}}件のファイル",
+      "count_other": "このチャットに{{count}}件のファイル"
+    }
+  },
+  "connectorBrowse": {
+    "errors": {
+      "more": "これ以上読み込めませんでした。もう一度お試しください。",
+      "add": "{{title}}を追加できませんでした。もう一度お試しください。",
+      "load": "コネクターを読み込めませんでした。もう一度お試しください。"
+    },
+    "unavailable": "参照機能はまだ利用できません。「カスタムコネクター」から、信頼できるサーバーを追加することはできます。",
+    "search": "コネクターを検索",
+    "categories": "カテゴリー",
+    "all": "すべて",
+    "loading": "読み込み中…",
+    "empty": "一致するコネクターがありません。別のキーワードでお試しください。",
+    "featured": "おすすめ",
+    "community": "コミュニティ",
+    "loadMore": "さらに読み込む",
+    "card": {
+      "keyInvalid": "アクセスキーが正しくないようです。",
+      "keyMissing": "追加するにはアクセスキーを貼り付けてください。",
+      "verified": "認証済み",
+      "unverified": "未認証",
+      "accessKey": "アクセスキー",
+      "added": "追加済み",
+      "adding": "追加中…",
+      "add": "追加"
+    }
+  },
+  "connectorSuggestion": {
+    "connect": "{{title}}を接続してここで使う",
+    "dismiss": {
+      "aria": "{{title}}を提案しない",
+      "title": "提案しない"
+    }
+  },
+  "connectorsScreen": {
+    "tabs": {
+      "connected": "接続済み",
+      "browse": "参照",
+      "aria": "コネクターの表示"
+    },
+    "state": {
+      "on": "接続済み",
+      "expired": "再接続が必要です",
+      "off": "未接続",
+      "soon": "近日公開"
+    },
+    "errors": {
+      "load": "コネクターを読み込めませんでした。もう一度お試しください。",
+      "connectGoogle": "Googleに接続できませんでした。もう一度お試しください。",
+      "disconnectGoogle": "Googleの接続を解除できませんでした。もう一度お試しください。",
+      "toggle": "設定を変更できませんでした。もう一度お試しください。",
+      "saveWallet": "アドレスを保存できませんでした。もう一度お試しください。",
+      "removeWallet": "アドレスを削除できませんでした。もう一度お試しください。",
+      "connectApp": "{{name}}に接続できませんでした。もう一度お試しください。",
+      "disconnectApp": "{{name}}の接続を解除できませんでした。もう一度お試しください。",
+      "addCustom": "サーバーを追加できませんでした。もう一度お試しください。",
+      "removeCustom": "サーバーを削除できませんでした。もう一度お試しください。"
+    },
+    "loading": "読み込み中…",
+    "unavailable": "現在ご利用いただけません。",
+    "confirm": {
+      "google": {
+        "title": "Googleの接続を解除しますか？",
+        "body": "アシスタントはメール、ドライブ、カレンダーを使用しなくなります。すでに保存された下書きや予定は、Googleアカウントに残ります。"
+      },
+      "app": {
+        "title": "{{name}}の接続を解除しますか？",
+        "body": "アシスタントは{{name}}を使用しなくなります。{{name}}アカウントの内容は変更されません。"
+      }
+    },
+    "title": "コネクター",
+    "subtitle": "アシスタントが代わりに使えるアカウントです。",
+    "browseAdded": "{{title}}を接続しました。保存済みのチャットで質問できます。",
+    "list": {
+      "aria": "コネクター"
+    },
+    "beta": "ベータ",
+    "details": {
+      "aria": "{{name}}の詳細"
+    },
+    "disconnect": "接続を解除",
+    "google": {
+      "connectedAs": "<b>{{account}}</b>で接続中",
+      "yourAccount": "お使いのGoogleアカウント",
+      "expired": "Googleの接続の有効期限が切れました。引き続き使うには、もう一度接続してください。",
+      "opening": "Googleを開いています…",
+      "reconnect": "Googleに再接続",
+      "connect": "Googleに接続"
+    },
+    "disconnecting": "接続を解除中…",
+    "app": {
+      "connectedAs": "<b>{{account}}</b>として接続中",
+      "expired": "{{name}}の接続が期限切れです。引き続き使うには、もう一度接続してください。",
+      "opening": "{{name}}を開いています…",
+      "reconnect": "{{name}}を再接続",
+      "connect": "{{name}}に接続"
+    },
+    "wallet": {
+      "watching": "<addr>{{address}}</addr>を監視中",
+      "label": "公開ウォレットアドレス"
+    },
+    "removing": "削除中…",
+    "remove": "削除",
+    "saving": "保存中…",
+    "custom": {
+      "listAria": "あなたのサーバー",
+      "verified": "認証済み",
+      "allowActions": "アクションを許可",
+      "allowActionsFor": "{{name}}のアクションを許可",
+      "name": "名前",
+      "namePlaceholder": "マイツール",
+      "url": "サーバーアドレス",
+      "token": "アクセストークン（任意）",
+      "adding": "追加中…",
+      "add": "サーバーを追加"
+    },
+    "notSetUp": "コネクターはまだ設定されていません。準備が整うまでは「近日公開」と表示されます。",
+    "browseNotSetUp": "コネクターはまだ設定されていないため、現時点ではここから追加できるものはありません。"
+  },
+  "imagePicker": {
+    "aria": "画像をタグ付け",
+    "tab": {
+      "thread": "このチャット",
+      "library": "ライブラリ"
+    },
+    "threadImages": "このチャットの画像",
+    "onlySaved": "タグ付けできるのは保存済みの画像のみです",
+    "noMatch": "一致する画像はありません。",
+    "noneInChat": "このチャットにはまだ画像がありません。",
+    "loading": "画像を読み込み中…",
+    "loadFailed": "ライブラリを読み込めませんでした。",
+    "yourImages": "あなたの画像",
+    "image": "画像",
+    "libraryImage": "ライブラリの画像",
+    "libraryEmpty": "ライブラリにはまだ画像がありません。",
+    "close": "閉じる"
+  },
+  "libraryScreen": {
+    "error": {
+      "load": "ライブラリを読み込めませんでした。もう一度お試しください。",
+      "loadMore": "続きを読み込めませんでした。もう一度お試しください。",
+      "delete": "削除できませんでした。もう一度お試しください。"
+    },
+    "title": "ライブラリ",
+    "subtitle": "エージェントチャットで作成・追加したすべてのもの。",
+    "filter": {
+      "kind": "種類",
+      "source": "ソース",
+      "chat": "チャット",
+      "anyChat": "すべてのチャット",
+      "project": "プロジェクト",
+      "anyProject": "すべてのプロジェクト"
+    },
+    "untitled": "無題",
+    "search": {
+      "placeholder": "プロンプトまたはタイトルで検索",
+      "aria": "ライブラリを検索"
+    },
+    "loading": "読み込み中…",
+    "empty": "まだ何もありません。",
+    "item": {
+      "open": "{{title}}を開く"
+    },
+    "useInChat": "チャットで使う",
+    "loadMore": "さらに読み込む",
+    "viewer": {
+      "uploaded": "アップロード",
+      "madeHere": "ここで作成",
+      "deleteForGood": "完全に削除",
+      "versions": "バージョン",
+      "original": "元の画像",
+      "version": "バージョン {{number}}",
+      "openInStudio": "スタジオで開く"
+    },
+    "unfiltered": "フィルターなし",
+    "confirmDelete": {
+      "title": "このアイテムを削除しますか？",
+      "body": "「{{title}}」はライブラリから完全に削除されます。この操作は元に戻せません。"
+    }
+  },
+  "memoryPanel": {
+    "errors": {
+      "load": "メモリーを読み込めませんでした。もう一度お試しください。",
+      "mode": "メモリー設定を変更できませんでした。",
+      "add": "メモを保存できませんでした。",
+      "edit": "変更を保存できませんでした。",
+      "pin": "メモをピン留めできませんでした。",
+      "delete": "メモを削除できませんでした。",
+      "deleteAll": "メモリーを削除できませんでした。"
+    },
+    "intro": "アシスタントがあなたについて保存するメモです。何度も聞き直す必要がなくなります。残す内容はあなたが決められます。",
+    "mode": {
+      "title": "メモリーモード",
+      "label": "メモリー設定"
+    },
+    "loading": "読み込み中…",
+    "add": {
+      "title": "メモを追加",
+      "placeholder": "メモを追加(例:ベジタリアンです)",
+      "aria": "新しいメモ",
+      "kind": "種類",
+      "button": "追加"
+    },
+    "saved": {
+      "title": "保存済みのメモ"
+    },
+    "deleteAll": "すべて削除",
+    "confirmAll_one": "{{count}}件のメモをすべて削除しますか？この操作は元に戻せません。",
+    "confirmAll_other": "{{count}}件のメモをすべて削除しますか？この操作は元に戻せません。",
+    "empty": "保存されたメモはまだありません。",
+    "edit": {
+      "aria": "メモを編集"
+    },
+    "autoSaved": {
+      "title": "チャットから自動的に保存されました",
+      "label": "自動保存"
+    },
+    "unpin": "ピン留めを外す",
+    "pin": "ピン留め",
+    "provenance": {
+      "private": "プライベートチャットより",
+      "chat": "チャットより",
+      "user": "あなたが追加"
+    }
+  },
+  "notificationBell": {
+    "loadFailed": "通知を読み込めませんでした。",
+    "updateFailed": "通知を更新できませんでした。",
+    "unreadAria": "通知、未読{{unread}}件",
+    "title": "通知",
+    "markAllRead": "すべて既読にする",
+    "loading": "読み込み中…",
+    "unread": "未読",
+    "empty": "まだ通知はありません。リマインダーや予約した回答がここに表示されます。",
+    "allowAlerts": "このブラウザーでもアラートを表示する"
+  },
+  "privacyPanel": {
+    "export": {
+      "failed": "エクスポートに失敗しました。もう一度お試しください。",
+      "title": "すべてのデータをエクスポート",
+      "help": "同期済みのチャット、メモリー、アシスタント、プロジェクト、ファイル、生成されたメディアをZIPにまとめます。このデバイスにのみ保存されているチャットは含まれません。",
+      "download": "ZIPをダウンロード",
+      "preparing": "エクスポートを準備中…",
+      "start": "エクスポート",
+      "linkExpiry": "リンクは1時間有効です。"
+    },
+    "paths": {
+      "title": "チャットの保存場所",
+      "media": "同期されたチャットの画像と動画はアカウントに保存されます。ただし、エンドツーエンド暗号化モデルで作成したものは除きます。この端末に保存されるチャットでは、このブラウザー内にのみ残り、一時チャットは履歴に保存されません。"
+    },
+    "mature": {
+      "title": "成人向けコンテンツ",
+      "help": "フィルターなしの回答、画像、動画を許可します。Proプラン。初期設定はオフです。"
+    },
+    "saved": "保存しました",
+    "saveFailed": "保存できませんでした。もう一度お試しください。",
+    "retention": {
+      "title": "同期済みチャットの保存期間",
+      "help": "期間を過ぎた古いチャットは、ファイルや生成された画像・動画とともに毎晩削除されます。ピン留めしたチャットとプロジェクトのファイルは保持されます。"
+    },
+    "delete": {
+      "title": "すべてのデータを削除",
+      "help": "同期済みのチャット、メモリーのメモ、アシスタント、プロジェクト、ファイル、生成された画像や動画をすべて削除します。この操作は元に戻せません。確認のため <b>{{phrase}}</b> と入力してください。",
+      "done": "すべてのデータを削除しました。",
+      "inputAria": "確認用の文字を入力",
+      "button": "すべて削除",
+      "failed": "削除できませんでした。もう一度お試しください。"
+    }
+  },
+  "projectsScreen": {
+    "error": {
+      "load": "プロジェクトを読み込めませんでした。"
+    },
+    "title": "プロジェクト",
+    "subtitle": "共通の指示とファイルでチャットをまとめます。",
+    "new": "新規プロジェクト",
+    "empty": "プロジェクトはまだありません。",
+    "pick": "プロジェクトを選ぶか、新しく作成してください。"
+  },
+  "projectEditor": {
+    "error": {
+      "save": "プロジェクトを保存できませんでした。もう一度お試しください。",
+      "delete": "プロジェクトを削除できませんでした。"
+    },
+    "files": {
+      "tooMany_one": "一度に追加できるファイルは{{max}}件までです。{{count}}件は追加されませんでした。",
+      "tooMany_other": "一度に追加できるファイルは{{max}}件までです。{{count}}件は追加されませんでした。",
+      "title": "ファイル",
+      "add": "ファイルを追加",
+      "empty": "ファイルはありません。アシスタントは、このプロジェクトのすべてのチャットで準備完了のファイルを読み込みます。",
+      "processing": "処理中…",
+      "removeFailed": "{{name}}を削除できませんでした。もう一度お試しください。",
+      "removeConfirm": "このファイルを削除しますか?",
+      "remove": "削除",
+      "removeAria": "{{name}}を削除"
+    },
+    "emoji": "絵文字",
+    "name": "プロジェクト名",
+    "instructions": {
+      "label": "指示",
+      "hint": "このプロジェクトのすべてのチャットで、アシスタントに知っておいてほしいことや実行してほしいことを入力します。安全上のルールは引き続き適用されます。",
+      "over_one": "上限を{{count}}文字超えています",
+      "over_other": "上限を{{count}}文字超えています",
+      "left_one": "残り{{count}}文字",
+      "left_other": "残り{{count}}文字"
+    },
+    "create": "プロジェクトを作成",
+    "newChat": "このプロジェクトで新規チャット",
+    "saved": "保存しました",
+    "chats": {
+      "title": "チャット",
+      "empty": "チャットはまだありません。",
+      "untitled": "無題"
+    },
+    "delete": {
+      "confirm": "このプロジェクトを削除しますか？チャットはプロジェクトから外れて保持されます。",
+      "button": "プロジェクトを削除"
+    }
+  },
+  "promptLibrary": {
+    "aria": "プロンプトライブラリ",
+    "categories": "カテゴリ",
+    "all": "すべて",
+    "prompts": "プロンプト",
+    "noMatch": "「{{query}}」に一致するプロンプトはありません。",
+    "close": "閉じる"
+  },
+  "publicShareView": {
+    "try": "{{appName}}を試す",
+    "notFound": {
+      "title": "リンクが見つかりません",
+      "body": "この共有チャットは存在しないか、リンクが無効になっています。"
+    },
+    "sharedOn": "{{date}}に共有",
+    "madeWith": "{{appName}}で作成"
+  },
+  "scheduleEditor": {
+    "notify": {
+      "inApp": "アプリ内で通知",
+      "email": "メールでも通知",
+      "legend": "通知方法"
+    },
+    "errors": {
+      "save": "保存できませんでした。もう一度お試しください。"
+    },
+    "kind": {
+      "aria": "スケジュールする内容"
+    },
+    "title": {
+      "label": "タイトル",
+      "placeholderRun": "朝のAIニュース",
+      "placeholderReminder": "母に電話する"
+    },
+    "prompt": {
+      "label": "何をさせますか？",
+      "placeholder": "AIの最新ニュースを5つの箇条書きで教えて。"
+    },
+    "repeat": "繰り返し",
+    "date": "日付",
+    "dayOfMonth": "日付（毎月）",
+    "everyHours": "間隔（時間）",
+    "time": "時刻",
+    "days": "曜日",
+    "timezone": "タイムゾーン",
+    "saveChanges": "変更を保存",
+    "modal": {
+      "changeTime": "時間を変更",
+      "editTask": "タスクを編集",
+      "editReminder": "リマインダーを編集",
+      "new": "新しいリマインダーまたはタスク"
+    }
+  },
+  "scheduledScreen": {
+    "last": {
+      "failed": "前回の実行は完了しませんでした。",
+      "skipped": "前回の実行はスキップされました。",
+      "ran": "前回の実行：{{when}}"
+    },
+    "errors": {
+      "load": "リマインダーとタスクを読み込めませんでした。もう一度お試しください。",
+      "action": "うまくいきませんでした。もう一度お試しください。"
+    },
+    "title": "スケジュール済み",
+    "subtitle": "リマインダーと自動で実行されるタスクです。",
+    "new": "新規",
+    "filters": {
+      "aria": "表示"
+    },
+    "loading": "読み込み中…",
+    "empty": {
+      "filtered": "該当する項目はありません。",
+      "none": "スケジュールはまだありません。チャットで「午後6時に母に電話するよう通知して」と頼むか、「新規」を押してください。"
+    },
+    "next": "次回：{{when}}",
+    "seeAnswer": "回答を見る",
+    "resume": "再開",
+    "pause": "一時停止",
+    "runStarted": "開始しました。回答は通知に届きます。",
+    "runNow": "今すぐ実行",
+    "confirm": {
+      "title": "「{{title}}」を削除しますか？",
+      "run": "今後は実行されません。",
+      "reminder": "通知されなくなります。"
+    }
+  },
+  "shareDialog": {
+    "privateNotShareable": "プライベートチャットは共有できません。",
+    "createFailed": "リンクを作成できませんでした。もう一度お試しください。",
+    "revokeFailed": "リンクを無効にできませんでした。もう一度お試しください。",
+    "copyFallback": "ボックス内のリンクをコピーしてください。",
+    "exportFailed": "チャットをエクスポートできませんでした。もう一度お試しください。",
+    "title": "共有とエクスポート",
+    "shareLink": "共有リンク",
+    "explainer": "リンクを知っている人は、ログインなしでこのチャットの現在の内容を閲覧できます。メモリー、ファイル、アカウント情報は含まれません。",
+    "copyLink": "リンクをコピー",
+    "revoke": "リンクを無効にする",
+    "createNew": "新しいリンクを作成",
+    "create": "リンクを作成",
+    "export": {
+      "title": "このチャットをエクスポート",
+      "syncedOnly": "同期済みのチャットのみエクスポートできます。",
+      "download": "{{format}}をダウンロード"
+    }
+  },
+  "soulInfo": {
+    "close": "閉じる",
+    "personality": "性格",
+    "goodFor": "こんなときに",
+    "note": "ソウルはAIキャラクターで、実在の人物ではありません。",
+    "newChat": "{{name}}と新しいチャット"
+  },
+  "sidebarThreads": {
+    "error": {
+      "rename": "チャット名を変更できませんでした。",
+      "delete": "チャットを削除できませんでした。",
+      "restore": "チャットを元に戻せませんでした。",
+      "move": "チャットを移動できませんでした。",
+      "pin": "チャットをピン留めできませんでした。",
+      "archive": "チャットをアーカイブできませんでした。",
+      "deleteFolder_one": "フォルダ内の{{count}}件のチャットを削除できませんでした。",
+      "deleteFolder_other": "フォルダ内の{{count}}件のチャットを削除できませんでした。",
+      "renameFolder": "一部のチャットを名前を変更したフォルダに移動できませんでした。",
+      "moveProject": "チャットをそのプロジェクトに移動できませんでした。"
+    },
+    "view": {
+      "chats": "チャット",
+      "archived": "アーカイブ済み"
+    },
+    "archivedEmpty": "アーカイブはありません。",
+    "section": {
+      "pinned": "ピン留めしたメッセージ",
+      "folders": "フォルダ",
+      "recent": "最近"
+    },
+    "toast": {
+      "deleted": "チャットを削除しました",
+      "undo": "元に戻す"
+    },
+    "row": {
+      "titleInput": "チャット名",
+      "folderInput": "フォルダ名",
+      "onDevice": "{{title}} — このデバイス上",
+      "options": "{{title}}のオプション"
+    },
+    "menu": {
+      "rename": "名前を変更",
+      "unpin": "ピン留めを解除",
+      "pin": "ピン留め",
+      "move": "フォルダに移動",
+      "unarchive": "アーカイブを解除",
+      "archive": "アーカイブ",
+      "removeFromFolder": "フォルダから外す",
+      "newFolder": "新しいフォルダ…",
+      "moveProject": "プロジェクトに移動…"
+    },
+    "folder": {
+      "deleteTitle": "フォルダ「{{name}}」を削除しますか？",
+      "deleteBody_one": "このフォルダ内の{{count}}件のチャットとすべてのメッセージも完全に削除されます。この操作は元に戻せません。",
+      "deleteBody_other": "このフォルダ内の{{count}}件のチャットとすべてのメッセージも完全に削除されます。この操作は元に戻せません。",
+      "deleteConfirm": "フォルダを削除",
+      "options": "フォルダ「{{name}}」のオプション",
+      "delete": "フォルダを削除",
+      "exists": "同じ名前のフォルダがすでにあります。",
+      "newName": "新しいフォルダ名",
+      "deleteBodyEmpty": "このフォルダは空です。フォルダだけが削除されます。",
+      "renameLabel": "フォルダ名",
+      "rename": "フォルダ名を変更",
+      "empty": "空です。チャットの … メニューからここに移動できます。"
+    },
+    "loadingMore": "読み込み中…",
+    "showMore": "以前のチャットを表示",
+    "projects": {
+      "loading": "プロジェクトを読み込み中…",
+      "loadFailed": "プロジェクトを読み込めませんでした。",
+      "none": "プロジェクトはまだありません。",
+      "untitled": "プロジェクト",
+      "noProject": "プロジェクトなし"
+    }
+  },
+  "stepTimeline": {
+    "status": {
+      "failed": "失敗しました",
+      "refused": "許可されていません",
+      "limit": "スキップしました",
+      "stopped": "停止しました",
+      "awaitingApproval": "承認待ち"
+    },
+    "working": "処理中…",
+    "switchedApproach": "方法を切り替えました",
+    "mediaAgent": "メディアエージェント",
+    "researchAgent": "リサーチエージェント",
+    "header": {
+      "worked_one": "{{duration}}で処理 · {{count}}ステップ",
+      "worked_other": "{{duration}}で処理 · {{count}}ステップ",
+      "steps_one": "{{count}}ステップ",
+      "steps_other": "{{count}}ステップ"
+    }
+  },
+  "stylesScreen": {
+    "video": {
+      "title": "写真から動画へ",
+      "subtitle": "写真に命を吹き込みます。動画を作る前に料金を確認して承認できます。",
+      "note": "動画は5秒で、写真の縦横比に合わせて作られます。チャットで先に料金が表示され、承認するまで何も作成されません。"
+    },
+    "styles": {
+      "title": "写真スタイル",
+      "subtitle": "写真を新しい雰囲気に変えます。人物もポーズもそのまま、スタイルだけが新しく。",
+      "note": "顔は見分けられるまま保たれ、文字や透かしは追加されません。各スタイルでは、新しいチャットに1枚の新しい画像が作られます。"
+    },
+    "gallery": {
+      "aria": "ギャラリー"
+    }
+  },
+  "photoChooser": {
+    "error": {
+      "notImage": "写真(JPEG、PNG、WebP、GIF)を選んでください。",
+      "unavailable": "現在アップロードは利用できません。",
+      "unreadable": "この写真を開けませんでした。別の写真をお試しください。"
+    },
+    "title": "{{style}}:写真を選択",
+    "intro": {
+      "video": "新しいチャットを開いて料金を表示します。動画は承認した後にのみ作成されます。",
+      "style": "新しいチャットを開いて、すぐに写真のスタイルを変更します。"
+    },
+    "uploading": "アップロード中…",
+    "upload": "写真をアップロード",
+    "recent": {
+      "title": "または最近の画像から選択",
+      "loading": "画像を読み込み中…",
+      "error": "画像を読み込めませんでした。アップロードは引き続きご利用いただけます。",
+      "aria": "最近の画像",
+      "picture": "画像",
+      "alt": "画像:{{prompt}}",
+      "altEmpty": "あなたの画像",
+      "empty": "画像はまだありません。アップロードして始めましょう。"
+    }
+  },
+  "templateGallery": {
+    "aria": "テンプレート",
+    "search": "テンプレートを検索",
+    "close": "テンプレートを閉じる",
+    "groups": "テンプレートのグループ",
+    "all": "すべて",
+    "list": "テンプレート一覧",
+    "photo": "写真",
+    "noMatch": "「{{query}}」に一致するテンプレートはありません。"
+  },
+  "threadView": {
+    "attachedImage": "添付画像",
+    "editImage": "@{{label}}を編集",
+    "useImage": "@{{label}}を使用"
+  },
+  "toolsScreen": {
+    "all": "すべて",
+    "title": "すべてのツール",
+    "subtitle": "選んで始めることも、そのまま質問することもできます。エージェントが最適なツールを自動で選びます。",
+    "search": "ツールを検索",
+    "groups": {
+      "aria": "ツールグループ"
+    },
+    "noMatch": "「{{query}}」に一致するツールはありません。代わりにチャットで質問してみてください。",
+    "alwaysOn": "常にオン：クレジットがかかる操作の前に確認し、画像ごとに適切な画像モデルを選びます。エンドツーエンド暗号化モデルや一時チャットの画像は保存しません。",
+    "pages": {
+      "title": "すぐに使えるツール",
+      "subtitle": "それぞれ、ひとつの作業向けに設定されたチャットを始めます。"
+    }
+  },
+  "turnBody": {
+    "reconnecting": "再接続中…",
+    "thinking": "考え中…",
+    "stopped": "停止しました",
+    "fileSources": {
+      "aria": "ファイルのソース"
+    },
+    "budget": {
+      "paused": "回答が長くなりすぎないよう、ここで一時停止しました。",
+      "stillToDo": "残りの作業:"
+    },
+    "soulWait": "{{name}}が返信を書いています…",
+    "soulWaitFallback": "返信を書いています…",
+    "soulWaitPic": "{{name}}が画像を送っています…",
+    "soulWaitPicFallback": "画像を送っています…",
+    "soulWaitLook": "{{name}}が確認しています…",
+    "soulWaitLookFallback": "確認しています…"
+  },
+  "usagePanel": {
+    "approval": {
+      "aria": "承認のしきい値（ドル）",
+      "saving": "保存中…",
+      "saved": "保存しました",
+      "invalid": "$0〜$5の金額を選んでください。",
+      "failed": "保存できませんでした。もう一度お試しください。",
+      "invalidCredits": "0〜{{max}}の整数でクレジット数を入力してください。",
+      "invalidDecimals": "小数点以下は最大2桁までです(例: 0.55)。",
+      "ariaCredits": "承認のしきい値(クレジット)",
+      "unitCredits": "クレジット",
+      "helpCoverage": "この実行で見積もられたコードタスク、コネクターの操作、Googleの操作は、確認なしで実行されます。0にすると毎回確認します。画像は確認なしで、動画は常に料金が表示されるので確認してください。",
+      "helpCoverageUsd": "この実行で見積もられたコードタスク、コネクターの操作、Googleの操作は、確認なしで実行されます。$0にすると毎回確認します。画像は確認なしで、動画は常に料金が表示されるので確認してください。",
+      "product": "エージェントチャット",
+      "askCredits": "1ステップの費用が次を超える前に確認する",
+      "askUsd": "1ステップの費用が次の金額($)を超える前に確認する"
+    }
+  },
+  "v2Page": {
+    "gate": {
+      "signInTitle": "続けるにはログインしてください",
+      "signIn": "ログイン",
+      "proTitle": "エージェントチャットはProの機能です",
+      "viewPlans": "プランを見る"
+    },
+    "checkingPlan": "プランを確認中…",
+    "back": "エージェントチャット"
+  },
+  "voiceMode": {
+    "phase": {
+      "connecting": "マイクを起動中…",
+      "listening": "聞いています…",
+      "transcribing": "文字起こし中…",
+      "thinking": "考え中…",
+      "speaking": "話しています…"
+    },
+    "turnFailed": "うまくいきませんでした。もう一度お試しください。",
+    "end": {
+      "aria": "音声モードを終了"
+    },
+    "label": "音声モード",
+    "start": {
+      "title": "音声モード：エージェントと会話"
+    },
+    "stopped": "音声モードを停止しました。",
+    "dismiss": "閉じる",
+    "endShort": "終了"
+  },
+  "comingSoon": {
+    "badge": "近日公開"
+  },
+  "launch": {
+    "signInAll": "ログインしてエージェントを起動",
+    "signInOne": "ログインしてこのエージェントを起動",
+    "button": "起動"
+  },
+  "lib": {
+    "allowance": {
+      "left": {
+        "chats_one": "本日残り{{count}}チャット",
+        "chats_other": "本日残り{{count}}チャット",
+        "images_one": "本日残り{{count}}枚",
+        "images_other": "本日残り{{count}}枚",
+        "videos_one": "本日残り{{count}}本",
+        "videos_other": "本日残り{{count}}本"
+      },
+      "usedUp": {
+        "chatsReset": "本日のチャット上限に達しました。{{reset}}にリセットされます。",
+        "chats": "本日のチャット上限に達しました。",
+        "imagesReset": "本日の画像をすべて使い切りました。{{reset}}に追加されます。",
+        "images": "本日の画像をすべて使い切りました。",
+        "videosReset": "本日の動画をすべて使い切りました。{{reset}}に追加されます。",
+        "videos": "本日の動画をすべて使い切りました。"
+      },
+      "kind": {
+        "chats": "チャット",
+        "images": "画像",
+        "videos": "動画"
+      },
+      "resetAt": "{{time}}",
+      "resetOn": "{{day}} {{time}}",
+      "noneLeftReset": "本日残りの{{list}}はありません。{{reset}}に追加されます。",
+      "noneLeft": "本日残りの{{list}}はありません。"
+    },
+    "answerMeta": {
+      "otherModel": "その他",
+      "quick": {
+        "shorter": "もっと短く",
+        "longer": "もっと長く",
+        "simpler": "もっとやさしく",
+        "formal": "もっとフォーマルに",
+        "grammar": "文法を修正"
+      },
+      "reportTitle": "リサーチレポート",
+      "sourcesHeading": "情報源"
+    },
+    "approvalParams": {
+      "field": {
+        "model": "モデル",
+        "prompt": "プロンプト",
+        "query": "トピック",
+        "seconds": "長さ",
+        "aspect": "アスペクト比",
+        "resolution": "解像度",
+        "size": "サイズ",
+        "n": "画像数",
+        "count": "数",
+        "audio": "音声"
+      },
+      "typed": {
+        "to": "宛先",
+        "cc": "Cc",
+        "subject": "件名",
+        "body": "本文",
+        "title": "タイトル",
+        "start": "開始",
+        "end": "終了",
+        "timezone": "タイムゾーン",
+        "location": "場所",
+        "attendees": "ゲスト",
+        "description": "詳細",
+        "arguments": "入力内容"
+      },
+      "app": "アプリ",
+      "action": "アクション",
+      "on": "対象",
+      "problem": {
+        "badEmail": "「{{address}}」はメールアドレスではありません。",
+        "tooMany": "{{field}}には最大{{max}}件までアドレスを追加できます。",
+        "inputsLong": "入力内容が長すぎます。",
+        "inputsJson": "入力内容は {\"name\": \"value\"} のようなJSONオブジェクトで記述してください。",
+        "pickTime": "{{field}}の日時を選択してください。",
+        "tooLong": "{{field}}が長すぎます。",
+        "title": "イベントのタイトルを入力してください。",
+        "endBeforeStart": "終了は開始より後にしてください。",
+        "prompt": "プロンプトを入力してください。",
+        "lengthOneOf": "長さは{{list}}秒のいずれかにしてください。",
+        "lengthRange": "長さは{{min}}～{{max}}秒にしてください。",
+        "aspect": "アスペクト比を選択してください。"
+      }
+    },
+    "assistants": {
+      "errors": {
+        "name": "アシスタント名を入力してください。",
+        "nameLong": "名前は{{max}}文字までです。",
+        "instructionsLong": "指示は{{max}}文字までです。",
+        "descriptionLong": "説明は{{max}}文字までです。",
+        "startersMany": "スタータープロンプトは最大{{max}}件までです。"
+      },
+      "defaultName": "アシスタント"
+    },
+    "souls": {
+      "defaultName": "ソウル"
+    },
+    "connectorCatalog": {
+      "authHint": {
+        "oauth": "ログイン",
+        "token": "アクセスキーが必要",
+        "none": "ログイン不要"
+      },
+      "category": {
+        "productivity": "生産性",
+        "developerTools": "開発ツール",
+        "data": "データ・分析",
+        "finance": "金融・暗号資産",
+        "marketing": "マーケティング・営業",
+        "communication": "コミュニケーション",
+        "design": "デザイン・メディア",
+        "search": "検索・ウェブ",
+        "other": "その他"
+      },
+      "communityWarning": "コミュニティコネクターは当社では確認していません。信頼できるものだけ追加してください。"
+    },
+    "connectors": {
+      "google": {
+        "blurb": "Gmail、ドライブ、カレンダー",
+        "what": "アシスタントがメール、ドライブのファイル、カレンダーを検索・閲覧できます。承認すると、Gmailの下書き保存や予定の追加も行います。",
+        "steps": {
+          "1": "Googleでログインし、アクセスを許可します。",
+          "2": "メール、ドライブ、カレンダーのツールをエージェントチャットに追加します。",
+          "3": "チャットで依頼します。例:「フライトに関するメールを探して」"
+        },
+        "note": "下書きや予定を承認しない限り、読み取り専用です。一時チャットでは使用されません。"
+      },
+      "github": {
+        "blurb": "リポジトリ、Issue、プルリクエスト",
+        "what": "リポジトリ、Issue、プルリクエストを読み取ります。",
+        "steps": {
+          "1": "GitHubでログインし、アクセスを許可します。",
+          "2": "読み取り専用のGitHubツールをエージェントチャットに追加します。",
+          "3": "チャットで依頼します。例:「自分のリポジトリの未処理のプルリクエストを要約して」"
+        },
+        "note": "読み取り専用です。一時チャットでは使用されません。"
+      },
+      "base": {
+        "blurb": "ウォレット残高と履歴",
+        "what": "Coinbase Walletの残高、ポートフォリオ、履歴を確認できます。",
+        "steps": {
+          "1": "Coinbase Walletでログインし、アクセスを許可してください。",
+          "2": "Agentic Chatに読み取り専用のウォレットツールを追加します。",
+          "3": "チャットで「ウォレットの中身は?」のように質問してください。"
+        },
+        "note": "読み取り専用です。送金、スワップ、署名はできません。一時チャットでは使用されません。"
+      },
+      "hyperliquid": {
+        "blurb": "価格、ポジション、注文",
+        "what": "価格、ポジション、未約定の注文、最近の約定を確認できます。",
+        "note": "読み取り専用です。取引や送金はできません。"
+      },
+      "robinhoodChain": {
+        "blurb": "残高とトランザクション",
+        "what": "残高、トークン、最近のトランザクションを確認できます。",
+        "note": "読み取り専用です。取引や送金はできません。"
+      },
+      "custom": {
+        "name": "カスタムコネクター",
+        "blurb": "信頼できるサーバーを追加",
+        "what": "アドレスを指定してリモートのツールサーバーを追加します。",
+        "note": "信頼できるサーバーのみ追加してください。アクションを有効にしない限り読み取り専用で、すべてのアクションは事前に確認されます。"
+      },
+      "wallet": {
+        "secretRefusal": "秘密鍵やリカバリーフレーズは絶対に共有しないでください。代わりにウォレットの公開アドレス(0x…)を貼り付けてください。",
+        "badAddress": "ウォレットアドレスではありません。0xで始まり、その後に英数字が40文字続く公開アドレスを貼り付けてください。"
+      },
+      "customProblem": {
+        "name": "サーバー名を入力してください。",
+        "nameLong": "名前は{{max}}文字以内にしてください。",
+        "url": "https://で始まるサーバーのアドレスを入力してください。",
+        "token": "アクセストークンが正しくないようです。"
+      },
+      "connected": {
+        "google": "Googleに接続しました。保存済みのチャットで、メール、Drive、カレンダーについて質問できます。",
+        "github": "GitHubに接続しました。保存済みのチャットで、リポジトリ、Issue、プルリクエストについて質問できます。",
+        "base": "Baseに接続しました。保存済みのチャットで、ウォレットについて質問できます。",
+        "custom": "サーバーに接続しました。保存済みのチャットで、サーバーについて質問できます。"
+      },
+      "connectFailed": "接続できませんでした。もう一度お試しください。"
+    },
+    "documents": {
+      "slide": "スライド{{number}}",
+      "csvSheet": "CSV · {{sheet}}",
+      "sheets_one": "{{count}}シート",
+      "sheets_other": "{{count}}シート",
+      "rows_one": "{{n}}行",
+      "rows_other": "{{n}}行"
+    },
+    "embed": {
+      "selectionFrom": "{{title}}からの選択範囲"
+    },
+    "files": {
+      "kind": {
+        "document": "ドキュメント",
+        "spreadsheet": "スプレッドシート",
+        "video": "動画",
+        "audio": "音声"
+      },
+      "thatFile": "そのファイル",
+      "tooLarge": {
+        "document": "{{name}}はドキュメントの上限{{max}} MBを超えています（{{size}} MB）。",
+        "spreadsheet": "{{name}}はスプレッドシートの上限{{max}} MBを超えています（{{size}} MB）。",
+        "audio": "{{name}}は音声ファイルの上限{{max}} MBを超えています（{{size}} MB）。",
+        "video": "{{name}}は動画の上限{{max}} MBを超えています（{{size}} MB）。",
+        "picture": "{{name}}は画像の上限{{max}} MBを超えています（{{size}} MB）。"
+      },
+      "thisFile": "このファイル",
+      "empty": "{{name}}は空です。",
+      "about": "{{name}}：{{sentence}}",
+      "heic": "HEIC写真（iPhoneの形式）はまだ添付できません。JPEGまたはPNGで保存するか、カメラの設定を「互換性優先」にして、もう一度お試しください。",
+      "unsupportedTip": {
+        "doc": "古いWordファイル（.doc）は読み込めません。.docxまたはPDFで保存してアップロードしてください。",
+        "xls": "古いExcelファイル（.xls）は読み込めません。.xlsxまたはCSVで保存してアップロードしてください。",
+        "ppt": "古いPowerPointファイル(.ppt)は読み込めません。.pptxまたはPDFで保存してアップロードしてください。",
+        "key": "Keynoteファイルは読み込めません。PDFで書き出してアップロードしてください。",
+        "pages": "Pagesファイルは読み込めません。PDFまたは.docxで書き出してアップロードしてください。",
+        "numbers": "Numbersファイルは読み込めません。.xlsxまたはCSVで書き出してアップロードしてください。",
+        "rtf": "RTFファイルは読み取れません。.docx、PDF、TXTのいずれかで保存してからアップロードしてください。",
+        "zip": "zipアーカイブは読み取れません。中のファイルを1つずつアップロードしてください。"
+      },
+      "unknownKindNamed": "{{name}}のファイル形式を判別できませんでした。対応ファイル:{{supported}}",
+      "unknownKind": "このファイルの形式を判別できませんでした。対応ファイル:{{supported}}",
+      "unsupportedType": "{{name}}は未対応の形式です。対応ファイル:{{supported}}",
+      "svg": "SVG画像は添付できません。PNGまたはJPEGをご利用ください。",
+      "notPicture": "{{name}}は使用できる画像ではありません。JPEG、PNG、WebP、GIFのいずれかを添付してください。",
+      "detected": {
+        "pdf": "PDF",
+        "zip": "zipアーカイブ",
+        "cfb": "旧形式またはパスワード保護されたOfficeファイル",
+        "png": "PNG画像",
+        "jpeg": "JPEG画像",
+        "gif": "GIF画像",
+        "webp": "WebP画像",
+        "heic": "HEIC写真",
+        "avif": "AVIF画像",
+        "bmp": "BMP画像",
+        "wav": "WAVファイル",
+        "ogg": "OGGファイル",
+        "flac": "FLACファイル",
+        "ebml": "WebMファイル",
+        "isobmff": "MP4、MOV、M4Aファイル",
+        "mp3": "MP3ファイル",
+        "exe": "プログラム",
+        "archive": "圧縮アーカイブ"
+      },
+      "notTextLooksLike": "{{name}}はテキストファイルではないようです。{{what}}のようです。ファイルが破損しているか、別の形式で保存されている可能性があります。",
+      "notText": "{{name}}はテキストファイルではないようです。ファイルが破損しているか、別の形式で保存されている可能性があります。",
+      "oldPowerPoint": "{{name}}はパスワードで保護されているか、古いPowerPoint形式(.ppt)で保存されています。パスワードを解除するか、.pptx で保存し直して、もう一度アップロードしてください。",
+      "oldOffice": "{{name}}はパスワードで保護されているか、古いOffice形式(.doc / .xls)で保存されています。パスワードを解除するか、.docx / .xlsx で保存し直して、もう一度アップロードしてください。",
+      "mismatchLooksLike": "{{name}}は拡張子と形式が一致しません。{{what}}のようです。対応する形式で保存し直して、もう一度お試しください。",
+      "mismatch": "{{name}}は名前が示すファイル形式ではないようです。ファイルが破損しているか、別の形式で保存されている可能性があります。",
+      "notPictureLooksLike": "{{name}}は使用できる画像ではありません。{{what}}のようです。JPEG、PNG、WebP、GIFのいずれかを添付してください。",
+      "notPictureDamaged": "{{name}}は画像ではないようです。ファイルが破損している可能性があります。JPEG、PNG、WebP、GIFのいずれかを添付してください。",
+      "thisPicture": "この画像",
+      "upload": {
+        "timeout": "{{name}}のアップロードに時間がかかりすぎたため、中止されました。接続を確認して、もう一度お試しください。",
+        "cancelledNamed": "{{name}}のアップロードをキャンセルしました。",
+        "cancelled": "アップロードをキャンセルしました。",
+        "offline": "{{name}}のアップロードが完了しませんでした。接続を確認して、もう一度お試しください。",
+        "largerThan": "{{name}}は{{max}} MBを超えています。",
+        "tooLarge": "{{name}}はサイズが大きすぎてアップロードできません。",
+        "unsupportedImage": "この種類の画像には対応していません。JPEGまたはPNGをご使用ください。",
+        "unsupportedVideo": "使用できない動画です。MP4、MOV、WebMの動画をアップロードしてください。",
+        "typeMismatch": "内容がファイル形式と一致しません。ファイルが破損しているか、別の形式で保存されている可能性があります。",
+        "passwordProtected": "このファイルはパスワードで保護されています。パスワードを解除して、もう一度アップロードしてください。",
+        "incomplete": "{{name}}のアップロードが完了しませんでした。もう一度お試しください。",
+        "unreadable": "このファイルを読み取れませんでした。",
+        "unsupportedFile": "この種類のファイルには対応していません。対応ファイル:{{supported}}。",
+        "dailyLimit": "本日のアップロード上限に達しました。明日もう一度お試しください。",
+        "pending": "ほかのアップロードが完了するまでお待ちのうえ、もう一度お試しください。",
+        "busy": "現在アップロードが集中しています。しばらく待ってから、もう一度お試しください。",
+        "signedOut": "ファイルをアップロードするには、もう一度ログインしてください。",
+        "linkExpired": "アップロードリンクの有効期限が切れたため、{{name}}をアップロードできませんでした。もう一度お試しください。",
+        "notPicture": "この画像は使用できません。JPEG、PNG、WebP、GIFのいずれかを添付してください。",
+        "serverError": "こちら側の問題により、{{name}}をアップロードできませんでした。しばらくしてからもう一度お試しください。",
+        "failedNamed": "{{name}}をアップロードできませんでした。もう一度お試しください。",
+        "failed": "このファイルをアップロードできませんでした。もう一度お試しください。"
+      },
+      "status": {
+        "uploading": "アップロード中…",
+        "transcribing": "文字起こし中…",
+        "watching": "視聴中…",
+        "reading": "読み取り中…",
+        "failed": "このファイルを読み取れませんでした。",
+        "minutes_one": "{{count}}分",
+        "minutes_other": "{{count}}分",
+        "pages_one": "{{count}}ページ",
+        "pages_other": "{{count}}ページ",
+        "ready": "準備完了"
+      },
+      "slow": "このファイルの読み取りに時間がかかりすぎています。削除して、もう一度アップロードしてください。",
+      "gone": "このファイルは存在しません。",
+      "source": {
+        "page": "{{page}}ページ",
+        "rows": "{{sheet}} {{from}}～{{to}}行目",
+        "file": "ファイル"
+      },
+      "warning": {
+        "ocr": "読み取れないページや画像がありました。",
+        "truncated": "最初の部分のみ読み取りました。"
+      }
+    },
+    "friendlyError": {
+      "limit": "現在、上限に達しています。プランをご確認いただくか、後ほどもう一度お試しください。",
+      "generic": "問題が発生しました。もう一度お試しください。",
+      "offline": "オフラインのようです。接続を確認して、もう一度お試しください。",
+      "busy": "現在混み合っています。しばらくしてからもう一度お試しください。",
+      "notFound": "見つかりませんでした。削除された可能性があります。",
+      "signedOut": "続行するには、もう一度ログインしてください。",
+      "code": {
+        "tooLarge": "サイズが大きすぎて送信できません。画像やファイルの数を減らすか、小さいものをお試しください。",
+        "invalidJson": "リクエストを読み取れませんでした。ページを更新して、もう一度お試しください。",
+        "fileTooLarge": "ファイルが大きすぎてアップロードできません。",
+        "emptyFile": "ファイルが空です。",
+        "unsupportedFile": "この種類のファイルには対応していません。",
+        "unsupportedImage": "この形式の画像には対応していません。JPEGまたはPNGをご利用ください。",
+        "unsupportedVideo": "この動画は利用できません。MP4、MOV、WebMの動画をアップロードしてください。",
+        "fileTypeMismatch": "ファイルの内容が形式と一致しません。破損しているか、別の形式で保存されている可能性があります。",
+        "passwordProtected": "このファイルはパスワードで保護されています。パスワードを解除して、もう一度アップロードしてください。",
+        "fileUnreadable": "ファイルを読み取れませんでした。",
+        "uploadQuota": "現在のアップロード上限に達しました。しばらくしてからもう一度お試しください。",
+        "videoRefused": "この説明では動画を作成できません。内容を変更してお試しください。",
+        "videoNotFound": "この動画は利用できなくなりました。",
+        "videoInProgress": "この動画はすでに開始されています。まもなく表示されます。",
+        "uncensoredNotShareable": "プライベートチャットは共有できません。",
+        "driverNotAllowed": "このモデルはこの会話では回答できません。",
+        "priceChanged": "価格が変更されました。確認して、もう一度承認してください。",
+        "expired": "このリクエストは期限切れです。もう一度お試しください。",
+        "approvalNotFound": "このリクエストは利用できなくなりました。",
+        "threadNotFound": "この会話は存在しません。",
+        "runNotFound": "この回答は利用できなくなりました。",
+        "connectorUnavailable": "このコネクターはまだ利用できません。",
+        "sensitive": "プライベートな情報と思われるため、保存されません。",
+        "timeout": "時間がかかりすぎたため停止しました。もう一度お試しください。",
+        "exportCooldown": "データのエクスポートは1日1回までです。明日もう一度お試しください。"
+      }
+    },
+    "imagePrepare": {
+      "tooLargeSource": "{{name}}:この画像は大きすぎます(50 MB超)。",
+      "svg": "{{name}}:SVG画像は添付できません。PNGまたはJPEGをご利用ください。",
+      "cantOpen": "{{name}}を開けませんでした。JPEGまたはPNGで保存してもう一度お試しください。",
+      "cantShrink": "{{name}}を送信できるサイズまで縮小できませんでした。より小さい画像をお試しください。"
+    },
+    "itinerary": {
+      "markerName": "{{day}}日目:{{name}}",
+      "actions": {
+        "addDay": "日程を1日追加",
+        "cheaper": "もっと安くする"
+      }
+    },
+    "library": {
+      "kinds": {
+        "all": "すべて",
+        "image": "画像",
+        "video": "動画",
+        "document": "ドキュメント",
+        "file": "ファイル"
+      },
+      "sources": {
+        "any": "すべてのソース",
+        "generated": "ここで作成",
+        "upload": "アップロード"
+      },
+      "kind": {
+        "image": "画像",
+        "video": "動画",
+        "document": "ドキュメント",
+        "file": "ファイル",
+        "item": "アイテム"
+      }
+    },
+    "mealPlan": {
+      "slot": {
+        "breakfast": "朝食",
+        "lunch": "昼食",
+        "dinner": "夕食",
+        "snack": "間食",
+        "meal": "食事"
+      },
+      "otherSection": "その他",
+      "actions": {
+        "document": "PDFで保存",
+        "reminder": "買い物をリマインド",
+        "swap": "食事を入れ替え"
+      }
+    },
+    "mediaFormat": {
+      "aspect": {
+        "square": "正方形",
+        "portrait": "縦長",
+        "landscape": "横長"
+      },
+      "video": "動画"
+    },
+    "memory": {
+      "mode": {
+        "auto": {
+          "label": "自動で保存",
+          "hint": "アシスタントが役立つ内容を記憶し、その都度お知らせします。取り消しもできます。"
+        },
+        "ask": {
+          "label": "先に確認",
+          "hint": "アシスタントが記憶する内容を提案します。承認するまで何も保存されません。"
+        },
+        "off": {
+          "label": "オフ",
+          "hint": "何も保存されず、保存済みのメモも使われません。"
+        }
+      },
+      "kind": {
+        "fact": "あなたについて",
+        "preference": "好み",
+        "project": "プロジェクト"
+      },
+      "errors": {
+        "empty": "記憶する内容を入力してください。",
+        "tooLong": "メモは{{max}}文字まで入力できます。",
+        "sensitive": "個人情報(パスワード、番号、キーなど)と思われるため、保存されません。"
+      }
+    },
+    "notifications": {
+      "justNow": "たった今",
+      "minAgo_one": "{{count}}分前",
+      "minAgo_other": "{{count}}分前",
+      "hAgo_one": "{{count}}時間前",
+      "hAgo_other": "{{count}}時間前",
+      "dAgo_one": "{{count}}日前",
+      "dAgo_other": "{{count}}日前"
+    },
+    "photoActions": {
+      "removeBackground": "背景を削除",
+      "replaceBackground": "背景を置き換え…",
+      "restore": "復元",
+      "enhance": "高画質化",
+      "colorize": "カラー化",
+      "upscale": "拡大",
+      "operation": {
+        "removeBackground": "背景を削除しました",
+        "replaceBackground": "新しい背景",
+        "restore": "復元済み",
+        "enhance": "高画質化済み",
+        "colorize": "カラー化済み",
+        "upscale": "拡大済み",
+        "restyle": "スタイル変更済み"
+      },
+      "restyledAs": "スタイル変更：{{style}}"
+    },
+    "photoStyles": {
+      "styles": {
+        "anime": {
+          "title": "アニメ",
+          "blurb": "くっきりした線と鮮やかなセル塗り"
+        },
+        "cartoon3d": {
+          "title": "3Dカートゥーン",
+          "blurb": "丸みのあるやわらかなアニメ映画風"
+        },
+        "plushToy": {
+          "title": "ぬいぐるみ",
+          "blurb": "被写体をふわふわのぬいぐるみに"
+        },
+        "caricature": {
+          "title": "カリカチュア",
+          "blurb": "遊び心のある誇張、愛情たっぷりで悪意なし"
+        },
+        "watercolor": {
+          "title": "水彩画",
+          "blurb": "質感のある紙に、にじみ豊かな淡い色彩"
+        },
+        "oilPainting": {
+          "title": "油絵",
+          "blurb": "力強い筆致と、古典的な肖像画の光"
+        },
+        "pencilSketch": {
+          "title": "鉛筆スケッチ",
+          "blurb": "黒鉛の線と陰影"
+        },
+        "comicBook": {
+          "title": "コミック",
+          "blurb": "ペン入れの線、網点、鮮やかな色"
+        },
+        "pixelArt": {
+          "title": "ピクセルアート",
+          "blurb": "レトロな16ビットゲームのスプライト"
+        },
+        "claymation": {
+          "title": "クレイアニメ",
+          "blurb": "手作りの粘土人形、スタジオ照明"
+        },
+        "storybook": {
+          "title": "絵本",
+          "blurb": "やさしい手描き風の児童書イラスト"
+        },
+        "vintageFilm": {
+          "title": "ヴィンテージフィルム",
+          "blurb": "1970年代風の温かな粒状感と色あせ"
+        },
+        "neonCyberpunk": {
+          "title": "ネオンシティ",
+          "blurb": "輝くネオンの夜の色彩"
+        },
+        "studioHeadshot": {
+          "title": "スタジオ写真",
+          "blurb": "すっきり上品なポートレート、やわらかな背景"
+        },
+        "sticker": {
+          "title": "ステッカー",
+          "blurb": "白い縁取りのダイカットステッカー"
+        }
+      },
+      "motions": {
+        "gentleMotion": {
+          "title": "やさしい動き",
+          "blurb": "自然でさりげない動き、カメラはほぼ固定"
+        },
+        "slowZoom": {
+          "title": "スローズーム",
+          "blurb": "被写体にゆっくり寄っていきます"
+        },
+        "waveHello": {
+          "title": "手を振る",
+          "blurb": "人物がカメラに向かって手を振り、微笑みます"
+        },
+        "smileBlink": {
+          "title": "笑顔とまばたき",
+          "blurb": "自然な笑顔とまばたきを加えます"
+        },
+        "hairWind": {
+          "title": "そよ風",
+          "blurb": "髪や服が軽い風になびきます"
+        },
+        "cinematicPan": {
+          "title": "シネマティックパン",
+          "blurb": "奥行きのあるゆっくりとした横移動のカメラワークです"
+        },
+        "parallax3d": {
+          "title": "3D写真",
+          "blurb": "奥行き効果で、前景が背景から浮き上がります"
+        },
+        "fallingSnow": {
+          "title": "降る雪",
+          "blurb": "やわらかな雪がシーンに降り注ぎます"
+        },
+        "livingPortrait": {
+          "title": "生きているポートレート",
+          "blurb": "かすかな呼吸や視線の動き、ゆるやかな首の動きを加えます"
+        }
+      },
+      "presetRestyle": "@{{label}}をスタイル変更 · {{title}}",
+      "presetAnimate": "@{{label}}をアニメーション化 · {{title}}",
+      "tabs": {
+        "styles": "写真スタイル",
+        "video": "写真から動画"
+      }
+    },
+    "posts": {
+      "post": "投稿"
+    },
+    "privacy": {
+      "retention": {
+        "days30": "30日間",
+        "days90": "90日間",
+        "year": "1年間",
+        "forever": "無期限"
+      },
+      "paths": {
+        "synced": {
+          "title": "同期されるチャット",
+          "body": "アカウントに保存されるので、どのデバイスからでも開けます。メッセージ、画像、動画、追加したファイルは、削除するか保存期間の設定で削除されるまで保持されます。"
+        },
+        "device": {
+          "title": "このデバイス上",
+          "body": "このブラウザ内にのみ保存されます。アカウントにはアップロードされないため、ブラウザのデータを消去すると削除されます。チャット中の回答は、引き続き当社のサービスが作成します。"
+        },
+        "temporary": {
+          "title": "一時チャット",
+          "body": "どこにも保存されません。ページを離れるとチャットは消えます。メモリーは使用も更新もされません。"
+        },
+        "memory": {
+          "title": "メモリー",
+          "body": "お名前や好みなど、アシスタントがあなたについて覚えておく短いメモです。すべてのメモはメモリーで確認、編集、削除できます。"
+        }
+      },
+      "exportNotStarted": "エクスポートを開始できませんでした。",
+      "exportSlow": "エクスポートに想定より時間がかかっています。しばらくしてからもう一度お試しください。"
+    },
+    "projects": {
+      "errors": {
+        "name": "プロジェクト名を入力してください。",
+        "nameLong": "名前は{{max}}文字以内で入力してください。",
+        "instructionsLong": "指示は{{max}}文字以内で入力してください。"
+      }
+    },
+    "quiz": {
+      "true": "正しい",
+      "false": "誤り"
+    },
+    "readAloud": {
+      "failed": "読み上げできませんでした。",
+      "playFailed": "音声を再生できませんでした。"
+    },
+    "reportHtml": {
+      "sources": "出典",
+      "sourceCount_one": "出典{{count}}件",
+      "sourceCount_other": "出典{{count}}件",
+      "footer": "Agentic Chatで生成されました。"
+    },
+    "scheduled": {
+      "days": {
+        "mon": "月",
+        "tue": "火",
+        "wed": "水",
+        "thu": "木",
+        "fri": "金",
+        "sat": "土",
+        "sun": "日"
+      },
+      "repeat": {
+        "once": "1回のみ",
+        "daily": "毎日",
+        "weekdays": "平日",
+        "weekly": "毎週",
+        "monthly": "毎月",
+        "interval": "数時間ごと"
+      },
+      "kind": {
+        "reminder": "リマインダー",
+        "run": "タスク"
+      },
+      "when": {
+        "today": "本日 {{time}}",
+        "tomorrow": "明日 {{time}}",
+        "date": "{{date}} {{time}}"
+      },
+      "words": {
+        "onceAt": "1回のみ · {{when}}",
+        "daily": "毎日 {{time}}",
+        "weekdays": "平日 {{time}}",
+        "weekly": "毎週{{days}} {{time}}",
+        "monthly_ordinal_few": "毎月{{count}}日 {{time}}",
+        "monthly_ordinal_one": "毎月{{count}}日 {{time}}",
+        "monthly_ordinal_other": "毎月{{count}}日 {{time}}",
+        "monthly_ordinal_two": "毎月{{count}}日 {{time}}",
+        "interval_one": "1時間ごと",
+        "interval_other": "{{count}}時間ごと"
+      },
+      "status": {
+        "paused": "一時停止中",
+        "done": "完了",
+        "failed": "停止",
+        "on": "オン"
+      },
+      "filters": {
+        "all": "すべて",
+        "reminder": "リマインダー",
+        "run": "タスク",
+        "paused": "一時停止中"
+      },
+      "errors": {
+        "title": "タイトルを入力してください。",
+        "titleLong": "タイトルは{{max}}文字以内にしてください。",
+        "prompt": "タスクの内容を入力してください。",
+        "promptLong": "{{max}}文字以内にしてください。",
+        "timezone": "タイムゾーンを選択してください。",
+        "repeat": "繰り返しの頻度を選択してください。",
+        "reminderInterval": "リマインダーは数時間ごとに繰り返せません。",
+        "hours": "1～24時間ごとから選択してください。",
+        "time": "時刻を選択してください。",
+        "date": "日付を選択してください。",
+        "tooSoon": "現在から1分以上先の時刻を選択してください。",
+        "tooFar": "1年以内の日付を選択してください。",
+        "days": "曜日を1つ以上選択してください。",
+        "day": "1～28の日を選択してください。"
+      },
+      "untitled": "無題",
+      "card": {
+        "runCancelled": "タスクをキャンセルしました",
+        "reminderCancelled": "リマインダーをキャンセルしました",
+        "runUpdated": "タスクを更新しました",
+        "reminderUpdated": "リマインダーを更新しました",
+        "runCreated": "タスクを予約しました",
+        "reminderCreated": "リマインダーを設定しました"
+      }
+    },
+    "share": {
+      "format": {
+        "word": "Word"
+      },
+      "deviceOnly": "このチャットはこのデバイスにのみ保存されているため、共有できません。",
+      "temporary": "一時チャットは共有できません。",
+      "empty": "先にメッセージを送信してから、チャットを共有してください。"
+    },
+    "sidebar": {
+      "untitled": "無題"
+    },
+    "stepDetails": {
+      "tool": {
+        "webSearch": "ウェブを検索中",
+        "newsSearch": "ニュースを検索中",
+        "searchNews": "ニュースを検索中",
+        "deepResearch": "詳細に調査中",
+        "readUrl": "ページを読み込み中",
+        "fetchUrl": "ページを読み込み中",
+        "readPage": "ページを読み込み中",
+        "calculate": "計算中",
+        "generateImage": "画像を作成中",
+        "editImage": "画像を編集中",
+        "lookAtImage": "画像を確認中",
+        "proposeVideo": "動画を企画中",
+        "searchFiles": "ファイルを検索中",
+        "readFile": "ファイルを読み込み中",
+        "videoTranscript": "動画の字幕を読み込み中",
+        "marketData": "市場データを確認中",
+        "remember": "メモリーに保存中",
+        "createDocument": "ドキュメントを作成中",
+        "createSlides": "スライドを作成中",
+        "getDocument": "ドキュメントを開いています",
+        "photoEdit": "写真を編集しています",
+        "makeQuiz": "クイズを作成しています",
+        "makeItinerary": "旅行プランを作成しています",
+        "makePost": "投稿を作成しています",
+        "hyperliquidPrices": "Hyperliquidの価格を確認しています",
+        "hyperliquidAccount": "Hyperliquidアカウントを確認しています",
+        "hyperliquidFills": "最近の取引を確認しています",
+        "chainBalances": "ウォレットの残高を確認しています",
+        "chainTransactions": "ウォレットの履歴を確認しています",
+        "createSpreadsheet": "スプレッドシートを作成中"
+      },
+      "appTool": "連携アプリを使用しています",
+      "working": "処理中です",
+      "withPreview": "{{label}}：{{preview}}",
+      "showWorking": "処理内容を表示",
+      "showPage": "ページを表示",
+      "results_one": "{{count}}件の結果",
+      "results_other": "{{count}}件の結果"
+    },
+    "threadController": {
+      "lostConnection": "この実行との接続が切断されました。",
+      "runGone": "この実行は利用できなくなりました。",
+      "threadGone": "この会話は存在しません。",
+      "loadFailed": "この会話を読み込めませんでした。",
+      "sendFailed": "実行を開始できませんでした。",
+      "continueFailed": "続行できませんでした。",
+      "cancelFailed": "実行を停止できませんでした。",
+      "approvalFailed": "選択内容を記録できませんでした。",
+      "loadEarlierFailed": "以前のメッセージを読み込めませんでした。"
+    },
+    "threadRepository": {
+      "interrupted": "この回答は中断されました。",
+      "failed": "この回答は失敗しました。"
+    },
+    "toolCatalog": {
+      "groups": {
+        "ask": {
+          "name": "質問とリサーチ",
+          "blurb": "出典付きの回答"
+        },
+        "create": {
+          "name": "作成",
+          "blurb": "画像、動画、文章"
+        },
+        "life": {
+          "name": "学習と日常",
+          "blurb": "毎日の暮らしをサポート"
+        },
+        "files": {
+          "name": "あなたのファイル",
+          "blurb": "手元の資料を活用"
+        },
+        "auto": {
+          "name": "自動化",
+          "blurb": "不在中も実行"
+        },
+        "you": {
+          "name": "あなた専用",
+          "blurb": "パーソナルでプライベート"
+        }
+      },
+      "tools": {
+        "webSearch": {
+          "title": "Web検索",
+          "blurb": "リンク付きの最新の回答",
+          "prompt": "[知りたいこと]についてWebで検索してください"
+        },
+        "deepResearch": {
+          "title": "ディープリサーチ",
+          "blurb": "多数の情報源をもとにした詳細レポート",
+          "prompt": "[トピック]について詳しく調べ、出典付きのレポートを作成してください。"
+        },
+        "readLink": {
+          "title": "リンクを読む",
+          "blurb": "ページの要約や質問に対応",
+          "prompt": "このページを要約してください：[リンクを貼り付け]"
+        },
+        "youtube": {
+          "title": "YouTube要約",
+          "blurb": "動画リンクから要点を抽出",
+          "prompt": "このYouTube動画を要約して:[リンクを貼り付け]"
+        },
+        "compare": {
+          "title": "選択肢を比較",
+          "blurb": "並べて比較しておすすめを提案",
+          "prompt": "[選択肢A]と[選択肢B]を[必要なこと]の観点で表にして比較し、おすすめを1つ教えて。"
+        },
+        "maths": {
+          "title": "数学と計算",
+          "blurb": "正確な計算、単位、金額",
+          "prompt": "[計算内容]を計算して"
+        },
+        "chart": {
+          "title": "グラフ",
+          "blurb": "数値をグラフにします",
+          "prompt": "[数値]のグラフを作って"
+        },
+        "markets": {
+          "title": "価格とニュース",
+          "blurb": "株と暗号資産の今日の情報",
+          "prompt": "[銘柄名]の価格と最新ニュースを教えて。"
+        },
+        "lookPhoto": {
+          "title": "写真を見る",
+          "blurb": "文字の読み取り、説明、解説",
+          "prompt": "この写真には何が写っていますか?"
+        },
+        "image": {
+          "title": "画像を作成",
+          "blurb": "写真、アート、文字入り画像",
+          "prompt": "[見たいもの]の画像を作って"
+        },
+        "logo": {
+          "title": "ロゴ・デザイン",
+          "blurb": "すっきりしたロゴやポスター",
+          "prompt": "[業種]の[名前]のシンプルなロゴをデザインして。"
+        },
+        "editPhoto": {
+          "title": "写真を編集",
+          "blurb": "背景、明るさ、サイズ、スタイル",
+          "prompt": "この写真の背景を削除して。"
+        },
+        "video": {
+          "title": "動画を作成",
+          "blurb": "文章から作成。先に確認できます",
+          "prompt": "[内容]の短い動画を作成してください"
+        },
+        "animate": {
+          "title": "写真を動かす",
+          "blurb": "写真に命を吹き込みます",
+          "prompt": "この写真を動かしてください：[動かしたい部分]"
+        },
+        "photoStyles": {
+          "title": "写真スタイル",
+          "blurb": "アニメ、水彩、粘土風など"
+        },
+        "photoToVideo": {
+          "title": "写真から動画",
+          "blurb": "手を振る、ズーム、雪など。先に確認できます"
+        },
+        "document": {
+          "title": "ドキュメント",
+          "blurb": "WordやPDFをダウンロード",
+          "prompt": "[トピック]についての[文書の種類]を、ダウンロードできる形で作成してください。"
+        },
+        "slides": {
+          "title": "スライド",
+          "blurb": "テーマやメモからスライドを作成",
+          "prompt": "[対象者]向けに[トピック]のスライドを作成してください。"
+        },
+        "social": {
+          "title": "SNS投稿",
+          "blurb": "各アプリに合わせたキャプション",
+          "prompt": "[Instagram、LinkedIn、X]向けに[トピック]の投稿を書いてください。"
+        },
+        "story": {
+          "title": "物語・脚本",
+          "blurb": "短編小説、脚本、構成案",
+          "prompt": "[設定]をもとにした短編小説を書いてください。"
+        },
+        "homework": {
+          "title": "宿題サポート",
+          "blurb": "問題を撮影して、順を追って学べます",
+          "prompt": "これを順を追って解くのを手伝ってください。"
+        },
+        "quiz": {
+          "title": "クイズを出して",
+          "blurb": "スコア付きの練習問題",
+          "prompt": "[テーマ]について5問のクイズを出してください。"
+        },
+        "explain": {
+          "title": "やさしく解説",
+          "blurb": "難しい考えをわかりやすい言葉で",
+          "prompt": "[内容]をやさしい言葉で説明してください。"
+        },
+        "mealPlan": {
+          "title": "献立プラン",
+          "blurb": "1週間の献立と買い物リスト",
+          "prompt": "[対象]向けに、[食事スタイル]の[日数]日分の献立と買い物リストを作ってください。"
+        },
+        "fridge": {
+          "title": "冷蔵庫の中身で料理",
+          "blurb": "食材の写真から献立を提案",
+          "prompt": "今ある食材はこちらです。これを使った献立を考えてください。"
+        },
+        "trip": {
+          "title": "旅行プランナー",
+          "blurb": "日ごとの旅程を作成",
+          "prompt": "[対象]向けに、[場所]への[日数]日間の旅行プランを作ってください。"
+        },
+        "email": {
+          "title": "メールを書く",
+          "blurb": "明確で親しみやすく、ちょうどよい長さ",
+          "prompt": "[相手]に[用件]についての短く親しみやすいメールを書いてください。"
+        },
+        "polish": {
+          "title": "文章を整える",
+          "blurb": "トーン、文法、流れを改善",
+          "prompt": "意味を変えずに、次の文章をより明確で読みやすくしてください：[文章を貼り付け]"
+        },
+        "askDoc": {
+          "title": "ドキュメントに質問",
+          "blurb": "PDF、Word、スライド、シート",
+          "prompt": "このファイルを要約し、要点を挙げてください。"
+        },
+        "videoFile": {
+          "title": "動画を理解",
+          "blurb": "話した内容と映像を時間順に整理",
+          "prompt": "この動画では何が起きていますか?"
+        },
+        "transcribe": {
+          "title": "音声を文字起こし",
+          "blurb": "タイムスタンプ付きテキスト",
+          "prompt": "この録音を文字起こししてください。"
+        },
+        "meetingNotes": {
+          "title": "議事録",
+          "blurb": "録音から決定事項とToDoを抽出",
+          "prompt": "この録音を議事録にまとめてください。短い要約、決定事項、担当者付きのアクションアイテムを含めてください。"
+        },
+        "searchEmail": {
+          "title": "メールを検索",
+          "blurb": "Google連携後にGmailを検索",
+          "prompt": "過去1か月の[トピック]に関するメールを探してください。"
+        },
+        "checkCalendar": {
+          "title": "カレンダーを確認",
+          "blurb": "Googleカレンダーの予定",
+          "prompt": "[今週]の予定を教えてください。"
+        },
+        "myGithub": {
+          "title": "マイGitHub",
+          "blurb": "GitHub連携後に利用可能",
+          "prompt": "[リポジトリ]のオープンなプルリクエストを要約してください。"
+        },
+        "myPortfolio": {
+          "title": "マイポートフォリオ",
+          "blurb": "ウォレットアドレス追加後に利用可能",
+          "prompt": "Hyperliquidのポジションと今日の価格を表示してください。"
+        },
+        "voice": {
+          "title": "音声で会話",
+          "blurb": "話しかけて、音声で回答"
+        },
+        "dailyBrief": {
+          "title": "デイリーブリーフ",
+          "blurb": "毎朝、関心のあるトピックのニュース",
+          "prompt": "毎朝[時刻]に、[トピック]の主なニュースを送ってください。"
+        },
+        "reminder": {
+          "title": "リマインダー",
+          "blurb": "1回でも繰り返しでも",
+          "prompt": "[いつ]に[内容]をリマインドして。"
+        },
+        "scheduled": {
+          "title": "スケジュールタスク",
+          "blurb": "実行予定の確認と変更"
+        },
+        "assistants": {
+          "title": "アシスタント",
+          "blurb": "家庭教師、献立、自作もOK"
+        },
+        "projects": {
+          "title": "プロジェクト",
+          "blurb": "チャットとファイルをまとめる"
+        },
+        "library": {
+          "title": "ライブラリ",
+          "blurb": "画像・動画・ドキュメントを一括管理"
+        },
+        "connectors": {
+          "title": "コネクター",
+          "blurb": "Google、GitHub、ウォレットなど"
+        },
+        "memory": {
+          "title": "メモリー",
+          "blurb": "あなたについて覚えていること"
+        },
+        "temporary": {
+          "title": "一時チャット",
+          "blurb": "何も保存されません"
+        },
+        "yourData": {
+          "title": "あなたのデータ",
+          "blurb": "すべてエクスポートまたは削除"
+        }
+      }
+    },
+    "voice": {
+      "micBlocked": "マイクへのアクセスがブロックされています。音声チャットを使うには、ブラウザの設定でマイクを許可してください。",
+      "noMic": "マイクが見つかりません。マイクを接続してもう一度お試しください。",
+      "micBusy": "マイクが他のアプリで使用されています。そのアプリを閉じてもう一度お試しください。",
+      "startFailed": "音声チャットを開始できませんでした。もう一度お試しください。",
+      "transcribeFailed": "文字起こしできませんでした。もう一度お試しください。",
+      "network": "音声チャット中にネットワークの問題が発生しました。",
+      "unsupported": "このブラウザは音声チャットに対応していません。"
+    },
+    "adapt": {
+      "untitled": "無題のエージェント"
+    },
+    "videoEdit": {
+      "videoModel": "動画モデル",
+      "promptTooShort": "動画の内容を簡単に説明してください。"
+    },
+    "sandbox": {
+      "minutesUsed_one": "今日 {{shown}} 分使用",
+      "minutesUsed_other": "今日 {{shown}} 分使用",
+      "minutesUsedOf_one": "今日 {{count}} 分中 {{shown}} 分使用",
+      "minutesUsedOf_other": "今日 {{count}} 分中 {{shown}} 分使用",
+      "running": "{{limit}} 件中 {{active}} 件実行中",
+      "starting": "起動中",
+      "stepOf": "ステップ {{step}} / {{total}}",
+      "step": "ステップ {{step}}",
+      "stop": {
+        "stopped": "停止しました",
+        "finished": "完了しました",
+        "outOfTime": "停止：時間切れになりました",
+        "limit": "停止：本日の上限に達しました",
+        "problem": "問題が発生したため停止しました"
+      },
+      "openInLibrary": "ライブラリで開く",
+      "kind": {
+        "document": "ドキュメント",
+        "slides": "スライド",
+        "sheet": "スプレッドシート",
+        "image": "画像",
+        "chart": "グラフ",
+        "audio": "音声",
+        "video": "動画",
+        "file": "ファイル"
+      }
+    },
+    "money": {
+      "underCredits": "0.01クレジット未満",
+      "credits_one": "{{amount}}クレジット",
+      "credits_other": "{{amount}}クレジット"
+    },
+    "mediaRunner": {
+      "quoteUnavailable": "料金を算出できませんでした。もう一度お試しください。",
+      "jobFailed": "開始できませんでした。もう一度お試しください。"
+    },
+    "media": {
+      "aspect": {
+        "square": "正方形",
+        "landscape43": "横長 4:3",
+        "wide": "ワイド",
+        "portrait34": "縦長 3:4",
+        "tall": "トール",
+        "landscape": "横向き",
+        "portrait": "縦向き"
+      },
+      "quality": {
+        "draft": "ドラフト",
+        "draftHint": "高速。1枚あたり数セント",
+        "best": "最高品質",
+        "bestHint": "やや時間がかかるが、より鮮明"
+      },
+      "op": {
+        "imageGenerate": "画像",
+        "edit": "編集",
+        "removeBackground": "背景を削除",
+        "replaceBackground": "背景を変更",
+        "upscale": "高解像度化",
+        "restore": "顔を補正",
+        "colorize": "カラー化",
+        "restyle": "スタイル変更",
+        "videoGenerate": "動画",
+        "trim": "トリミング",
+        "captions": "字幕",
+        "addAudio": "音声を追加",
+        "speech": "音声",
+        "music": "音楽",
+        "podcast": "ポッドキャスト",
+        "media": "メディア"
+      },
+      "error": {
+        "providerFailed": "今回は生成できませんでした。もう一度お試しください。",
+        "timeout": "時間がかかりすぎたため中止されました。もう一度お試しください。",
+        "refused": "この内容では生成できません。内容を変更してお試しください。",
+        "notAvailable": "この画像ではまだ利用できません。料金は発生していません。",
+        "inputTooLarge": "ファイルが大きすぎるため、この操作には使用できません。",
+        "cancelled": "キャンセルしました。"
+      },
+      "status": {
+        "quoted": "承認待ち",
+        "queued": "開始待ち",
+        "runningProgress": "処理中… {{progress}}%",
+        "running": "処理中…",
+        "done": "完了",
+        "cancelled": "キャンセル済み",
+        "failed": "うまくいきませんでした。もう一度お試しください。"
+      },
+      "free": "無料"
+    },
+    "panel": {
+      "verdict": {
+        "true": "正しい",
+        "false": "誤り",
+        "partlyTrue": "一部正しい",
+        "unclear": "判断できない"
+      },
+      "diagramDropped": "この図を描画できませんでした。もう一度質問すると、手順のリストで表示されます。",
+      "verdictDropped": "このファクトチェックを表示できませんでした。もう一度質問すると、判定と出典が表示されます。",
+      "yes": "はい",
+      "no": "いいえ"
+    },
+    "rooms": {
+      "everyone": "ルーム全員",
+      "sendFailed": "送信できませんでした。"
+    },
+    "sheetsApi": {
+      "meetingNotes": "議事録",
+      "uploadFailed": "録音をアップロードできませんでした。もう一度お試しください。",
+      "stopped": "停止しました。",
+      "fileSlow": "録音の読み込みに時間がかかっています。数分後にもう一度お試しください。",
+      "fileFailed": "この録音を読み込めませんでした。別のファイルをお試しください。",
+      "runFailed": "ノートを開始できませんでした。もう一度お試しください。"
+    },
+    "sheets": {
+      "format": {
+        "general": "自動",
+        "number": "数値 (1,234.56)",
+        "integer": "整数",
+        "percent": "パーセント",
+        "date": "日付",
+        "datetime": "日付と時刻",
+        "text": "テキスト",
+        "currency": "通貨 ({{code}})"
+      },
+      "chartType": {
+        "bar": "横棒",
+        "column": "縦棒",
+        "line": "折れ線",
+        "area": "面",
+        "pie": "円",
+        "doughnut": "ドーナツ",
+        "scatter": "散布図",
+        "stackedColumn": "積み上げ縦棒",
+        "stackedBar": "積み上げ横棒"
+      },
+      "seriesN": "系列{{number}}",
+      "rowN": "{{number}}行目"
+    }
+  },
+  "projectFiles": {
+    "count_one": "プロジェクトファイル{{count}}件",
+    "count_other": "プロジェクトファイル{{count}}件",
+    "hint": "このプロジェクトのすべてのチャットがこれらのファイルを読み取ります。"
+  },
+  "matureToggle": {
+    "label": "成人向け",
+    "proOnly": "Proプランの機能です"
+  },
+  "office": {
+    "sheet": {
+      "title": "スプレッドシート",
+      "loadFailed": "このシートを読み込めませんでした。もう一度お試しください。",
+      "fileUnavailable": "このファイルは現在利用できません。しばらくしてからもう一度お試しください。",
+      "opening": "シートを開いています…",
+      "cellContents": "セルの内容",
+      "tabs": "タブ"
+    },
+    "askAgent": {
+      "title": "コメントへの対応をエージェントに依頼",
+      "intro": "このメッセージは新しいチャットでエージェントに送信されます。エージェントがコメントを読み、変更を加えて、確認用の新しいバージョンを作成します。ここでは、開いて保存するまで何も変更されません。",
+      "messageLabel": "エージェントへのメッセージ",
+      "open": "Agentic Chatで開く",
+      "copy": "メッセージをコピー",
+      "copied": "コピーしました。",
+      "opened": "新しいチャットが開き、入力欄にメッセージが入力されました。内容を確認して送信してください。",
+      "openedCopied": "新しいチャットが開きました。コピーしたメッセージを貼り付けて送信してください。",
+      "copyFailed": "コピーできませんでした。テキストを選択して、手動でコピーしてください。"
+    },
+    "commentsPanel": {
+      "block": {
+        "thisOne": "このブロック",
+        "pick": "コメントするブロックを選択してください。",
+        "onlyThis": "このブロックのみ",
+        "noneHere": "このブロックにはまだコメントがありません。",
+        "removed": "削除されたブロック"
+      },
+      "slide": {
+        "thisOne": "このスライド",
+        "pick": "コメントするスライドを選択してください。",
+        "onlyThis": "このスライドのみ",
+        "noneHere": "このスライドにはまだコメントがありません。",
+        "removed": "削除されたスライド"
+      },
+      "error": {
+        "load": "コメントを読み込めませんでした。",
+        "notYours": "この操作はコメントを書いた本人のみ行えます。",
+        "add": "コメントを追加できませんでした。もう一度お試しください。",
+        "resolve": "解決済みにできませんでした。もう一度お試しください。",
+        "reopen": "再開できませんでした。もう一度お試しください。",
+        "delete": "削除できませんでした。もう一度お試しください。"
+      },
+      "someone": "ユーザー",
+      "you": "あなた",
+      "deleteComment": "コメントを削除",
+      "send": "送信",
+      "on": "対象：",
+      "addComment": "コメントを追加",
+      "showResolved": "解決済みを表示（{{n}}）",
+      "loading": "読み込み中…",
+      "none": "コメントはまだありません。",
+      "reply": "返信",
+      "resolve": "解決",
+      "reopen": "再開",
+      "askAgent": "コメントへの対応をエージェントに依頼"
+    },
+    "docBlock": {
+      "type": {
+        "paragraph": "テキスト",
+        "heading": "見出し",
+        "bullets": "箇条書き",
+        "numbers": "番号付きリスト",
+        "quote": "引用",
+        "table": "表",
+        "image": "画像",
+        "pageBreak": "改ページ"
+      },
+      "chartSource": "出典：{{source}}",
+      "bold": "太字",
+      "italic": "斜体",
+      "link": "リンク",
+      "linkAddress": "リンク先アドレス",
+      "addLink": "追加",
+      "selectBlock": "{{block}} {{n}} を選択",
+      "blockFallback": "ブロック",
+      "changeTo": "変更先",
+      "changeToOption": "変更…",
+      "headingSize": "見出しサイズ",
+      "headingLarge": "大",
+      "headingMedium": "中",
+      "headingSmall": "小",
+      "commentsCount": "コメント（{{n}}）",
+      "comment": "コメント",
+      "moveUp": "上へ移動",
+      "moveDown": "下へ移動",
+      "addBelow": "下に追加",
+      "addBelowOption": "下に追加…",
+      "deleteBlock": "ブロックを削除",
+      "openComments_one": "未解決のコメント {{count}} 件",
+      "openComments_other": "未解決のコメント {{count}} 件",
+      "headingText": "見出しテキスト",
+      "writeSomething": "入力してください",
+      "noPicture": "画像はまだありません",
+      "changePicture": "画像を変更",
+      "pickPicture": "画像を選択",
+      "captionOptional": "キャプション（任意）",
+      "caption": "キャプション",
+      "listItem": "リスト項目",
+      "itemN": "項目 {{n}}",
+      "removeColumn": "{{n}}列目を削除",
+      "headerN": "見出し {{n}}",
+      "cellN": "{{row}}行目、{{col}}列目",
+      "removeRow": "{{n}}行目を削除",
+      "addRow": "行",
+      "addColumn": "列",
+      "headerRow": "見出し行"
+    },
+    "docs": {
+      "rewriteNeedsSave": "新規または空のブロックは、保存するまで書き直せません。",
+      "rewriteChangedSinceSave": "前回の保存後に、これらの一部を変更しています。書き直しは保存済みの文章をもとに行われるため、採用すると変更内容が置き換えられます。",
+      "rewriteFailed": "今回は書き直しに失敗しました。もう一度お試しください。",
+      "titleLabel": "ドキュメントのタイトル",
+      "rewriteCount_one": "書き直し（{{count}}）",
+      "rewriteCount_other": "書き直し（{{count}}）",
+      "rewrite": "書き直し",
+      "subtitle": "サブタイトル",
+      "emptyEditable": "このドキュメントは空です。ブロックを追加して始めましょう。",
+      "addLabel": "追加：",
+      "downloadsLastSaved": "ダウンロードされるのは最後に保存したバージョンです。",
+      "comments": "コメント",
+      "saveFirstToComment": "新しいブロックにコメントするには、先に保存してください。",
+      "rewriteWithAi": "AIで書き直す",
+      "title": "ドキュメント",
+      "empty": "このドキュメントは空です。"
+    },
+    "common": {
+      "openInSheets": "スプレッドシートで開く",
+      "openInSlides": "スライドで開く",
+      "olderVersion": "バージョン{{version}}を表示しています。より新しいバージョン（バージョン{{newer}}）があります。",
+      "openNewest": "最新版を開く",
+      "loading": "読み込み中…",
+      "cancel": "キャンセル",
+      "tryAgain": "もう一度試す",
+      "openInDocs": "ドキュメントで開く"
+    },
+    "viewer": {
+      "versions": "バージョン",
+      "untitled": "無題",
+      "viewOnly": "閲覧のみ",
+      "askForChanges": "変更を依頼"
+    },
+    "editorChrome": {
+      "saving": "保存中…",
+      "unsaved": "未保存の変更（この端末に保持）",
+      "allSaved": "すべての変更を保存しました",
+      "untitled": "無題",
+      "commentsCount": "コメント（{{n}}）",
+      "comments": "コメント",
+      "versions": "バージョン",
+      "saveTitle": "新しいバージョンを保存（Ctrl+S）",
+      "save": "保存",
+      "conflict": {
+        "presentationVersion": "このプレゼンテーションは、開いた後に変更されました（現在はバージョン{{version}}）。あなたの変更はそのまま残っています。",
+        "presentation": "このプレゼンテーションは、開いた後に変更されました。あなたの変更はそのまま残っています。",
+        "documentVersion": "このドキュメントは、開いた後に変更されました(現在はバージョン{{version}}です)。あなたの変更はそのまま残っています。",
+        "document": "このドキュメントは、開いた後に変更されました。あなたの変更はそのまま残っています。"
+      },
+      "reloadLatest": "最新版を再読み込み",
+      "saveAsCopy": "自分の変更を新しいコピーとして保存",
+      "draftRestored": "保存されていなかった変更を復元しました。",
+      "discardDraft": "破棄する",
+      "newerVersion": "表示中のバージョンは{{current}}です。新しいバージョン(バージョン{{newer}})があります。",
+      "openNewest": "最新版を開く",
+      "close": "閉じる",
+      "opening": "開いています…",
+      "tryAgain": "もう一度試す",
+      "wrongKind": "このファイルは別のエディターで開きます。"
+    },
+    "notes": {
+      "cantRecord": "このブラウザでは録音できません。スマートフォンまたはパソコンで録音し、ファイルをアップロードしてください。",
+      "micUnavailable": "マイクを利用できません。このサイトでのマイクの使用を許可して、もう一度お試しください。",
+      "sizeLimit": "録音がサイズ上限に達したため、停止しました。",
+      "nothingRecorded": "何も録音されませんでした。マイクを確認して、もう一度お試しください。",
+      "timeLimit": "録音が2時間に達したため、停止しました。",
+      "reminder": "録音を始める前に、会議の参加者全員に録音することを伝えてください。",
+      "recording": "録音中",
+      "stop": "録音を停止",
+      "waitingForMic": "マイクを待っています…",
+      "start": "録音を開始"
+    },
+    "notesScreen": {
+      "stage": {
+        "uploading": "録音をアップロードしています…",
+        "reading": "録音を読み取っています…",
+        "starting": "ノートを準備しています…"
+      },
+      "pickRecording": "音声または動画の録画ファイルを選択してください（MP3、M4A、WAV、OGG、WebM、MP4、MOV）。",
+      "startFailed": "ノートを開始できませんでした。もう一度お試しください。",
+      "title": "議事録",
+      "subtitle": "会議を録音するか、録音ファイルをアップロードしてください。要約、決定事項、担当者と期限付きのアクション項目、未解決の質問をまとめます。",
+      "newNotes": "新しい議事録",
+      "recordHere": "ここで録音",
+      "orUpload": "または録音ファイルをアップロード",
+      "chooseFile": "ファイルを選択",
+      "sizeLimits": "音声は25 MB、動画は100 MBまで。",
+      "fileSizeMb": "{{size}} MB",
+      "removeRecording": "この録音を削除",
+      "titleOptional": "タイトル（任意）",
+      "titlePlaceholder": "週次チームミーティング",
+      "attendeesOptional": "参加者（任意）",
+      "attendeesPlaceholder": "麻衣、健太、カルロス",
+      "longRecordingPrice": "20分を超える録音は、料金が発生する前に金額が表示されます。",
+      "make": "議事録を作成",
+      "earlierNotesLabel": "過去の議事録",
+      "earlierNotes": "過去のノート",
+      "loading": "読み込み中…",
+      "loadFailed": "過去のノートを読み込めませんでした。ページを再読み込みして、もう一度お試しください。",
+      "empty": "議事録はまだありません。"
+    },
+    "openAsSheet": {
+      "failed": "このファイルをシートとして開けませんでした。もう一度お試しください。",
+      "label": "{{name}}をスプレッドシートで開く"
+    },
+    "picturePicker": {
+      "loadFailed": "画像を読み込めませんでした。もう一度お試しください。",
+      "loadMoreFailed": "追加分を読み込めませんでした。もう一度お試しください。",
+      "title": "画像を選択",
+      "empty": "ライブラリにまだ画像がありません。まずAgentic Chatで作成またはアップロードしてください。",
+      "use": "{{name}}を使用",
+      "loadMore": "さらに読み込む"
+    },
+    "present": {
+      "presenting": "プレゼン中",
+      "previous": "前のスライド",
+      "next": "次のスライド",
+      "stop": "プレゼンを終了"
+    },
+    "slides": {
+      "slideOf": "スライド {{number}} / {{total}}",
+      "speakerNotes": "スピーカーノート",
+      "slideN": "スライド {{number}}",
+      "present": "プレゼン",
+      "title": "スライド",
+      "slideNTitled": "スライド {{number}}：{{title}}",
+      "slidePreview": "スライド {{number}} のプレビュー"
+    },
+    "rewritePanel": {
+      "preset": {
+        "shorter": "短くする",
+        "longer": "長くする",
+        "simpler": "やさしくする",
+        "formal": "よりフォーマルに",
+        "grammar": "文法を修正"
+      },
+      "noChange": "書き換えでは、使える変更はありませんでした。",
+      "before": "変更前",
+      "after": "変更後",
+      "keep": "採用",
+      "discard": "破棄",
+      "keepHint": "「採用」で下書きに反映されます。保存すると新しいバージョンになります。",
+      "intro": {
+        "slide_one": "選択したスライドを書き直します:",
+        "slide_other": "選択した{{count}}枚のスライドを書き直します:",
+        "slideNone": "書き直すスライドを選択してください。",
+        "block_one": "選択したブロックを書き直します:",
+        "block_other": "選択した{{count}}個のブロックを書き直します:",
+        "blockNone": "書き直すブロックを選択してください。"
+      },
+      "translate": "翻訳",
+      "intoLanguage": "翻訳先の言語は?",
+      "language": "言語",
+      "ownPlaceholder": "または指示を入力(例:「もっと親しみやすく」)",
+      "ownInstruction": "自分の指示",
+      "rewrite": "書き直す",
+      "rewriting": "書き直し中…",
+      "creditsHint": "書き直しにはプランのAIクレジットを使用します。"
+    },
+    "charts": {
+      "badRange": "A1:C10のように範囲を入力してください。",
+      "scatterNeedsX": "散布図では最初の列にも数値が必要です。棒グラフか折れ線グラフをお試しください。",
+      "noNumbersInRange": "この範囲には描画できる数値がまだありません。",
+      "title": "グラフ",
+      "limit_one": "最大{{count}}個のグラフ",
+      "limit_other": "最大{{count}}個のグラフ",
+      "addChart": "グラフを追加",
+      "type": "種類",
+      "cells": "セル",
+      "titleOptional": "タイトル(任意)",
+      "add": "追加",
+      "empty": "数値の入ったセルを選択してから、グラフを追加してください。",
+      "chart": "グラフ",
+      "remove": "グラフ{{name}}を削除",
+      "noNumbersIn": "{{range}}にはまだ数値がありません。"
+    },
+    "sheetEditor": {
+      "format": {
+        "general": "自動",
+        "number": "数値(1,234.56)",
+        "integer": "整数",
+        "percent": "パーセント",
+        "date": "日付",
+        "datetime": "日付と時刻",
+        "text": "テキスト",
+        "currency": "通貨({{code}})"
+      },
+      "loadFailed": "このシートを読み込めませんでした。もう一度お試しください。",
+      "draftNotKept": "変更は画面上にありますが、このブラウザーに保持できませんでした。早めに保存してください。",
+      "cellTooLong": "1つのセルに入力できるのは{{max}}文字までです。",
+      "tooManyCells": "1つのシートで入力できるセルは{{max}}個までです。",
+      "savedAsVersion": "バージョン{{version}}として保存しました。",
+      "savedDot": "保存しました。",
+      "saveFailed": "シートを保存できませんでした。もう一度お試しください。",
+      "fileUnavailable": "このファイルは現在利用できません。しばらくしてからもう一度お試しください。",
+      "tryAgain": "再試行",
+      "opening": "シートを開いています…",
+      "saving": "保存中…",
+      "updatingResults": "結果を更新中…",
+      "unsaved": "未保存の変更あり",
+      "saved": "保存済み",
+      "save": "保存",
+      "downloadsSaved": "最後に保存したバージョンをダウンロードします",
+      "draftRestored": "以前の未保存の変更を復元しました。",
+      "discardDraft": "破棄する",
+      "conflictVersion": "このシートは開いた後に変更されました(現在のバージョンは{{version}}です)。",
+      "conflict": "このシートは開いた後に変更されました。",
+      "openNewest": "最新バージョンを開く",
+      "saveAnyway": "自分の内容を最新バージョンとして保存",
+      "computeBusy": "まもなく結果が更新されます。",
+      "computeFailed": "結果を更新できませんでした。保存時に更新されます。",
+      "tools": "シートツール",
+      "formatLabel": "書式",
+      "tooManyToFormat": "一度に書式を設定するセルを減らしてください。",
+      "sortAscTitle": "{{col}}列で昇順に並べ替え",
+      "sortAsc": "A→Zで並べ替え",
+      "sortDescTitle": "降順に並べ替え",
+      "sortDesc": "Z→Aで並べ替え",
+      "unfreeze": "先頭行の固定を解除",
+      "freeze": "先頭行を固定",
+      "cellContents": "セルの内容",
+      "cellPlaceholder": "値を入力、または=で数式を入力",
+      "tabs": "タブ",
+      "addATab": "タブを追加",
+      "addTab": "タブを追加"
+    },
+    "slidesEditor": {
+      "layout": {
+        "title": "タイトル",
+        "section": "セクション",
+        "bullets": "箇条書き",
+        "twoColumn": "2列",
+        "image": "画像",
+        "quote": "引用"
+      },
+      "aspect": {
+        "wide": "ワイド（16:9）",
+        "square": "正方形（1:1）",
+        "portrait": "縦長（4:5）"
+      },
+      "theme": {
+        "light": "ライトテーマ",
+        "dark": "ダークテーマ",
+        "brand": "ブランドテーマ"
+      },
+      "onePointPerLine": "1行に1項目",
+      "slideN": "スライド{{n}}",
+      "slideNamed": "スライド{{n}}：{{name}}",
+      "rewriteSaveFirst": "新しいスライドに書き換えるには、先に保存してください。",
+      "rewriteNoNotes": "このスライドには保存済みのスピーカーノートがまだありません。",
+      "rewriteChanged": "前回の保存後にこのスライドを変更しています。書き換えは保存済みのバージョンから始まり、採用すると編集内容が置き換えられます。",
+      "rewriteFailed": "書き換えに失敗しました。もう一度お試しください。",
+      "slides": "スライド",
+      "openComments_one": "未解決のコメント{{count}}件",
+      "openComments_other": "未解決のコメント{{count}}件",
+      "openInSheets": "スプレッドシートで開く",
+      "openInDocs": "ドキュメントで開く",
+      "presentationTitle": "プレゼンテーションのタイトル",
+      "slideShape": "スライドの形状",
+      "themeLabel": "テーマ",
+      "customColours": "カスタムカラー",
+      "themeNamed": "{{name}}テーマ",
+      "rewrite": "書き直す",
+      "present": "プレゼン開始",
+      "addSlide": "スライドを追加",
+      "slideOf": "スライド {{n}} / {{total}}",
+      "layoutLabel": "レイアウト",
+      "moveUp": "スライドを上へ移動",
+      "moveDown": "スライドを下へ移動",
+      "addAfter": "この後にスライドを追加",
+      "duplicate": "スライドを複製",
+      "commentsOnSlide": "このスライドのコメント",
+      "delete": "スライドを削除",
+      "slidePreview": "スライド {{n}} のプレビュー",
+      "quoteWho": "発言者（下に行がない場合は引用文）",
+      "titleOptional": "タイトル（任意）",
+      "title": "タイトル",
+      "slideTitle": "スライドのタイトル",
+      "points": "ポイント",
+      "subtitleLines": "サブタイトル行（任意）",
+      "leftColumn": "左の列",
+      "rightColumn": "右の列",
+      "pictureBeside": "箇条書きの横の画像(任意)",
+      "changePicture": "画像を変更",
+      "pickPicture": "画像を選択",
+      "removePicture": "画像を削除",
+      "speakerNotes": "スピーカーノート",
+      "notesPlaceholder": "このスライドで話す内容(自分だけに表示されます)",
+      "downloadsSaved": "ダウンロードされるのは最後に保存したバージョンです。",
+      "comments": "コメント",
+      "commentSaveFirst": "新しいスライドにコメントするには、先に保存してください。",
+      "versions": "バージョン",
+      "rewriteWithAi": "AIで書き直す",
+      "whatToRewrite": "書き直す対象",
+      "partSlide": "スライド",
+      "partNotes": "スピーカーノート"
+    },
+    "versions": {
+      "cantShow": "このバージョンは表示できません。",
+      "loadFailed": "このバージョンを読み込めませんでした。",
+      "loading": "バージョンを読み込んでいます…",
+      "versionN": "バージョン{{version}}",
+      "open": "開く",
+      "edited": "編集済み",
+      "byAgent": "エージェントによる",
+      "restoreConfirmDirty": "保存されていない変更は破棄されます。バージョン{{version}}をコピーして新しいバージョンを作成します。",
+      "restoreConfirm": "バージョン{{version}}をコピーして新しいバージョンを作成します。",
+      "restore": "復元",
+      "restoreThis": "このバージョンを復元",
+      "openIt": "開く"
+    },
+    "askChanges": {
+      "introSlides": "このプレゼンテーションの変更内容を入力してください。",
+      "introSheet": "このスプレッドシートの変更内容を入力してください。",
+      "introDocument": "このドキュメントの変更内容を入力してください。",
+      "opensNewChat": "依頼内容を入力済みの新しいチャットが開きます。",
+      "opensMadeInChat": "作成元のチャットが開き、依頼内容が入力済みの状態になります。",
+      "outcome": "エージェントが変更を加えて新しいバージョンとして保存します。このバージョンはバージョン履歴に残ります。",
+      "placeholderSlides": "例：スライド3のタイトルを短くして、地域別売上のグラフを追加",
+      "placeholderSheet": "例：前月比の成長率の列を追加",
+      "placeholderDocument": "例：要約を短くして、リスクのセクションを追加",
+      "inputLabel": "変更内容",
+      "openInChat": "チャットで開く",
+      "opened": "チャットが開き、メッセージ欄に依頼内容が入力されました。確認して送信してください。",
+      "copied": "チャットが開きました。コピー済みの依頼内容を貼り付けて送信してください。",
+      "failed": "依頼を引き継げませんでした。入力欄からコピーして、チャットに貼り付けてください。"
+    },
+    "docModel": {
+      "problem": {
+        "noTitle": "ドキュメントのタイトルを入力してください。",
+        "titleTooLong": "タイトルが長すぎます。",
+        "tooManyBlocks": "1つのドキュメントに含められるブロックは最大{{n}}個です。",
+        "blockTooLong": "このブロックは長すぎます。",
+        "tooManyRows": "1つの表に含められる行は最大{{n}}行です。"
+      },
+      "rewrite": {
+        "pickBlocks": "書き換える部分を選択してください。",
+        "tooMany": "一度に選択できるのは最大{{n}}か所です。",
+        "pickPreset": "書き換え方法を1つ選択してください。",
+        "whichLanguage": "どの言語にしますか?",
+        "languageTooLong": "言語名だけを入力してください。",
+        "noInstruction": "書き換え方を入力してください。",
+        "instructionTooLong": "指示は{{n}}文字以内で入力してください。"
+      }
+    },
+    "document": {
+      "notEditable": "このファイルはエディターで開けません。",
+      "unavailable": "このドキュメントは利用できません。削除された可能性があります。",
+      "loadFailed": "このドキュメントを読み込めませんでした。もう一度お試しください。",
+      "saveFailed": "保存できませんでした。もう一度お試しください。",
+      "savedDropped_one": "保存しました。空の部分1か所は除外されました。",
+      "savedDropped_other": "保存しました。空の部分{{count}}か所は除外されました。",
+      "saved": "保存しました。",
+      "invalidPart": "一部を保存できません。ハイライトされた部分を確認して、もう一度お試しください。",
+      "saveFailedKept": "保存できませんでした。変更内容はここに保持されています。もう一度お試しください。",
+      "noNewest": "最新バージョンが見つかりませんでした。ページを再読み込みしてください。",
+      "restored": "バージョン{{version}}を新しいバージョンとして復元しました。",
+      "restoreFailed": "そのバージョンを復元できませんでした。もう一度お試しください。"
+    }
+  },
+  "media": {
+    "jobs": {
+      "progress": "進行状況",
+      "empty": "実行中のジョブはありません。",
+      "label": "ジョブ",
+      "stop": "停止",
+      "open": "開く"
+    },
+    "library": {
+      "recent": "最近",
+      "loading": "読み込み中…",
+      "empty": "まだ何もありません。"
+    },
+    "price": {
+      "title": "料金を確認",
+      "thisCosts": "この操作の料金は",
+      "smallAmount": "少額",
+      "atMost": "(最大{{price}})",
+      "note": "確定するまで課金されません。ご利用分に加算されます。",
+      "confirm": "確定",
+      "cancel": "キャンセル"
+    },
+    "nav": {
+      "image": "画像",
+      "video": "動画",
+      "audio": "音声",
+      "label": "スタジオ",
+      "classic": "クラシックスタジオ"
+    }
+  },
+  "plan": {
+    "check": {
+      "title": "プランを確認できませんでした",
+      "body": "一時的な接続の問題であることがほとんどです。引き続き再試行します。",
+      "retry": "再試行"
+    },
+    "upgrade": {
+      "guest": {
+        "body": "続けるにはログインしてください。無料です。",
+        "creditsUsed": "本日の無料クレジットを使い切りました",
+        "needsAccount": "アカウントが必要です"
+      },
+      "allowance": {
+        "includes_one": "Freeプランでは1日{{count}}回実行できます。",
+        "includes_other": "Freeプランでは1日{{count}}回実行できます。",
+        "includesSome": "Freeプランでは1日に一定回数実行できます。",
+        "used": "本日は{{limit}}回中{{used}}回使用しました。",
+        "moreAt": "{{reset}}に追加されます。",
+        "moreTomorrow": "明日追加されます。",
+        "proNoLimit": "Proには1日の実行回数制限がありません。",
+        "title": "本日の無料実行回数を使い切りました"
+      },
+      "pro": {
+        "toolTitle": "{{tool}}にはProプランが必要です",
+        "title": "Proプランが必要です",
+        "body": "Proにアップグレードすると、これをはじめ、ここにあるすべてのツールとモデルを使えます。"
+      },
+      "soon": {
+        "title": "近日公開",
+        "body": "このSoulはまだチャットできません。公開中のSoulを見るか、後日またご確認ください。"
+      },
+      "locked": {
+        "titleUpgrade": "このSoulにはアップグレードが必要です",
+        "titleAccount": "このSoulにはアカウントが必要です",
+        "bodyUpgrade": "Sam、Atlas、Zoeは3回まで無料でお試しできます。他のSoulと話したり画像を送るには、アップグレードしてください。",
+        "bodyAccount": "話すにはログインしてください。クレジットをお持ちの場合は、このSoulを利用できます。"
+      },
+      "trial": {
+        "picturesUpgrade": "画像にはアップグレードが必要です",
+        "picturesAccount": "画像にはアカウントが必要です",
+        "usedTitle": "Soulとの無料チャット3回を使い切りました",
+        "picturesBodyUpgrade": "無料お試しはテキストのみです。アップグレードすると、画像の送受信とすべてのSoulとの会話ができます。",
+        "picturesBodyAccount": "画像を送るにはログインしてください。クレジットをお持ちの場合は、ここで使えます。",
+        "usedBodyUpgrade": "アップグレードすると、すべてのSoulと画像付きで会話を続けられます。",
+        "usedBodyAccount": "続けるにはログインしてください。クレジットをお持ちの場合は、ここから続けられます。"
+      },
+      "noCredits": {
+        "title": "クレジットがありません",
+        "body": "続けるにはチャージするか、アップグレードしてください。"
+      }
+    },
+    "actions": {
+      "notNow": "今はしない",
+      "browseSouls": "Soulを見る",
+      "seePlansAndPrices": "プランと料金を見る",
+      "signIn": "ログイン",
+      "seePlans": "プランを見る"
+    }
+  },
+  "rooms": {
+    "board": {
+      "status": {
+        "open": "公開中",
+        "claimed": "担当済み",
+        "inProgress": "進行中",
+        "blocked": "停止中",
+        "done": "完了",
+        "cancelled": "キャンセル済み"
+      },
+      "errors": {
+        "save": "変更を保存できませんでした。",
+        "delete": "タスクを削除できませんでした。",
+        "add": "タスクを追加できませんでした。"
+      },
+      "title": "ボード",
+      "addPlaceholder": "タスクを追加",
+      "newTask": "新しいタスク",
+      "add": "追加",
+      "loading": "ボードを読み込み中…",
+      "empty": "タスクはまだありません。大きな依頼をHeyOpenにお任せいただくと、ここで計画します。ご自身で追加することもできます。",
+      "assigneeLabel": "タスク{{number}}の担当者",
+      "unassigned": "未割り当て",
+      "statusLabel": "タスク{{number}}のステータス",
+      "openThreadLabel": "タスク{{number}}のスレッドを開く",
+      "openThread": "スレッドを開く",
+      "deleteLabel": "タスク{{number}}を削除"
+    },
+    "members": {
+      "replyMode": {
+        "mentions": "メンション時のみ",
+        "all": "すべてのメッセージ",
+        "owner": "自分のメッセージのみ"
+      },
+      "errors": {
+        "generic": "うまくいきませんでした。もう一度お試しください。"
+      },
+      "title": "メンバー",
+      "lead": "リーダー",
+      "remove": "{{name}}を削除",
+      "replies": "返信",
+      "repliesLabel": "{{name}}が返信するタイミング",
+      "model": "モデル",
+      "modelLabel": "{{name}}のモデル",
+      "automatic": "自動",
+      "currentModel": "現在のモデル",
+      "added": "追加済み",
+      "noAssistants": "アシスタントがまだありません。",
+      "full": "HeyOpen以外に最大{{max}}件のエージェント",
+      "add": "エージェントを追加"
+    },
+    "roles": "ロール",
+    "loading": "読み込み中…",
+    "yourAssistants": "あなたのアシスタント",
+    "messages": {
+      "attachedImage": "添付画像",
+      "file": "ファイル",
+      "notice": "お知らせ",
+      "you": "あなた",
+      "agent": "エージェント",
+      "sharedRequest": "チームの誰かに依頼",
+      "takenBy": "@{{handle}}が担当",
+      "pinned": "ピン留め中",
+      "edited": "(編集済み)",
+      "discard": "破棄",
+      "replyInThread": "スレッドで返信",
+      "unpin": "ピン留めを外す",
+      "pin": "ピン留め",
+      "working": "エージェントが作業中",
+      "queued": "順番待ち中",
+      "thinking": "考え中",
+      "showEarlier": "以前のメッセージを表示",
+      "listLabel": "メッセージ",
+      "jumpNew_one": "新着{{count}}件 — 最新へ移動",
+      "jumpNew_other": "新着{{count}}件 — 最新へ移動",
+      "jumpLatest": "最新へ移動",
+      "sendingImage": "送信中の画像"
+    },
+    "anyone": "全員",
+    "thread": {
+      "replyCount_one": "返信{{count}}件",
+      "replyCount_other": "返信{{count}}件",
+      "title": "スレッド",
+      "repliesLabel": "返信",
+      "placeholder": "スレッドで返信…"
+    },
+    "newRoomDialog": {
+      "errors": {
+        "noTitle": "チームチャットのタイトルを入力してください。",
+        "create": "チームチャットを作成できませんでした。"
+      },
+      "titleLabel": "タイトル",
+      "titlePlaceholder": "コーヒーブランドのローンチ",
+      "lead": "<name>HeyOpen</name><note>がすべてのチームチャットを統括し、大きな仕事を計画して分担します</note>",
+      "picked": "{{max}}人中{{picked}}人のエージェントを選択中です。エージェントは後から追加・削除できます。",
+      "create": "作成"
+    },
+    "newRoom": "新しいチームチャット",
+    "composer": {
+      "tooLong": "メッセージは{{max}}文字以内にしてください。",
+      "tooManyFiles": "一度に添付できるのは{{max}}件までです。",
+      "attachFailed": "{{name}}を添付できませんでした。",
+      "mentionList": "メンションする相手",
+      "removeFile": "{{name}}を削除",
+      "placeholder": "チームにメッセージ — @でエージェントをメンション",
+      "inputLabel": "メッセージ",
+      "attach": "画像やファイルを添付",
+      "anyoneHint": "チーム全体に質問：最初に引き受けたエージェントが回答し、他は待機します",
+      "stopping": "チームを停止中",
+      "stop": "チームを停止",
+      "stopHint": "この作業中のすべてのエージェントを停止します",
+      "send": "送信"
+    },
+    "gate": {
+      "signInTitle": "ログインして続行",
+      "signIn": "ログイン",
+      "checking": "プランを確認中…",
+      "proTitle": "チームチャットはProの機能です",
+      "viewPlans": "プランを見る"
+    },
+    "errors": {
+      "decision": "選択を記録できませんでした。",
+      "loadMessages": "メッセージを読み込めませんでした。",
+      "openRoom": "このチームチャットを開けませんでした。",
+      "send": "送信できませんでした。",
+      "stop": "チームを停止できませんでした。",
+      "loadOlder": "以前のメッセージを読み込めませんでした。",
+      "openThread": "スレッドを開けませんでした。",
+      "pin": "ピン留めを変更できませんでした。",
+      "deleteMessage": "メッセージを削除できませんでした。",
+      "saveChange": "変更を保存できませんでした。"
+    },
+    "live": {
+      "anAgent": "エージェント",
+      "announce": "{{who}}：{{text}}"
+    },
+    "gone": {
+      "title": "このチームチャットは存在しません",
+      "back": "Agentic Chatに戻る"
+    },
+    "header": {
+      "fallbackTitle": "チームチャット",
+      "agentCount_one": "エージェント{{count}}件",
+      "agentCount_other": "エージェント{{count}}件",
+      "signInAgain": "新しいメッセージを見るには再度ログインしてください",
+      "reconnecting": "再接続中…",
+      "pinnedMessages": "ピン留めされたメッセージ",
+      "pinnedMessage": "ピン留めされたメッセージ"
+    },
+    "dismiss": "閉じる",
+    "empty": {
+      "title": "チームが待機中です",
+      "write": "<b>メッセージを送るだけ</b>で、リーダーのHeyOpenが回答します。大きな作業は計画して、ボードで分担します。",
+      "mentionExample": "<b>@を入力</b>して特定のエージェントに質問（例：@{{handle}}）、<b>@all</b>で全員に質問できます。",
+      "mention": "<b>@を入力</b>して特定のエージェントに質問、<b>@all</b>で全員に質問できます。",
+      "anyone": "<b>誰でも</b>をオンにすると、最初に手が空いたエージェントが質問に答えます。",
+      "threads": "メッセージに返信すると、横にスレッドが開きます。決定事項をピン留めすると、すべてのエージェントが覚えておきます。",
+      "stop": "<b>停止</b>を押すと、すべてのエージェントが一度に止まります。"
+    },
+    "index": {
+      "title": "チームチャット",
+      "subtitle": "HeyOpenがリードする、複数のエージェントとの1つの会話です。"
+    },
+    "sidebar": {
+      "title": "チームチャット",
+      "empty": "チームチャットを始めましょう。複数のエージェントが1つの会話に参加します。",
+      "errors": {
+        "rename": "名前を変更できませんでした。",
+        "archive": "アーカイブできませんでした。",
+        "delete": "削除できませんでした。"
+      },
+      "titleLabel": "チームチャットのタイトル",
+      "options": "{{title}}のオプション",
+      "rename": "名前を変更",
+      "archive": "アーカイブ",
+      "deleteTitle": "このチームチャットを削除しますか?",
+      "deleteBody": "このチームチャットを、メッセージ、ボード、ピンとともに削除しますか?この操作は元に戻せません。"
+    }
+  },
+  "studio": {
+    "audio": {
+      "tabs": {
+        "speech": "音声読み上げ",
+        "music": "音楽",
+        "podcast": "ポッドキャスト"
+      },
+      "errors": {
+        "noWords": "先に読み上げるテキストを入力してください。",
+        "noMusic": "先に音楽のイメージを入力してください。",
+        "noDocument": "先にドキュメントを選択してください。",
+        "noTopic": "ポッドキャストのトピックを入力してください。",
+        "noText": "先にテキストを貼り付けてください。"
+      },
+      "what": {
+        "speech": "音声読み上げ",
+        "music_one": "{{count}}秒のトラック",
+        "music_other": "{{count}}秒のトラック",
+        "podcast_one": "{{count}}分のポッドキャスト",
+        "podcast_other": "{{count}}分のポッドキャスト"
+      },
+      "title": "オーディオスタジオ",
+      "subtitle": "音声読み上げ、音楽、2人の声によるポッドキャスト。すべてライブラリに保存されます。",
+      "form": "音声を作成",
+      "whatToMake": "作成する内容",
+      "speech": {
+        "label": "読み上げるテキスト",
+        "paid": "長文は少額の料金がかかります",
+        "free": "{{n}}まで無料"
+      },
+      "voice": "音声",
+      "music": {
+        "label": "音楽のイメージを入力",
+        "placeholder": "例：明るく楽しいウクレレのジングル",
+        "length": "長さ：{{n}}秒",
+        "instrumental": "インストゥルメンタル（歌なし）"
+      },
+      "podcast": {
+        "source": {
+          "topic": "トピック",
+          "text": "自分のテキスト",
+          "document": "ドキュメント"
+        },
+        "topic": "トピック",
+        "topicPlaceholder": "例：空が青い理由",
+        "text": "テキスト",
+        "document": "ドキュメント",
+        "pickDocument": "ドキュメントを選択",
+        "noDocuments": "ライブラリにドキュメントがまだありません",
+        "length": "長さ：{{n}}分",
+        "voice1": "1人目の声",
+        "voice2": "2人目の声"
+      },
+      "makeSpeech": "音声を作成",
+      "seePrice": "料金を見る",
+      "library": "あなたの音声",
+      "loading": "読み込み中…",
+      "empty": "作成した音声、音楽、ポッドキャストがここに表示されます。",
+      "download": "ダウンロード",
+      "voiceOver": "ナレーションとして使用"
+    },
+    "image": {
+      "ops": {
+        "removeBackground": "背景を削除",
+        "replaceBackground": "背景を置き換え",
+        "upscale2": "2×に拡大",
+        "upscale4": "4×に拡大",
+        "restore": "顔を補正",
+        "colorize": "カラー化",
+        "restyle": "スタイル変更",
+        "edit": "指示で編集"
+      },
+      "errors": {
+        "load": "画像を読み込めませんでした。もう一度お試しください。",
+        "noPrompt": "先に画像のイメージを入力してください。",
+        "noStyle": "スタイルを選択してください。",
+        "noBackground": "新しい背景のイメージを入力してください。",
+        "noInstruction": "変更内容を入力してください。"
+      },
+      "what": {
+        "pictures_one": "{{count}}枚の画像",
+        "pictures_other": "{{count}}枚の画像",
+        "variations_one": "{{count}}件のバリエーション",
+        "variations_other": "{{count}}件のバリエーション"
+      },
+      "title": "画像スタジオ",
+      "subtitle": "画像を作成して、仕上げまで。すべてライブラリに保存されます。",
+      "form": "画像を作成",
+      "prompt": "画像のイメージを入力",
+      "placeholder": "例：夜明けの崖に立つ灯台、やわらかな霧",
+      "quality": "品質",
+      "shape": "形状",
+      "howMany": "枚数",
+      "style": "スタイル",
+      "styles": "スタイル",
+      "styleNone": "なし",
+      "make_one": "画像を生成",
+      "make_other": "{{count}}枚の画像を生成",
+      "canvas": "キャンバス",
+      "canvasEmpty": "画像を生成するか、ライブラリから選択してください。",
+      "tools": "画像ツール",
+      "variationsHint": "同じ説明から新しい4パターンを生成",
+      "variationsOnlyPrompt": "説明から生成した画像のみ対象です",
+      "variations": "バリエーション",
+      "pickStyle": "スタイルを選択",
+      "newBackground": "新しい背景",
+      "whatToChange": "変更内容",
+      "backgroundPlaceholder": "例：夕暮れの黄金色に染まる晴れた海辺",
+      "instructionPlaceholder": "例：空を嵐の空模様にする",
+      "download": "ダウンロード",
+      "useInChat": "チャットで使う",
+      "animate": "アニメーション化",
+      "versions": "バージョン",
+      "original": "オリジナル",
+      "versionN": "バージョン{{n}}",
+      "jobs": "ジョブ",
+      "library": "あなたの画像",
+      "libraryEmpty": "作成した画像がここに表示されます。",
+      "version": {
+        "removeBackground": "背景を削除",
+        "replaceBackground": "背景を変更",
+        "upscale": "高解像度化",
+        "restore": "顔を修復",
+        "colorize": "カラー化",
+        "restyle": "スタイル変更",
+        "edit": "編集済み",
+        "generate": "バリエーション",
+        "fallback": "バージョン"
+      }
+    },
+    "video": {
+      "errors": {
+        "describe": "動画の内容を簡単に入力してください。",
+        "pickPhoto": "動画にする写真を選択してください。",
+        "trimShort": "終了位置は開始位置より0.5秒以上後にしてください。",
+        "noCaptions": "先にキャプションを入力してください。",
+        "noSound": "先にライブラリからサウンドを選択してください。"
+      },
+      "what": {
+        "video_one": "{{count}}秒の動画",
+        "video_other": "{{count}}秒の動画",
+        "trim": "トリミング",
+        "captions": "キャプション",
+        "addSound": "サウンドを追加"
+      },
+      "title": "動画スタジオ",
+      "subtitle": "短い動画を作って仕上げましょう。このページを閉じても動画の作成は続きます。",
+      "form": "動画を作成",
+      "startFrom": "作成元",
+      "mode": {
+        "text": "説明から作成",
+        "photo": "写真から作成"
+      },
+      "photoAlt": "動かす写真",
+      "changePhoto": "写真を変更",
+      "pickPhoto": "写真を選択",
+      "motion": "モーション",
+      "motions": "モーション",
+      "promptPhoto": "補足があれば入力（任意）",
+      "promptText": "動画の内容を入力",
+      "placeholderPhoto": "例：背景は動かさない",
+      "placeholderText": "例：夕暮れのビーチに打ち寄せる波",
+      "length": "長さ",
+      "seconds": "{{n}}秒",
+      "quality": "画質",
+      "shape": "縦横比",
+      "seePrice": "料金を見る",
+      "clip": "クリップ",
+      "clipEmpty": "完成したクリップを選ぶと、トリミング、字幕の追加、音声の追加ができます。",
+      "jobs": "ジョブ",
+      "jobsHeading": "作成中の動画",
+      "jobsEmpty": "作成中の動画はありません。",
+      "clips": "マイクリップ",
+      "clipsEmpty": "完成した動画がここに表示されます。",
+      "chooser": {
+        "title": "写真から動画",
+        "intro": "動かしたい写真を選んでください。作成前に料金が表示されます。"
+      },
+      "tools": {
+        "trim": "トリミング",
+        "captions": "字幕",
+        "addSound": "サウンドを追加"
+      },
+      "download": "ダウンロード",
+      "finishingTools": "仕上げツール",
+      "trim": {
+        "start": "開始（秒）",
+        "end": "終了（秒）"
+      },
+      "captions": {
+        "type": "手入力",
+        "speech": "クリップの音声から",
+        "burn": "動画に焼き込む",
+        "file": "別ファイル",
+        "label": "字幕",
+        "placeholder": "1行につき1字幕"
+      },
+      "sound": {
+        "label": "ライブラリのサウンド",
+        "pick": "サウンドを選択",
+        "picked": "選択したサウンド",
+        "mix": "動画の音に重ねる",
+        "replace": "元の音を置き換える"
+      },
+      "go": {
+        "trim": "トリミング",
+        "captions": "字幕を追加",
+        "addSound": "サウンドを追加"
+      }
+    }
+  },
+  "taskPanel": {
+    "code": {
+      "lang": "コード",
+      "run": "実行 {{n}}",
+      "label": "コード、実行 {{n}}(読み取り専用)",
+      "fold": "実行したコード"
+    },
+    "time": "時間 {{time}}",
+    "cost": "コスト {{cost}}",
+    "steps": "ステップ",
+    "output": {
+      "empty": "出力はまだありません。",
+      "hidden": "以前の出力は非表示です。",
+      "label": "出力(読み取り専用)",
+      "fold": "出力"
+    },
+    "files": {
+      "label": "作成されたファイル",
+      "downloadNamed": "{{name}}をダウンロード",
+      "download": "ダウンロード"
+    },
+    "title": {
+      "stopped": "停止しました",
+      "working": "処理中",
+      "finished": "完了"
+    },
+    "stopping": "停止中…",
+    "label": "コードタスク",
+    "stopTask": "このタスクを停止",
+    "stop": "停止",
+    "stopFailed": "停止できませんでした。もう一度お試しください。",
+    "long": {
+      "label": "このチャットで実行中のタスク",
+      "queued": "タスクが開始待ちです",
+      "waiting": "タスクがあなたの対応を待っています",
+      "running": "タスクを実行中です",
+      "steps_one": "{{count}}ステップ",
+      "steps_other": "{{count}}ステップ"
+    }
+  },
+  "souls": {
+    "comingSoon": "近日公開",
+    "card": {
+      "soonLabel": "{{name}}、{{role}}。近日公開",
+      "openLabel": "{{name}}、{{role}}。プロフィールを開く",
+      "viewProfile": "プロフィールを見る",
+      "linkCopied": "リンクをコピーしました",
+      "copyLink": "リンクをコピー"
+    },
+    "continue": {
+      "title": "続ける",
+      "slider": "最近のSoulとのチャット"
+    },
+    "continueWith": "{{name}}との会話を続ける",
+    "slider": {
+      "previous": "前の{{label}}",
+      "next": "次の{{label}}"
+    },
+    "featured": {
+      "title": "おすすめ",
+      "slider": "おすすめのSoul"
+    },
+    "talkTo": "{{name}}と話す",
+    "hero": {
+      "title": "あなたのAI Soulを見つけよう。",
+      "subtitle": "友達、家庭教師、コーチ、語り手。それぞれが独自の話し方を持っています。"
+    },
+    "errors": {
+      "load": "Soulを読み込めませんでした。"
+    },
+    "catalog": {
+      "title": "すべてのSoul",
+      "search": "名前、役割、トピックで検索",
+      "all": "すべて",
+      "loadingMore": "読み込み中…",
+      "showMore": "もっと見る",
+      "noMatch": "検索に一致するSoulはありません。",
+      "none": "利用できるSoulはまだありません。",
+      "loading": "Soulを読み込み中…",
+      "disclaimer": "Soulは実在の人物ではなく、AIキャラクターです。"
+    },
+    "profile": {
+      "close": "プロフィールを閉じる",
+      "personality": "性格",
+      "goodFor": "こんな方におすすめ",
+      "startWith": "まずはここから",
+      "sampleChat": "チャット例",
+      "wellnessNote": "親しみやすいAIキャラクターです。医療、メンタルヘルス、フィットネスに関するアドバイスではありません。",
+      "comingSoonNote": "{{name}}は近日公開です。"
+    },
+    "newChatWith": "{{name}}と新しいチャット"
+  }
+}

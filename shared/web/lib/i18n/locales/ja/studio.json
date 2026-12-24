@@ -1,0 +1,464 @@
+{
+  "meta": {
+    "title": "Studioキャンバス | HeyOpen",
+    "description": "HeyOpen StudioでAI画像や音声を作成、編集、生成できます。"
+  },
+  "lightbox": {
+    "aria": "メディアのプレビュー",
+    "previous": "前の画像",
+    "next": "次の画像",
+    "close": "プレビューを閉じる",
+    "generatedImage": "生成された画像",
+    "zoomOut": "縮小",
+    "zoomIn": "拡大",
+    "resetZoom": "ズームをリセット"
+  },
+  "preview": {
+    "audioUnavailable": "音声生成はまだ接続されていないため、この結果には音声ファイルがありません。",
+    "sourceAlt": "このテキストの読み取り元の画像",
+    "expand": "拡大",
+    "example": {
+      "alt": "{{tool}}の出力例",
+      "badge": "例",
+      "note": "このツールの出力例です。あなたの結果はここに表示されます。"
+    },
+    "before": "変更前",
+    "beforeAlt": "このツールに送信された画像",
+    "after": "変更後",
+    "unchanged": "モデルは画像を変更せずに返しました",
+    "source": "元画像",
+    "result": "結果",
+    "transcription": "出力された文字起こし",
+    "noAudioFile": "ダウンロードできる音声ファイルはまだありません。",
+    "noImage": "画像なし",
+    "expandAria": {
+      "before": "変更前の画像を拡大",
+      "after": "変更後の画像を拡大",
+      "source": "元画像を拡大",
+      "result": "結果画像を拡大"
+    },
+    "showcase": {
+      "image-enhancer": "高度な超解像モデルで解像度を上げ、細部を復元し、鮮明さを高めます。",
+      "image-to-image": "参照画像とクリエイティブなプロンプトで、生成したアートのディテールを精密に調整できます。",
+      "text-to-image": "説明文から、写実的な画像やアートワーク、ビジュアルコンセプトを直接生成します。",
+      "image-unblur": "手ブレやモーションブラーを除去し、輪郭や顔立ち、細かな質感をくっきり再現します。",
+      "headshots": "普通の顔写真を、ビジネスにもクリエイティブにも使えるスタジオ品質のポートレートに変換します。",
+      "image-to-anime": "人物や風景、シーンを、魅力的なセルシェーディング調の日本アニメスタイルに生まれ変わらせます。",
+      "image-to-cartoon": "写真を、表情豊かな3Dアニメスタジオ風のキャラクターに変換します。",
+      "image-to-text": "画像のシーンを深く分析し、OCRで文字を書き起こし、詳細な説明文を生成します。",
+      "background-removal": "ピクセル単位の高精度なエッジ検出で被写体を瞬時に切り抜き、透過背景で出力します。",
+      "text-to-speech": "自然で本物らしい抑揚を持つ音声を、複数のスタジオ品質ボイスで生成します。",
+      "text-to-music": "ムードやジャンルのプロンプトから、インストゥルメンタル曲やテーマ曲、リズムトラックを制作します。",
+      "voice-to-text": "ボイスメモやインタビュー、音声を、句読点まで正確なきれいなテキストに書き起こします。",
+      "default": "高精細なビジュアルメディアを生成・編集・変換できます。"
+    }
+  },
+  "storage": {
+    "evicted_one": "ストレージがいっぱいだったため、古い結果{{count}}件を削除して空きを作りました。",
+    "evicted_other": "ストレージがいっぱいだったため、古い結果{{count}}件を削除して空きを作りました。",
+    "unavailable": "このブラウザでは履歴が保存されていません（プライベートウィンドウ、またはストレージがブロックされています）。更新すると結果は消えます。",
+    "full": "このブラウザのストレージが不足しているため、新しい結果は保存されません。",
+    "notSaved": "この結果はこのデバイスに保存できませんでした。更新すると消えます。"
+  },
+  "header": {
+    "lockedWhileGenerating": "現在の生成が完了すると利用できます",
+    "imageStudio": "画像スタジオ",
+    "audioStudio": "オーディオスタジオ",
+    "topUp": "クレジットをチャージ",
+    "topUpAria": "クレジットをチャージ — 残高 {{credits}}",
+    "back": "heyopenに戻る",
+    "upgradeForCredits": "アップグレードしてクレジットを増やす",
+    "upgradeForCreditsAria": "アップグレードしてクレジットを増やす — 残高 {{credits}}"
+  },
+  "drawer": {
+    "title": "パラメーターと設定"
+  },
+  "workspace": {
+    "fixedInstruction": "{{tool}}は固定の指示で動作します。画像を追加して「生成」を押してください。",
+    "promptPlaceholder": "作りたいものを入力してください...",
+    "uploadedAlt": "アップロード済み",
+    "inputAttached": "入力画像を添付済み",
+    "add": "追加",
+    "generating": "生成中...",
+    "dismiss": "閉じる",
+    "plan": {
+      "current": "現在のプランは{{plan}}です。",
+      "top": "すべてのモデル、最高の生成上限、プライベート生成をご利用いただけます。",
+      "upsell": "アップグレードして、全モデルの利用、トークンの追加、プライベート生成などをお楽しみください。",
+      "upgrade": "プランをアップグレード"
+    }
+  },
+  "sidebar": {
+    "generate": "生成",
+    "heroAlt": "ツールのプレビュー",
+    "enhancerSubtitle": "画像の解像度を上げます",
+    "image": {
+      "label": "画像",
+      "uploadedAlt": "アップロードされた対象画像",
+      "change": "画像を変更",
+      "removeAria": "画像を削除",
+      "upload": "画像をアップロード、またはドラッグ&ドロップ",
+      "formats": "JPG、JPEG、PNG、WEBP · 最大{{mb}}MB"
+    },
+    "remove": "削除",
+    "headshots": {
+      "label": "顔写真（4枚必須）",
+      "hint": "明るく鮮明なもの",
+      "photoAlt": "写真{{n}}",
+      "removeAria": "写真{{n}}を削除",
+      "slot": "スロット{{n}}"
+    },
+    "prompt": {
+      "transformLabel": "変換プロンプト",
+      "transformPlaceholder": "加えたい変更を入力してください...",
+      "speakLabel": "読み上げるテキスト",
+      "label": "プロンプト",
+      "speakPlaceholder": "AI音声に読み上げさせたいテキストを入力してください...",
+      "musicPlaceholder": "音楽のジャンル、テンポ、楽器、雰囲気を入力してください...",
+      "imagePlaceholder": "例：壁に座る猫、シネマティックでダイナミックなライティング..."
+    },
+    "audio": {
+      "inputLabel": "音声入力",
+      "options": "オプション",
+      "record": "録音",
+      "upload": "アップロード",
+      "recording": "録音中：{{time}}（クリックで停止）",
+      "startRecording": "クリックして録音を開始",
+      "recordHint": "ノイズキャンセリングと自動句読点がオン",
+      "uploadPrompt": "音声をアップロード、またはドラッグ&ドロップ",
+      "formats": "MP3、WAV、M4A、OGG · 最大30MB",
+      "recordingOptions": "録音オプション",
+      "noiseSuppression": "ノイズ抑制",
+      "autoPunctuation": "自動句読点と大文字化"
+    },
+    "model": {
+      "label": "モデルを選択",
+      "auto": "Auto — 品質設定に従う"
+    },
+    "shape": {
+      "label": "形状"
+    },
+    "quality": {
+      "label": "品質",
+      "standard": "標準",
+      "hdNote": "HDはより大きなモデルで4K描画します。処理は遅くなり、ファイルサイズもかなり大きくなります。",
+      "hdUnavailable": "このモデルは標準品質のみ対応です。HDにはAutoまたは「· 4K」モデルを選択してください。"
+    },
+    "parameters": {
+      "title": "パラメーター",
+      "faceEnhance": "顔補正",
+      "faceEnhanceHint": "顔の特徴や目を復元します",
+      "negativePrompt": "ネガティブプロンプト",
+      "negativePlaceholder": "ぼやけ、歪み、不自然な体型、低品質…",
+      "negativeHint": "避けたい要素として指示に追加されます。モデルは参考として扱い、確実に反映されるとは限りません。"
+    },
+    "duration": "長さ",
+    "speechSpeed": "話す速度",
+    "voice": {
+      "label": "AIボイス",
+      "rachel": "Rachel（温かく自然な声）",
+      "adam": "Adam（深みのある威厳ある声）",
+      "emily": "Emily（表現豊かで穏やかな声）",
+      "sam": "Sam（ダイナミックなCM調）"
+    },
+    "genre": {
+      "label": "ジャンル / ムード",
+      "synthwave": "80年代レトロシンセウェーブ",
+      "lofi": "チルなLo-Fiヒップホップ",
+      "cinematic": "壮大なオーケストラ・シネマティック",
+      "acoustic": "アコースティック・インディーフォーク",
+      "ambient": "穏やかなアンビエント・瞑想"
+    },
+    "language": {
+      "label": "音声の言語",
+      "auto": "自動検出",
+      "en": "英語",
+      "es": "スペイン語",
+      "fr": "フランス語",
+      "de": "ドイツ語",
+      "ja": "日本語"
+    },
+    "notWired": "このツールはまだモデルに接続されていません。"
+  },
+  "voice": {
+    "whisperReady": "Whisper準備完了",
+    "noMicrophone": "マイクが利用できなかったため、このクリップには音声がありません。",
+    "reRecord": "再録音",
+    "discard": "音声を破棄",
+    "transcribing": "音声を文字起こし中...",
+    "transcribe": "音声を文字起こし",
+    "paused": "録音を一時停止中",
+    "live": "録音中",
+    "liveHint": "マイクに向かってはっきり話してください · ノイズキャンセル有効",
+    "resume": "再開",
+    "stopSave": "停止して音声を保存",
+    "idle": {
+      "title": "音声を録音またはアップロード",
+      "body": "ボイスメモ、インタビュー、会議をAIによる句読点の自動挿入と話者識別付きで文字起こしします。"
+    },
+    "record": "音声を録音",
+    "upload": "音声をアップロード",
+    "options": "録音オプション",
+    "optionsTitle": "マイクと文字起こしのオプション",
+    "device": {
+      "label": "音声入力デバイス",
+      "default": "システム既定のマイク",
+      "builtIn": "内蔵マイク (CoreAudio)",
+      "external": "USBヘッドセット / 外付けマイク"
+    },
+    "language": {
+      "label": "話す言語",
+      "auto": "自動検出 (100以上の言語)",
+      "english": "英語 (US / UK)",
+      "spanish": "スペイン語 (Español)",
+      "french": "フランス語 (Français)",
+      "german": "ドイツ語 (Deutsch)",
+      "japanese": "日本語 (日本語)",
+      "mandarin": "中国語 (中文)",
+      "hindi": "ヒンディー語 (हिन्दी)"
+    },
+    "toggles": {
+      "noise": "ノイズ抑制",
+      "punctuation": "句読点の自動挿入",
+      "speakers": "話者を検出"
+    }
+  },
+  "audioPlayer": {
+    "unavailable": "このクリップには再生できる音声がありません。",
+    "pause": "一時停止",
+    "noAudio": "音声なし",
+    "cantPlay": "再生できません",
+    "play": "再生",
+    "undecodable": "この音声をデコードできませんでした。"
+  },
+  "time": {
+    "today": "今日",
+    "yesterday": "昨日",
+    "todayAt": "今日 · {{time}}",
+    "yesterdayAt": "昨日 · {{time}}"
+  },
+  "history": {
+    "recent": "最近",
+    "count_one": "生成 {{count}} 件",
+    "count_other": "生成 {{count}} 件",
+    "copyPrompt": "プロンプトをコピー",
+    "feedback": {
+      "question": "この出力はいかがでしたか?",
+      "good": "良い生成",
+      "poor": "良くない生成"
+    },
+    "expandSource": "元画像を拡大",
+    "expandImage": "画像を拡大",
+    "transcription": "出力された文字起こし",
+    "inputs": "入力({{n}}件):",
+    "refAlt": "参照 {{n}}",
+    "inputRef": "入力参照:",
+    "referenceAlt": "参照",
+    "copyResult": "結果をコピー",
+    "loadingMore": "さらに読み込み中…",
+    "showAll": "履歴をすべて表示({{n}})",
+    "showLess": "表示を減らす",
+    "backToTop": "トップに戻る"
+  },
+  "delete": {
+    "titleAudio": "この音声を削除しますか?",
+    "titleResult": "この結果を削除しますか?",
+    "titleImage": "この画像を削除しますか?",
+    "message": "この結果は、このデバイスのStudio履歴から完全に削除されます。この操作は元に戻せません。",
+    "confirm": "削除を確定"
+  },
+  "generation": {
+    "progress": {
+      "working": "{{tool}}がリクエストを処理しています。",
+      "processing": "リクエストを処理しています。",
+      "elapsed": "経過時間 {{time}}"
+    },
+    "errors": {
+      "unreadableImage": "画像を読み取れませんでした。もう一度アップロードしてください。",
+      "needsImage": "{{tool}}には元画像が必要です。先にアップロードしてください。",
+      "needsPrompt": "{{tool}}にはプロンプトが必要です。作りたい内容を入力してください。",
+      "needsRecording": "{{tool}}には録音が必要です。先にアップロードするか録音してください。",
+      "noText": "モデルからテキストが返されませんでした。もう一度お試しください。",
+      "noAudio": "モデルから音声が返されませんでした。もう一度お試しください。",
+      "noImage": "モデルから画像が返されませんでした。もう一度お試しください。",
+      "notConnected": "{{tool}}はまだ接続されていません。設定は使えますが、サービスが公開されるまで生成はできません。",
+      "notConnectedThisTool": "このツールはまだ接続されていません。設定は使えますが、サービスが公開されるまで生成はできません。",
+      "startFailed": "生成を開始できませんでした。もう一度お試しください。"
+    },
+    "status": {
+      "starting": "開始中…",
+      "generating": "生成中…"
+    }
+  },
+  "results": {
+    "download": {
+      "transcript": "文字起こしをダウンロード",
+      "result": "結果をダウンロード",
+      "failed": "このファイルをダウンロードできませんでした。もう一度お試しください。"
+    },
+    "copy": {
+      "text": "テキストをコピー",
+      "image": "画像をコピー",
+      "failed": "コピーできませんでした。もう一度お試しください。"
+    },
+    "delete": {
+      "aria": "結果を削除",
+      "title": "この結果を削除"
+    }
+  },
+  "planNotice": {
+    "upgradeMessage": "StudioツールはProプラン以上に含まれています。生成するにはアップグレードしてください。"
+  },
+  "gate": {
+    "backTo": "{{appName}}に戻る",
+    "checking": "プランを確認しています",
+    "signedOut": {
+      "title": "Studioを使うにはログインしてください",
+      "body": "画像・音声ツールはPro、Pro+、Enterpriseに含まれています。ログインしてプランを確認してください。",
+      "signIn": "ログイン"
+    },
+    "goTo": "{{appName}}へ移動",
+    "seePlans": "プランを見る",
+    "error": {
+      "title": "プランを確認できませんでした",
+      "body": "現在サブスクリプション情報に接続できないため、別のアカウントに公開されないようStudioを閉じています。しばらくしてからもう一度お試しください。",
+      "tryAgain": "もう一度試す"
+    },
+    "unpaid": {
+      "title": "Studioは有料機能です",
+      "bodyFree": "画像・音声ツールはPro、Pro+、Enterpriseでご利用いただけます。現在はFreeプランをご利用中です。",
+      "bodyPlan": "画像・音声ツールはPro、Pro+、Enterpriseでご利用いただけます。現在は{{plan}}プランをご利用中です。",
+      "upgrade": "プランをアップグレード"
+    }
+  },
+  "catalogue": {
+    "text-to-image": {
+      "title": "テキストから画像",
+      "subtitle": "テキストプロンプトからビジュアルを生成",
+      "panel": {
+        "subtitle": "テキストプロンプトから画像を生成"
+      },
+      "menu": {
+        "subtitle": "プロンプトからビジュアルを生成"
+      }
+    },
+    "image-to-image": {
+      "title": "画像から画像",
+      "subtitle": "既存の画像を新しいスタイルに変換",
+      "panel": {
+        "subtitle": "参照画像をもとに新しい画像を生成"
+      },
+      "menu": {
+        "subtitle": "既存の画像を変換"
+      }
+    },
+    "image-enhancer": {
+      "title": "画像アップスケール",
+      "shortTitle": "アップスケール",
+      "subtitle": "画像の解像度と鮮明さを向上",
+      "panel": {
+        "title": "画像補正",
+        "subtitle": "解像度を上げ、ディテールと鮮明さを強化"
+      },
+      "menu": {
+        "title": "画像補正",
+        "subtitle": "解像度と鮮明さを向上"
+      }
+    },
+    "image-unblur": {
+      "title": "画像ブレ補正",
+      "shortTitle": "ブレ補正",
+      "subtitle": "モーションブレを除去しディテールをシャープに",
+      "panel": {
+        "subtitle": "ブレたディテールをシャープにし、鮮明さを復元"
+      },
+      "menu": {
+        "subtitle": "ブレたディテールをシャープに"
+      }
+    },
+    "image-to-anime": {
+      "title": "画像からアニメ",
+      "shortTitle": "アニメ",
+      "subtitle": "写真をアニメイラスト風に変換",
+      "menu": {
+        "subtitle": "写真をアニメ風に変換"
+      }
+    },
+    "image-to-cartoon": {
+      "title": "画像からカートゥーン",
+      "shortTitle": "カートゥーン",
+      "subtitle": "ポートレートを3Dカートゥーンキャラクターに",
+      "panel": {
+        "subtitle": "ポートレートを3Dアニメ調のカートゥーンキャラクターに変換"
+      },
+      "menu": {
+        "subtitle": "ポートレートを3Dカートゥーンに変換"
+      }
+    },
+    "image-to-text": {
+      "title": "画像からテキスト",
+      "subtitle": "画像を分析して説明を抽出",
+      "panel": {
+        "subtitle": "画像を分析・文字起こしして説明を抽出"
+      },
+      "menu": {
+        "subtitle": "分析して説明を抽出"
+      }
+    },
+    "headshots": {
+      "title": "プロフィール写真",
+      "subtitle": "スタジオ品質のプロ向けポートレート写真",
+      "panel": {
+        "subtitle": "スタジオ品質のプロ向けポートレート写真を作成"
+      },
+      "menu": {
+        "subtitle": "スタジオ品質のポートレート写真"
+      }
+    },
+    "background-removal": {
+      "title": "背景削除",
+      "shortTitle": "背景削除",
+      "subtitle": "被写体を瞬時に切り抜き、背景を削除",
+      "panel": {
+        "subtitle": "被写体を瞬時に分離して背景を削除"
+      },
+      "menu": {
+        "subtitle": "被写体を瞬時に切り抜き"
+      }
+    },
+    "text-to-speech": {
+      "title": "テキストから音声",
+      "subtitle": "自然なAI音声合成",
+      "panel": {
+        "subtitle": "文章を自然な人の声に変換"
+      }
+    },
+    "text-to-music": {
+      "title": "テキストから音楽",
+      "subtitle": "テキストプロンプトからオリジナル曲を作曲",
+      "panel": {
+        "subtitle": "プロンプトからオリジナル曲やサウンドトラックを作曲"
+      },
+      "menu": {
+        "subtitle": "テキストプロンプトから作曲"
+      }
+    },
+    "voice-to-text": {
+      "title": "音声からテキスト",
+      "subtitle": "話した音声を正確にテキスト化",
+      "panel": {
+        "subtitle": "話した音声を正確にテキストへ文字起こし"
+      },
+      "menu": {
+        "subtitle": "話した音声をテキストに変換"
+      }
+    }
+  },
+  "ratios": {
+    "square": "スクエア",
+    "portrait": "縦長",
+    "landscape": "横長",
+    "story": "ストーリー",
+    "widescreen": "ワイドスクリーン"
+  }
+}

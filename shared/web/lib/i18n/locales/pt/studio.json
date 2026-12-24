@@ -1,0 +1,464 @@
+{
+  "meta": {
+    "title": "Studio Canvas | HeyOpen",
+    "description": "Crie, edite e gere imagens e áudio com IA no HeyOpen Studio."
+  },
+  "lightbox": {
+    "aria": "Prévia da mídia",
+    "previous": "Imagem anterior",
+    "next": "Próxima imagem",
+    "close": "Fechar prévia",
+    "generatedImage": "Imagem gerada",
+    "zoomOut": "Diminuir zoom",
+    "zoomIn": "Aumentar zoom",
+    "resetZoom": "Redefinir zoom"
+  },
+  "preview": {
+    "audioUnavailable": "A geração de áudio ainda não está conectada, então este resultado não tem arquivo de áudio.",
+    "sourceAlt": "A imagem de onde o texto foi lido",
+    "expand": "Ampliar",
+    "example": {
+      "alt": "Exemplo do que {{tool}} produz",
+      "badge": "Exemplo",
+      "note": "Um exemplo do resultado desta ferramenta. O seu vai aparecer aqui."
+    },
+    "before": "Antes",
+    "beforeAlt": "A imagem enviada para esta ferramenta",
+    "after": "Depois",
+    "unchanged": "O modelo devolveu a imagem sem alterações",
+    "source": "Original",
+    "result": "Resultado",
+    "transcription": "Transcrição da saída",
+    "noAudioFile": "Ainda não há arquivo de áudio para baixar.",
+    "noImage": "Sem imagem",
+    "expandAria": {
+      "before": "Ampliar imagem de antes",
+      "after": "Ampliar imagem de depois",
+      "source": "Ampliar imagem original",
+      "result": "Ampliar imagem do resultado"
+    },
+    "showcase": {
+      "image-enhancer": "Aumente a resolução, recupere detalhes sutis e ganhe nitidez com modelos neurais avançados de super-resolução.",
+      "image-to-image": "Ajuste detalhes e aperfeiçoe sua arte gerada com referências precisas e prompts criativos.",
+      "text-to-image": "Crie imagens fotorrealistas, artes e conceitos visuais direto de uma descrição em texto.",
+      "image-unblur": "Elimine tremores de câmera e borrões de movimento para revelar bordas nítidas, rostos e texturas finas.",
+      "headshots": "Transforme fotos de rosto comuns em retratos executivos de estúdio, com iluminação corporativa ou criativa.",
+      "image-to-anime": "Reimagine retratos, paisagens e cenas em cativantes estilos de animação japonesa com cel shading.",
+      "image-to-cartoon": "Transforme fotos em personagens 3D de estúdio de animação, cheios de personalidade e expressão.",
+      "image-to-text": "Analise cenas a fundo, transcreva textos com OCR e gere descrições semânticas completas.",
+      "background-removal": "Isole assuntos na hora, com detecção de bordas precisa ao pixel e fundo alfa transparente.",
+      "text-to-speech": "Gere vozes naturais e realistas, com prosódia e entonação fiéis e várias vozes de estúdio.",
+      "text-to-music": "Componha faixas instrumentais, melodias temáticas e batidas rítmicas a partir de clima e gênero.",
+      "voice-to-text": "Transcreva memos de voz, entrevistas e áudios em textos limpos e com pontuação correta.",
+      "default": "Crie, edite e transforme mídia visual generativa em alta fidelidade."
+    }
+  },
+  "storage": {
+    "evicted_one": "O armazenamento estava cheio, então {{count}} resultado antigo foi removido para liberar espaço.",
+    "evicted_other": "O armazenamento estava cheio, então {{count}} resultados antigos foram removidos para liberar espaço.",
+    "unavailable": "O histórico não está sendo salvo neste navegador (janela privada ou armazenamento bloqueado), então os resultados somem ao atualizar a página.",
+    "full": "O armazenamento deste navegador está cheio, então novos resultados não estão sendo salvos.",
+    "notSaved": "Não foi possível salvar esse resultado neste dispositivo, então ele some ao atualizar a página."
+  },
+  "header": {
+    "lockedWhileGenerating": "Disponível quando a geração atual terminar",
+    "imageStudio": "Image Studio",
+    "audioStudio": "Audio Studio",
+    "topUp": "Recarregar créditos",
+    "topUpAria": "Recarregar créditos — saldo {{credits}}",
+    "back": "Voltar ao heyopen",
+    "upgradeForCredits": "Faça upgrade para mais créditos",
+    "upgradeForCreditsAria": "Faça upgrade para mais créditos — saldo {{credits}}"
+  },
+  "drawer": {
+    "title": "Parâmetros e configurações"
+  },
+  "workspace": {
+    "fixedInstruction": "{{tool}} usa uma instrução fixa — basta adicionar uma imagem e tocar em Gerar.",
+    "promptPlaceholder": "Descreva sua criação...",
+    "uploadedAlt": "Enviada",
+    "inputAttached": "Imagem de entrada anexada",
+    "add": "Adicionar",
+    "generating": "Gerando...",
+    "dismiss": "Dispensar",
+    "plan": {
+      "current": "Você está no plano {{plan}}.",
+      "top": "Você tem acesso a todos os modelos, aos maiores limites de geração e a gerações privadas.",
+      "upsell": "Faça upgrade para ter acesso a todos os modelos, mais tokens, gerações privadas e muito mais!",
+      "upgrade": "Fazer upgrade"
+    }
+  },
+  "sidebar": {
+    "generate": "Gerar",
+    "heroAlt": "Prévia da ferramenta",
+    "enhancerSubtitle": "Aumente a resolução da imagem",
+    "image": {
+      "label": "Imagem",
+      "uploadedAlt": "Imagem de destino enviada",
+      "change": "Trocar imagem",
+      "removeAria": "Remover imagem",
+      "upload": "Envie uma imagem ou arraste e solte",
+      "formats": "JPG, JPEG, PNG e WEBP · até {{mb}}MB"
+    },
+    "remove": "Remover",
+    "headshots": {
+      "label": "Fotos do rosto (4 obrigatórias)",
+      "hint": "Boa iluminação",
+      "photoAlt": "Foto {{n}}",
+      "removeAria": "Remover foto {{n}}",
+      "slot": "Espaço {{n}}"
+    },
+    "prompt": {
+      "transformLabel": "Prompt de transformação",
+      "transformPlaceholder": "Descreva as mudanças que você quer ver...",
+      "speakLabel": "Texto para falar",
+      "label": "Prompt",
+      "speakPlaceholder": "Digite o texto que você quer que a voz de IA fale...",
+      "musicPlaceholder": "Descreva o gênero, o ritmo, os instrumentos e o clima da música...",
+      "imagePlaceholder": "Ex.: Um gato sentado num muro, iluminação cinematográfica dinâmica..."
+    },
+    "audio": {
+      "inputLabel": "Entrada de áudio",
+      "options": "Opções",
+      "record": "Gravar",
+      "upload": "Enviar",
+      "recording": "Gravando: {{time}} (clique para parar)",
+      "startRecording": "Clique para começar a gravar",
+      "recordHint": "Cancelamento de ruído e pontuação automática ativados",
+      "uploadPrompt": "Envie um áudio ou arraste e solte",
+      "formats": "MP3, WAV, M4A e OGG · até 30MB",
+      "recordingOptions": "Opções de gravação",
+      "noiseSuppression": "Supressão de ruído",
+      "autoPunctuation": "Pontuação e maiúsculas automáticas"
+    },
+    "model": {
+      "label": "Selecionar modelo",
+      "auto": "Auto — segue a configuração de qualidade"
+    },
+    "shape": {
+      "label": "Formato"
+    },
+    "quality": {
+      "label": "Qualidade",
+      "standard": "Padrão",
+      "hdNote": "O HD renderiza em 4K num modelo maior: mais lento e com um arquivo bem maior.",
+      "hdUnavailable": "Este modelo renderiza só em Padrão. Escolha Auto ou um modelo “· 4K” para HD."
+    },
+    "parameters": {
+      "title": "Parâmetros",
+      "faceEnhance": "Realce facial",
+      "faceEnhanceHint": "Restaura traços do rosto e olhos",
+      "negativePrompt": "Prompt negativo",
+      "negativePlaceholder": "borrado, distorcido, anatomia ruim, baixa qualidade…",
+      "negativeHint": "Adicionado à instrução como itens a evitar. O modelo trata como orientação, não como garantia."
+    },
+    "duration": "Duração",
+    "speechSpeed": "Velocidade da fala",
+    "voice": {
+      "label": "Voz de IA",
+      "rachel": "Rachel (calorosa e natural)",
+      "adam": "Adam (grave e autoritário)",
+      "emily": "Emily (expressiva e calma)",
+      "sam": "Sam (comercial dinâmico)"
+    },
+    "genre": {
+      "label": "Gênero / Clima",
+      "synthwave": "Synthwave retrô dos anos 80",
+      "lofi": "Lo-fi hip hop relaxante",
+      "cinematic": "Cinematográfico orquestral épico",
+      "acoustic": "Folk indie acústico",
+      "ambient": "Ambient calmo para meditação"
+    },
+    "language": {
+      "label": "Idioma do áudio",
+      "auto": "Detectar automaticamente",
+      "en": "Inglês",
+      "es": "Espanhol",
+      "fr": "Francês",
+      "de": "Alemão",
+      "ja": "Japonês"
+    },
+    "notWired": "Esta ferramenta ainda não está conectada a um modelo."
+  },
+  "voice": {
+    "whisperReady": "Whisper pronto",
+    "noMicrophone": "Nenhum microfone disponível, então este clipe está sem áudio.",
+    "reRecord": "Gravar de novo",
+    "discard": "Descartar áudio",
+    "transcribing": "Transcrevendo áudio...",
+    "transcribe": "Transcrever áudio",
+    "paused": "Gravação pausada",
+    "live": "Gravando ao vivo",
+    "liveHint": "Fale com clareza no microfone · Cancelamento de ruído ativo",
+    "resume": "Retomar",
+    "stopSave": "Parar e salvar áudio",
+    "idle": {
+      "title": "Grave a fala ou envie um áudio",
+      "body": "Transcreva memos de voz, entrevistas ou reuniões com pontuação por IA e identificação de quem fala."
+    },
+    "record": "Gravar áudio",
+    "upload": "Enviar áudio",
+    "options": "Opções de gravação",
+    "optionsTitle": "Opções de microfone e transcrição",
+    "device": {
+      "label": "Dispositivo de entrada de áudio",
+      "default": "Microfone padrão do sistema",
+      "builtIn": "Microfone integrado (CoreAudio)",
+      "external": "Headset USB / microfone externo"
+    },
+    "language": {
+      "label": "Idioma falado",
+      "auto": "Detectar automaticamente (100+ idiomas)",
+      "english": "Inglês (EUA / Reino Unido)",
+      "spanish": "Espanhol (Español)",
+      "french": "Francês (Français)",
+      "german": "Alemão (Deutsch)",
+      "japanese": "Japonês (日本語)",
+      "mandarin": "Mandarim (中文)",
+      "hindi": "Hindi (हिन्दी)"
+    },
+    "toggles": {
+      "noise": "Supressão de ruído",
+      "punctuation": "Pontuação automática",
+      "speakers": "Detectar falantes"
+    }
+  },
+  "audioPlayer": {
+    "unavailable": "Este clipe não tem áudio para reproduzir.",
+    "pause": "Pausar",
+    "noAudio": "Sem áudio",
+    "cantPlay": "Não foi possível reproduzir",
+    "play": "Reproduzir",
+    "undecodable": "Não foi possível decodificar este áudio."
+  },
+  "time": {
+    "today": "Hoje",
+    "yesterday": "Ontem",
+    "todayAt": "Hoje · {{time}}",
+    "yesterdayAt": "Ontem · {{time}}"
+  },
+  "history": {
+    "recent": "Recentes",
+    "count_one": "{{count}} geração",
+    "count_other": "{{count}} gerações",
+    "copyPrompt": "Copiar prompt",
+    "feedback": {
+      "question": "O que achou deste resultado?",
+      "good": "Boa geração",
+      "poor": "Geração ruim"
+    },
+    "expandSource": "Ampliar imagem original",
+    "expandImage": "Ampliar imagem",
+    "transcription": "Transcrição da saída",
+    "inputs": "Entradas ({{n}}):",
+    "refAlt": "Ref. {{n}}",
+    "inputRef": "Ref. de entrada:",
+    "referenceAlt": "Referência",
+    "copyResult": "Copiar resultado",
+    "loadingMore": "Carregando mais resultados…",
+    "showAll": "Ver todo o histórico ({{n}})",
+    "showLess": "Ver menos",
+    "backToTop": "Voltar ao topo"
+  },
+  "delete": {
+    "titleAudio": "Excluir este áudio?",
+    "titleResult": "Excluir este resultado?",
+    "titleImage": "Excluir esta imagem?",
+    "message": "Este resultado será removido permanentemente do histórico do Studio neste dispositivo. Essa ação não pode ser desfeita.",
+    "confirm": "Confirmar exclusão"
+  },
+  "generation": {
+    "progress": {
+      "working": "{{tool}} está trabalhando no seu pedido.",
+      "processing": "Seu pedido está sendo processado.",
+      "elapsed": "{{time}} decorridos"
+    },
+    "errors": {
+      "unreadableImage": "Não foi possível ler essa imagem. Envie-a novamente.",
+      "needsImage": "{{tool}} precisa de uma imagem original. Envie uma primeiro.",
+      "needsPrompt": "{{tool}} precisa de um prompt. Descreva o que você quer.",
+      "needsRecording": "{{tool}} precisa de uma gravação. Envie ou grave uma primeiro.",
+      "noText": "O modelo não retornou texto. Tente novamente.",
+      "noAudio": "O modelo não retornou áudio. Tente novamente.",
+      "noImage": "O modelo não retornou imagem. Tente novamente.",
+      "notConnected": "{{tool}} ainda não está conectado. As configurações funcionam, mas nada pode ser gerado até o serviço entrar no ar.",
+      "notConnectedThisTool": "Esta ferramenta ainda não está conectada. As configurações funcionam, mas nada pode ser gerado até o serviço entrar no ar.",
+      "startFailed": "Não foi possível iniciar a geração. Tente novamente."
+    },
+    "status": {
+      "starting": "Iniciando…",
+      "generating": "Gerando…"
+    }
+  },
+  "results": {
+    "download": {
+      "transcript": "Baixar transcrição",
+      "result": "Baixar resultado",
+      "failed": "Não foi possível baixar este arquivo. Tente novamente."
+    },
+    "copy": {
+      "text": "Copiar texto",
+      "image": "Copiar imagem",
+      "failed": "Não foi possível copiar. Tente novamente."
+    },
+    "delete": {
+      "aria": "Excluir resultado",
+      "title": "Excluir este resultado"
+    }
+  },
+  "planNotice": {
+    "upgradeMessage": "As ferramentas do Studio estão incluídas no plano Pro ou superior. Faça upgrade para gerar."
+  },
+  "gate": {
+    "backTo": "Voltar para {{appName}}",
+    "checking": "Verificando seu plano",
+    "signedOut": {
+      "title": "Entre para usar o Studio",
+      "body": "As ferramentas de imagem e áudio fazem parte do Pro, Pro+ ou Enterprise. Entre para verificar seu plano.",
+      "signIn": "Entrar"
+    },
+    "goTo": "Ir para {{appName}}",
+    "seePlans": "Ver planos",
+    "error": {
+      "title": "Não foi possível verificar seu plano",
+      "body": "Não conseguimos acessar sua assinatura agora, então o Studio ficou bloqueado para não abrir para a conta errada. Tente novamente em instantes.",
+      "tryAgain": "Tentar novamente"
+    },
+    "unpaid": {
+      "title": "O Studio é um recurso pago",
+      "bodyFree": "As ferramentas de imagem e áudio estão disponíveis no Pro, Pro+ ou Enterprise. Você está no plano Free.",
+      "bodyPlan": "As ferramentas de imagem e áudio estão disponíveis no Pro, Pro+ ou Enterprise. Você está no plano {{plan}}.",
+      "upgrade": "Fazer upgrade"
+    }
+  },
+  "catalogue": {
+    "text-to-image": {
+      "title": "Texto para imagem",
+      "subtitle": "Crie imagens a partir de prompts de texto",
+      "panel": {
+        "subtitle": "Gere imagens a partir de prompts de texto"
+      },
+      "menu": {
+        "subtitle": "Crie imagens a partir de prompts"
+      }
+    },
+    "image-to-image": {
+      "title": "Imagem para imagem",
+      "subtitle": "Transforme imagens existentes em novos estilos",
+      "panel": {
+        "subtitle": "Gere novas imagens a partir de imagens de referência"
+      },
+      "menu": {
+        "subtitle": "Transforme imagens existentes"
+      }
+    },
+    "image-enhancer": {
+      "title": "Ampliar imagem",
+      "shortTitle": "Ampliar",
+      "subtitle": "Aumente a resolução e a nitidez da imagem",
+      "panel": {
+        "title": "Aprimorador de imagem",
+        "subtitle": "Aumente a resolução e melhore detalhes e nitidez"
+      },
+      "menu": {
+        "title": "Aprimorador de imagem",
+        "subtitle": "Aumente resolução e nitidez"
+      }
+    },
+    "image-unblur": {
+      "title": "Remover desfoque",
+      "shortTitle": "Desfocar",
+      "subtitle": "Remova borrão de movimento e realce detalhes",
+      "panel": {
+        "subtitle": "Realce detalhes com borrão de movimento e recupere a nitidez"
+      },
+      "menu": {
+        "subtitle": "Realce detalhes com borrão de movimento"
+      }
+    },
+    "image-to-anime": {
+      "title": "Imagem para anime",
+      "shortTitle": "Anime",
+      "subtitle": "Converta fotos para o estilo de ilustração de anime",
+      "menu": {
+        "subtitle": "Converta fotos para estilo anime"
+      }
+    },
+    "image-to-cartoon": {
+      "title": "Imagem para cartoon",
+      "shortTitle": "Cartoon",
+      "subtitle": "Transforme retratos em personagens cartoon 3D",
+      "panel": {
+        "subtitle": "Transforme retratos em personagens cartoon animados em 3D"
+      },
+      "menu": {
+        "subtitle": "Transforme retratos em cartoons 3D"
+      }
+    },
+    "image-to-text": {
+      "title": "Imagem para texto",
+      "subtitle": "Analise imagens e extraia descrições",
+      "panel": {
+        "subtitle": "Analise, transcreva e extraia descrições de imagens"
+      },
+      "menu": {
+        "subtitle": "Analise e extraia descrições"
+      }
+    },
+    "headshots": {
+      "title": "Fotos de perfil",
+      "subtitle": "Retratos profissionais com qualidade de estúdio",
+      "panel": {
+        "subtitle": "Crie retratos profissionais com qualidade de estúdio"
+      },
+      "menu": {
+        "subtitle": "Retratos com qualidade de estúdio"
+      }
+    },
+    "background-removal": {
+      "title": "Remoção de fundo",
+      "shortTitle": "Remover fundo",
+      "subtitle": "Isole o assunto e recorte o fundo na hora",
+      "panel": {
+        "subtitle": "Isole o assunto e remova fundos na hora"
+      },
+      "menu": {
+        "subtitle": "Isole assuntos na hora"
+      }
+    },
+    "text-to-speech": {
+      "title": "Texto para voz",
+      "subtitle": "Síntese de voz natural com IA",
+      "panel": {
+        "subtitle": "Converta texto em vozes humanas naturais"
+      }
+    },
+    "text-to-music": {
+      "title": "Texto para música",
+      "subtitle": "Componha músicas originais a partir de prompts de texto",
+      "panel": {
+        "subtitle": "Componha músicas e trilhas originais a partir de prompts"
+      },
+      "menu": {
+        "subtitle": "Componha músicas a partir de prompts"
+      }
+    },
+    "voice-to-text": {
+      "title": "Voz para texto",
+      "subtitle": "Transcreva áudio falado em texto preciso",
+      "panel": {
+        "subtitle": "Transcreva áudio de voz em texto preciso"
+      },
+      "menu": {
+        "subtitle": "Transcreva áudio falado em texto"
+      }
+    }
+  },
+  "ratios": {
+    "square": "Quadrado",
+    "portrait": "Retrato",
+    "landscape": "Paisagem",
+    "story": "Story",
+    "widescreen": "Widescreen"
+  }
+}

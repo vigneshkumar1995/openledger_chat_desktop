@@ -1,0 +1,583 @@
+{
+  "accountPage": {
+    "homeAria": "Página inicial do {{appName}}",
+    "title": "Conta",
+    "loading": "Carregando conta…"
+  },
+  "affiliate": {
+    "steps": {
+      "apply": {
+        "title": "Inscreva-se em minutos",
+        "description": "Preencha uma breve inscrição. Analisamos em até 48 horas e enviamos seu link de afiliado exclusivo e o acesso ao painel."
+      },
+      "share": {
+        "title": "Compartilhe seu link",
+        "description": "Coloque no seu conteúdo, newsletter ou perfil social, ou indique o heyOpen diretamente. Oferecemos banners, textos e materiais para facilitar."
+      },
+      "earn": {
+        "title": "Ganhe comissão recorrente",
+        "description": "Você ganha 10% de cada pagamento feito pelos usuários que indicar, enquanto eles continuarem assinantes. Creditado na sua conta como créditos todo mês."
+      }
+    },
+    "features": {
+      "dashboard": {
+        "title": "Painel em tempo real",
+        "description": "Acompanhe cliques, conversões e ganhos em tempo real. Veja exatamente qual conteúdo gera mais cadastros de afiliado."
+      },
+      "cookie": {
+        "title": "Cookie válido por 1 ano",
+        "description": "Se alguém clicar no seu link e assinar a qualquer momento em até 365 dias, a conversão é atribuída a você."
+      },
+      "product": {
+        "title": "Um produto que vale indicar",
+        "description": "O heyOpen prioriza a privacidade e é realmente útil. Indique algo em que você acredita, e seu público vai agradecer."
+      },
+      "assets": {
+        "title": "Materiais criativos",
+        "description": "Acesse uma biblioteca de banners, textos, posts para redes sociais e modelos de e-mail, prontos para usar e sempre alinhados à marca."
+      },
+      "support": {
+        "title": "Suporte dedicado para afiliados",
+        "description": "Tenha um contato direto para dúvidas, campanhas personalizadas ou oportunidades de co-marketing. Tratamos parceiros como parceiros."
+      }
+    },
+    "faq": {
+      "who": {
+        "question": "Quem pode se inscrever?",
+        "answer": "Qualquer pessoa: criadores, blogueiros, devs, entusiastas de IA, newsletters ou comunidades. Se você tem um público que pode se beneficiar do heyOpen, queremos você com a gente."
+      },
+      "payout": {
+        "question": "Quando e como eu recebo?",
+        "answer": "As comissões são creditadas na sua conta heyOpen como créditos no dia 1º de cada mês, referentes a todos os ganhos do mês anterior. Não há valor mínimo de pagamento."
+      },
+      "duration": {
+        "question": "Por quanto tempo a comissão dura?",
+        "answer": "Enquanto seus cadastros de afiliado continuarem assinantes. Se alguém que você indicou assinar o Pro, Pro+ ou Max, você ganha 10% de cada pagamento que essa pessoa fizer. Não há limite para o número de cadastros de afiliado."
+      },
+      "referral": {
+        "question": "O que conta como cadastro de afiliado?",
+        "answer": "Um cadastro de afiliado é um usuário que clica no seu link de afiliado exclusivo e assina um plano pago do heyOpen em até 365 dias. Cadastros no plano gratuito não geram comissão — apenas assinaturas pagas."
+      },
+      "platforms": {
+        "question": "Posso divulgar o heyOpen em várias plataformas?",
+        "answer": "Sim. Você pode compartilhar seu link em blogs, YouTube, newsletters, redes sociais, podcasts ou onde seu público estiver. Um único link funciona em qualquer lugar."
+      },
+      "limit": {
+        "question": "Existe um limite de quanto posso ganhar?",
+        "answer": "Não. Não há limite para as comissões. Indique quantas pessoas quiser — seus ganhos crescem a cada cadastro de afiliado pagante que você trouxer."
+      },
+      "upgrade": {
+        "question": "E se um cadastro de afiliado fizer upgrade do plano?",
+        "answer": "Sua comissão se ajusta automaticamente para 10% do preço do novo plano. Se a pessoa fizer upgrade do Pro para o Pro+ ou Max, sua comissão mensal aumenta de acordo."
+      },
+      "title": "Perguntas<br/> frequentes"
+    },
+    "hero": {
+      "eyebrow": "Programa de afiliados",
+      "title": "Ganhe com o programa de afiliados",
+      "accent": "{{rate}} para sempre",
+      "subtitle": "Indique usuários para o heyOpen e ganhe 10% de comissão recorrente por cada assinante pagante que você trouxer. Sem limite. Sem complicação.",
+      "cta": "Veja como funciona",
+      "noWaitlist": "Sem lista de espera de aprovação",
+      "paidVia": "Pago mensalmente em créditos",
+      "cookieWindow": "Cookie válido por 1 ano"
+    },
+    "stats": {
+      "commission": "Comissão recorrente",
+      "cookieUnit": "dias",
+      "cookie": "Duração do cookie",
+      "cost": "Custo para entrar",
+      "potential": "Potencial de ganhos"
+    },
+    "product": {
+      "title": "Um produto que seu público vai<br/> realmente amar",
+      "subtitle": "Você ganha mais quando indica algo que as pessoas realmente usam.",
+      "payouts": {
+        "title": "Pagamentos mensais",
+        "body": "Creditado na sua conta como créditos no dia 1º de cada mês. Sem atrasos, sem correr atrás de faturas."
+      },
+      "privacy": {
+        "title": "Privacidade em primeiro lugar",
+        "body": "Indique um produto que respeita os dados dos usuários. Algo que vale defender."
+      },
+      "free": {
+        "title": "R$ 0 para entrar",
+        "body": "Sem taxas, sem estoque, sem risco. É só se cadastrar e começar a compartilhar seu link."
+      },
+      "cookie": {
+        "title": "Cookie de 1 ano",
+        "body": "Janela de atribuição longa. Se a pessoa clicar hoje e assinar em até 365 dias, ainda conta."
+      }
+    },
+    "how": {
+      "title": "Como funciona",
+      "subtitle": "Três passos do cadastro até o primeiro pagamento.",
+      "step": "Passo {{step}}"
+    },
+    "earn": {
+      "title": "Quanto você ganha",
+      "subtitle": "Você ganha 10% de cada pagamento dos seus cadastros de afiliado, todo mês, enquanto eles continuarem assinantes. O valor é creditado na sua conta como créditos mensalmente.",
+      "perMonth": "/mês",
+      "paidMonthly": "Pago mensalmente em créditos",
+      "recurring": "Recorrente enquanto a assinatura durar",
+      "plan": {
+        "name": "Afiliado <b>{{plan}}</b>",
+        "body": "{{rate}} de cada pagamento do {{plan}} dos seus cadastros de afiliado.",
+        "share": "{{rate}} de {{price}}/mês"
+      }
+    },
+    "calc": {
+      "title": "Calcule seus ganhos",
+      "subtitle": "Veja quanto você poderia ganhar como afiliado em cada plano, com 10% de cada pagamento.",
+      "referrals": "Cadastros de afiliado",
+      "rate": "Sua taxa",
+      "min": "0 cadastros",
+      "max": "100 cadastros",
+      "monthly": "Ganhos mensais",
+      "cumulative": "Acumulado (12 meses)"
+    },
+    "partners": {
+      "title": "Feito para parceiros de verdade",
+      "subtitle": "Tudo o que você precisa para divulgar com confiança e receber em dia."
+    }
+  },
+  "apiAccess": {
+    "comingSoon": "Em breve"
+  },
+  "checkoutReturn": {
+    "metaTitle": "Pagamento · {{appName}}",
+    "paid": {
+      "title": "Pagamento concluído",
+      "body": "Seu plano está sendo ativado. Volte ao app {{appName}} para começar a usar."
+    },
+    "cancelled": {
+      "title": "Pagamento cancelado",
+      "body": "Nenhuma cobrança foi feita. Volte ao app {{appName}} para escolher um plano quando quiser."
+    },
+    "returnButton": "Voltar ao {{appName}}",
+    "fallbackHint": "Se o app não abriu, toque no botão acima."
+  },
+  "account": {
+    "copy": {
+      "copiedAria": "Endereço copiado",
+      "aria": "Copiar endereço da carteira"
+    },
+    "profile": {
+      "heading": "Conta",
+      "noAddress": "Nenhum endereço de carteira nesta sessão",
+      "connectedWallet": "Carteira conectada",
+      "wallet": "Carteira",
+      "primary": "Principal",
+      "signInForAddress": "Entre com uma carteira para ver o endereço conectado aqui.",
+      "fallbackName": "Conta"
+    },
+    "delete": {
+      "failed": "Não foi possível excluir a conta.",
+      "scheduledTitle": "Exclusão da conta agendada",
+      "scheduled_one": "Exclusão agendada (prazo de {{count}} dia para desistir).",
+      "scheduled_other": "Exclusão agendada (prazo de {{count}} dias para desistir).",
+      "scheduledBody_one": "Entre de novo durante esse prazo para cancelar a exclusão e manter sua conta. Após {{count}} dia sem entrar, ela é removida permanentemente; depois disso, a mesma carteira pode criar uma nova conta.",
+      "scheduledBody_other": "Entre de novo durante esse prazo para cancelar a exclusão e manter sua conta. Após {{count}} dias sem entrar, ela é removida permanentemente; depois disso, a mesma carteira pode criar uma nova conta.",
+      "returnPrompt": "Toque abaixo para voltar ao {{appName}} e sair neste dispositivo.",
+      "returnNote": "O app só encerra a sessão depois que você abre este link — trocar de app não basta enquanto o token do prazo de carência ainda for válido.",
+      "returnTo": "Voltar ao {{appName}}",
+      "heading": "Excluir conta",
+      "intro_one": "Solicite a exclusão para iniciar um prazo de {{count}} dia. Se você entrar de novo nesse período, a exclusão é cancelada e sua conta é restaurada. Após {{count}} dia, a conta é removida permanentemente; depois disso, a mesma carteira pode criar uma nova conta.",
+      "intro_other": "Solicite a exclusão para iniciar um prazo de {{count}} dias. Se você entrar de novo nesse período, a exclusão é cancelada e sua conta é restaurada. Após {{count}} dias, a conta é removida permanentemente; depois disso, a mesma carteira pode criar uma nova conta.",
+      "button": "Excluir conta",
+      "confirmPrompt_one": "Confirmar exclusão? Você pode recuperar a conta entrando em até {{count}} dia.",
+      "confirmPrompt_other": "Confirmar exclusão? Você pode recuperar a conta entrando em até {{count}} dias.",
+      "submitting": "Enviando…",
+      "confirm": "Confirmar exclusão"
+    },
+    "title": "Conta",
+    "signInPrompt": "Entre para gerenciar sua conta {{appName}} e as configurações de exclusão.",
+    "signIn": "Entrar",
+    "tabs": {
+      "profile": "Perfil",
+      "security": "Segurança",
+      "aria": "Seções da conta"
+    }
+  },
+  "onboarding": {
+    "memory": {
+      "title": "Ative o armazenamento de conversas",
+      "later": "Ativar depois",
+      "keep": "Salvar conversas",
+      "body": "Salvar conversas permite que o {{appName}} guarde detalhes úteis das suas conversas e os use em chats futuros. No Quick Chat, eles ficam neste dispositivo; no Agentic Chat, ficam na sua conta. Eles são enviados ao modelo com que você conversa, e você pode limitar isso nas configurações de Memória. Seu histórico de conversas é mantido de qualquer forma."
+    },
+    "privacy": {
+      "title": "Acreditamos na privacidade",
+      "body": "Sua privacidade é importante para nós. Seus dados pessoais não serão compartilhados com provedores de modelos de IA de terceiros, e sua identidade continua protegida enquanto você usa nossa plataforma.",
+      "zdrTitle": "Modelos de privacidade:",
+      "zdrBody": "Os modelos de privacidade rodam em provedores que não guardam seus prompts nem as respostas. As solicitações ainda passam pelo nosso gateway; nossa Política de Privacidade explica o que ele guarda e por quanto tempo."
+    }
+  },
+  "referral": {
+    "banner": {
+      "aria": "Convide e ganhe",
+      "body": "Dê {{give}} créditos, ganhe {{get}} créditos. Indique um amigo e ganhe créditos."
+    },
+    "title": "Convide e ganhe",
+    "button": {
+      "title": "Convide e ganhe {{amount}} créditos",
+      "aria": "Convide e ganhe {{amount}} créditos",
+      "dismissAria": "Dispensar convite e ganhe",
+      "dismiss": "Dispensar"
+    },
+    "cards": {
+      "agents": {
+        "title": "Turbine agentes",
+        "body": "Integre o {{appName}} direto no seu fluxo de trabalho. Use créditos para alimentar agentes autônomos, aplicativos e ferramentas pela nossa API para desenvolvedores."
+      },
+      "media": {
+        "title": "Crie mídia",
+        "body": "Gere e edite imagens e vídeos em alta resolução. Use seus créditos para acessar modelos visuais de ponta sem assinaturas."
+      },
+      "models": {
+        "title": "Todos os modelos",
+        "body": "Gaste créditos em qualquer modelo do catálogo (raciocínio, visão, voz) sem depender de um único provedor."
+      }
+    },
+    "carousel": {
+      "title": "Aproveite seus créditos",
+      "aria": "Benefícios",
+      "intro": "Seus créditos de indicação liberam todo o poder do {{appName}}. Crie, desenvolva e converse sem limites."
+    },
+    "earnings": {
+      "title": "Detalhes dos créditos",
+      "earned": "Você já ganhou"
+    },
+    "share": {
+      "title": "Compartilhe seu link",
+      "unavailable": "Seu link de indicação não está disponível agora. Tente novamente mais tarde.",
+      "loading": "Carregando…",
+      "linkAria": "Seu link de indicação",
+      "copy": "Copiar link de indicação",
+      "share": "Compartilhar link de indicação",
+      "copied": "Link de indicação copiado"
+    },
+    "signup": {
+      "title": "Crie uma conta para começar a ganhar",
+      "body": "Cadastre-se para receber seu link de indicação exclusivo. Compartilhe com amigos e ganhe {{give}} créditos por cada assinante que você indicar.",
+      "signUp": "Cadastrar",
+      "haveAccount": "Já tem uma conta?",
+      "signIn": "Entrar"
+    },
+    "panel": {
+      "title": "Dê {{give}} créditos, <accent>ganhe {{get}} créditos.</accent>",
+      "intro": "Indique seus amigos para o {{appName}}. Quando eles assinarem o Pro, você ganha {{give}} créditos e eles recebem {{get}} créditos de bônus para explorar uma IA sem restrições."
+    }
+  },
+  "billing": {
+    "cycle": {
+      "renewsMonthly": "Renova todo mês até ser cancelado",
+      "renewsYearly": "Renova a cada 12 meses até ser cancelado",
+      "perMo": "/mês",
+      "perYr": "/ano",
+      "title": "Cobrança",
+      "perMonthEquivalent": "{{price}}/mês"
+    },
+    "period": {
+      "aria": "Período de cobrança"
+    },
+    "save": "Economize {{percent}}%",
+    "interval": {
+      "monthly": "Mensal",
+      "yearly": "Anual",
+      "perMonth": "/mês",
+      "perYear": "/ano"
+    },
+    "credits": {
+      "errors": {
+        "signIn": "Entre para ver seus créditos.",
+        "unavailable": "O histórico de créditos não está disponível para esta conta.",
+        "empty": "Ainda não há histórico de créditos nesta conta.",
+        "load": "Não foi possível carregar seu histórico de créditos."
+      },
+      "exact": "{{value}} créditos"
+    },
+    "range": "{{from}} a {{to}}",
+    "invoices": {
+      "errors": {
+        "signIn": "Entre para ver suas faturas.",
+        "load": "Não foi possível carregar suas faturas."
+      }
+    },
+    "usage": {
+      "errors": {
+        "signIn": "Entre para ver seu uso.",
+        "unavailable": "Os dados de uso não estão disponíveis para esta conta.",
+        "load": "Não foi possível carregar seu uso."
+      }
+    },
+    "modelUsage": {
+      "errors": {
+        "load": "Não foi possível carregar o uso por modelo."
+      }
+    },
+    "payment": {
+      "btcSoon": "Pagamentos onchain em BTC chegam em breve.",
+      "optionSoon": "Esta forma de pagamento chega em breve."
+    },
+    "checkout": {
+      "errors": {
+        "signIn": "Entre para continuar com o pagamento.",
+        "alreadySubscribed": "Você já tem uma assinatura ativa.",
+        "tooMany": "Muitas tentativas. Tente de novo em instantes.",
+        "start": "Não foi possível iniciar o pagamento. Tente de novo."
+      }
+    },
+    "subscription": {
+      "errors": {
+        "signIn": "Entre para ver sua assinatura.",
+        "notFound": "Nenhuma assinatura encontrada para esta conta.",
+        "load": "Não foi possível carregar sua assinatura."
+      }
+    },
+    "topUp": {
+      "errors": {
+        "chooseAmount": "Escolha quantos créditos quer comprar.",
+        "noLink": "O checkout não retornou um link de pagamento."
+      }
+    }
+  },
+  "plans": {
+    "choose": "Escolha o plano ideal para você",
+    "title": "Preço simples. <em>Uma conta para todas as IAs.</em>",
+    "popular": "Popular",
+    "homeAria": "Página inicial do {{appName}}",
+    "button": {
+      "current": "Plano atual",
+      "currentInterval": "Plano atual ({{interval}})",
+      "switchTo": "Mudar para {{interval}}",
+      "planName": "Plano {{plan}}",
+      "contactSales": "Falar com vendas",
+      "upgradeTo": "Fazer upgrade para {{plan}}",
+      "signUp": "Cadastrar"
+    },
+    "active": "Ativo",
+    "contactSent": {
+      "title": "Solicitação recebida",
+      "body": "Obrigado. Nossa equipe de vendas entrará em contato por e-mail em breve."
+    },
+    "free": {
+      "subtitle": "Explore o HeyOpen com os recursos de IA essenciais."
+    },
+    "features": {
+      "limitedConversations": "Conversas diárias limitadas",
+      "limitedToolsAccess": "Acesso limitado às ferramentas de IA",
+      "exploreSouls": "Explore AI Souls",
+      "webSearch": "Pesquisa na web",
+      "inclFree": "Tudo do Free, mais:",
+      "videoWithCredits": "Gere vídeos com créditos",
+      "imagesPerDay": "1.000 imagens por dia",
+      "frontierModels": "Use modelos de imagem e texto de ponta com créditos",
+      "soulsConversations": "Acesso a conversas com AI Souls",
+      "toolsCount": "Acesso a mais de 150 ferramentas de IA para texto e imagens",
+      "inclPro": "Tudo do Pro, mais:",
+      "higherLimits": "Limites de uso mais altos",
+      "priorityTools": "Acesso prioritário às ferramentas de IA",
+      "prioritySouls": "Acesso prioritário a novos AI Souls",
+      "rollover2": "Créditos acumulam por 2 meses",
+      "inclProPlus": "Tudo do Pro+, mais:",
+      "highestLimits": "Os maiores limites de uso",
+      "highestConcurrent": "Os maiores limites de gerações simultâneas",
+      "earlyModels": "Acesso antecipado a modelos de IA experimentais",
+      "rollover3": "Créditos acumulam por 3 meses"
+    },
+    "pro": {
+      "subtitle": "Mais acesso, mais ferramentas e mais flexibilidade."
+    },
+    "proPlus": {
+      "subtitle": "Limites mais altos, mais potência e acesso prioritário."
+    },
+    "enterprise": {
+      "subtitle": "Nosso plano mais avançado, com os maiores limites e acesso antecipado."
+    },
+    "usage": {
+      "limited": "Uso diário limitado",
+      "credits": "{{credits}} créditos/mês"
+    },
+    "firstMonth": {
+      "off": "{{percent}}% de desconto no primeiro mês",
+      "short": "{{percent}}% off no 1º mês",
+      "then": "depois {{price}}/mês",
+      "suffix": "primeiro mês",
+      "thenMonth": "Depois {{price}}/mês"
+    }
+  },
+  "support": {
+    "errors": {
+      "emailRequired": "Digite seu e-mail.",
+      "emailInvalid": "Digite um e-mail válido.",
+      "descriptionRequired": "Conte com o que você precisa de ajuda.",
+      "descriptionShort_one": "Adicione um pouco mais de detalhes (mínimo de {{count}} caractere).",
+      "descriptionShort_other": "Adicione um pouco mais de detalhes (mínimo de {{count}} caracteres).",
+      "sessionExpired": "Sua sessão expirou. Entre novamente e tente de novo.",
+      "tooMany": "Muitas solicitações — tente novamente daqui a pouco.",
+      "unreachable": "Não conseguimos acessar o servidor. Verifique sua conexão e tente novamente.",
+      "sendFailed": "Não foi possível enviar sua solicitação. Tente novamente."
+    },
+    "title": "Falar com o suporte",
+    "intro": "Conte o que deu errado e responderemos por e-mail.",
+    "close": "Fechar suporte",
+    "received": "Solicitação recebida",
+    "sendAnother": "Enviar outra solicitação",
+    "email": {
+      "label": "E-mail",
+      "hint": "Responderemos para este endereço."
+    },
+    "description": {
+      "label": "Descrição",
+      "placeholder": "Descreva sua solicitação de suporte…"
+    },
+    "sending": "Enviando…",
+    "submit": "Enviar",
+    "success": "Sua solicitação foi enviada. Nossa equipe entrará em contato em breve.",
+    "ask": {
+      "panelAria": "Assistente de suporte",
+      "title": "Suporte",
+      "intro": "Pergunte sobre sua conta, créditos ou como o HeyOpen funciona.",
+      "tab": "Perguntar",
+      "contact": "Contato",
+      "errors": {
+        "generic": "Algo deu errado. Tente novamente.",
+        "summaryShort": "Adicione algumas palavras sobre o que aconteceu.",
+        "emailNeeded": "Digite o e-mail para o qual nossa equipe deve responder.",
+        "sendFailed": "Não foi possível enviar. Tente novamente."
+      },
+      "reference": "Referência {{reference}}.",
+      "sent": "Enviado. Nossa equipe responderá por e-mail.",
+      "introSignedIn": "Pergunte sobre seus créditos, cobranças, plano ou como usar o HeyOpen. Posso consultar sua conta, mas não posso alterá-la.",
+      "introSignedOut": "Pergunte como o HeyOpen funciona. Para perguntar sobre seus créditos ou cobranças, entre primeiro.",
+      "pending": "Verificando…",
+      "history": {
+        "hide": "Ocultar meu histórico de cobranças",
+        "show": "Ver meu histórico de cobranças",
+        "loadFailed": "Não foi possível carregar.",
+        "loading": "Carregando seus últimos 30 dias…",
+        "account": "Plano <b>{{plan}}</b>, {{status}}. Restam {{left}} créditos.",
+        "accountWithTopUp": "Plano <b>{{plan}}</b>, {{status}}. Restam {{left}} créditos ({{topUp}} de recargas).",
+        "empty": "Nada nos últimos 30 dias."
+      },
+      "input": {
+        "placeholder": "Faça uma pergunta…",
+        "aria": "Sua pergunta",
+        "send": "Enviar pergunta"
+      },
+      "disclaimer": "As respostas podem estar erradas. A palavra final é da nossa equipe.",
+      "new": "Nova",
+      "escalation": {
+        "title": "Enviar para nossa equipe?",
+        "body": "Eles vão analisar sua conta e responder por e-mail. Você pode editar o resumo antes.",
+        "summaryAria": "Resumo para nossa equipe",
+        "emailAria": "E-mail para a resposta",
+        "send": "Enviar para a equipe",
+        "notNow": "Agora não"
+      }
+    }
+  },
+  "usage": {
+    "range": {
+      "billing": "Este período de cobrança",
+      "week": "Últimos 7 dias",
+      "month": "Últimos 30 dias",
+      "today": "Hoje"
+    },
+    "otherModels": "Outros modelos"
+  },
+  "payment": {
+    "metaTitle": "Confirmação de pagamento · {{appName}}",
+    "success": {
+      "eyebrow": "Pagamento concluído",
+      "title": "Agora você tem o <em>{{plan}}</em>",
+      "lead": "Obrigado por fazer o upgrade. Seu plano está ativo e seus créditos já estão prontos para uso."
+    },
+    "actions": {
+      "explore": "Começar a explorar",
+      "manage": "Gerenciar plano",
+      "again": "Verificar novamente",
+      "backToPlans": "Voltar aos planos",
+      "seePlans": "Ver planos",
+      "login": "Entrar",
+      "tryAgain": "Tentar novamente",
+      "home": "Voltar ao início"
+    },
+    "details": {
+      "title": "Detalhes do pagamento",
+      "plan": "Plano",
+      "planPeriod": "{{plan}} · {{period}}",
+      "amount": "Valor pago",
+      "status": "Status",
+      "active": "Ativo",
+      "paidOn": "Pago em",
+      "endsOn": "Termina em",
+      "renewsOn": "Próxima cobrança",
+      "reference": "Referência",
+      "receipt": "Ver recibo",
+      "method": "Forma de pagamento"
+    },
+    "included": {
+      "title": "Incluído no {{plan}}"
+    },
+    "checking": {
+      "title": "Confirmando seu pagamento…",
+      "body": "Isso costuma levar alguns segundos. Mantenha esta página aberta."
+    },
+    "pending": {
+      "title": "Seu pagamento ainda está em processamento",
+      "body": "Ainda não recebemos a confirmação do nosso provedor de pagamentos. Isso pode levar alguns minutos, principalmente em pagamentos com cripto ou UPI. Não pague novamente — seu plano será ativado automaticamente assim que o pagamento for confirmado."
+    },
+    "error": {
+      "title": "Não foi possível verificar seu pagamento",
+      "body": "Algo deu errado ao confirmar seu pagamento. Se você concluiu o pagamento, não pague novamente. Verifique de novo em instantes."
+    },
+    "cancelled": {
+      "metaTitle": "Pagamento cancelado · {{appName}}",
+      "eyebrow": "Pagamento cancelado",
+      "title": "Pagamento cancelado",
+      "lead": "Você saiu do checkout antes de pagar, então nenhum pagamento foi concluído. Seu plano não mudou.",
+      "summary": "Resumo do pagamento",
+      "status": "Cancelado",
+      "included": "O que você ganha com o {{plan}}"
+    },
+    "none": {
+      "title": "Nenhum pagamento recente",
+      "body": "Não encontramos nenhum pagamento nos últimos 30 minutos nesta conta. Você pode ver seu plano atual na página de planos."
+    },
+    "signin": {
+      "title": "Entre para ver seu pagamento",
+      "body": "Os detalhes do pagamento estão vinculados à sua conta. Entre para visualizá-los."
+    },
+    "help": "Dúvidas sobre um pagamento? Acesse a <a>Central de ajuda</a>."
+  },
+  "cancelSurvey": {
+    "metaTitle": "Pesquisa de cancelamento · {{appName}}",
+    "heading": "Um último passo para concluir o cancelamento",
+    "intro": "Conte por que você está saindo. Sua assinatura é cancelada quando você enviar as respostas.",
+    "loading": "Carregando…",
+    "step": "Etapa {{index}} de {{total}}",
+    "back": "Voltar",
+    "next": "Continuar",
+    "finish": "Cancelar assinatura",
+    "sending": "Cancelando…",
+    "chooseAll": "Escolha todas as opções que se aplicam.",
+    "chooseUpTo": "Escolha até {{max}}.",
+    "otherPlaceholder": "Conte mais",
+    "tooLong": "Use no máximo {{max}} caracteres.",
+    "thanks": {
+      "title": "Sua assinatura foi cancelada",
+      "body": "Você mantém o acesso até o fim do período de cobrança.",
+      "bodyDate": "Você mantém o acesso até {{date}}.",
+      "action": "Voltar ao {{appName}}",
+      "titlePlan": "Sua assinatura {{plan}} foi cancelada",
+      "note": "Obrigado por nos contar o motivo."
+    },
+    "cancelError": "Não foi possível cancelar sua assinatura. Tente novamente.",
+    "loadError": "Não foi possível carregar as perguntas.",
+    "retry": "Tentar novamente",
+    "counter_one": "{{count}} / {{max}}",
+    "counter_other": "{{count}} / {{max}}"
+  }
+}

@@ -1,0 +1,3464 @@
+{
+  "marketplace": {
+    "eyebrow": "Marketplace",
+    "title": "Todos los agentes, en un solo lugar.",
+    "subtitle": "Descubre agentes de IA especializados. Explora sus capacidades y lanza el agente ideal para tu tarea.",
+    "loading": "Cargando agentes…",
+    "error": {
+      "title": "No pudimos cargar los agentes",
+      "detail": "Algo salió mal al cargar el marketplace. Inténtalo de nuevo en un momento."
+    },
+    "empty": {
+      "title": "Aún no hay agentes",
+      "detail": "Los agentes publicados aparecerán aquí."
+    },
+    "card": {
+      "by": "De {{author}}"
+    }
+  },
+  "screen": {
+    "video": {
+      "sourceGone": "La imagen de este video ya no está disponible. Adjúntala de nuevo y vuelve a pedir el video."
+    },
+    "off": {
+      "title": "Agentic Chat está en pausa",
+      "body": "El nuevo Agentic Chat está desactivado por ahora.",
+      "openChat": "Abrir chat",
+      "classic": "Usar el Agentic Chat clásico"
+    },
+    "signIn": {
+      "title": "Entra para usar Agentic Chat",
+      "openApp": "Abre heyOpen para entrar",
+      "button": "Entrar",
+      "body": "Entra o crea una cuenta gratis para usar Agentic Chat."
+    },
+    "pro": {
+      "title": "Agentic Chat es una función Pro",
+      "body": "Agentic Chat está disponible para miembros del plan Pro o superior.",
+      "viewPlans": "Ver planes"
+    },
+    "header": {
+      "openTab": "Abrir en una pestaña"
+    },
+    "home": {
+      "projectTitle": "Nuevo chat en {{project}}",
+      "temporary": "Chat temporal: no se guarda nada.",
+      "subtitle": "Pregunta una vez. Los agentes investigan, crean y hacen el trabajo por ti."
+    },
+    "soul": {
+      "placeholder": "Escribe a {{name}}…",
+      "allSouls": "Todos los Souls",
+      "about": "Acerca de {{name}}"
+    },
+    "loading": "Cargando…",
+    "error": {
+      "driverNotAllowed": "Ese modelo no puede responder en esta conversación. Elige otro.",
+      "matureOn": "Activar contenido para adultos",
+      "viewPlans": "Ver planes",
+      "dismiss": "Descartar"
+    },
+    "laneNoticeText": "Este chat era sin filtros. Activa el contenido para adultos en Privacidad para continuarlo sin filtros.",
+    "laneNoticeOpen": "Abrir Privacidad",
+    "page": {
+      "askSelection": "Pregunta sobre el texto seleccionado…",
+      "askPage": "Pregunta sobre esta página…",
+      "remove": "Quitar la página"
+    },
+    "footnote": {
+      "hostedModels": "Agentic Chat usa modelos alojados, así que tu ajuste de nivel de privacidad no se aplica aquí.",
+      "souls": "Las Souls son personajes de IA, no personas reales."
+    },
+    "soulSoon": {
+      "title": "Próximamente",
+      "bodyNamed": "{{name}} aún no está disponible para chatear.",
+      "body": "Este Soul aún no está disponible para chatear.",
+      "browse": "Explorar Souls"
+    }
+  },
+  "allowanceNotice": {
+    "viewPlans": "Ver planes"
+  },
+  "answerFooter": {
+    "readAloudFailed": "No se pudo leer esto en voz alta.",
+    "unfiltered": "Sin filtros",
+    "stopReadAloud": "Detener lectura en voz alta",
+    "readAloud": "Leer en voz alta",
+    "retryUnfiltered": "Reintentar sin filtros",
+    "retryingUnfiltered": "Reintentando sin filtros…",
+    "refusal": {
+      "policy": "Esta solicitud no está permitida por nuestra política de contenido, así que no se puede responder.",
+      "childSafety": "Esto se bloqueó por nuestra política de seguridad infantil."
+    },
+    "followups": {
+      "aria": "Preguntas de seguimiento sugeridas",
+      "heading": "Pregunta después"
+    },
+    "translate": {
+      "aria": "Traducir a",
+      "option": "Traducir"
+    },
+    "rewrite": "Reescribir",
+    "create": {
+      "menu": "Crear",
+      "image": "Imagen a partir de esta respuesta",
+      "video": "Vídeo a partir de esta respuesta"
+    },
+    "tryAnother": "Probar otra respuesta",
+    "matureOff": {
+      "signIn": "Iniciar sesión",
+      "turnOn": "Activar contenido para adultos",
+      "bodyGuest": "Inicia sesión para activar el contenido para adultos y volver a intentarlo sin filtros.",
+      "body": "Actívalo para volver a intentarlo sin filtros.",
+      "bodyPlain": "Activa el contenido para adultos en Privacidad para volver a intentarlo sin filtros.",
+      "title": "El contenido para adultos está desactivado para esta solicitud",
+      "upgrade": "Mejorar",
+      "bodyPro": "El contenido para adultos forma parte del plan Pro. Mejora tu plan para activarlo y volver a intentarlo sin filtros."
+    }
+  },
+  "assistantPicker": {
+    "button": {
+      "title": "Elige un asistente",
+      "label": "Asistente"
+    },
+    "list": {
+      "aria": "Asistentes"
+    },
+    "none": "Sin asistente",
+    "loading": "Cargando…",
+    "yours": "Tuyos",
+    "starters": "Iniciales",
+    "manage": "Gestionar asistentes…"
+  },
+  "assistantsScreen": {
+    "error": {
+      "load": "No se pudieron cargar tus asistentes.",
+      "delete": "No se pudo eliminar el asistente."
+    },
+    "title": "Asistentes",
+    "subtitle": "Ayudantes listos para usar, con sus propias instrucciones y habilidades.",
+    "new": "Nuevo asistente",
+    "yours": "Tus asistentes",
+    "use": "Usar",
+    "deleteAria": "Eliminar {{name}}",
+    "empty": "Aún no tienes ninguno. Empieza con una plantilla o crea el tuyo.",
+    "starters": "Plantillas",
+    "customise": "Personalizar"
+  },
+  "assistantEditor": {
+    "error": {
+      "save": "No se pudo guardar el asistente. Inténtalo de nuevo."
+    },
+    "title": {
+      "edit": "Editar asistente"
+    },
+    "emoji": "Emoji",
+    "name": "Nombre",
+    "description": {
+      "aria": "Descripción",
+      "placeholder": "En qué ayuda"
+    },
+    "instructions": {
+      "label": "Instrucciones",
+      "hint": "Cómo debe comportarse. Seguirá respetando sus reglas de seguridad."
+    },
+    "starters": {
+      "legend": "Mensajes iniciales",
+      "item": "Mensaje inicial {{n}}"
+    },
+    "abilities": {
+      "legend": "Qué puede hacer"
+    },
+    "deep": "Empezar con Deep activado",
+    "memory": "Usar memoria"
+  },
+  "cards": {
+    "approval": {
+      "status": {
+        "approved": "Aprobado",
+        "rejected": "Rechazado",
+        "expired": "Caducado"
+      },
+      "editField": "Editar {{field}}",
+      "showLess": "Ver menos",
+      "showMore": "Ver más",
+      "limitSaveFailed": "No pudimos guardar ese ajuste; se aprobará este paso de todos modos.",
+      "title": "¿Aprobar este paso?",
+      "newPrice": "Nuevo precio",
+      "estimatedCost": "Costo estimado",
+      "priceChanged": "Tus cambios modificaron el precio a {{price}}. ¿Aprobar de nuevo?",
+      "newAmount": "un nuevo importe",
+      "prompt": "Prompt",
+      "editPrompt": "Editar prompt",
+      "length": "Duración (s)",
+      "editLength": "Editar duración",
+      "aspect": "Formato",
+      "editAspect": "Editar formato",
+      "expired": "Esta solicitud caducó. Vuelve a pedirla.",
+      "approving": "Aprobando…",
+      "approveWithChanges": "Aprobar con cambios",
+      "approveNewPrice": "Aprobar nuevo precio",
+      "approve": "Aprobar",
+      "rejecting": "Rechazando…",
+      "reject": "Rechazar",
+      "dontAskUnder": "No volver a preguntar por menos de {{amount}}",
+      "invalidInputs": "La app no puede usar esos datos. Revísalos e inténtalo de nuevo.",
+      "invalidEdits": "Algunos cambios no son válidos. Revisa los correos y las horas e inténtalo de nuevo.",
+      "task": {
+        "started": "Iniciada",
+        "notNow": "Ahora no",
+        "title_one": "Tardará unos {{count}} minuto",
+        "title_other": "Tardará unos {{count}} minutos",
+        "starting": "Iniciando…",
+        "start": "Iniciar"
+      },
+      "gone": "Esta solicitud ya no está disponible. Vuelve a pedirla para recibir una nueva."
+    },
+    "send": {
+      "wait": "Espera a que termine la respuesta actual y luego envía.",
+      "notSent": "No se envió. Inténtalo de nuevo."
+    },
+    "document": {
+      "unavailable": "Este archivo no está disponible ahora. Inténtalo de nuevo en un momento.",
+      "download": "Descargar {{format}}",
+      "title": "Documento",
+      "pages_one": "{{count}} página",
+      "pages_other": "{{count}} páginas",
+      "outline": "Esquema",
+      "spreadsheetTitle": "Hoja de cálculo"
+    },
+    "error": {
+      "overloaded": "El agente está ocupado ahora mismo.",
+      "threadBusy": "Esta conversación aún está respondiendo otra cosa.",
+      "userBusy": "Ya tienes el máximo de ejecuciones en curso.",
+      "noAccess": "Tu plan no incluye esto.",
+      "agentUnavailable": "No se puede acceder al servicio del agente.",
+      "timeout": "Tardó demasiado y se detuvo.",
+      "interrupted": "Esta ejecución se interrumpió.",
+      "fatal": "Esta ejecución falló.",
+      "internal": "Algo salió mal por nuestra parte.",
+      "noCredits": "Te has quedado sin créditos."
+    },
+    "image": {
+      "photoActions": "Acciones de foto",
+      "photo": "Foto",
+      "newBackground": "Nuevo fondo",
+      "newBackgroundPlaceholder": "p. ej., una playa soleada al atardecer",
+      "replaceBackground": "Reemplazar fondo",
+      "style": "Estilo…",
+      "animate": "Animar…",
+      "backToActions": "Volver a las acciones de foto",
+      "pickStyle": "Elige un estilo",
+      "pickMotion": "Elige un movimiento · primero apruebas el video",
+      "good": "Buena imagen",
+      "bad": "No es lo que quería",
+      "unsaved": "Esta imagen se creó con un modelo con cifrado de extremo a extremo, así que no se guardó. Solo se mostró mientras el chat estaba abierto.",
+      "altWithPrompt": "Imagen generada: {{prompt}}",
+      "alt": "Imagen generada",
+      "notSavedTitle": "Creada con un modelo con cifrado de extremo a extremo: solo se muestra en este chat abierto y no se guarda en tu historial.",
+      "notSaved": "No guardada",
+      "editTitle": "Editar @{{label}}",
+      "useTitle": "Etiqueta a @{{label}} en tu mensaje",
+      "use": "Usar",
+      "onDevice": "En este dispositivo",
+      "onDeviceTitle": "Se guarda solo en este navegador, no en tu cuenta.",
+      "temporaryTitle": "Chat temporal: esta imagen se elimina al salir.",
+      "versions": "Versiones",
+      "original": "Original",
+      "version": "Versión {{number}}",
+      "openInStudio": "Abrir en el estudio",
+      "missing": "No se pudo guardar esta imagen.",
+      "soulMissing": "La foto no llegó. Pídela de nuevo si aún la quieres.",
+      "deviceMissing": "Esta imagen no llegó a este dispositivo antes de cerrar el chat, así que no se guardó.",
+      "temporaryMissing": "Chat temporal: las imágenes no se guardan al salir.",
+      "unavailable": "Esta imagen ya no está disponible",
+      "unavailableHint": "Es posible que se haya eliminado de tu biblioteca."
+    },
+    "itinerary": {
+      "title": "Tu viaje",
+      "dayCount_one": "{{count}} día",
+      "dayCount_other": "{{count}} días",
+      "days": "Días",
+      "day": "Día {{n}}",
+      "openStop": "Abrir {{name}}",
+      "placesIn": "Lugares en {{destination}}",
+      "places": "Lugares",
+      "budget": "Presupuesto",
+      "total": "Total",
+      "packing": "Equipaje",
+      "downloadAs": "Descargar como {{format}}"
+    },
+    "mealPlan": {
+      "title": "Plan de comidas",
+      "dayCount_one": "{{count}} día",
+      "dayCount_other": "{{count}} días",
+      "servings": "{{n}} porciones",
+      "days": "Días",
+      "day": "Día {{n}}",
+      "minutes": "{{n}} min",
+      "calories": "{{n}} kcal",
+      "groceryList": "Lista de compras",
+      "copyList": "Copiar lista"
+    },
+    "memory": {
+      "failed": "No funcionó. Inténtalo de nuevo.",
+      "unavailable": "La memoria no está disponible aquí.",
+      "removed": "Eliminado de la memoria.",
+      "notSaved": "No se guardó.",
+      "saved": "Guardado en la memoria",
+      "kind": "Memoria",
+      "undo": "Deshacer",
+      "propose": "¿Guardar esto en la memoria?",
+      "dismiss": "Descartar",
+      "replaces": "Sustituye a: {{text}}",
+      "updated": "Memoria actualizada"
+    },
+    "plan": {
+      "title": "Plan"
+    },
+    "post": {
+      "imageAlt": "Imagen de la publicación",
+      "platforms": "Plataformas",
+      "option": "Opción {{n}}",
+      "characters": "{{n}} caracteres",
+      "tooLong": "· demasiado largo"
+    },
+    "quiz": {
+      "title": "Cuestionario de práctica",
+      "savedScore": "Obtuviste {{correct}} de {{total}}.",
+      "taken": "Ya hiciste este cuestionario.",
+      "takeAgain": "Hacerlo de nuevo",
+      "score": "Acertaste {{correct}} de {{total}}.",
+      "allDone": "Todo listo.",
+      "shortPending_one": "Queda {{count}} respuesta escrita por revisar.",
+      "shortPending_other": "Quedan {{count}} respuestas escritas por revisar.",
+      "toPractise": "Para practicar:",
+      "practiseWeak": "Practicar mis puntos débiles",
+      "checkWritten": "Revisar mis respuestas escritas",
+      "tryAgain": "Reintentar",
+      "progress": "Pregunta {{n}} de {{total}}",
+      "choices": "Opciones",
+      "true": "Verdadero",
+      "false": "Falso",
+      "yourAnswer": "Tu respuesta",
+      "writeAnswer": "Escribe tu respuesta",
+      "correct": "Correcto.",
+      "notQuite": "Casi. La respuesta es {{answer}}.",
+      "finish": "Finalizar",
+      "seeScore": "Ver mi puntuación"
+    },
+    "report": {
+      "downloadMarkdown": "Descargar como Markdown",
+      "downloadHtml": "Descargar como página web",
+      "printTitle": "Imprimir o guardar como PDF",
+      "print": "Imprimir / PDF",
+      "sources_one": "Fuentes ({{count}})",
+      "sources_other": "Fuentes ({{count}})"
+    },
+    "schedule": {
+      "whenWithNext": "{{when}} · Siguiente: {{next}}",
+      "failed": "No funcionó. Inténtalo de nuevo.",
+      "deleteFailed": "No se pudo eliminar. Inténtalo de nuevo.",
+      "noLonger": "Ya no está programado.",
+      "deleted": "Se eliminó “{{title}}”.",
+      "undo": "Deshacer",
+      "resume": "Reanudar",
+      "pause": "Pausar",
+      "editTime": "Editar hora"
+    },
+    "scheduleList": {
+      "title": "Tus recordatorios y tareas",
+      "empty": "Aún no hay nada programado",
+      "manage": "Gestionar",
+      "task": "Tarea",
+      "reminder": "Recordatorio"
+    },
+    "slides": {
+      "title": "Presentación",
+      "count_one": "{{count}} diapositiva",
+      "count_other": "{{count}} diapositivas",
+      "aria": "Diapositivas",
+      "more": "+{{n}} más"
+    },
+    "sources": {
+      "title": "Fuentes"
+    },
+    "videoProposal": {
+      "expired": "El video tardó demasiado y caducó. Inténtalo de nuevo.",
+      "cancelled": "Se canceló el video.",
+      "failed": "El video falló.",
+      "chips": {
+        "audio": "Audio",
+        "aria": "Ajustes del video",
+        "edited": "Editado · {{value}}",
+        "editedOnly": "Editado"
+      },
+      "editAria": "Editar el video",
+      "edit": {
+        "title": "Editar video",
+        "prompt": "Prompt",
+        "duration": "Duración",
+        "seconds": "{{n}} segundos",
+        "aspect": "Relación de aspecto",
+        "resolution": "Resolución",
+        "price": "Precio: <b>{{price}}</b>",
+        "secondsShort": "{{n}} s",
+        "switched": "Cambiado a {{model}} para {{value}}",
+        "topsOut": "{{model}} llega como máximo a {{value}}",
+        "notOffered": "{{model}} no ofrece {{wanted}}, así que se ajustó a {{value}}"
+      },
+      "gone": "Este video ya no está disponible.",
+      "notStarted": "No se pudo iniciar el video.",
+      "refused": "No se puede crear este video con esa descripción. Prueba a cambiarla.",
+      "ready": "Listo",
+      "skipped": "Omitido",
+      "alreadyStarting": "Ya se está iniciando…",
+      "started": "Video iniciado. Aparecerá en tu biblioteca de recursos cuando esté listo.",
+      "tryAnotherModel": "Probar otro modelo",
+      "tryAgain": "Reintentar",
+      "tryingAnother": "Probando otro modelo…",
+      "fallback": {
+        "making": "{{wanted}} no estaba disponible, así que {{model}} lo está haciendo",
+        "made": "{{wanted}} no estaba disponible, así que {{model}} lo hizo"
+      },
+      "loadFailed": "No se pudo cargar el video.",
+      "loadRetry": "Reintentar",
+      "loadRetrying": "Preparando el video…",
+      "generateVideo": "Generar vídeo",
+      "lapsed": {
+        "expired": "Esta propuesta de vídeo caducó. Vuelve a pedirla para recibir una nueva. No se te ha cobrado nada.",
+        "missing": "Esta tarjeta de vídeo ya no se puede iniciar. Vuelve a pedirla para recibir una nueva. No se te ha cobrado nada."
+      }
+    },
+    "credits": {
+      "notEnough": "Créditos insuficientes",
+      "topUp": "Recargar",
+      "upgrade": "Mejorar",
+      "upgradeHint": "Mejora tu plan para continuar.",
+      "topUpHint": "Recarga tus créditos para continuar.",
+      "renewHint": "Tus créditos mensuales se renuevan con tu plan. Mejora tu plan ahora para continuar."
+    },
+    "askAgain": "Volver a pedir",
+    "audio": {
+      "op": {
+        "speech": "Voz",
+        "music": "Música",
+        "podcast": "Podcast"
+      },
+      "title": "Audio",
+      "download": "Descargar",
+      "voiceOver": "Usar como locución",
+      "openInStudio": "Abrir en el estudio"
+    },
+    "mediaJob": {
+      "startFailed": "No se pudo iniciar. Inténtalo de nuevo.",
+      "quoteFailed": "No se pudo calcular el precio. Inténtalo de nuevo.",
+      "stopFailed": "No se pudo detener. Inténtalo de nuevo.",
+      "ready": "Listo",
+      "skipped": "Omitido",
+      "stopped": "Detenido",
+      "thisCosts": "Esto cuesta",
+      "smallAmount": "una cantidad pequeña",
+      "atMost": "(como máximo {{price}})",
+      "notCharged": "No se cobra nada hasta que lo inicies.",
+      "requote": "El precio cambió desde que se sugirió. Inicia de nuevo para continuar con el nuevo precio.",
+      "starting": "Iniciando…",
+      "started": "Iniciado. Aparecerá en tu biblioteca cuando esté listo.",
+      "skip": "Omitir",
+      "start": "Iniciar",
+      "stop": "Detener",
+      "openInStudio": "Abrir en el estudio"
+    },
+    "panel": {
+      "sent": "Enviado",
+      "fillIn": "Completa {{fields}}.",
+      "send": "Enviar"
+    },
+    "diagram": {
+      "kind": {
+        "flowchart": "Diagrama de flujo",
+        "orgChart": "Organigrama",
+        "mindMap": "Mapa mental",
+        "sankey": "Diagrama de flujo"
+      },
+      "showDiagram": "Ver diagrama",
+      "showAsText": "Ver como texto"
+    },
+    "verdict": {
+      "claim": "Afirmación:",
+      "sources": "Fuentes"
+    },
+    "sheet": {
+      "unavailable": "Este archivo no está disponible ahora. Inténtalo de nuevo en un momento.",
+      "untitled": "Hoja de cálculo",
+      "tabs_one": "{{count}} pestaña: {{names}}",
+      "tabs_other": "{{count}} pestañas: {{names}}",
+      "errorCells_one": "{{count}} celda muestra un error: {{cells}}",
+      "errorCells_other": "{{count}} celdas muestran un error: {{cells}}",
+      "droppedCharts_one": "No se pudo crear un gráfico a partir de sus celdas y se omitió: {{charts}}",
+      "droppedCharts_other": "No se pudieron crear {{count}} gráficos a partir de sus celdas y se omitieron: {{charts}}",
+      "openInSheets": "Abrir en Sheets",
+      "download": "Descargar {{format}}"
+    }
+  },
+  "composer": {
+    "mode": {
+      "synced": {
+        "label": "Sincronizado",
+        "hint": "Se guarda en tu cuenta, en todos tus dispositivos."
+      },
+      "device": {
+        "label": "Este dispositivo",
+        "hint": "Solo en este navegador. Las respuestas usan nuestros servidores."
+      },
+      "temporary": {
+        "label": "Temporal",
+        "hint": "No se guarda nada. Desaparece al salir."
+      }
+    },
+    "notice": {
+      "maxImages": "Máximo {{max}} imágenes nuevas por mensaje.",
+      "syncedOnly": "Solo puedes añadir archivos en chats sincronizados. No se sube nada de este chat.",
+      "duplicates_one": "Ese archivo ya está adjunto.",
+      "duplicates_other": "{{count}} de esos archivos ya están adjuntos.",
+      "imagesLeftOut_one": "Máximo {{max}} imágenes nuevas por mensaje. Se omitió una.",
+      "imagesLeftOut_other": "Máximo {{max}} imágenes nuevas por mensaje. Se omitieron {{count}}.",
+      "filesLeftOut_one": "Máximo {{max}} archivos por mensaje. Se omitió uno.",
+      "filesLeftOut_other": "Máximo {{max}} archivos por mensaje. Se omitieron {{count}}.",
+      "templateNeedsPhoto": "Esta plantilla necesita una foto. Adjunta una para continuar.",
+      "tooLong": "Este mensaje es demasiado largo para enviarlo. Usa menos de {{max}} caracteres (tiene {{length}}).",
+      "templateNeedsPhotoOrTag": "Esta plantilla necesita una foto. Adjunta una o etiqueta una con @.",
+      "improveTooLong": "Este prompt es demasiado largo para mejorarlo. Usa menos de {{max}} caracteres.",
+      "alreadyGood": "Tu prompt ya se lee bien.",
+      "improveFailed": "No se pudo mejorar este prompt.",
+      "more": "Y {{extra}} más.",
+      "textTooLong": "{{name}} es demasiado largo para adjuntarlo. Usa un archivo de menos de {{max}} caracteres.",
+      "textEmpty": "{{name}} está vacío.",
+      "textUnreadable": "No se pudo leer {{name}}.",
+      "textLimit": "Máximo {{files}} archivos de texto por mensaje y {{chars}} caracteres en total. Se omitieron algunos."
+    },
+    "libraryImage": "Imagen de la biblioteca",
+    "removeTemplate": {
+      "aria": "Quitar la plantilla {{title}}"
+    },
+    "preparing": "Preparando…",
+    "remove": {
+      "aria": "Quitar {{name}}"
+    },
+    "untag": {
+      "aria": "Quitar la etiqueta @{{label}}"
+    },
+    "message": {
+      "aria": "Mensaje"
+    },
+    "placeholder": {
+      "withTags": "Pregunta lo que quieras… (/ para prompts, @ para etiquetar una imagen)",
+      "default": "Pregunta lo que quieras… (/ para prompts)",
+      "soul": "Di algo…"
+    },
+    "attach": {
+      "imagesOrFiles": "Adjuntar imágenes o archivos",
+      "image": "Adjuntar una imagen"
+    },
+    "tagImage": "Etiquetar una imagen",
+    "templates": "Plantillas",
+    "deep": {
+      "title": "Profundo: planifica, investiga en paralelo y luego escribe",
+      "label": "Profundo"
+    },
+    "chatMode": {
+      "aria": "Modo de chat"
+    },
+    "undo": "Deshacer",
+    "improve": "Mejorar prompt",
+    "dictation": {
+      "stop": "Detener dictado",
+      "start": "Dictar",
+      "error": {
+        "notAllowed": "El micrófono está bloqueado. Permítelo en los ajustes del sitio de tu navegador para dictar.",
+        "noMic": "No se encontró ningún micrófono.",
+        "noSpeech": "No se escuchó nada. Inténtalo de nuevo y habla después de pulsar el micrófono.",
+        "unsupported": "El dictado no es compatible con este navegador.",
+        "generic": "El dictado se detuvo. Inténtalo de nuevo."
+      }
+    },
+    "stop": "Detener",
+    "send": "Enviar",
+    "checkingPlan": "Comprobando tu plan…",
+    "threadFiles": {
+      "count_one": "{{count}} archivo en este chat",
+      "count_other": "{{count}} archivos en este chat"
+    }
+  },
+  "connectorBrowse": {
+    "errors": {
+      "more": "No se pudo cargar más. Inténtalo de nuevo.",
+      "add": "No se pudo añadir {{title}}. Inténtalo de nuevo.",
+      "load": "No se pudieron cargar los conectores. Inténtalo de nuevo."
+    },
+    "unavailable": "Explorar aún no está disponible. Puedes añadir un servidor de confianza en Conector personalizado.",
+    "search": "Buscar conectores",
+    "categories": "Categorías",
+    "all": "Todos",
+    "loading": "Cargando…",
+    "empty": "Ningún conector coincide. Prueba otra búsqueda.",
+    "featured": "Destacados",
+    "community": "Comunidad",
+    "loadMore": "Cargar más",
+    "card": {
+      "keyInvalid": "Esa clave de acceso no parece válida.",
+      "keyMissing": "Pega la clave de acceso para añadirlo.",
+      "verified": "Verificado",
+      "unverified": "Sin verificar",
+      "accessKey": "Clave de acceso",
+      "added": "Añadido",
+      "adding": "Añadiendo…",
+      "add": "Añadir"
+    }
+  },
+  "connectorSuggestion": {
+    "connect": "Conecta {{title}} para usarlo aquí",
+    "dismiss": {
+      "aria": "No sugerir {{title}}",
+      "title": "No sugerir esto"
+    }
+  },
+  "connectorsScreen": {
+    "tabs": {
+      "connected": "Conectados",
+      "browse": "Explorar",
+      "aria": "Vista de conectores"
+    },
+    "state": {
+      "on": "Conectado",
+      "expired": "Requiere reconexión",
+      "off": "No conectado",
+      "soon": "Próximamente"
+    },
+    "errors": {
+      "load": "No se pudieron cargar tus conectores. Inténtalo de nuevo.",
+      "connectGoogle": "No se pudo conectar Google. Inténtalo de nuevo.",
+      "disconnectGoogle": "No se pudo desconectar Google. Inténtalo de nuevo.",
+      "toggle": "No se pudo cambiar ese ajuste. Inténtalo de nuevo.",
+      "saveWallet": "No se pudo guardar esa dirección. Inténtalo de nuevo.",
+      "removeWallet": "No se pudo eliminar esa dirección. Inténtalo de nuevo.",
+      "connectApp": "No se pudo conectar {{name}}. Inténtalo de nuevo.",
+      "disconnectApp": "No se pudo desconectar {{name}}. Inténtalo de nuevo.",
+      "addCustom": "No se pudo añadir ese servidor. Inténtalo de nuevo.",
+      "removeCustom": "No se pudo eliminar ese servidor. Inténtalo de nuevo."
+    },
+    "loading": "Cargando…",
+    "unavailable": "No disponible por ahora.",
+    "confirm": {
+      "google": {
+        "title": "¿Desconectar Google?",
+        "body": "El asistente dejará de usar tu correo, Drive y calendario. Los borradores y eventos que ya guardó seguirán en tu cuenta de Google."
+      },
+      "app": {
+        "title": "¿Desconectar {{name}}?",
+        "body": "El asistente dejará de usar {{name}}. No cambiará nada en tu cuenta de {{name}}."
+      }
+    },
+    "title": "Conectores",
+    "subtitle": "Cuentas que el asistente puede usar por ti.",
+    "browseAdded": "{{title}} está conectado. Pregunta por él en cualquier chat guardado.",
+    "list": {
+      "aria": "Conectores"
+    },
+    "beta": "Beta",
+    "details": {
+      "aria": "Detalles de {{name}}"
+    },
+    "disconnect": "Desconectar",
+    "google": {
+      "connectedAs": "Conectado como <b>{{account}}</b>",
+      "yourAccount": "tu cuenta de Google",
+      "expired": "Tu conexión con Google ha caducado. Vuelve a conectarla para seguir usándola.",
+      "opening": "Abriendo Google…",
+      "reconnect": "Reconectar Google",
+      "connect": "Conectar Google"
+    },
+    "disconnecting": "Desconectando…",
+    "app": {
+      "connectedAs": "Conectado como <b>{{account}}</b>",
+      "expired": "Tu conexión con {{name}} ha caducado. Vuelve a conectarla para seguir usándola.",
+      "opening": "Abriendo {{name}}…",
+      "reconnect": "Reconectar {{name}}",
+      "connect": "Conectar {{name}}"
+    },
+    "wallet": {
+      "watching": "Observando <addr>{{address}}</addr>",
+      "label": "Dirección pública de la billetera"
+    },
+    "removing": "Quitando…",
+    "remove": "Quitar",
+    "saving": "Guardando…",
+    "custom": {
+      "listAria": "Tus servidores",
+      "verified": "Verificado",
+      "allowActions": "Permitir acciones",
+      "allowActionsFor": "Permitir acciones para {{name}}",
+      "name": "Nombre",
+      "namePlaceholder": "Mis herramientas",
+      "url": "Dirección del servidor",
+      "token": "Token de acceso (opcional)",
+      "adding": "Añadiendo…",
+      "add": "Añadir servidor"
+    },
+    "notSetUp": "Los conectores aún no están configurados. Aparecen como Próximamente hasta que estén listos.",
+    "browseNotSetUp": "Los conectores aún no están configurados, así que por ahora no hay nada que añadir desde aquí."
+  },
+  "imagePicker": {
+    "aria": "Etiquetar una imagen",
+    "tab": {
+      "thread": "Este chat",
+      "library": "Biblioteca"
+    },
+    "threadImages": "Imágenes de este chat",
+    "onlySaved": "Solo se pueden etiquetar imágenes guardadas",
+    "noMatch": "Ninguna imagen coincide.",
+    "noneInChat": "Aún no hay imágenes en este chat.",
+    "loading": "Cargando tus imágenes…",
+    "loadFailed": "No pudimos cargar tu biblioteca.",
+    "yourImages": "Tus imágenes",
+    "image": "Imagen",
+    "libraryImage": "Imagen de la biblioteca",
+    "libraryEmpty": "Tu biblioteca aún no tiene imágenes.",
+    "close": "Cerrar"
+  },
+  "libraryScreen": {
+    "error": {
+      "load": "No pudimos cargar tu biblioteca. Inténtalo de nuevo.",
+      "loadMore": "No pudimos cargar más. Inténtalo de nuevo.",
+      "delete": "No pudimos eliminarlo. Inténtalo de nuevo."
+    },
+    "title": "Biblioteca",
+    "subtitle": "Todo lo que creaste o añadiste en Agentic Chat.",
+    "filter": {
+      "kind": "Tipo",
+      "source": "Origen",
+      "chat": "Chat",
+      "anyChat": "Cualquier chat",
+      "project": "Proyecto",
+      "anyProject": "Cualquier proyecto"
+    },
+    "untitled": "Sin título",
+    "search": {
+      "placeholder": "Buscar por prompt o título",
+      "aria": "Buscar en la biblioteca"
+    },
+    "loading": "Cargando…",
+    "empty": "Aún no hay nada aquí.",
+    "item": {
+      "open": "Abrir {{title}}"
+    },
+    "useInChat": "Usar en el chat",
+    "loadMore": "Cargar más",
+    "viewer": {
+      "uploaded": "Subido",
+      "madeHere": "Creado aquí",
+      "deleteForGood": "Eliminar para siempre",
+      "versions": "Versiones",
+      "original": "Original",
+      "version": "Versión {{number}}",
+      "openInStudio": "Abrir en el estudio"
+    },
+    "unfiltered": "Sin filtro",
+    "confirmDelete": {
+      "title": "¿Eliminar este elemento?",
+      "body": "«{{title}}» se eliminará de tu Biblioteca para siempre. Esto no se puede deshacer."
+    }
+  },
+  "memoryPanel": {
+    "errors": {
+      "load": "No pudimos cargar tu memoria. Inténtalo de nuevo.",
+      "mode": "No pudimos cambiar el ajuste de memoria.",
+      "add": "No pudimos guardar la nota.",
+      "edit": "No pudimos guardar el cambio.",
+      "pin": "No pudimos fijar la nota.",
+      "delete": "No pudimos eliminar la nota.",
+      "deleteAll": "No pudimos eliminar tu memoria."
+    },
+    "intro": "Notas que el asistente guarda sobre ti para no volver a preguntarte. Tú decides qué se queda.",
+    "mode": {
+      "title": "Modo de memoria",
+      "label": "Ajuste de memoria"
+    },
+    "loading": "Cargando…",
+    "add": {
+      "title": "Añadir una nota",
+      "placeholder": "Añade una nota, p. ej. Soy vegetariano",
+      "aria": "Nueva nota",
+      "kind": "Tipo",
+      "button": "Añadir"
+    },
+    "saved": {
+      "title": "Notas guardadas"
+    },
+    "deleteAll": "Eliminar todo",
+    "confirmAll_one": "¿Eliminar {{count}} nota? Esta acción no se puede deshacer.",
+    "confirmAll_other": "¿Eliminar las {{count}} notas? Esta acción no se puede deshacer.",
+    "empty": "Aún no hay nada guardado.",
+    "edit": {
+      "aria": "Editar nota"
+    },
+    "autoSaved": {
+      "title": "Guardado automáticamente desde tus chats",
+      "label": "autoguardada"
+    },
+    "unpin": "Desfijar",
+    "pin": "Fijar",
+    "provenance": {
+      "private": "De un chat privado",
+      "chat": "De un chat",
+      "user": "Añadida por ti"
+    }
+  },
+  "notificationBell": {
+    "loadFailed": "No pudimos cargar tus notificaciones.",
+    "updateFailed": "No pudimos actualizar tus notificaciones.",
+    "unreadAria": "Notificaciones, {{unread}} sin leer",
+    "title": "Notificaciones",
+    "markAllRead": "Marcar todo como leído",
+    "loading": "Cargando…",
+    "unread": "Sin leer",
+    "empty": "Aún no hay nada. Aquí aparecerán los recordatorios y las respuestas programadas.",
+    "allowAlerts": "Mostrar también alertas de este navegador"
+  },
+  "privacyPanel": {
+    "export": {
+      "failed": "No se pudo exportar. Inténtalo de nuevo.",
+      "title": "Exportar todos mis datos",
+      "help": "Un ZIP con tus chats sincronizados, memoria, asistentes, proyectos, archivos y contenido multimedia generado. No incluye los chats guardados solo en este dispositivo.",
+      "download": "Descargar ZIP",
+      "preparing": "Preparando tu exportación…",
+      "start": "Exportar",
+      "linkExpiry": "El enlace funciona durante una hora."
+    },
+    "paths": {
+      "title": "Dónde se guardan tus chats",
+      "media": "Las imágenes y los videos de los chats sincronizados se guardan en tu cuenta, excepto los creados con modelos de cifrado de extremo a extremo. En los chats guardados en este dispositivo permanecen en este navegador, y los chats temporales no se guardan en tu historial."
+    },
+    "mature": {
+      "title": "Contenido para adultos",
+      "help": "Permite respuestas, imágenes y videos sin filtros. Plan Pro. Desactivado por defecto."
+    },
+    "saved": "Guardado",
+    "saveFailed": "No se pudo guardar. Inténtalo de nuevo.",
+    "retention": {
+      "title": "Conservar chats sincronizados",
+      "help": "Cada noche se eliminan los chats más antiguos, con sus archivos e imágenes y videos generados. Los chats fijados y los archivos de proyectos se conservan."
+    },
+    "delete": {
+      "title": "Eliminar todos mis datos",
+      "help": "Elimina todos los chats sincronizados, notas de memoria, asistentes, proyectos, archivos e imágenes o videos generados. No se puede deshacer. Escribe <b>{{phrase}}</b> para confirmar.",
+      "done": "Se eliminaron todos tus datos.",
+      "inputAria": "Escribe la confirmación",
+      "button": "Eliminar todo",
+      "failed": "No se pudo eliminar. Inténtalo de nuevo."
+    }
+  },
+  "projectsScreen": {
+    "error": {
+      "load": "No pudimos cargar tus proyectos."
+    },
+    "title": "Proyectos",
+    "subtitle": "Agrupa chats con instrucciones y archivos compartidos.",
+    "new": "Nuevo proyecto",
+    "empty": "Aún no hay proyectos.",
+    "pick": "Elige un proyecto o crea uno nuevo."
+  },
+  "projectEditor": {
+    "error": {
+      "save": "No se pudo guardar el proyecto. Inténtalo de nuevo.",
+      "delete": "No se pudo eliminar el proyecto."
+    },
+    "files": {
+      "tooMany_one": "Añade hasta {{max}} archivos a la vez. Se omitió {{count}}.",
+      "tooMany_other": "Añade hasta {{max}} archivos a la vez. Se omitieron {{count}}.",
+      "title": "Archivos",
+      "add": "Añadir archivos",
+      "empty": "Sin archivos. El asistente lee los archivos listos en cada chat de este proyecto.",
+      "processing": "procesando…",
+      "removeFailed": "No se pudo quitar {{name}}. Inténtalo de nuevo.",
+      "removeConfirm": "¿Quitar este archivo?",
+      "remove": "Quitar",
+      "removeAria": "Quitar {{name}}"
+    },
+    "emoji": "Emoji",
+    "name": "Nombre del proyecto",
+    "instructions": {
+      "label": "Instrucciones",
+      "hint": "Lo que el asistente debe saber o hacer en cada chat de este proyecto. Sigue respetando sus reglas de seguridad.",
+      "over_one": "{{count}} carácter por encima del límite",
+      "over_other": "{{count}} caracteres por encima del límite",
+      "left_one": "Queda {{count}} carácter",
+      "left_other": "Quedan {{count}} caracteres"
+    },
+    "create": "Crear proyecto",
+    "newChat": "Nuevo chat en este proyecto",
+    "saved": "Guardado",
+    "chats": {
+      "title": "Chats",
+      "empty": "Aún no hay chats.",
+      "untitled": "Sin título"
+    },
+    "delete": {
+      "confirm": "¿Eliminar este proyecto? Sus chats salen del proyecto y se conservan.",
+      "button": "Eliminar proyecto"
+    }
+  },
+  "promptLibrary": {
+    "aria": "Biblioteca de prompts",
+    "categories": "Categorías",
+    "all": "Todos",
+    "prompts": "Prompts",
+    "noMatch": "Ningún prompt coincide con “{{query}}”.",
+    "close": "Cerrar"
+  },
+  "publicShareView": {
+    "try": "Prueba {{appName}}",
+    "notFound": {
+      "title": "Enlace no encontrado",
+      "body": "Este chat compartido no existe o se desactivó el enlace."
+    },
+    "sharedOn": "Compartido el {{date}}",
+    "madeWith": "Hecho con {{appName}}"
+  },
+  "scheduleEditor": {
+    "notify": {
+      "inApp": "Notificación aquí",
+      "email": "También por correo",
+      "legend": "Avisarme por"
+    },
+    "errors": {
+      "save": "No se pudo guardar. Inténtalo de nuevo."
+    },
+    "kind": {
+      "aria": "Qué programar"
+    },
+    "title": {
+      "label": "Título",
+      "placeholderRun": "Noticias de IA de la mañana",
+      "placeholderReminder": "Llamar a mamá"
+    },
+    "prompt": {
+      "label": "¿Qué debe hacer?",
+      "placeholder": "Dame las principales noticias de IA en cinco puntos."
+    },
+    "repeat": "Repetir",
+    "date": "Fecha",
+    "dayOfMonth": "Día del mes",
+    "everyHours": "Cada (horas)",
+    "time": "Hora",
+    "days": "Días",
+    "timezone": "Zona horaria",
+    "saveChanges": "Guardar cambios",
+    "modal": {
+      "changeTime": "Cambiar la hora",
+      "editTask": "Editar tarea",
+      "editReminder": "Editar recordatorio",
+      "new": "Nuevo recordatorio o tarea"
+    }
+  },
+  "scheduledScreen": {
+    "last": {
+      "failed": "La última ejecución no terminó.",
+      "skipped": "Se omitió la última ejecución.",
+      "ran": "Última ejecución: {{when}}"
+    },
+    "errors": {
+      "load": "No pudimos cargar tus recordatorios y tareas. Inténtalo de nuevo.",
+      "action": "No funcionó. Inténtalo de nuevo."
+    },
+    "title": "Programado",
+    "subtitle": "Tus recordatorios y las tareas que se ejecutan solas.",
+    "new": "Nuevo",
+    "filters": {
+      "aria": "Mostrar"
+    },
+    "loading": "Cargando…",
+    "empty": {
+      "filtered": "No hay nada aquí.",
+      "none": "Aún no hay nada programado. Pídelo en un chat — «recuérdame a las 6 pm llamar a mamá» — o pulsa Nuevo."
+    },
+    "next": "Próxima: {{when}}",
+    "seeAnswer": "Ver la respuesta",
+    "resume": "Reanudar",
+    "pause": "Pausar",
+    "runStarted": "Iniciada. La respuesta aparecerá en tus notificaciones.",
+    "runNow": "Ejecutar ahora",
+    "confirm": {
+      "title": "¿Eliminar «{{title}}»?",
+      "run": "No se volverá a ejecutar.",
+      "reminder": "No recibirás el recordatorio."
+    }
+  },
+  "shareDialog": {
+    "privateNotShareable": "Los chats privados no se pueden compartir.",
+    "createFailed": "No pudimos crear el enlace. Inténtalo de nuevo.",
+    "revokeFailed": "No pudimos desactivar el enlace. Inténtalo de nuevo.",
+    "copyFallback": "Copia el enlace del cuadro.",
+    "exportFailed": "No pudimos exportar el chat. Inténtalo de nuevo.",
+    "title": "Compartir y exportar",
+    "shareLink": "Compartir enlace",
+    "explainer": "Cualquiera con el enlace puede leer este chat tal como está ahora, sin iniciar sesión. Tu memoria, tus archivos y los datos de tu cuenta no se incluyen.",
+    "copyLink": "Copiar enlace",
+    "revoke": "Desactivar enlace",
+    "createNew": "Crear un enlace nuevo",
+    "create": "Crear enlace",
+    "export": {
+      "title": "Exportar este chat",
+      "syncedOnly": "Solo se pueden exportar los chats sincronizados.",
+      "download": "Descargar {{format}}"
+    }
+  },
+  "soulInfo": {
+    "close": "Cerrar",
+    "personality": "Personalidad",
+    "goodFor": "Ideal para",
+    "note": "Las Souls son personajes de IA, no personas reales.",
+    "newChat": "Nuevo chat con {{name}}"
+  },
+  "sidebarThreads": {
+    "error": {
+      "rename": "No pudimos renombrar el chat.",
+      "delete": "No pudimos eliminar el chat.",
+      "restore": "No pudimos restaurar el chat.",
+      "move": "No pudimos mover el chat.",
+      "pin": "No pudimos fijar el chat.",
+      "archive": "No pudimos archivar el chat.",
+      "deleteFolder_one": "No pudimos eliminar {{count}} chat de la carpeta.",
+      "deleteFolder_other": "No pudimos eliminar {{count}} chats de la carpeta.",
+      "renameFolder": "No pudimos mover algunos chats a la carpeta renombrada.",
+      "moveProject": "No se pudo mover el chat a ese proyecto."
+    },
+    "view": {
+      "chats": "Chats",
+      "archived": "Archivados"
+    },
+    "archivedEmpty": "Nada archivado.",
+    "section": {
+      "pinned": "Mensajes fijados",
+      "folders": "Carpetas",
+      "recent": "Recientes"
+    },
+    "toast": {
+      "deleted": "Chat eliminado",
+      "undo": "Deshacer"
+    },
+    "row": {
+      "titleInput": "Título del chat",
+      "folderInput": "Nombre de la carpeta",
+      "onDevice": "{{title}} — en este dispositivo",
+      "options": "Opciones de {{title}}"
+    },
+    "menu": {
+      "rename": "Renombrar",
+      "unpin": "Desfijar",
+      "pin": "Fijar",
+      "move": "Mover a carpeta",
+      "unarchive": "Desarchivar",
+      "archive": "Archivar",
+      "removeFromFolder": "Quitar de la carpeta",
+      "newFolder": "Nueva carpeta…",
+      "moveProject": "Mover a proyecto…"
+    },
+    "folder": {
+      "deleteTitle": "¿Eliminar la carpeta \"{{name}}\"?",
+      "deleteBody_one": "También se eliminará de forma permanente {{count}} chat de esta carpeta y todos sus mensajes. Esta acción no se puede deshacer.",
+      "deleteBody_other": "También se eliminarán de forma permanente los {{count}} chats de esta carpeta y todos sus mensajes. Esta acción no se puede deshacer.",
+      "deleteConfirm": "Eliminar carpeta",
+      "options": "Opciones de la carpeta {{name}}",
+      "delete": "Eliminar carpeta",
+      "exists": "Ya existe una carpeta con este nombre.",
+      "newName": "Nombre de la nueva carpeta",
+      "deleteBodyEmpty": "Esta carpeta está vacía. Solo se eliminará la carpeta.",
+      "renameLabel": "Nombre de la carpeta",
+      "rename": "Renombrar carpeta",
+      "empty": "Vacía. Mueve chats aquí desde su menú «…»."
+    },
+    "loadingMore": "Cargando…",
+    "showMore": "Mostrar chats anteriores",
+    "projects": {
+      "loading": "Cargando proyectos…",
+      "loadFailed": "No se pudieron cargar tus proyectos.",
+      "none": "Aún no tienes proyectos.",
+      "untitled": "Proyecto",
+      "noProject": "Sin proyecto"
+    }
+  },
+  "stepTimeline": {
+    "status": {
+      "failed": "Falló",
+      "refused": "No permitido",
+      "limit": "Omitido",
+      "stopped": "Detenido",
+      "awaitingApproval": "Esperando tu aprobación"
+    },
+    "working": "Trabajando…",
+    "switchedApproach": "Cambió de enfoque",
+    "mediaAgent": "Agente de medios",
+    "researchAgent": "Agente de investigación",
+    "header": {
+      "worked_one": "Trabajó {{duration}} · {{count}} paso",
+      "worked_other": "Trabajó {{duration}} · {{count}} pasos",
+      "steps_one": "{{count}} paso",
+      "steps_other": "{{count}} pasos"
+    }
+  },
+  "stylesScreen": {
+    "video": {
+      "title": "De foto a video",
+      "subtitle": "Dale vida a una foto. Ves el precio y apruebas antes de crear el video.",
+      "note": "Los videos duran 5 segundos y siguen el formato de tu foto. El chat muestra primero el precio; no se crea nada hasta que apruebes."
+    },
+    "styles": {
+      "title": "Estilos de foto",
+      "subtitle": "Convierte una foto en un nuevo look. Las mismas personas, la misma pose, un estilo nuevo.",
+      "note": "Los rostros siguen siendo reconocibles y no se añade texto ni marca de agua. Cada estilo crea una imagen nueva en un chat nuevo."
+    },
+    "gallery": {
+      "aria": "Galería"
+    }
+  },
+  "photoChooser": {
+    "error": {
+      "notImage": "Elige una foto (JPEG, PNG, WebP o GIF).",
+      "unavailable": "La subida no está disponible ahora.",
+      "unreadable": "No se pudo abrir esa foto. Prueba con otra."
+    },
+    "title": "{{style}}: elige una foto",
+    "intro": {
+      "video": "Abriremos un chat nuevo y te mostraremos el precio. El video se crea solo después de que apruebes.",
+      "style": "Abriremos un chat nuevo y cambiaremos el estilo de tu foto de inmediato."
+    },
+    "uploading": "Subiendo…",
+    "upload": "Subir una foto",
+    "recent": {
+      "title": "O elige una imagen reciente",
+      "loading": "Cargando tus imágenes…",
+      "error": "No pudimos cargar tus imágenes. Aún puedes subir una.",
+      "aria": "Tus imágenes recientes",
+      "picture": "Imagen",
+      "alt": "Imagen: {{prompt}}",
+      "altEmpty": "Tu imagen",
+      "empty": "Aún no hay imágenes. Sube una para empezar."
+    }
+  },
+  "templateGallery": {
+    "aria": "Plantillas",
+    "search": "Buscar plantillas",
+    "close": "Cerrar plantillas",
+    "groups": "Grupos de plantillas",
+    "all": "Todas",
+    "list": "Lista de plantillas",
+    "photo": "foto",
+    "noMatch": "Ninguna plantilla coincide con “{{query}}”."
+  },
+  "threadView": {
+    "attachedImage": "Imagen adjunta",
+    "editImage": "Editar @{{label}}",
+    "useImage": "Usar @{{label}}"
+  },
+  "toolsScreen": {
+    "all": "Todas",
+    "title": "Todas las herramientas",
+    "subtitle": "Elige una para empezar o simplemente pregunta. El agente elige la herramienta adecuada por sí solo.",
+    "search": "Buscar herramientas",
+    "groups": {
+      "aria": "Grupos de herramientas"
+    },
+    "noMatch": "Ninguna herramienta coincide con “{{query}}”. Prueba a pedirlo en el chat.",
+    "alwaysOn": "Siempre activo: pide confirmación antes de cualquier acción que consuma créditos, elige un modelo de imagen adecuado para cada imagen y nunca guarda imágenes de modelos con cifrado de extremo a extremo ni de chats temporales.",
+    "pages": {
+      "title": "Herramientas listas para usar",
+      "subtitle": "Cada una inicia un chat preparado para una tarea."
+    }
+  },
+  "turnBody": {
+    "reconnecting": "Reconectando…",
+    "thinking": "Pensando…",
+    "stopped": "Detenido",
+    "fileSources": {
+      "aria": "Fuentes de archivos"
+    },
+    "budget": {
+      "paused": "Me detuve aquí para que esta respuesta no sea demasiado larga.",
+      "stillToDo": "Pendiente:"
+    },
+    "soulWait": "{{name}} está respondiendo…",
+    "soulWaitFallback": "Respondiendo…",
+    "soulWaitPic": "{{name}} está enviando una foto…",
+    "soulWaitPicFallback": "Enviando una foto…",
+    "soulWaitLook": "{{name}} lo está mirando…",
+    "soulWaitLookFallback": "Mirándolo…"
+  },
+  "usagePanel": {
+    "approval": {
+      "aria": "Umbral de aprobación en dólares",
+      "saving": "Guardando…",
+      "saved": "Guardado",
+      "invalid": "Elige un importe de $0 a $5.",
+      "failed": "No se pudo guardar. Inténtalo de nuevo.",
+      "invalidCredits": "Introduce un número entero de créditos entre 0 y {{max}}.",
+      "invalidDecimals": "Usa un máximo de 2 decimales, como 0.55.",
+      "ariaCredits": "Umbral de aprobación en créditos",
+      "unitCredits": "créditos",
+      "helpCoverage": "Las tareas de código, las acciones de conectores y las acciones de Google con un costo estimado inferior se ejecutan sin preguntar. Con 0 se pregunta antes de cada una. Las imágenes nunca piden aprobación, y un video siempre muestra su precio para que lo confirmes.",
+      "helpCoverageUsd": "Las tareas de código, las acciones de conectores y las acciones de Google con un costo estimado inferior se ejecutan sin preguntar. Con $0 se pregunta antes de cada una. Las imágenes nunca piden aprobación, y un video siempre muestra su precio para que lo confirmes.",
+      "product": "Chat agéntico",
+      "askCredits": "Preguntar si un paso cuesta más de",
+      "askUsd": "Preguntar si un paso cuesta más de $"
+    }
+  },
+  "v2Page": {
+    "gate": {
+      "signInTitle": "Entra para continuar",
+      "signIn": "Entrar",
+      "proTitle": "El chat con agentes es una función Pro",
+      "viewPlans": "Ver planes"
+    },
+    "checkingPlan": "Comprobando tu plan…",
+    "back": "Chat con agentes"
+  },
+  "voiceMode": {
+    "phase": {
+      "connecting": "Iniciando el micrófono…",
+      "listening": "Escuchando…",
+      "transcribing": "Transcribiendo…",
+      "thinking": "Pensando…",
+      "speaking": "Hablando…"
+    },
+    "turnFailed": "Lo sentimos, no funcionó. Inténtalo de nuevo.",
+    "end": {
+      "aria": "Finalizar el modo de voz"
+    },
+    "label": "Modo de voz",
+    "start": {
+      "title": "Modo de voz: habla con el agente"
+    },
+    "stopped": "Modo de voz detenido.",
+    "dismiss": "Descartar",
+    "endShort": "Finalizar"
+  },
+  "comingSoon": {
+    "badge": "Próximamente"
+  },
+  "launch": {
+    "signInAll": "Entra para lanzar agentes",
+    "signInOne": "Entra para lanzar este agente",
+    "button": "Lanzar"
+  },
+  "lib": {
+    "allowance": {
+      "left": {
+        "chats_one": "Te queda {{count}} chat hoy",
+        "chats_other": "Te quedan {{count}} chats hoy",
+        "images_one": "Te queda {{count}} imagen hoy",
+        "images_other": "Te quedan {{count}} imágenes hoy",
+        "videos_one": "Te queda {{count}} video hoy",
+        "videos_other": "Te quedan {{count}} videos hoy"
+      },
+      "usedUp": {
+        "chatsReset": "Alcanzaste el límite de chats de hoy. Se restablece {{reset}}.",
+        "chats": "Alcanzaste el límite de chats de hoy.",
+        "imagesReset": "Usaste todas las imágenes de hoy. Habrá más {{reset}}.",
+        "images": "Usaste todas las imágenes de hoy.",
+        "videosReset": "Usaste todos los videos de hoy. Habrá más {{reset}}.",
+        "videos": "Usaste todos los videos de hoy."
+      },
+      "kind": {
+        "chats": "chats",
+        "images": "imágenes",
+        "videos": "videos"
+      },
+      "resetAt": "a las {{time}}",
+      "resetOn": "{{day}} a las {{time}}",
+      "noneLeftReset": "No te quedan {{list}} hoy. Habrá más {{reset}}.",
+      "noneLeft": "No te quedan {{list}} hoy."
+    },
+    "answerMeta": {
+      "otherModel": "Otro",
+      "quick": {
+        "shorter": "Más corto",
+        "longer": "Más largo",
+        "simpler": "Más simple",
+        "formal": "Más formal",
+        "grammar": "Corregir gramática"
+      },
+      "reportTitle": "Informe de investigación",
+      "sourcesHeading": "Fuentes"
+    },
+    "approvalParams": {
+      "field": {
+        "model": "Modelo",
+        "prompt": "Prompt",
+        "query": "Tema",
+        "seconds": "Duración",
+        "aspect": "Proporción",
+        "resolution": "Resolución",
+        "size": "Tamaño",
+        "n": "Imágenes",
+        "count": "Cantidad",
+        "audio": "Audio"
+      },
+      "typed": {
+        "to": "Para",
+        "cc": "Cc",
+        "subject": "Asunto",
+        "body": "Mensaje",
+        "title": "Título",
+        "start": "Inicio",
+        "end": "Fin",
+        "timezone": "Zona horaria",
+        "location": "Lugar",
+        "attendees": "Invitados",
+        "description": "Detalles",
+        "arguments": "Entradas"
+      },
+      "app": "App",
+      "action": "Acción",
+      "on": "En",
+      "problem": {
+        "badEmail": "«{{address}}» no es un correo electrónico válido.",
+        "tooMany": "Añade hasta {{max}} direcciones en {{field}}.",
+        "inputsLong": "Esas entradas son demasiado largas.",
+        "inputsJson": "Escribe las entradas como un objeto JSON, por ejemplo {\"name\": \"value\"}.",
+        "pickTime": "Elige una fecha y hora para {{field}}.",
+        "tooLong": "{{field}} es demasiado largo.",
+        "title": "Ponle un título al evento.",
+        "endBeforeStart": "El final debe ser posterior al inicio.",
+        "prompt": "Escribe un prompt.",
+        "lengthOneOf": "La duración debe ser una de estas: {{list}} s.",
+        "lengthRange": "La duración debe ser de {{min}} a {{max}} s.",
+        "aspect": "Elige una proporción."
+      }
+    },
+    "assistants": {
+      "errors": {
+        "name": "Ponle un nombre a tu asistente.",
+        "nameLong": "Los nombres pueden tener hasta {{max}} caracteres.",
+        "instructionsLong": "Las instrucciones pueden tener hasta {{max}} caracteres.",
+        "descriptionLong": "Las descripciones pueden tener hasta {{max}} caracteres.",
+        "startersMany": "Hasta {{max}} prompts de inicio."
+      },
+      "defaultName": "Asistente"
+    },
+    "souls": {
+      "defaultName": "Soul"
+    },
+    "connectorCatalog": {
+      "authHint": {
+        "oauth": "Inicia sesión",
+        "token": "Requiere una clave de acceso",
+        "none": "Sin inicio de sesión"
+      },
+      "category": {
+        "productivity": "Productividad",
+        "developerTools": "Herramientas para desarrolladores",
+        "data": "Datos y analítica",
+        "finance": "Finanzas y cripto",
+        "marketing": "Marketing y ventas",
+        "communication": "Comunicación",
+        "design": "Diseño y medios",
+        "search": "Búsqueda y web",
+        "other": "Otros"
+      },
+      "communityWarning": "Los conectores de la comunidad no los revisamos. Añade solo los que te inspiren confianza."
+    },
+    "connectors": {
+      "google": {
+        "blurb": "Gmail, Drive y Calendar",
+        "what": "Permite que el asistente busque y lea tu correo, tus archivos de Drive y tu calendario, y guarde un borrador en Gmail o añada un evento cuando lo apruebes.",
+        "steps": {
+          "1": "Inicia sesión con Google y permite el acceso.",
+          "2": "Añadimos tus herramientas de correo, Drive y calendario a Agentic Chat.",
+          "3": "Pregunta en el chat, por ejemplo: «Busca correos sobre mi vuelo»."
+        },
+        "note": "Solo lectura, salvo que apruebes un borrador o un evento. Los chats temporales nunca lo usan."
+      },
+      "github": {
+        "blurb": "Repositorios, issues y pull requests",
+        "what": "Lee tus repositorios, issues y pull requests.",
+        "steps": {
+          "1": "Inicia sesión con GitHub y permite el acceso.",
+          "2": "Añadimos herramientas de GitHub de solo lectura a Agentic Chat.",
+          "3": "Pregunta en el chat, por ejemplo: «Resume los pull requests abiertos de mi repo»."
+        },
+        "note": "Solo lectura. Los chats temporales nunca lo usan."
+      },
+      "base": {
+        "blurb": "Saldos e historial de la billetera",
+        "what": "Consulta los saldos, el portafolio y el historial de tu Coinbase Wallet.",
+        "steps": {
+          "1": "Inicia sesión con tu Coinbase Wallet y permite el acceso.",
+          "2": "Añadimos herramientas de billetera de solo lectura a Agentic Chat.",
+          "3": "Pregunta en el chat, por ejemplo: “¿Qué hay en mi billetera?”."
+        },
+        "note": "Solo lectura. Enviar, intercambiar y firmar están desactivados. Los chats temporales nunca la usan."
+      },
+      "hyperliquid": {
+        "blurb": "Precios, posiciones y órdenes",
+        "what": "Consulta precios, tus posiciones, órdenes abiertas y ejecuciones recientes.",
+        "note": "Solo lectura. Sin operaciones ni transferencias."
+      },
+      "robinhoodChain": {
+        "blurb": "Saldos y transacciones",
+        "what": "Consulta tus saldos, tokens y transacciones recientes.",
+        "note": "Solo lectura. Sin operaciones ni transferencias."
+      },
+      "custom": {
+        "name": "Conector personalizado",
+        "blurb": "Añade un servidor de confianza",
+        "what": "Añade un servidor de herramientas remoto con su dirección.",
+        "note": "Añade solo servidores de confianza. Solo lectura, a menos que actives las acciones; cada acción te pedirá permiso."
+      },
+      "wallet": {
+        "secretRefusal": "Nunca compartas una clave privada ni una frase de recuperación. Pega la dirección pública de tu billetera (0x…).",
+        "badAddress": "Esa no es una dirección de billetera. Pega una dirección pública que empiece con 0x y tenga 40 letras y números después."
+      },
+      "customProblem": {
+        "name": "Ponle un nombre al servidor.",
+        "nameLong": "El nombre debe tener menos de {{max}} caracteres.",
+        "url": "Añade la dirección del servidor, que empiece con https://.",
+        "token": "Ese token de acceso no parece correcto."
+      },
+      "connected": {
+        "google": "Google está conectado. Pregunta por tu correo, Drive o calendario en cualquier chat guardado.",
+        "github": "GitHub está conectado. Pregunta por tus repositorios, issues o pull requests en cualquier chat guardado.",
+        "base": "Base está conectado. Pregunta por tu billetera en cualquier chat guardado.",
+        "custom": "Tu servidor está conectado. Pregunta por él en cualquier chat guardado."
+      },
+      "connectFailed": "No se pudo conectar. Inténtalo de nuevo."
+    },
+    "documents": {
+      "slide": "Diapositiva {{number}}",
+      "csvSheet": "CSV · {{sheet}}",
+      "sheets_one": "{{count}} hoja",
+      "sheets_other": "{{count}} hojas",
+      "rows_one": "{{n}} fila",
+      "rows_other": "{{n}} filas"
+    },
+    "embed": {
+      "selectionFrom": "Selección de {{title}}"
+    },
+    "files": {
+      "kind": {
+        "document": "Documento",
+        "spreadsheet": "Hoja de cálculo",
+        "video": "Video",
+        "audio": "Audio"
+      },
+      "thatFile": "Ese archivo",
+      "tooLarge": {
+        "document": "{{name}} supera los {{max}} MB, el límite para documentos (este pesa {{size}} MB).",
+        "spreadsheet": "{{name}} supera los {{max}} MB, el límite para hojas de cálculo (esta pesa {{size}} MB).",
+        "audio": "{{name}} supera los {{max}} MB, el límite para archivos de audio (este pesa {{size}} MB).",
+        "video": "{{name}} supera los {{max}} MB, el límite para videos (este pesa {{size}} MB).",
+        "picture": "{{name}} supera los {{max}} MB, el límite para imágenes (esta pesa {{size}} MB)."
+      },
+      "thisFile": "Este archivo",
+      "empty": "{{name}} está vacío.",
+      "about": "{{name}}: {{sentence}}",
+      "heic": "Aún no se pueden adjuntar fotos HEIC (el formato del iPhone). Guárdala como JPEG o PNG, o configura la cámara en Más compatible, e inténtalo de nuevo.",
+      "unsupportedTip": {
+        "doc": "No se pueden leer los archivos antiguos de Word (.doc). Guárdalo como .docx o PDF y súbelo.",
+        "xls": "No se pueden leer los archivos antiguos de Excel (.xls). Guárdalo como .xlsx o CSV y súbelo.",
+        "ppt": "No se pueden leer los archivos antiguos de PowerPoint (.ppt). Guárdalo como .pptx o PDF y súbelo.",
+        "key": "No se pueden leer los archivos de Keynote. Expórtalo como PDF y súbelo.",
+        "pages": "No se pueden leer los archivos de Pages. Expórtalo como PDF o .docx y súbelo.",
+        "numbers": "No se pueden leer los archivos de Numbers. Expórtalo como .xlsx o CSV y súbelo.",
+        "rtf": "No se pueden leer archivos RTF. Guárdalo como .docx, PDF o TXT y súbelo.",
+        "zip": "No se pueden leer archivos zip. Sube los archivos de su interior uno por uno."
+      },
+      "unknownKindNamed": "No pudimos identificar el tipo de archivo de {{name}}. Archivos compatibles: {{supported}}.",
+      "unknownKind": "No pudimos identificar el tipo de este archivo. Archivos compatibles: {{supported}}.",
+      "unsupportedType": "{{name}} no es un tipo compatible. Archivos compatibles: {{supported}}.",
+      "svg": "No se pueden adjuntar imágenes SVG. Usa un PNG o JPEG.",
+      "notPicture": "{{name}} no es una imagen que podamos usar. Adjunta un JPEG, PNG, WebP o GIF.",
+      "detected": {
+        "pdf": "un PDF",
+        "zip": "un archivo zip",
+        "cfb": "un archivo de Office antiguo o protegido con contraseña",
+        "png": "una imagen PNG",
+        "jpeg": "una imagen JPEG",
+        "gif": "una imagen GIF",
+        "webp": "una imagen WebP",
+        "heic": "una foto HEIC",
+        "avif": "una imagen AVIF",
+        "bmp": "una imagen BMP",
+        "wav": "un archivo WAV",
+        "ogg": "un archivo OGG",
+        "flac": "un archivo FLAC",
+        "ebml": "un archivo WebM",
+        "isobmff": "un archivo MP4, MOV o M4A",
+        "mp3": "un archivo MP3",
+        "exe": "un programa",
+        "archive": "un archivo comprimido"
+      },
+      "notTextLooksLike": "{{name}} no parece un archivo de texto: parece {{what}}. Puede estar dañado o guardado en otro formato.",
+      "notText": "{{name}} no parece un archivo de texto. Puede estar dañado o guardado en otro formato.",
+      "oldPowerPoint": "{{name}} tiene contraseña o está guardado en el formato antiguo de PowerPoint (.ppt). Quita la contraseña o guárdalo como .pptx y vuelve a subirlo.",
+      "oldOffice": "{{name}} tiene contraseña o está guardado en un formato antiguo de Office (.doc / .xls). Quita la contraseña o guárdalo como .docx / .xlsx y vuelve a subirlo.",
+      "mismatchLooksLike": "{{name}} no coincide con su tipo: parece {{what}}. Guárdalo en un formato compatible e inténtalo de nuevo.",
+      "mismatch": "{{name}} no parece del tipo de archivo que indica su nombre. Puede estar dañado o guardado en otro formato.",
+      "notPictureLooksLike": "{{name}} no es una imagen que podamos usar: parece {{what}}. Adjunta un JPEG, PNG, WebP o GIF.",
+      "notPictureDamaged": "{{name}} no parece una imagen. Puede estar dañado. Adjunta un JPEG, PNG, WebP o GIF.",
+      "thisPicture": "Esta imagen",
+      "upload": {
+        "timeout": "{{name}} tardó demasiado en subirse y se detuvo. Revisa tu conexión e inténtalo de nuevo.",
+        "cancelledNamed": "Se canceló la subida de {{name}}.",
+        "cancelled": "Se canceló la subida.",
+        "offline": "{{name}} no terminó de subirse. Revisa tu conexión e inténtalo de nuevo.",
+        "largerThan": "{{name}} pesa más de {{max}} MB.",
+        "tooLarge": "{{name}} es demasiado grande para subirlo.",
+        "unsupportedImage": "Este tipo de imagen no es compatible. Usa un JPEG o PNG.",
+        "unsupportedVideo": "Este video no se puede usar. Sube un video MP4, MOV o WebM.",
+        "typeMismatch": "El contenido no coincide con el tipo de archivo. Puede estar dañado o guardado en otro formato.",
+        "passwordProtected": "Este archivo tiene contraseña. Quítala y vuelve a subirlo.",
+        "incomplete": "{{name}} no se subió por completo. Inténtalo de nuevo.",
+        "unreadable": "No se pudo leer este archivo.",
+        "unsupportedFile": "Este tipo de archivo no es compatible. Archivos compatibles: {{supported}}.",
+        "dailyLimit": "Alcanzaste el límite de subidas de hoy. Inténtalo de nuevo mañana.",
+        "pending": "Espera a que terminen tus otras subidas e inténtalo de nuevo.",
+        "busy": "Estás subiendo muchos archivos. Espera un momento e inténtalo de nuevo.",
+        "signedOut": "Vuelve a entrar para subir archivos.",
+        "linkExpired": "No se pudo subir {{name}} porque el enlace de subida caducó. Inténtalo de nuevo.",
+        "notPicture": "No podemos usar esta imagen. Adjunta un JPEG, PNG, WebP o GIF.",
+        "serverError": "No se pudo subir {{name}} por un problema de nuestra parte. Inténtalo de nuevo en un momento.",
+        "failedNamed": "No se pudo subir {{name}}. Inténtalo de nuevo.",
+        "failed": "No se pudo subir este archivo. Inténtalo de nuevo."
+      },
+      "status": {
+        "uploading": "Subiendo…",
+        "transcribing": "Transcribiendo…",
+        "watching": "Viendo…",
+        "reading": "Leyendo…",
+        "failed": "No se pudo leer este archivo.",
+        "minutes_one": "{{count}} min",
+        "minutes_other": "{{count}} min",
+        "pages_one": "{{count}} página",
+        "pages_other": "{{count}} páginas",
+        "ready": "Listo"
+      },
+      "slow": "Este archivo tarda demasiado en leerse. Quítalo y vuelve a subirlo.",
+      "gone": "Este archivo ya no existe.",
+      "source": {
+        "page": "pág. {{page}}",
+        "rows": "{{sheet}} filas {{from}}–{{to}}",
+        "file": "Archivo"
+      },
+      "warning": {
+        "ocr": "No se pudieron leer algunas páginas o imágenes.",
+        "truncated": "Solo se leyó la primera parte."
+      }
+    },
+    "friendlyError": {
+      "limit": "Alcanzaste tu límite por ahora. Revisa tu plan o inténtalo más tarde.",
+      "generic": "Algo salió mal. Inténtalo de nuevo.",
+      "offline": "Parece que no tienes conexión. Revísala e inténtalo de nuevo.",
+      "busy": "Hay mucha demanda ahora. Espera un momento e inténtalo de nuevo.",
+      "notFound": "No se encontró. Puede que se haya eliminado.",
+      "signedOut": "Vuelve a entrar para continuar.",
+      "code": {
+        "tooLarge": "Es demasiado grande para enviarlo. Prueba con menos imágenes o archivos, o más pequeños.",
+        "invalidJson": "No se pudo leer esa solicitud. Actualiza la página e inténtalo de nuevo.",
+        "fileTooLarge": "Ese archivo es demasiado grande para subirlo.",
+        "emptyFile": "Ese archivo está vacío.",
+        "unsupportedFile": "Ese tipo de archivo no es compatible.",
+        "unsupportedImage": "Este tipo de imagen no es compatible. Usa un JPEG o PNG.",
+        "unsupportedVideo": "Este video no se puede usar. Sube un video MP4, MOV o WebM.",
+        "fileTypeMismatch": "El contenido del archivo no coincide con su tipo. Puede estar dañado o guardado en otro formato.",
+        "passwordProtected": "Ese archivo está protegido con contraseña. Quítala y vuelve a subirlo.",
+        "fileUnreadable": "No se pudo leer ese archivo.",
+        "uploadQuota": "Alcanzaste el límite de subidas por ahora. Inténtalo más tarde.",
+        "videoRefused": "No se puede crear este video con esa descripción. Prueba a cambiarla.",
+        "videoNotFound": "Este video ya no está disponible.",
+        "videoInProgress": "Este video ya se está iniciando. Aparecerá en un momento.",
+        "uncensoredNotShareable": "Los chats privados no se pueden compartir.",
+        "driverNotAllowed": "Ese modelo no puede responder en esta conversación.",
+        "priceChanged": "El precio cambió. Revísalo y aprueba de nuevo.",
+        "expired": "Esta solicitud caducó. Vuelve a pedirla.",
+        "approvalNotFound": "Esta solicitud ya no está disponible.",
+        "threadNotFound": "Esa conversación ya no existe.",
+        "runNotFound": "Esa respuesta ya no está disponible.",
+        "connectorUnavailable": "Este conector aún no está disponible.",
+        "sensitive": "Parece información privada, así que no se guardará.",
+        "timeout": "Tardó demasiado y se detuvo. Inténtalo de nuevo.",
+        "exportCooldown": "Puedes exportar tus datos una vez al día. Inténtalo de nuevo mañana."
+      }
+    },
+    "imagePrepare": {
+      "tooLargeSource": "{{name}}: esta imagen es demasiado grande (más de 50 MB).",
+      "svg": "{{name}}: no se pueden adjuntar imágenes SVG. Usa un PNG o JPEG.",
+      "cantOpen": "No se pudo abrir {{name}}. Guárdala como JPEG o PNG e inténtalo de nuevo.",
+      "cantShrink": "No se pudo reducir {{name}} lo suficiente para enviarla. Prueba con una imagen más pequeña."
+    },
+    "itinerary": {
+      "markerName": "Día {{day}}: {{name}}",
+      "actions": {
+        "addDay": "Añadir un día",
+        "cheaper": "Hazlo más económico"
+      }
+    },
+    "library": {
+      "kinds": {
+        "all": "Todo",
+        "image": "Imágenes",
+        "video": "Videos",
+        "document": "Documentos",
+        "file": "Archivos"
+      },
+      "sources": {
+        "any": "Cualquier origen",
+        "generated": "Creado aquí",
+        "upload": "Subido"
+      },
+      "kind": {
+        "image": "Imagen",
+        "video": "Video",
+        "document": "Documento",
+        "file": "Archivo",
+        "item": "Elemento"
+      }
+    },
+    "mealPlan": {
+      "slot": {
+        "breakfast": "Desayuno",
+        "lunch": "Almuerzo",
+        "dinner": "Cena",
+        "snack": "Merienda",
+        "meal": "Comida"
+      },
+      "otherSection": "Otros",
+      "actions": {
+        "document": "Guardar como PDF",
+        "reminder": "Recordarme comprar",
+        "swap": "Cambiar una comida"
+      }
+    },
+    "mediaFormat": {
+      "aspect": {
+        "square": "Cuadrado",
+        "portrait": "Vertical",
+        "landscape": "Horizontal"
+      },
+      "video": "Video"
+    },
+    "memory": {
+      "mode": {
+        "auto": {
+          "label": "Guardar automáticamente",
+          "hint": "El asistente recuerda lo útil y te avisa cada vez. Puedes deshacerlo."
+        },
+        "ask": {
+          "label": "Preguntarme antes",
+          "hint": "El asistente sugiere qué recordar. No se guarda nada hasta que digas que sí."
+        },
+        "off": {
+          "label": "Desactivada",
+          "hint": "No se guarda nada y las notas guardadas no se usan."
+        }
+      },
+      "kind": {
+        "fact": "Sobre ti",
+        "preference": "Preferencia",
+        "project": "Proyecto"
+      },
+      "errors": {
+        "empty": "Escribe algo para recordar.",
+        "tooLong": "Las notas pueden tener hasta {{max}} caracteres.",
+        "sensitive": "Parece información privada (una contraseña, un número o una clave), así que no se guardará."
+      }
+    },
+    "notifications": {
+      "justNow": "Ahora mismo",
+      "minAgo_one": "Hace {{count}} min",
+      "minAgo_other": "Hace {{count}} min",
+      "hAgo_one": "Hace {{count}} h",
+      "hAgo_other": "Hace {{count}} h",
+      "dAgo_one": "hace {{count}} d",
+      "dAgo_other": "hace {{count}} d"
+    },
+    "photoActions": {
+      "removeBackground": "Quitar fondo",
+      "replaceBackground": "Cambiar fondo…",
+      "restore": "Restaurar",
+      "enhance": "Mejorar",
+      "colorize": "Colorear",
+      "upscale": "Ampliar",
+      "operation": {
+        "removeBackground": "Fondo quitado",
+        "replaceBackground": "Fondo nuevo",
+        "restore": "Restaurada",
+        "enhance": "Mejorada",
+        "colorize": "Coloreada",
+        "upscale": "Ampliada",
+        "restyle": "Estilo cambiado"
+      },
+      "restyledAs": "Nuevo estilo: {{style}}"
+    },
+    "photoStyles": {
+      "styles": {
+        "anime": {
+          "title": "Anime",
+          "blurb": "Líneas marcadas y sombreado cel brillante"
+        },
+        "cartoon3d": {
+          "title": "Dibujo 3D",
+          "blurb": "Aspecto suave y redondeado de película animada"
+        },
+        "plushToy": {
+          "title": "Peluche",
+          "blurb": "El sujeto como un suave muñeco de peluche"
+        },
+        "caricature": {
+          "title": "Caricatura",
+          "blurb": "Rasgos exagerados y divertidos, sin burlas"
+        },
+        "watercolor": {
+          "title": "Acuarela",
+          "blurb": "Manchas sueltas sobre papel texturizado"
+        },
+        "oilPainting": {
+          "title": "Óleo",
+          "blurb": "Pinceladas ricas y luz de retrato clásico"
+        },
+        "pencilSketch": {
+          "title": "Boceto a lápiz",
+          "blurb": "Líneas y sombreado de grafito"
+        },
+        "comicBook": {
+          "title": "Cómic",
+          "blurb": "Contornos a tinta, tramado de puntos y color intenso"
+        },
+        "pixelArt": {
+          "title": "Pixel art",
+          "blurb": "Sprite retro de videojuego de 16 bits"
+        },
+        "claymation": {
+          "title": "Plastilina",
+          "blurb": "Figura de plastilina artesanal, luz de estudio"
+        },
+        "storybook": {
+          "title": "Cuento ilustrado",
+          "blurb": "Suave ilustración infantil pintada a mano"
+        },
+        "vintageFilm": {
+          "title": "Cine vintage",
+          "blurb": "Grano cálido y desvanecido de película de los 70"
+        },
+        "neonCyberpunk": {
+          "title": "Ciudad neón",
+          "blurb": "Colores nocturnos de neón brillante"
+        },
+        "studioHeadshot": {
+          "title": "Retrato de estudio",
+          "blurb": "Retrato profesional limpio, fondo suave"
+        },
+        "sticker": {
+          "title": "Sticker",
+          "blurb": "Sticker troquelado con contorno blanco"
+        }
+      },
+      "motions": {
+        "gentleMotion": {
+          "title": "Movimiento suave",
+          "blurb": "Movimiento natural sutil, cámara casi fija"
+        },
+        "slowZoom": {
+          "title": "Zoom lento",
+          "blurb": "Un acercamiento lento hacia el sujeto"
+        },
+        "waveHello": {
+          "title": "Saludo con la mano",
+          "blurb": "La persona saluda a la cámara y sonríe"
+        },
+        "smileBlink": {
+          "title": "Sonrisa y parpadeo",
+          "blurb": "Una sonrisa y un parpadeo naturales"
+        },
+        "hairWind": {
+          "title": "Brisa",
+          "blurb": "El pelo y la ropa se mueven con una brisa suave"
+        },
+        "cinematicPan": {
+          "title": "Paneo cinematográfico",
+          "blurb": "Un movimiento lento de cámara lateral con profundidad"
+        },
+        "parallax3d": {
+          "title": "Foto 3D",
+          "blurb": "Efecto de profundidad: el primer plano se separa del fondo"
+        },
+        "fallingSnow": {
+          "title": "Nieve cayendo",
+          "blurb": "Cae una nieve suave por la escena"
+        },
+        "livingPortrait": {
+          "title": "Retrato vivo",
+          "blurb": "Respiración sutil, movimiento de ojos y un leve giro de cabeza"
+        }
+      },
+      "presetRestyle": "Cambiar estilo de @{{label}} · {{title}}",
+      "presetAnimate": "Animar @{{label}} · {{title}}",
+      "tabs": {
+        "styles": "Estilos de foto",
+        "video": "Foto a video"
+      }
+    },
+    "posts": {
+      "post": "Publicar"
+    },
+    "privacy": {
+      "retention": {
+        "days30": "30 días",
+        "days90": "90 días",
+        "year": "1 año",
+        "forever": "Para siempre"
+      },
+      "paths": {
+        "synced": {
+          "title": "Chats sincronizados",
+          "body": "Se guardan en tu cuenta para que puedas abrirlos en cualquier dispositivo. Los mensajes, imágenes, videos y archivos que añadas se conservan hasta que los elimines o tu ajuste de retención los borre."
+        },
+        "device": {
+          "title": "En este dispositivo",
+          "body": "Se guardan solo en este navegador. Nunca se suben a tu cuenta, así que desaparecen si borras los datos del navegador. Las respuestas las sigue generando nuestro servicio mientras chateas."
+        },
+        "temporary": {
+          "title": "Chats temporales",
+          "body": "No se guardan en ningún sitio. Al salir de la página, el chat desaparece. La memoria no se usa ni se actualiza."
+        },
+        "memory": {
+          "title": "Memoria",
+          "body": "Notas breves que el asistente guarda sobre ti, como tu nombre o tus preferencias. Puedes ver, editar y eliminar cada nota en Memoria."
+        }
+      },
+      "exportNotStarted": "No se pudo iniciar la exportación.",
+      "exportSlow": "La exportación tarda más de lo esperado. Inténtalo más tarde."
+    },
+    "projects": {
+      "errors": {
+        "name": "Ponle un nombre a tu proyecto.",
+        "nameLong": "Los nombres pueden tener hasta {{max}} caracteres.",
+        "instructionsLong": "Las instrucciones pueden tener hasta {{max}} caracteres."
+      }
+    },
+    "quiz": {
+      "true": "Verdadero",
+      "false": "Falso"
+    },
+    "readAloud": {
+      "failed": "No se pudo leer en voz alta.",
+      "playFailed": "No se pudo reproducir el audio."
+    },
+    "reportHtml": {
+      "sources": "Fuentes",
+      "sourceCount_one": "{{count}} fuente",
+      "sourceCount_other": "{{count}} fuentes",
+      "footer": "Generado con Agentic Chat."
+    },
+    "scheduled": {
+      "days": {
+        "mon": "Lun",
+        "tue": "Mar",
+        "wed": "Mié",
+        "thu": "Jue",
+        "fri": "Vie",
+        "sat": "Sáb",
+        "sun": "dom"
+      },
+      "repeat": {
+        "once": "Una vez",
+        "daily": "Cada día",
+        "weekdays": "Días laborables",
+        "weekly": "Cada semana",
+        "monthly": "Cada mes",
+        "interval": "Cada pocas horas"
+      },
+      "kind": {
+        "reminder": "Recordatorio",
+        "run": "Tarea"
+      },
+      "when": {
+        "today": "Hoy {{time}}",
+        "tomorrow": "Mañana {{time}}",
+        "date": "{{date}}, {{time}}"
+      },
+      "words": {
+        "onceAt": "Una vez · {{when}}",
+        "daily": "Cada día a las {{time}}",
+        "weekdays": "Días laborables a las {{time}}",
+        "weekly": "Cada {{days}} a las {{time}}",
+        "monthly_ordinal_few": "Cada mes el día {{count}} a las {{time}}",
+        "monthly_ordinal_one": "Cada mes el día {{count}} a las {{time}}",
+        "monthly_ordinal_other": "Cada mes el día {{count}} a las {{time}}",
+        "monthly_ordinal_two": "Cada mes el día {{count}} a las {{time}}",
+        "interval_one": "Cada hora",
+        "interval_other": "Cada {{count}} horas"
+      },
+      "status": {
+        "paused": "En pausa",
+        "done": "Hecho",
+        "failed": "Detenido",
+        "on": "Activa"
+      },
+      "filters": {
+        "all": "Todas",
+        "reminder": "Recordatorios",
+        "run": "Tareas",
+        "paused": "Pausadas"
+      },
+      "errors": {
+        "title": "Ponle un título.",
+        "titleLong": "El título debe tener menos de {{max}} caracteres.",
+        "prompt": "Indica qué debe hacer la tarea.",
+        "promptLong": "Usa menos de {{max}} caracteres.",
+        "timezone": "Elige una zona horaria.",
+        "repeat": "Elige con qué frecuencia se repite.",
+        "reminderInterval": "Los recordatorios no pueden repetirse cada pocas horas.",
+        "hours": "Elige entre 1 y 24 horas.",
+        "time": "Elige una hora.",
+        "date": "Elige una fecha.",
+        "tooSoon": "Elige una hora al menos un minuto a partir de ahora.",
+        "tooFar": "Elige una fecha dentro de un año.",
+        "days": "Elige al menos un día.",
+        "day": "Elige un día del 1 al 28."
+      },
+      "untitled": "Sin título",
+      "card": {
+        "runCancelled": "Tarea cancelada",
+        "reminderCancelled": "Recordatorio cancelado",
+        "runUpdated": "Tarea actualizada",
+        "reminderUpdated": "Recordatorio actualizado",
+        "runCreated": "Tarea programada",
+        "reminderCreated": "Recordatorio creado"
+      }
+    },
+    "share": {
+      "format": {
+        "word": "Word"
+      },
+      "deviceOnly": "Este chat solo está en este dispositivo, así que no se puede compartir.",
+      "temporary": "Los chats temporales no se pueden compartir.",
+      "empty": "Primero envía un mensaje y luego comparte el chat."
+    },
+    "sidebar": {
+      "untitled": "Sin título"
+    },
+    "stepDetails": {
+      "tool": {
+        "webSearch": "Buscando en la web",
+        "newsSearch": "Buscando noticias",
+        "searchNews": "Buscando noticias",
+        "deepResearch": "Investigando a fondo",
+        "readUrl": "Leyendo una página",
+        "fetchUrl": "Leyendo una página",
+        "readPage": "Leyendo una página",
+        "calculate": "Calculando",
+        "generateImage": "Creando una imagen",
+        "editImage": "Editando una imagen",
+        "lookAtImage": "Mirando una imagen",
+        "proposeVideo": "Planificando un video",
+        "searchFiles": "Buscando en tus archivos",
+        "readFile": "Leyendo un archivo",
+        "videoTranscript": "Leyendo los subtítulos del video",
+        "marketData": "Consultando datos de mercado",
+        "remember": "Guardando en la memoria",
+        "createDocument": "Redactando un documento",
+        "createSlides": "Creando diapositivas",
+        "getDocument": "Abriendo el documento",
+        "photoEdit": "Editando la foto",
+        "makeQuiz": "Escribiendo un cuestionario",
+        "makeItinerary": "Planificando el viaje",
+        "makePost": "Escribiendo las publicaciones",
+        "hyperliquidPrices": "Consultando precios de Hyperliquid",
+        "hyperliquidAccount": "Consultando tu cuenta de Hyperliquid",
+        "hyperliquidFills": "Consultando tus operaciones recientes",
+        "chainBalances": "Consultando los saldos de tu billetera",
+        "chainTransactions": "Consultando el historial de tu billetera",
+        "createSpreadsheet": "Creando la hoja de cálculo"
+      },
+      "appTool": "Usando una app conectada",
+      "working": "Trabajando en ello",
+      "withPreview": "{{label}}: {{preview}}",
+      "showWorking": "Mostrar proceso",
+      "showPage": "Mostrar página",
+      "results_one": "{{count}} resultado",
+      "results_other": "{{count}} resultados"
+    },
+    "threadController": {
+      "lostConnection": "Se perdió la conexión con esta ejecución.",
+      "runGone": "Esta ejecución ya no está disponible.",
+      "threadGone": "Esta conversación ya no existe.",
+      "loadFailed": "No se pudo cargar esta conversación.",
+      "sendFailed": "No se pudo iniciar la ejecución.",
+      "continueFailed": "No se pudo continuar.",
+      "cancelFailed": "No se pudo detener la ejecución.",
+      "approvalFailed": "No se pudo registrar tu decisión.",
+      "loadEarlierFailed": "No se pudieron cargar los mensajes anteriores."
+    },
+    "threadRepository": {
+      "interrupted": "Esta respuesta se interrumpió.",
+      "failed": "Esta respuesta falló."
+    },
+    "toolCatalog": {
+      "groups": {
+        "ask": {
+          "name": "Preguntar e investigar",
+          "blurb": "Respuestas con fuentes"
+        },
+        "create": {
+          "name": "Crear",
+          "blurb": "Imágenes, video y escritura"
+        },
+        "life": {
+          "name": "Estudio y día a día",
+          "blurb": "Ayuda para la vida real"
+        },
+        "files": {
+          "name": "Tus archivos",
+          "blurb": "Trae tu propio material"
+        },
+        "auto": {
+          "name": "Automatizar",
+          "blurb": "Funciona mientras no estás"
+        },
+        "you": {
+          "name": "Lo tuyo",
+          "blurb": "Personal y privado"
+        }
+      },
+      "tools": {
+        "webSearch": {
+          "title": "Búsqueda web",
+          "blurb": "Respuestas actuales con enlaces",
+          "prompt": "Busca en la web [lo que quieres saber]"
+        },
+        "deepResearch": {
+          "title": "Investigación profunda",
+          "blurb": "Un informe completo con muchas fuentes",
+          "prompt": "Investiga [tema] a fondo y escribe un informe con fuentes."
+        },
+        "readLink": {
+          "title": "Leer un enlace",
+          "blurb": "Resume o consulta una página",
+          "prompt": "Resume esta página: [pega un enlace]"
+        },
+        "youtube": {
+          "title": "Resumen de YouTube",
+          "blurb": "Puntos clave de un enlace de video",
+          "prompt": "Resume este video de YouTube: [pega un enlace]"
+        },
+        "compare": {
+          "title": "Comparar opciones",
+          "blurb": "Lado a lado, con recomendación",
+          "prompt": "Compara [opción A] y [opción B] para [lo que necesitas] en una tabla y recomiéndame una."
+        },
+        "maths": {
+          "title": "Matemáticas y números",
+          "blurb": "Sumas, unidades y dinero exactos",
+          "prompt": "Calcula [tu cálculo]"
+        },
+        "chart": {
+          "title": "Gráficos",
+          "blurb": "Convierte números en un gráfico",
+          "prompt": "Haz un gráfico con [tus números]"
+        },
+        "markets": {
+          "title": "Precios y noticias",
+          "blurb": "Acciones y cripto, hoy",
+          "prompt": "¿Cuál es el precio y las últimas noticias de [moneda o acción]?"
+        },
+        "lookPhoto": {
+          "title": "Mirar una foto",
+          "blurb": "Lee texto, describe, explica",
+          "prompt": "¿Qué hay en esta foto?"
+        },
+        "image": {
+          "title": "Crear una imagen",
+          "blurb": "Fotos, arte, texto en imágenes",
+          "prompt": "Crea una imagen de [lo que quieres ver]"
+        },
+        "logo": {
+          "title": "Logo o diseño",
+          "blurb": "Marcas limpias y pósteres",
+          "prompt": "Diseña un logo sencillo para [nombre], un/a [tipo de negocio]."
+        },
+        "editPhoto": {
+          "title": "Editar una foto",
+          "blurb": "Fondo, luz, tamaño, estilo",
+          "prompt": "Quita el fondo de esta foto."
+        },
+        "video": {
+          "title": "Crear un video",
+          "blurb": "A partir de texto; tú apruebas antes",
+          "prompt": "Crea un video corto de [lo que sucede]"
+        },
+        "animate": {
+          "title": "Animar una imagen",
+          "blurb": "Da vida a una foto",
+          "prompt": "Anima esta imagen: [qué debe moverse]"
+        },
+        "photoStyles": {
+          "title": "Estilos de foto",
+          "blurb": "Anime, acuarela, arcilla y más"
+        },
+        "photoToVideo": {
+          "title": "Foto a video",
+          "blurb": "Saludo, zoom, nieve; tú apruebas antes"
+        },
+        "document": {
+          "title": "Documento",
+          "blurb": "Word o PDF, listo para descargar",
+          "prompt": "Escribe un/a [tipo de documento] sobre [tema] que pueda descargar."
+        },
+        "slides": {
+          "title": "Presentación",
+          "blurb": "Diapositivas desde un tema o notas",
+          "prompt": "Crea una presentación sobre [tema] para [público]."
+        },
+        "social": {
+          "title": "Posts para redes",
+          "blurb": "Textos a la medida de cada app",
+          "prompt": "Escribe posts para [Instagram, LinkedIn o X] sobre [tema]."
+        },
+        "story": {
+          "title": "Historia o guion",
+          "blurb": "Ficción corta, guiones, esquemas",
+          "prompt": "Escribe un cuento corto sobre [premisa]."
+        },
+        "homework": {
+          "title": "Ayuda con tareas",
+          "blurb": "Foto a tu duda y aprende paso a paso",
+          "prompt": "Ayúdame a resolver esto paso a paso."
+        },
+        "quiz": {
+          "title": "Hazme un quiz",
+          "blurb": "Preguntas de práctica con puntuación",
+          "prompt": "Hazme un quiz sobre [tema] con 5 preguntas."
+        },
+        "explain": {
+          "title": "Explica fácil",
+          "blurb": "Ideas difíciles en palabras simples",
+          "prompt": "Explica [idea] con palabras simples."
+        },
+        "mealPlan": {
+          "title": "Plan de comidas",
+          "blurb": "Comidas de la semana y lista de compras",
+          "prompt": "Planifica comidas para [número] días para [quién], [dieta], con lista de compras."
+        },
+        "fridge": {
+          "title": "Cocina con mi nevera",
+          "blurb": "De una foto de ingredientes a un plan",
+          "prompt": "Esto es lo que tengo. Planifica comidas con ello."
+        },
+        "trip": {
+          "title": "Planificador de viajes",
+          "blurb": "Un itinerario día a día",
+          "prompt": "Planifica un viaje de [número] días a [lugar] para [quién]."
+        },
+        "email": {
+          "title": "Escribe un correo",
+          "blurb": "Claro, amable y de la longitud justa",
+          "prompt": "Escribe un correo breve y amable para [quién] sobre [asunto]."
+        },
+        "polish": {
+          "title": "Mejora mi redacción",
+          "blurb": "Corrige tono, gramática y fluidez",
+          "prompt": "Mejora la claridad y la fluidez de este texto sin cambiar su significado: [pega tu texto]"
+        },
+        "askDoc": {
+          "title": "Pregunta a un documento",
+          "blurb": "PDF, Word, presentaciones, hojas de cálculo",
+          "prompt": "Resume este archivo y enumera los puntos clave."
+        },
+        "videoFile": {
+          "title": "Entiende un video",
+          "blurb": "Lo que se dice y se ve, por tiempo",
+          "prompt": "¿Qué pasa en este video?"
+        },
+        "transcribe": {
+          "title": "Transcribir audio",
+          "blurb": "Texto con marcas de tiempo",
+          "prompt": "Transcribe esta grabación."
+        },
+        "meetingNotes": {
+          "title": "Notas de reunión",
+          "blurb": "Decisiones y tareas de una grabación",
+          "prompt": "Convierte esta grabación en notas de reunión: un resumen breve, decisiones y tareas con responsables."
+        },
+        "searchEmail": {
+          "title": "Buscar en mi correo",
+          "blurb": "Gmail, al conectar Google",
+          "prompt": "Busca correos sobre [tema] del último mes."
+        },
+        "checkCalendar": {
+          "title": "Revisar mi calendario",
+          "blurb": "Tus eventos de Google Calendar",
+          "prompt": "¿Qué tengo en mi calendario [esta semana]?"
+        },
+        "myGithub": {
+          "title": "Mi GitHub",
+          "blurb": "Al conectar GitHub",
+          "prompt": "Resume los pull requests abiertos en [repositorio]."
+        },
+        "myPortfolio": {
+          "title": "Mi portafolio",
+          "blurb": "Al añadir una dirección de wallet",
+          "prompt": "Muestra mis posiciones en Hyperliquid y los precios de hoy."
+        },
+        "voice": {
+          "title": "Hablar por voz",
+          "blurb": "Habla y escucha la respuesta"
+        },
+        "dailyBrief": {
+          "title": "Resumen diario",
+          "blurb": "Noticias de tus temas cada mañana",
+          "prompt": "Cada mañana a las [hora], envíame las noticias principales sobre [tema]."
+        },
+        "reminder": {
+          "title": "Recordatorios",
+          "blurb": "Una vez o repetidos",
+          "prompt": "Recuérdame [cuándo] que [qué]."
+        },
+        "scheduled": {
+          "title": "Tareas programadas",
+          "blurb": "Consulta y cambia qué se ejecuta y cuándo"
+        },
+        "assistants": {
+          "title": "Asistentes",
+          "blurb": "Tutor, planificador de comidas o el tuyo"
+        },
+        "projects": {
+          "title": "Proyectos",
+          "blurb": "Agrupa chats y archivos"
+        },
+        "library": {
+          "title": "Biblioteca",
+          "blurb": "Todas tus imágenes, videos y documentos"
+        },
+        "connectors": {
+          "title": "Conectores",
+          "blurb": "Google, GitHub, billeteras y más"
+        },
+        "memory": {
+          "title": "Memoria",
+          "blurb": "Lo que recuerda sobre ti"
+        },
+        "temporary": {
+          "title": "Chat temporal",
+          "blurb": "No se guarda nada"
+        },
+        "yourData": {
+          "title": "Tus datos",
+          "blurb": "Exporta o elimina todo"
+        }
+      }
+    },
+    "voice": {
+      "micBlocked": "El acceso al micrófono está bloqueado. Permítelo en los ajustes del navegador para usar el chat de voz.",
+      "noMic": "No se detectó ningún micrófono. Conecta uno e inténtalo de nuevo.",
+      "micBusy": "Otra app está usando tu micrófono. Ciérrala e inténtalo de nuevo.",
+      "startFailed": "No pudimos iniciar el chat de voz. Inténtalo de nuevo.",
+      "transcribeFailed": "No se pudo transcribir. Inténtalo de nuevo.",
+      "network": "Problema de red durante el chat de voz.",
+      "unsupported": "Este navegador no admite el chat de voz."
+    },
+    "adapt": {
+      "untitled": "Agente sin título"
+    },
+    "videoEdit": {
+      "videoModel": "Modelo de video",
+      "promptTooShort": "Describe el video en pocas palabras."
+    },
+    "sandbox": {
+      "minutesUsed_one": "{{shown}} minuto usado hoy",
+      "minutesUsed_other": "{{shown}} minutos usados hoy",
+      "minutesUsedOf_one": "{{shown}} de {{count}} minuto usado hoy",
+      "minutesUsedOf_other": "{{shown}} de {{count}} minutos usados hoy",
+      "running": "{{active}} de {{limit}} en curso",
+      "starting": "Iniciando",
+      "stepOf": "Paso {{step}} de {{total}}",
+      "step": "Paso {{step}}",
+      "stop": {
+        "stopped": "Detenido",
+        "finished": "Terminado",
+        "outOfTime": "Detenido: se agotó el tiempo",
+        "limit": "Detenido: alcanzaste el límite de hoy",
+        "problem": "Detenido por un problema"
+      },
+      "openInLibrary": "Abrir en la biblioteca",
+      "kind": {
+        "document": "Documento",
+        "slides": "Presentación",
+        "sheet": "Hoja de cálculo",
+        "image": "Imagen",
+        "chart": "Gráfico",
+        "audio": "Audio",
+        "video": "Video",
+        "file": "Archivo"
+      }
+    },
+    "money": {
+      "underCredits": "menos de 0.01 créditos",
+      "credits_one": "{{amount}} crédito",
+      "credits_other": "{{amount}} créditos"
+    },
+    "mediaRunner": {
+      "quoteUnavailable": "No se pudo calcular el precio. Inténtalo de nuevo.",
+      "jobFailed": "No se pudo iniciar. Inténtalo de nuevo."
+    },
+    "media": {
+      "aspect": {
+        "square": "Cuadrado",
+        "landscape43": "Horizontal 4:3",
+        "wide": "Panorámico",
+        "portrait34": "Vertical 3:4",
+        "tall": "Alto",
+        "landscape": "Horizontal",
+        "portrait": "Vertical"
+      },
+      "quality": {
+        "draft": "Borrador",
+        "draftHint": "Rápido, unos centavos por imagen",
+        "best": "Máxima calidad",
+        "bestHint": "Más lento, más nítido"
+      },
+      "op": {
+        "imageGenerate": "Imagen",
+        "edit": "Editar",
+        "removeBackground": "Fondo eliminado",
+        "replaceBackground": "Fondo nuevo",
+        "upscale": "Ampliada",
+        "restore": "Rostro restaurado",
+        "colorize": "Colorizada",
+        "restyle": "Estilo cambiado",
+        "videoGenerate": "Video",
+        "trim": "Recortado",
+        "captions": "Subtítulos",
+        "addAudio": "Sonido añadido",
+        "speech": "Voz",
+        "music": "Música",
+        "podcast": "Pódcast",
+        "media": "Multimedia"
+      },
+      "error": {
+        "providerFailed": "El servicio no pudo crearlo esta vez. Inténtalo de nuevo.",
+        "timeout": "Tardó demasiado y se detuvo. Inténtalo de nuevo.",
+        "refused": "No se puede crear con esa descripción. Prueba a cambiarla.",
+        "notAvailable": "Aún no está disponible para esta imagen. No se hizo ningún cargo.",
+        "inputTooLarge": "El archivo es demasiado grande para esto.",
+        "cancelled": "Cancelado."
+      },
+      "status": {
+        "quoted": "Esperando tu aprobación",
+        "queued": "En espera de iniciar",
+        "runningProgress": "Trabajando… {{progress}}%",
+        "running": "Trabajando…",
+        "done": "Listo",
+        "cancelled": "Cancelado",
+        "failed": "No funcionó esta vez. Inténtalo de nuevo."
+      },
+      "free": "Gratis"
+    },
+    "panel": {
+      "verdict": {
+        "true": "Verdadero",
+        "false": "Falso",
+        "partlyTrue": "Parcialmente cierto",
+        "unclear": "No está claro"
+      },
+      "diagramDropped": "No se pudo dibujar este diagrama. Vuelve a preguntar para obtenerlo como lista de pasos.",
+      "verdictDropped": "No se pudo mostrar esta verificación. Vuelve a preguntar para obtener el veredicto y sus fuentes.",
+      "yes": "Sí",
+      "no": "No"
+    },
+    "rooms": {
+      "everyone": "Todos en la sala",
+      "sendFailed": "No se envió."
+    },
+    "sheetsApi": {
+      "meetingNotes": "Notas de la reunión",
+      "uploadFailed": "La grabación no se subió. Inténtalo de nuevo.",
+      "stopped": "Detenido.",
+      "fileSlow": "La grabación tarda mucho en leerse. Inténtalo de nuevo en unos minutos.",
+      "fileFailed": "No se pudo leer esta grabación. Prueba con otro archivo.",
+      "runFailed": "No se pudieron iniciar las notas. Inténtalo de nuevo."
+    },
+    "sheets": {
+      "format": {
+        "general": "Automático",
+        "number": "Número (1,234.56)",
+        "integer": "Número entero",
+        "percent": "Porcentaje",
+        "date": "Fecha",
+        "datetime": "Fecha y hora",
+        "text": "Texto sin formato",
+        "currency": "Moneda ({{code}})"
+      },
+      "chartType": {
+        "bar": "Barras",
+        "column": "Columnas",
+        "line": "Líneas",
+        "area": "Área",
+        "pie": "Circular",
+        "doughnut": "Anillo",
+        "scatter": "Dispersión",
+        "stackedColumn": "Columnas apiladas",
+        "stackedBar": "Barras apiladas"
+      },
+      "seriesN": "Serie {{number}}",
+      "rowN": "Fila {{number}}"
+    }
+  },
+  "projectFiles": {
+    "count_one": "{{count}} archivo del proyecto",
+    "count_other": "{{count}} archivos del proyecto",
+    "hint": "Todos los chats de este proyecto leen estos archivos."
+  },
+  "matureToggle": {
+    "label": "Adultos",
+    "proOnly": "Incluido en el plan Pro"
+  },
+  "office": {
+    "sheet": {
+      "title": "Hojas",
+      "loadFailed": "No se pudo cargar esta hoja. Inténtalo de nuevo.",
+      "fileUnavailable": "Este archivo no está disponible ahora. Inténtalo en un momento.",
+      "opening": "Abriendo la hoja…",
+      "cellContents": "Contenido de la celda",
+      "tabs": "Pestañas"
+    },
+    "askAgent": {
+      "title": "Pide al agente que atienda los comentarios",
+      "intro": "Este mensaje se envía al agente en un chat nuevo. Leerá los comentarios, hará los cambios y te dará una versión nueva para revisar. Aquí no cambia nada hasta que la abras y la guardes.",
+      "messageLabel": "Mensaje para el agente",
+      "open": "Abrir en Agentic Chat",
+      "copy": "Copiar mensaje",
+      "copied": "Copiado.",
+      "opened": "Se abrió un chat nuevo con esto en el cuadro de mensaje. Revísalo y envíalo.",
+      "openedCopied": "Se abrió un chat nuevo. Pega ahí el mensaje copiado y envíalo.",
+      "copyFailed": "No se pudo copiar. Selecciona el texto y cópialo tú."
+    },
+    "commentsPanel": {
+      "block": {
+        "thisOne": "este bloque",
+        "pick": "Elige un bloque para comentarlo.",
+        "onlyThis": "Solo este bloque",
+        "noneHere": "Aún no hay comentarios en este bloque.",
+        "removed": "Un bloque que se eliminó"
+      },
+      "slide": {
+        "thisOne": "esta diapositiva",
+        "pick": "Elige una diapositiva para comentarla.",
+        "onlyThis": "Solo esta diapositiva",
+        "noneHere": "Aún no hay comentarios en esta diapositiva.",
+        "removed": "Una diapositiva que se eliminó"
+      },
+      "error": {
+        "load": "No se pudieron cargar los comentarios.",
+        "notYours": "Solo quien escribió ese comentario puede hacerlo.",
+        "add": "No se pudo añadir el comentario. Inténtalo de nuevo.",
+        "resolve": "No se pudo resolver. Inténtalo de nuevo.",
+        "reopen": "No se pudo reabrir. Inténtalo de nuevo.",
+        "delete": "No se pudo eliminar. Inténtalo de nuevo."
+      },
+      "someone": "Alguien",
+      "you": "Tú",
+      "deleteComment": "Eliminar comentario",
+      "send": "Enviar",
+      "on": "En:",
+      "addComment": "Añadir un comentario",
+      "showResolved": "Mostrar resueltos ({{n}})",
+      "loading": "Cargando…",
+      "none": "Aún no hay comentarios.",
+      "reply": "Responder",
+      "resolve": "Resolver",
+      "reopen": "Reabrir",
+      "askAgent": "Pide al agente que atienda los comentarios"
+    },
+    "docBlock": {
+      "type": {
+        "paragraph": "Texto",
+        "heading": "Encabezado",
+        "bullets": "Lista con viñetas",
+        "numbers": "Lista numerada",
+        "quote": "Cita",
+        "table": "Tabla",
+        "image": "Imagen",
+        "pageBreak": "Salto de página"
+      },
+      "chartSource": "Fuente: {{source}}",
+      "bold": "Negrita",
+      "italic": "Cursiva",
+      "link": "Enlace",
+      "linkAddress": "Dirección del enlace",
+      "addLink": "Añadir",
+      "selectBlock": "Seleccionar {{block}} {{n}}",
+      "blockFallback": "bloque",
+      "changeTo": "Cambiar a",
+      "changeToOption": "Cambiar a…",
+      "headingSize": "Tamaño del título",
+      "headingLarge": "Grande",
+      "headingMedium": "Mediano",
+      "headingSmall": "Pequeño",
+      "commentsCount": "Comentarios ({{n}})",
+      "comment": "Comentar",
+      "moveUp": "Subir",
+      "moveDown": "Bajar",
+      "addBelow": "Añadir debajo",
+      "addBelowOption": "Añadir debajo…",
+      "deleteBlock": "Eliminar bloque",
+      "openComments_one": "{{count}} comentario abierto",
+      "openComments_other": "{{count}} comentarios abiertos",
+      "headingText": "Texto del título",
+      "writeSomething": "Escribe algo",
+      "noPicture": "Aún no hay imagen",
+      "changePicture": "Cambiar imagen",
+      "pickPicture": "Elegir imagen",
+      "captionOptional": "Pie de imagen (opcional)",
+      "caption": "Pie de imagen",
+      "listItem": "Elemento de lista",
+      "itemN": "Elemento {{n}}",
+      "removeColumn": "Quitar columna {{n}}",
+      "headerN": "Encabezado {{n}}",
+      "cellN": "Fila {{row}}, columna {{col}}",
+      "removeRow": "Quitar fila {{n}}",
+      "addRow": "Fila",
+      "addColumn": "Columna",
+      "headerRow": "Fila de encabezado"
+    },
+    "docs": {
+      "rewriteNeedsSave": "Los bloques nuevos o vacíos no se pueden reescribir hasta que se guarden.",
+      "rewriteChangedSinceSave": "Has cambiado algunos desde tu último guardado. La reescritura parte del texto guardado; si la conservas, reemplaza tus cambios.",
+      "rewriteFailed": "La reescritura no funcionó esta vez. Inténtalo de nuevo.",
+      "titleLabel": "Título del documento",
+      "rewriteCount_one": "Reescribir ({{count}})",
+      "rewriteCount_other": "Reescribir ({{count}})",
+      "rewrite": "Reescribir",
+      "subtitle": "Subtítulo",
+      "emptyEditable": "Este documento está vacío. Añade un bloque para empezar.",
+      "addLabel": "Añadir:",
+      "downloadsLastSaved": "Las descargas son de la última versión guardada.",
+      "comments": "Comentarios",
+      "saveFirstToComment": "Guarda primero para comentar un bloque nuevo.",
+      "rewriteWithAi": "Reescribir con IA",
+      "title": "Documentos",
+      "empty": "Este documento está vacío."
+    },
+    "common": {
+      "openInSheets": "Abrir en Hojas",
+      "openInSlides": "Abrir en Presentaciones",
+      "olderVersion": "Estás viendo la versión {{version}}. Hay una más reciente (versión {{newer}}).",
+      "openNewest": "Abrir la más reciente",
+      "loading": "Cargando…",
+      "cancel": "Cancelar",
+      "tryAgain": "Reintentar",
+      "openInDocs": "Abrir en Documentos"
+    },
+    "viewer": {
+      "versions": "Versiones",
+      "untitled": "Sin título",
+      "viewOnly": "Solo lectura",
+      "askForChanges": "Pedir cambios"
+    },
+    "editorChrome": {
+      "saving": "Guardando…",
+      "unsaved": "Cambios sin guardar (en este dispositivo)",
+      "allSaved": "Todos los cambios guardados",
+      "untitled": "Sin título",
+      "commentsCount": "Comentarios ({{n}})",
+      "comments": "Comentarios",
+      "versions": "Versiones",
+      "saveTitle": "Guardar una versión nueva (Ctrl+S)",
+      "save": "Guardar",
+      "conflict": {
+        "presentationVersion": "Esta presentación cambió desde que la abriste (ahora es la versión {{version}}). Tus cambios siguen aquí.",
+        "presentation": "Esta presentación cambió desde que la abriste. Tus cambios siguen aquí.",
+        "documentVersion": "Este documento cambió desde que lo abriste (ahora es la versión {{version}}). Tus cambios siguen aquí.",
+        "document": "Este documento cambió desde que lo abriste. Tus cambios siguen aquí."
+      },
+      "reloadLatest": "Cargar la más reciente",
+      "saveAsCopy": "Guardar la mía como copia nueva",
+      "draftRestored": "Recuperamos los cambios que no habías guardado.",
+      "discardDraft": "Descartarlos",
+      "newerVersion": "Estás viendo la versión {{current}}. Hay una más reciente (versión {{newer}}).",
+      "openNewest": "Abrir la más reciente",
+      "close": "Cerrar",
+      "opening": "Abriendo…",
+      "tryAgain": "Reintentar",
+      "wrongKind": "Este archivo se abre en otro editor."
+    },
+    "notes": {
+      "cantRecord": "Este navegador no puede grabar. Graba en tu teléfono o computadora y sube el archivo.",
+      "micUnavailable": "El micrófono no está disponible. Permite el acceso al micrófono para este sitio e inténtalo de nuevo.",
+      "sizeLimit": "La grabación alcanzó el límite de tamaño y se detuvo.",
+      "nothingRecorded": "No se grabó nada. Revisa el micrófono e inténtalo de nuevo.",
+      "timeLimit": "La grabación llegó a dos horas y se detuvo.",
+      "reminder": "Avisa a todos en la reunión de que vas a grabar antes de empezar.",
+      "recording": "Grabando",
+      "stop": "Detener grabación",
+      "waitingForMic": "Esperando el micrófono…",
+      "start": "Iniciar grabación"
+    },
+    "notesScreen": {
+      "stage": {
+        "uploading": "Subiendo la grabación…",
+        "reading": "Leyendo la grabación…",
+        "starting": "Preparando tus notas…"
+      },
+      "pickRecording": "Elige una grabación de audio o vídeo (MP3, M4A, WAV, OGG, WebM, MP4 o MOV).",
+      "startFailed": "No se pudieron iniciar las notas. Inténtalo de nuevo.",
+      "title": "Notas de reunión",
+      "subtitle": "Graba una reunión o sube una grabación. Recibirás un resumen, decisiones, tareas con responsables y fechas, y preguntas pendientes.",
+      "newNotes": "Nuevas notas de reunión",
+      "recordHere": "Grabar aquí",
+      "orUpload": "O sube una grabación",
+      "chooseFile": "Elegir un archivo",
+      "sizeLimits": "Audio de hasta 25 MB, vídeo de hasta 100 MB.",
+      "fileSizeMb": "{{size}} MB",
+      "removeRecording": "Quitar esta grabación",
+      "titleOptional": "Título (opcional)",
+      "titlePlaceholder": "Reunión semanal del equipo",
+      "attendeesOptional": "Quiénes asistieron (opcional)",
+      "attendeesPlaceholder": "Asha, Ben, Carlos",
+      "longRecordingPrice": "En grabaciones de más de 20 minutos verás el precio antes de que se cobre nada.",
+      "make": "Crear notas de reunión",
+      "earlierNotesLabel": "Notas de reuniones anteriores",
+      "earlierNotes": "Notas anteriores",
+      "loading": "Cargando…",
+      "loadFailed": "No se pudieron cargar tus notas anteriores. Recarga la página para intentarlo de nuevo.",
+      "empty": "Aún no hay notas de reunión."
+    },
+    "openAsSheet": {
+      "failed": "No se pudo abrir este archivo como hoja. Inténtalo de nuevo.",
+      "label": "Abrir {{name}} en Hojas"
+    },
+    "picturePicker": {
+      "loadFailed": "No se pudieron cargar tus imágenes. Inténtalo de nuevo.",
+      "loadMoreFailed": "No se pudo cargar más. Inténtalo de nuevo.",
+      "title": "Elige una imagen",
+      "empty": "Aún no hay imágenes en tu biblioteca. Crea o sube una primero en Agentic Chat.",
+      "use": "Usar {{name}}",
+      "loadMore": "Cargar más"
+    },
+    "present": {
+      "presenting": "Presentando",
+      "previous": "Diapositiva anterior",
+      "next": "Diapositiva siguiente",
+      "stop": "Dejar de presentar"
+    },
+    "slides": {
+      "slideOf": "Diapositiva {{number}} de {{total}}",
+      "speakerNotes": "Notas del orador",
+      "slideN": "Diapositiva {{number}}",
+      "present": "Presentar",
+      "title": "Diapositivas",
+      "slideNTitled": "Diapositiva {{number}}: {{title}}",
+      "slidePreview": "Vista previa de la diapositiva {{number}}"
+    },
+    "rewritePanel": {
+      "preset": {
+        "shorter": "Más corto",
+        "longer": "Más largo",
+        "simpler": "Más simple",
+        "formal": "Más formal",
+        "grammar": "Corregir gramática"
+      },
+      "noChange": "La reescritura no cambió nada que se pueda usar.",
+      "before": "Antes",
+      "after": "Después",
+      "keep": "Conservar",
+      "discard": "Descartar",
+      "keepHint": "Conservar lo pone en tu borrador. Guarda para crear una versión nueva.",
+      "intro": {
+        "slide_one": "Reescribir la diapositiva seleccionada:",
+        "slide_other": "Reescribir {{count}} diapositivas seleccionadas:",
+        "slideNone": "Selecciona diapositivas para reescribirlas.",
+        "block_one": "Reescribir el bloque seleccionado:",
+        "block_other": "Reescribir {{count}} bloques seleccionados:",
+        "blockNone": "Selecciona bloques para reescribirlos."
+      },
+      "translate": "Traducir",
+      "intoLanguage": "¿A qué idioma?",
+      "language": "Idioma",
+      "ownPlaceholder": "O indica cómo, p. ej. «hazlo más cercano»",
+      "ownInstruction": "Tu propia instrucción",
+      "rewrite": "Reescribir",
+      "rewriting": "Reescribiendo…",
+      "creditsHint": "Reescribir usa los créditos de IA de tu plan."
+    },
+    "charts": {
+      "badRange": "Escribe un rango como A1:C10.",
+      "scatterNeedsX": "Un gráfico de dispersión también necesita números en la primera columna. Prueba con uno de barras o de líneas.",
+      "noNumbersInRange": "Ese rango aún no tiene números que dibujar.",
+      "title": "Gráficos",
+      "limit_one": "Hasta {{count}} gráfico",
+      "limit_other": "Hasta {{count}} gráficos",
+      "addChart": "Añadir gráfico",
+      "type": "Tipo",
+      "cells": "Celdas",
+      "titleOptional": "Título (opcional)",
+      "add": "Añadir",
+      "empty": "Selecciona celdas con números y luego añade un gráfico.",
+      "chart": "Gráfico",
+      "remove": "Eliminar gráfico {{name}}",
+      "noNumbersIn": "Aún no hay números en {{range}}."
+    },
+    "sheetEditor": {
+      "format": {
+        "general": "Automático",
+        "number": "Número (1,234.56)",
+        "integer": "Número entero",
+        "percent": "Porcentaje",
+        "date": "Fecha",
+        "datetime": "Fecha y hora",
+        "text": "Texto sin formato",
+        "currency": "Moneda ({{code}})"
+      },
+      "loadFailed": "No se pudo cargar esta hoja. Inténtalo de nuevo.",
+      "draftNotKept": "Tus cambios están en pantalla, pero no se pudieron conservar en este navegador. Guarda pronto.",
+      "cellTooLong": "Una celda admite hasta {{max}} caracteres.",
+      "tooManyCells": "Una hoja admite hasta {{max}} celdas con contenido.",
+      "savedAsVersion": "Guardado como versión {{version}}.",
+      "savedDot": "Guardado.",
+      "saveFailed": "La hoja no se guardó. Inténtalo de nuevo.",
+      "fileUnavailable": "Este archivo no está disponible ahora. Inténtalo en un momento.",
+      "tryAgain": "Reintentar",
+      "opening": "Abriendo la hoja…",
+      "saving": "Guardando…",
+      "updatingResults": "Actualizando resultados…",
+      "unsaved": "Cambios sin guardar",
+      "saved": "Guardado",
+      "save": "Guardar",
+      "downloadsSaved": "Descarga la última versión guardada",
+      "draftRestored": "Se han recuperado tus cambios sin guardar de antes.",
+      "discardDraft": "Descartarlos",
+      "conflictVersion": "Esta hoja cambió desde que la abriste (ahora está en la versión {{version}}).",
+      "conflict": "Esta hoja cambió desde que la abriste.",
+      "openNewest": "Abrir la versión más reciente",
+      "saveAnyway": "Guardar la mía como la más reciente",
+      "computeBusy": "Los resultados se actualizarán en un momento.",
+      "computeFailed": "No se pudieron actualizar los resultados. Se actualizarán al guardar.",
+      "tools": "Herramientas de la hoja",
+      "formatLabel": "Formato",
+      "tooManyToFormat": "Elige menos celdas para dar formato a la vez.",
+      "sortAscTitle": "Ordenar por la columna {{col}}, de menor a mayor",
+      "sortAsc": "Ordenar A–Z",
+      "sortDescTitle": "De mayor a menor",
+      "sortDesc": "Ordenar Z–A",
+      "unfreeze": "Movilizar primera fila",
+      "freeze": "Inmovilizar primera fila",
+      "cellContents": "Contenido de la celda",
+      "cellPlaceholder": "Escribe un valor o = para una fórmula",
+      "tabs": "Pestañas",
+      "addATab": "Añadir una pestaña",
+      "addTab": "Añadir pestaña"
+    },
+    "slidesEditor": {
+      "layout": {
+        "title": "Título",
+        "section": "Sección",
+        "bullets": "Viñetas",
+        "twoColumn": "Dos columnas",
+        "image": "Imagen",
+        "quote": "Cita"
+      },
+      "aspect": {
+        "wide": "Panorámico (16:9)",
+        "square": "Cuadrado (1:1)",
+        "portrait": "Vertical (4:5)"
+      },
+      "theme": {
+        "light": "Tema claro",
+        "dark": "Tema oscuro",
+        "brand": "Tema de marca"
+      },
+      "onePointPerLine": "Un punto por línea",
+      "slideN": "Diapositiva {{n}}",
+      "slideNamed": "Diapositiva {{n}}: {{name}}",
+      "rewriteSaveFirst": "Guarda primero para reescribir una diapositiva nueva.",
+      "rewriteNoNotes": "Esta diapositiva aún no tiene notas del orador guardadas.",
+      "rewriteChanged": "Has cambiado esta diapositiva desde el último guardado. La reescritura parte de la versión guardada; si la conservas, se reemplazan tus cambios.",
+      "rewriteFailed": "La reescritura no funcionó esta vez. Inténtalo de nuevo.",
+      "slides": "Diapositivas",
+      "openComments_one": "{{count}} comentario abierto",
+      "openComments_other": "{{count}} comentarios abiertos",
+      "openInSheets": "Abrir en Hojas",
+      "openInDocs": "Abrir en Documentos",
+      "presentationTitle": "Título de la presentación",
+      "slideShape": "Forma de la diapositiva",
+      "themeLabel": "Tema",
+      "customColours": "Colores personalizados",
+      "themeNamed": "Tema {{name}}",
+      "rewrite": "Reescribir",
+      "present": "Presentar",
+      "addSlide": "Añadir diapositiva",
+      "slideOf": "Diapositiva {{n}} de {{total}}",
+      "layoutLabel": "Diseño",
+      "moveUp": "Subir diapositiva",
+      "moveDown": "Bajar diapositiva",
+      "addAfter": "Añadir diapositiva después de esta",
+      "duplicate": "Duplicar diapositiva",
+      "commentsOnSlide": "Comentarios en esta diapositiva",
+      "delete": "Eliminar diapositiva",
+      "slidePreview": "Vista previa de la diapositiva {{n}}",
+      "quoteWho": "Quién lo dijo (o la cita, si no hay líneas debajo)",
+      "titleOptional": "Título (opcional)",
+      "title": "Título",
+      "slideTitle": "Título de la diapositiva",
+      "points": "Puntos",
+      "subtitleLines": "Líneas de subtítulo (opcional)",
+      "leftColumn": "Columna izquierda",
+      "rightColumn": "Columna derecha",
+      "pictureBeside": "Imagen junto a los puntos (opcional)",
+      "changePicture": "Cambiar imagen",
+      "pickPicture": "Elegir una imagen",
+      "removePicture": "Quitar imagen",
+      "speakerNotes": "Notas del orador",
+      "notesPlaceholder": "Qué decir en esta diapositiva (solo tú lo ves)",
+      "downloadsSaved": "Las descargas son de la última versión guardada.",
+      "comments": "Comentarios",
+      "commentSaveFirst": "Guarda primero para comentar en una diapositiva nueva.",
+      "versions": "Versiones",
+      "rewriteWithAi": "Reescribir con IA",
+      "whatToRewrite": "Qué reescribir",
+      "partSlide": "La diapositiva",
+      "partNotes": "Sus notas del orador"
+    },
+    "versions": {
+      "cantShow": "No se puede mostrar esta versión.",
+      "loadFailed": "No se pudo cargar esta versión.",
+      "loading": "Cargando versiones…",
+      "versionN": "Versión {{version}}",
+      "open": "Abrir",
+      "edited": "Editada",
+      "byAgent": "Del agente",
+      "restoreConfirmDirty": "Se descartarán tus cambios sin guardar. Se creará una versión nueva copiada de la versión {{version}}.",
+      "restoreConfirm": "Se creará una versión nueva copiada de la versión {{version}}.",
+      "restore": "Restaurar",
+      "restoreThis": "Restaurar esta versión",
+      "openIt": "Abrirla"
+    },
+    "askChanges": {
+      "introSlides": "Indica qué cambiar en esta presentación.",
+      "introSheet": "Indica qué cambiar en esta hoja de cálculo.",
+      "introDocument": "Indica qué cambiar en este documento.",
+      "opensNewChat": "Se abre un chat nuevo con tu solicitud lista para enviar.",
+      "opensMadeInChat": "Se abre el chat donde se creó, con tu solicitud lista para enviar.",
+      "outcome": "El agente hace el cambio y guarda una versión nueva; esta se queda en Versiones.",
+      "placeholderSlides": "Por ejemplo: acorta el título de la diapositiva 3 y añade un gráfico de ingresos por región",
+      "placeholderSheet": "Por ejemplo: añade una columna con el crecimiento respecto al mes pasado",
+      "placeholderDocument": "Por ejemplo: acorta el resumen y añade una sección sobre riesgos",
+      "inputLabel": "Qué debe cambiar",
+      "openInChat": "Abrir en el chat",
+      "opened": "El chat se abrió con tu solicitud en el cuadro de mensaje. Revísala y envíala.",
+      "copied": "El chat se abrió. Pega ahí tu solicitud (ya está copiada) y envíala.",
+      "failed": "No se pudo pasar la solicitud. Cópiala del cuadro y pégala en el chat."
+    },
+    "docModel": {
+      "problem": {
+        "noTitle": "Ponle un título al documento.",
+        "titleTooLong": "El título es demasiado largo.",
+        "tooManyBlocks": "Un documento puede tener como máximo {{n}} bloques.",
+        "blockTooLong": "Este bloque es demasiado largo.",
+        "tooManyRows": "Una tabla puede tener como máximo {{n}} filas."
+      },
+      "rewrite": {
+        "pickBlocks": "Elige qué reescribir.",
+        "tooMany": "Elige como máximo {{n}} partes a la vez.",
+        "pickPreset": "Elige una forma de reescribirlo.",
+        "whichLanguage": "¿Qué idioma?",
+        "languageTooLong": "Escribe solo el idioma.",
+        "noInstruction": "Indica cómo reescribirlo.",
+        "instructionTooLong": "La instrucción debe tener menos de {{n}} caracteres."
+      }
+    },
+    "document": {
+      "notEditable": "Este archivo no se puede abrir en el editor.",
+      "unavailable": "Este documento no está disponible. Puede que se haya eliminado.",
+      "loadFailed": "No se pudo cargar este documento. Inténtalo de nuevo.",
+      "saveFailed": "No se pudo guardar. Inténtalo de nuevo.",
+      "savedDropped_one": "Guardado. Se omitió una parte vacía.",
+      "savedDropped_other": "Guardado. Se omitieron {{count}} partes vacías.",
+      "saved": "Guardado.",
+      "invalidPart": "Una parte no se puede guardar. Revisa la parte resaltada e inténtalo de nuevo.",
+      "saveFailedKept": "No se pudo guardar. Tus cambios se conservan aquí; inténtalo de nuevo.",
+      "noNewest": "No se encontró la versión más reciente. Recarga la página.",
+      "restored": "Versión {{version}} restaurada como versión nueva.",
+      "restoreFailed": "No se pudo restaurar esa versión. Inténtalo de nuevo."
+    }
+  },
+  "media": {
+    "jobs": {
+      "progress": "Progreso",
+      "empty": "Nada en curso.",
+      "label": "Tus trabajos",
+      "stop": "Detener",
+      "open": "Abrir"
+    },
+    "library": {
+      "recent": "Recientes",
+      "loading": "Cargando…",
+      "empty": "Aún no hay nada aquí."
+    },
+    "price": {
+      "title": "Consulta el precio",
+      "thisCosts": "Esto cuesta",
+      "smallAmount": "una cantidad pequeña",
+      "atMost": "(máximo {{price}})",
+      "note": "No se cobra nada hasta que confirmes. Se suma a tu uso.",
+      "confirm": "Confirmar",
+      "cancel": "Cancelar"
+    },
+    "nav": {
+      "image": "Imágenes",
+      "video": "Vídeo",
+      "audio": "Audio",
+      "label": "Estudios",
+      "classic": "Estudio clásico"
+    }
+  },
+  "plan": {
+    "check": {
+      "title": "No pudimos comprobar tu plan",
+      "body": "Suele ser un problema breve de conexión. Seguiremos intentándolo.",
+      "retry": "Reintentar"
+    },
+    "upgrade": {
+      "guest": {
+        "body": "Entra para seguir. Es gratis.",
+        "creditsUsed": "Has usado los créditos gratis de hoy",
+        "needsAccount": "Necesitas una cuenta para esto"
+      },
+      "allowance": {
+        "includes_one": "El plan Free incluye {{count}} ejecución al día.",
+        "includes_other": "El plan Free incluye {{count}} ejecuciones al día.",
+        "includesSome": "El plan Free incluye un número de ejecuciones al día.",
+        "used": "Has usado {{used}} de {{limit}} hoy.",
+        "moreAt": "Más {{reset}}.",
+        "moreTomorrow": "Más mañana.",
+        "proNoLimit": "Pro no tiene límite diario de ejecuciones.",
+        "title": "Has usado las ejecuciones gratis de hoy"
+      },
+      "pro": {
+        "toolTitle": "{{tool}} requiere el plan Pro",
+        "title": "Esto requiere el plan Pro",
+        "body": "Pásate a Pro para usarlo, junto con todas las demás herramientas y modelos de aquí."
+      },
+      "soon": {
+        "title": "Próximamente",
+        "body": "Este Soul aún no está disponible para chatear. Explora los que ya están activos o vuelve más tarde."
+      },
+      "locked": {
+        "titleUpgrade": "Este Soul requiere mejorar tu plan",
+        "titleAccount": "Este Soul requiere una cuenta",
+        "bodyUpgrade": "Sam, Atlas y Zoe tienen una vista previa gratis de 3 chats. Mejora tu plan para hablar con los demás y enviar imágenes.",
+        "bodyAccount": "Entra para hablar. Si ya tienes créditos, este Soul se abre para ti."
+      },
+      "trial": {
+        "picturesUpgrade": "Las imágenes requieren mejorar tu plan",
+        "picturesAccount": "Las imágenes requieren una cuenta",
+        "usedTitle": "Has usado tus 3 chats gratis con Souls",
+        "picturesBodyUpgrade": "La vista previa gratis es solo de texto. Mejora tu plan para enviar y recibir imágenes y hablar con todos los Souls.",
+        "picturesBodyAccount": "Entra para enviar imágenes. Si ya tienes créditos, funcionan aquí.",
+        "usedBodyUpgrade": "Mejora tu plan para seguir hablando con todos los Souls, con imágenes.",
+        "usedBodyAccount": "Entra para seguir hablando. Si ya tienes créditos, continúas desde aquí."
+      },
+      "noCredits": {
+        "title": "Te has quedado sin créditos",
+        "body": "Recarga o mejora tu plan para seguir."
+      }
+    },
+    "actions": {
+      "notNow": "Ahora no",
+      "browseSouls": "Explorar Souls",
+      "seePlansAndPrices": "Ver planes y precios",
+      "signIn": "Entrar",
+      "seePlans": "Ver planes"
+    }
+  },
+  "rooms": {
+    "board": {
+      "status": {
+        "open": "Abierta",
+        "claimed": "Reclamada",
+        "inProgress": "En curso",
+        "blocked": "Bloqueada",
+        "done": "Hecha",
+        "cancelled": "Cancelada"
+      },
+      "errors": {
+        "save": "No se pudo guardar el cambio.",
+        "delete": "No se pudo eliminar la tarea.",
+        "add": "No se pudo añadir la tarea."
+      },
+      "title": "Tablero",
+      "addPlaceholder": "Añade una tarea",
+      "newTask": "Nueva tarea",
+      "add": "Añadir",
+      "loading": "Cargando el tablero…",
+      "empty": "Aún no hay tareas. Pídele a HeyOpen algo más grande y lo planificará aquí, o añade una tú.",
+      "assigneeLabel": "Responsable de la tarea {{number}}",
+      "unassigned": "Sin asignar",
+      "statusLabel": "Estado de la tarea {{number}}",
+      "openThreadLabel": "Abrir el hilo de la tarea {{number}}",
+      "openThread": "Abrir su hilo",
+      "deleteLabel": "Eliminar la tarea {{number}}"
+    },
+    "members": {
+      "replyMode": {
+        "mentions": "Al mencionarlo",
+        "all": "Cada mensaje",
+        "owner": "Solo mis mensajes"
+      },
+      "errors": {
+        "generic": "No funcionó. Inténtalo de nuevo."
+      },
+      "title": "Miembros",
+      "lead": "Líder",
+      "remove": "Quitar a {{name}}",
+      "replies": "Respuestas",
+      "repliesLabel": "Cuando {{name}} responde",
+      "model": "Modelo",
+      "modelLabel": "Modelo de {{name}}",
+      "automatic": "Automático",
+      "currentModel": "Modelo actual",
+      "added": "Añadido",
+      "noAssistants": "Aún no has creado ningún asistente.",
+      "full": "Hasta {{max}} agentes además de HeyOpen",
+      "add": "Añadir un agente"
+    },
+    "roles": "Roles",
+    "loading": "Cargando…",
+    "yourAssistants": "Tus asistentes",
+    "messages": {
+      "attachedImage": "Imagen adjunta",
+      "file": "Archivo",
+      "notice": "Aviso",
+      "you": "Tú",
+      "agent": "Agente",
+      "sharedRequest": "Solicitud para cualquiera del equipo",
+      "takenBy": "asumida por @{{handle}}",
+      "pinned": "Fijado",
+      "edited": "(editado)",
+      "discard": "Descartar",
+      "replyInThread": "Responder en el hilo",
+      "unpin": "Desfijar",
+      "pin": "Fijar",
+      "working": "Agentes trabajando",
+      "queued": "Esperando su turno",
+      "thinking": "Pensando",
+      "showEarlier": "Mostrar mensajes anteriores",
+      "listLabel": "Mensajes",
+      "jumpNew_one": "{{count}} nuevo — ir al último",
+      "jumpNew_other": "{{count}} nuevos — ir al último",
+      "jumpLatest": "Ir al último",
+      "sendingImage": "Imagen enviándose"
+    },
+    "anyone": "Cualquiera",
+    "thread": {
+      "replyCount_one": "{{count}} respuesta",
+      "replyCount_other": "{{count}} respuestas",
+      "title": "Hilo",
+      "repliesLabel": "Respuestas",
+      "placeholder": "Responde en el hilo…"
+    },
+    "newRoomDialog": {
+      "errors": {
+        "noTitle": "Ponle un título al chat de equipo.",
+        "create": "No se pudo crear el chat de equipo."
+      },
+      "titleLabel": "Título",
+      "titlePlaceholder": "Lanzamiento de una marca de café",
+      "lead": "<name>HeyOpen</name><note>lidera cada chat de equipo: planifica los trabajos grandes y los reparte</note>",
+      "picked": "{{picked}} de {{max}} agentes elegidos. Puedes añadir o quitar agentes más tarde.",
+      "create": "Crear"
+    },
+    "newRoom": "Nuevo chat de equipo",
+    "composer": {
+      "tooLong": "Escribe un mensaje de menos de {{max}} caracteres.",
+      "tooManyFiles": "Adjunta hasta {{max}} a la vez.",
+      "attachFailed": "No se pudo adjuntar {{name}}.",
+      "mentionList": "Mencionar a alguien",
+      "removeFile": "Quitar {{name}}",
+      "placeholder": "Escribe al equipo: usa @ para mencionar a un agente",
+      "inputLabel": "Mensaje",
+      "attach": "Adjuntar imágenes o archivos",
+      "anyoneHint": "Pregunta a todo el equipo: responde el primer agente que lo tome y los demás callan",
+      "stopping": "Deteniendo al equipo",
+      "stop": "Detener al equipo",
+      "stopHint": "Detén a todos los agentes que trabajan en esto",
+      "send": "Enviar"
+    },
+    "gate": {
+      "signInTitle": "Entra para continuar",
+      "signIn": "Entrar",
+      "checking": "Comprobando tu plan…",
+      "proTitle": "Los chats de equipo son una función Pro",
+      "viewPlans": "Ver planes"
+    },
+    "errors": {
+      "decision": "No se pudo registrar tu decisión.",
+      "loadMessages": "No se pudieron cargar los mensajes.",
+      "openRoom": "No se pudo abrir este chat de equipo.",
+      "send": "No se envió.",
+      "stop": "No se pudo detener al equipo.",
+      "loadOlder": "No se pudieron cargar los mensajes anteriores.",
+      "openThread": "No se pudo abrir el hilo.",
+      "pin": "No se pudo cambiar el anclaje.",
+      "deleteMessage": "No se pudo eliminar el mensaje.",
+      "saveChange": "No se pudo guardar el cambio."
+    },
+    "live": {
+      "anAgent": "Un agente",
+      "announce": "{{who}}: {{text}}"
+    },
+    "gone": {
+      "title": "Este chat de equipo ya no existe",
+      "back": "Volver a Agentic Chat"
+    },
+    "header": {
+      "fallbackTitle": "Chat de equipo",
+      "agentCount_one": "{{count}} agente",
+      "agentCount_other": "{{count}} agentes",
+      "signInAgain": "Vuelve a entrar para ver mensajes nuevos",
+      "reconnecting": "Reconectando…",
+      "pinnedMessages": "Mensajes anclados",
+      "pinnedMessage": "Mensaje anclado"
+    },
+    "dismiss": "Descartar",
+    "empty": {
+      "title": "Tu equipo está aquí",
+      "write": "<b>Solo escribe</b> y HeyOpen, el líder, responde, o planifica un trabajo grande y lo reparte en el tablero.",
+      "mentionExample": "<b>Escribe @</b> para preguntar a un agente (como @{{handle}}), o <b>@all</b> para preguntar a todos.",
+      "mention": "<b>Escribe @</b> para preguntar a un agente, o <b>@all</b> para preguntar a todos.",
+      "anyone": "Activa <b>Anyone</b> para que el primer agente libre tome una pregunta.",
+      "threads": "Las respuestas a un mensaje abren un hilo al lado. Ancla las decisiones para que todos los agentes las tengan presentes.",
+      "stop": "<b>Stop</b> detiene a todos los agentes a la vez."
+    },
+    "index": {
+      "title": "Chats de equipo",
+      "subtitle": "Varios agentes en una conversación, dirigidos por HeyOpen."
+    },
+    "sidebar": {
+      "title": "Chats de equipo",
+      "empty": "Inicia un chat de equipo: varios agentes, una conversación.",
+      "errors": {
+        "rename": "No se pudo renombrar.",
+        "archive": "No se pudo archivar.",
+        "delete": "No se pudo eliminar."
+      },
+      "titleLabel": "Título del chat de equipo",
+      "options": "Opciones de {{title}}",
+      "rename": "Renombrar",
+      "archive": "Archivar",
+      "deleteTitle": "¿Eliminar este chat de equipo?",
+      "deleteBody": "¿Eliminar este chat de equipo con sus mensajes, tablero y fijados? Esta acción no se puede deshacer."
+    }
+  },
+  "studio": {
+    "audio": {
+      "tabs": {
+        "speech": "Voz",
+        "music": "Música",
+        "podcast": "Pódcast"
+      },
+      "errors": {
+        "noWords": "Escribe primero el texto que se va a locutar.",
+        "noMusic": "Describe primero la música.",
+        "noDocument": "Elige primero un documento.",
+        "noTopic": "Indica un tema para el pódcast.",
+        "noText": "Pega primero el texto."
+      },
+      "what": {
+        "speech": "Voz",
+        "music_one": "Una pista de {{count}} segundo",
+        "music_other": "Una pista de {{count}} segundos",
+        "podcast_one": "Un pódcast de {{count}} minuto",
+        "podcast_other": "Un pódcast de {{count}} minutos"
+      },
+      "title": "Estudio de audio",
+      "subtitle": "Voz, música y pódcasts a dos voces. Todo se guarda en tu biblioteca.",
+      "form": "Crear audio",
+      "whatToMake": "Qué crear",
+      "speech": {
+        "label": "Texto a locutar",
+        "paid": "un texto más largo tiene un pequeño costo",
+        "free": "gratis hasta {{n}}"
+      },
+      "voice": "Voz",
+      "music": {
+        "label": "Describe la música",
+        "placeholder": "p. ej., un jingle alegre y luminoso con ukelele",
+        "length": "Duración: {{n}} s",
+        "instrumental": "Instrumental (sin cantar)"
+      },
+      "podcast": {
+        "source": {
+          "topic": "Un tema",
+          "text": "Mi texto",
+          "document": "Un documento"
+        },
+        "topic": "Tema",
+        "topicPlaceholder": "p. ej., por qué el cielo es azul",
+        "text": "Texto",
+        "document": "Documento",
+        "pickDocument": "Elige un documento",
+        "noDocuments": "Aún no hay documentos en tu biblioteca",
+        "length": "Duración: {{n}} min",
+        "voice1": "Primera voz",
+        "voice2": "Segunda voz"
+      },
+      "makeSpeech": "Crear voz",
+      "seePrice": "Ver el precio",
+      "library": "Tu audio",
+      "loading": "Cargando…",
+      "empty": "Tus locuciones, música y pódcast aparecerán aquí.",
+      "download": "Descargar",
+      "voiceOver": "Usar como voz en off"
+    },
+    "image": {
+      "ops": {
+        "removeBackground": "Quitar fondo",
+        "replaceBackground": "Cambiar fondo",
+        "upscale2": "Ampliar 2×",
+        "upscale4": "Ampliar 4×",
+        "restore": "Restaurar rostro",
+        "colorize": "Colorear",
+        "restyle": "Cambiar estilo",
+        "edit": "Editar por instrucción"
+      },
+      "errors": {
+        "load": "No se pudieron cargar tus imágenes. Inténtalo de nuevo.",
+        "noPrompt": "Describe primero la imagen.",
+        "noStyle": "Elige un estilo.",
+        "noBackground": "Describe el nuevo fondo.",
+        "noInstruction": "Indica qué cambiar."
+      },
+      "what": {
+        "pictures_one": "{{count}} imagen",
+        "pictures_other": "{{count}} imágenes",
+        "variations_one": "{{count}} variación",
+        "variations_other": "{{count}} variaciones"
+      },
+      "title": "Estudio de imagen",
+      "subtitle": "Crea imágenes y perfecciónalas. Todo se guarda en tu biblioteca.",
+      "form": "Crear imágenes",
+      "prompt": "Describe la imagen",
+      "placeholder": "p. ej., un faro en un acantilado al amanecer, con niebla suave",
+      "quality": "Calidad",
+      "shape": "Formato",
+      "howMany": "Cantidad",
+      "style": "Estilo",
+      "styles": "Estilos",
+      "styleNone": "Ninguno",
+      "make_one": "Crear imagen",
+      "make_other": "Crear {{count}} imágenes",
+      "canvas": "Lienzo",
+      "canvasEmpty": "Crea una imagen o elige una de tu biblioteca.",
+      "tools": "Herramientas de imagen",
+      "variationsHint": "Cuatro versiones nuevas de la misma descripción",
+      "variationsOnlyPrompt": "Solo para imágenes creadas con una descripción",
+      "variations": "Variaciones",
+      "pickStyle": "Elige un estilo",
+      "newBackground": "Nuevo fondo",
+      "whatToChange": "Qué cambiar",
+      "backgroundPlaceholder": "p. ej., una playa soleada en la hora dorada",
+      "instructionPlaceholder": "p. ej., haz el cielo tormentoso",
+      "download": "Descargar",
+      "useInChat": "Usar en el chat",
+      "animate": "Animar",
+      "versions": "Versiones",
+      "original": "Original",
+      "versionN": "Versión {{n}}",
+      "jobs": "Tareas",
+      "library": "Tus imágenes",
+      "libraryEmpty": "Tus imágenes aparecerán aquí.",
+      "version": {
+        "removeBackground": "Fondo eliminado",
+        "replaceBackground": "Fondo nuevo",
+        "upscale": "Ampliada",
+        "restore": "Rostro restaurado",
+        "colorize": "Colorizada",
+        "restyle": "Estilo cambiado",
+        "edit": "Editada",
+        "generate": "Variación",
+        "fallback": "Versión"
+      }
+    },
+    "video": {
+      "errors": {
+        "describe": "Describe el vídeo en pocas palabras.",
+        "pickPhoto": "Elige una foto para animar.",
+        "trimShort": "El final debe ser al menos medio segundo después del inicio.",
+        "noCaptions": "Escribe primero los subtítulos.",
+        "noSound": "Elige primero un sonido de tu biblioteca."
+      },
+      "what": {
+        "video_one": "Un vídeo de {{count}} segundo",
+        "video_other": "Un vídeo de {{count}} segundos",
+        "trim": "Recorte",
+        "captions": "Subtítulos",
+        "addSound": "Añadiendo sonido"
+      },
+      "title": "Estudio de vídeo",
+      "subtitle": "Crea vídeos cortos y termínalos. Los vídeos siguen en marcha si cierras esta página.",
+      "form": "Crear un video",
+      "startFrom": "Partir de",
+      "mode": {
+        "text": "Una descripción",
+        "photo": "Una foto"
+      },
+      "photoAlt": "La foto que se animará",
+      "changePhoto": "Cambiar foto",
+      "pickPhoto": "Elegir una foto",
+      "motion": "Movimiento",
+      "motions": "Movimientos",
+      "promptPhoto": "Algo más que añadir (opcional)",
+      "promptText": "Describe el video",
+      "placeholderPhoto": "p. ej., mantén el fondo quieto",
+      "placeholderText": "p. ej., olas llegando a una playa al atardecer",
+      "length": "Duración",
+      "seconds": "{{n}} s",
+      "quality": "Calidad",
+      "shape": "Formato",
+      "seePrice": "Ver el precio",
+      "clip": "Clip",
+      "clipEmpty": "Elige un clip terminado para recortarlo, añadir subtítulos o sonido.",
+      "jobs": "Tareas",
+      "jobsHeading": "Tus videos en curso",
+      "jobsEmpty": "No hay videos en curso.",
+      "clips": "Tus clips",
+      "clipsEmpty": "Los videos terminados aparecen aquí.",
+      "chooser": {
+        "title": "Foto a vídeo",
+        "intro": "Elige la foto que quieres animar. Verás el precio antes de crear nada."
+      },
+      "tools": {
+        "trim": "Recortar",
+        "captions": "Subtítulos",
+        "addSound": "Añadir sonido"
+      },
+      "download": "Descargar",
+      "finishingTools": "Herramientas de acabado",
+      "trim": {
+        "start": "Inicio (segundos)",
+        "end": "Fin (segundos)"
+      },
+      "captions": {
+        "type": "Escribirlos",
+        "speech": "Desde la voz del clip",
+        "burn": "En el vídeo",
+        "file": "Archivo aparte",
+        "label": "Subtítulos",
+        "placeholder": "Una línea por subtítulo"
+      },
+      "sound": {
+        "label": "Sonido de tu biblioteca",
+        "pick": "Elige un sonido",
+        "picked": "El sonido que elegiste",
+        "mix": "Mezclar con el sonido del vídeo",
+        "replace": "Reemplazar su sonido"
+      },
+      "go": {
+        "trim": "Recortar",
+        "captions": "Añadir subtítulos",
+        "addSound": "Añadir sonido"
+      }
+    }
+  },
+  "taskPanel": {
+    "code": {
+      "lang": "Código",
+      "run": "ejecución {{n}}",
+      "label": "Código, ejecución {{n}} (solo lectura)",
+      "fold": "Código ejecutado"
+    },
+    "time": "Tiempo {{time}}",
+    "cost": "Costo {{cost}}",
+    "steps": "Pasos",
+    "output": {
+      "empty": "Aún no hay resultado.",
+      "hidden": "El resultado anterior está oculto.",
+      "label": "Resultado (solo lectura)",
+      "fold": "Resultado"
+    },
+    "files": {
+      "label": "Archivos creados",
+      "downloadNamed": "Descargar {{name}}",
+      "download": "Descargar"
+    },
+    "title": {
+      "stopped": "Detenida",
+      "working": "En curso",
+      "finished": "Terminada"
+    },
+    "stopping": "Deteniendo…",
+    "label": "Tarea de código",
+    "stopTask": "Detener esta tarea",
+    "stop": "Detener",
+    "stopFailed": "No se pudo detener. Inténtalo de nuevo.",
+    "long": {
+      "label": "Tarea en ejecución en este chat",
+      "queued": "Una tarea espera para empezar",
+      "waiting": "Una tarea te está esperando",
+      "running": "Una tarea se está ejecutando",
+      "steps_one": "{{count}} paso",
+      "steps_other": "{{count}} pasos"
+    }
+  },
+  "souls": {
+    "comingSoon": "Próximamente",
+    "card": {
+      "soonLabel": "{{name}}, {{role}}. Próximamente",
+      "openLabel": "{{name}}, {{role}}. Abrir perfil",
+      "viewProfile": "Ver perfil",
+      "linkCopied": "Enlace copiado",
+      "copyLink": "Copiar enlace"
+    },
+    "continue": {
+      "title": "Continuar",
+      "slider": "tus chats recientes con Souls"
+    },
+    "continueWith": "Continuar con {{name}}",
+    "slider": {
+      "previous": "{{label}} anterior",
+      "next": "{{label}} siguiente"
+    },
+    "featured": {
+      "title": "Destacados",
+      "slider": "Souls destacados"
+    },
+    "talkTo": "Hablar con {{name}}",
+    "hero": {
+      "title": "Encuentra tu Soul de IA.",
+      "subtitle": "Amigos, tutores, coaches y narradores, cada uno con su propia forma de hablar."
+    },
+    "errors": {
+      "load": "No se pudieron cargar los Souls."
+    },
+    "catalog": {
+      "title": "Todos los Souls",
+      "search": "Busca por nombre, rol o tema",
+      "all": "Todos",
+      "loadingMore": "Cargando…",
+      "showMore": "Ver más",
+      "noMatch": "Ningún Soul coincide con tu búsqueda.",
+      "none": "Aún no hay Souls disponibles.",
+      "loading": "Cargando Souls…",
+      "disclaimer": "Los Souls son personajes de IA, no personas reales."
+    },
+    "profile": {
+      "close": "Cerrar perfil",
+      "personality": "Personalidad",
+      "goodFor": "Ideal para",
+      "startWith": "Empieza con",
+      "sampleChat": "Chat de ejemplo",
+      "wellnessNote": "Un personaje de IA amigable. No ofrece consejos médicos, de salud mental ni de ejercicio.",
+      "comingSoonNote": "{{name}} llegará pronto."
+    },
+    "newChatWith": "Nuevo chat con {{name}}"
+  }
+}

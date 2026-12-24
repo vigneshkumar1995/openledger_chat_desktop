@@ -1,0 +1,382 @@
+{
+  "templates": {
+    "groups": {
+      "0": "Invitations & cards",
+      "1": "Posters & flyers",
+      "2": "Social posts",
+      "3": "Portraits & styles",
+      "4": "Business",
+      "5": "Study"
+    },
+    "templates": {
+      "birthday_invite": {
+        "title": "Birthday invitation",
+        "prompt": "Design a birthday party invitation for [name] turning [age]. Party on [date] at [place]. Style: [fun, elegant or kids]. Leave clear space for the details."
+      },
+      "wedding_invite": {
+        "title": "Wedding invitation",
+        "prompt": "Design an elegant wedding invitation for [couple names], [date] at [venue]. Style: [classic, floral or modern minimal]."
+      },
+      "thank_you_card": {
+        "title": "Thank-you card",
+        "prompt": "Design a warm thank-you card for [who it's for] to say thanks for [reason]. Style: [hand-drawn, watercolor or minimal]."
+      },
+      "baby_shower_invite": {
+        "title": "Baby shower invitation",
+        "prompt": "Design a baby shower invitation for [parent names], [date] at [place]. Soft colours, [theme] theme."
+      },
+      "holiday_card": {
+        "title": "Holiday greeting card",
+        "prompt": "Design a holiday greeting card for [holiday] from [family or company name]. Mood: [cosy, festive or elegant]."
+      },
+      "graduation_announcement": {
+        "title": "Graduation announcement",
+        "prompt": "Design a graduation announcement for [name], class of [year], [school]. Use the school colours [colours]."
+      },
+      "save_the_date": {
+        "title": "Save the date",
+        "prompt": "Design a save-the-date card for [event] on [date] in [city]. Style: [romantic, playful or modern]."
+      },
+      "event_poster": {
+        "title": "Event poster",
+        "prompt": "Design a bold poster for [event name] on [date] at [venue]. Main line: [headline]. Style: [retro, neon, minimal or illustrated]."
+      },
+      "sale_flyer": {
+        "title": "Sale flyer",
+        "prompt": "Design a sale flyer for [shop name]: [discount] off [what's on sale], [dates]. Make the offer the biggest thing on the page."
+      },
+      "concert_poster": {
+        "title": "Concert poster",
+        "prompt": "Design a concert poster for [band or artist] at [venue] on [date]. Genre: [genre]. Style: [screen-print, psychedelic or clean]."
+      },
+      "workshop_flyer": {
+        "title": "Workshop flyer",
+        "prompt": "Design a flyer for a [topic] workshop on [date] at [place], led by [host]. Include a clear sign-up line: [how to sign up]."
+      },
+      "grand_opening_poster": {
+        "title": "Grand opening poster",
+        "prompt": "Design a grand opening poster for [business name] on [date] at [address]. Mention [special offer]."
+      },
+      "lost_pet_flyer": {
+        "title": "Lost pet flyer",
+        "prompt": "Design a clear lost-pet flyer for [pet name], a [description], last seen [where and when]. Contact: [phone]."
+      },
+      "movie_poster": {
+        "title": "Movie-style poster",
+        "prompt": "Turn this photo into a cinematic movie poster titled [title], tagline [tagline], genre [genre]."
+      },
+      "instagram_post": {
+        "title": "Instagram post",
+        "prompt": "Write an Instagram post about [topic] for [brand or me]. Tone: [friendly, bold or inspiring]. Add hashtags and a matching image."
+      },
+      "linkedin_post": {
+        "title": "LinkedIn post",
+        "prompt": "Write a LinkedIn post about [topic or achievement]. Tone: professional but human, with a clear takeaway."
+      },
+      "x_post": {
+        "title": "X post",
+        "prompt": "Write a short X post about [topic], under 280 characters, with one or two hashtags."
+      },
+      "product_launch_post": {
+        "title": "Product launch post",
+        "prompt": "Write launch posts for Instagram, LinkedIn and X announcing [product] from [brand]: what it does, who it's for, and [call to action]."
+      },
+      "story_post": {
+        "title": "Instagram story",
+        "prompt": "Design a vertical Instagram story announcing [news] for [brand], with space for a sticker or link."
+      },
+      "quote_post": {
+        "title": "Quote card",
+        "prompt": "Design a shareable quote card with the quote \"[quote]\" by [author]. Style: [minimal, bold or textured]."
+      },
+      "event_recap_post": {
+        "title": "Event recap post",
+        "prompt": "Write posts for Instagram and LinkedIn recapping [event]: highlights [highlights], thanks to [people]."
+      },
+      "pro_headshot": {
+        "title": "Professional headshot",
+        "prompt": "Turn this photo into a professional headshot: [office, studio grey or outdoor] background, soft light, sharp focus, natural skin."
+      },
+      "cartoon_portrait": {
+        "title": "Cartoon portrait",
+        "prompt": "Turn this photo into a [3D animated, comic or anime] style cartoon portrait. Keep the face recognisable."
+      },
+      "watercolor_portrait": {
+        "title": "Watercolor portrait",
+        "prompt": "Turn this photo into a soft watercolor painting on textured paper. Keep the likeness."
+      },
+      "old_photo_restore": {
+        "title": "Restore an old photo",
+        "prompt": "Restore this old photo: fix scratches, tears and fading, and keep it true to the original."
+      },
+      "oil_painting_portrait": {
+        "title": "Oil painting portrait",
+        "prompt": "Turn this photo into a classical oil painting portrait with rich colour and visible brush strokes."
+      },
+      "pixel_art_avatar": {
+        "title": "Pixel art avatar",
+        "prompt": "Turn this photo into a retro pixel art avatar, [16-bit or 8-bit] style."
+      },
+      "pet_portrait": {
+        "title": "Royal pet portrait",
+        "prompt": "Turn this pet photo into a regal Renaissance-style portrait, in [costume] with a painted background."
+      },
+      "logo_idea": {
+        "title": "Logo ideas",
+        "prompt": "Create logo ideas for [business name], a [what the business does]. Style: [modern, playful or classic]. Colours: [colours]. Plain background."
+      },
+      "product_shot": {
+        "title": "Product shot",
+        "prompt": "Turn this photo into a clean studio product shot: [white, gradient or lifestyle] background, soft shadows, sharp detail."
+      },
+      "business_card": {
+        "title": "Business card",
+        "prompt": "Design a business card for [name], [job title] at [company]. Contact: [email and phone]. Style: [minimal, bold or elegant]."
+      },
+      "pitch_deck": {
+        "title": "Pitch deck",
+        "prompt": "Make a [8]-slide pitch deck for [company]: problem, solution, market, product, business model, traction, team and the ask of [amount]."
+      },
+      "one_page_report": {
+        "title": "One-page report",
+        "prompt": "Write a one-page report on [topic] for [audience], with a summary, key findings and next steps."
+      },
+      "menu_design": {
+        "title": "Restaurant menu",
+        "prompt": "Design a menu for [restaurant name] with these dishes and prices: [dishes]. Style: [rustic, modern or elegant]."
+      },
+      "resume_refresh": {
+        "title": "Resume refresh",
+        "prompt": "Rewrite my resume for this job: [paste the job post]. Keep it one page, ATS-friendly, with standard headings."
+      },
+      "flashcards": {
+        "title": "Flashcards",
+        "prompt": "Make [10] flashcards on [topic] at [beginner, intermediate or advanced] level: a term or question on the front, a short answer on the back."
+      },
+      "quiz_practice": {
+        "title": "Practice quiz",
+        "prompt": "Give me a [5]-question practice quiz on [topic] at [beginner, intermediate or advanced] level, with multiple-choice and true/false questions."
+      },
+      "summary_notes": {
+        "title": "Summary notes",
+        "prompt": "Write clear summary notes on [topic or the attached file]: key ideas, definitions and a short recap at the end."
+      },
+      "study_plan": {
+        "title": "Study plan",
+        "prompt": "Make a [2]-week study plan for [exam or subject], [hours] hours a day, with topics per day and review sessions."
+      },
+      "lesson_slides": {
+        "title": "Lesson slides",
+        "prompt": "Make a [6]-slide lesson on [topic] for [age or level] students, with speaker notes."
+      }
+    }
+  },
+  "assistants": {
+    "abilities": {
+      "web": {
+        "label": "Search the web",
+        "hint": "Look things up, read pages and video transcripts."
+      },
+      "images": {
+        "label": "Images",
+        "hint": "Make, edit and look at pictures."
+      },
+      "video": {
+        "label": "Video",
+        "hint": "Suggest short videos (you approve each one)."
+      },
+      "documents": {
+        "label": "Documents",
+        "hint": "Write documents, slides, quizzes, itineraries and posts."
+      },
+      "files": {
+        "label": "Your files",
+        "hint": "Search and read the files you add."
+      },
+      "research": {
+        "label": "Deep research",
+        "hint": "Long, multi-source research reports."
+      },
+      "math": {
+        "label": "Math",
+        "hint": "Exact calculations."
+      },
+      "google": {
+        "label": "Google (Gmail, Drive, Calendar)",
+        "hint": "Your connected email, Drive files and calendar. Drafts and events need your OK."
+      }
+    },
+    "builtins": {
+      "builtin_tutor": {
+        "name": "Tutor",
+        "description": "Explains step by step, helps with homework from a photo, checks your understanding and makes practice quizzes.",
+        "starters": {
+          "0": "Explain photosynthesis like I'm 12",
+          "1": "Quiz me on World War II",
+          "2": "Help me understand derivatives",
+          "3": "I'll send a photo of my homework: help me solve it step by step"
+        }
+      },
+      "builtin_writing_helper": {
+        "name": "Writing helper",
+        "description": "Drafts, edits and polishes emails, essays and stories in your voice.",
+        "starters": {
+          "0": "Make this email sound friendlier",
+          "1": "Outline a blog post about remote work",
+          "2": "Tighten this paragraph",
+          "3": "Write a short bedtime story about a brave snail"
+        }
+      },
+      "builtin_trip_planner": {
+        "name": "Trip planner",
+        "description": "Plans trips day by day with places, timings, budget and a packing list.",
+        "starters": {
+          "0": "Plan 3 days in Lisbon on a budget",
+          "1": "A week in Japan with kids",
+          "2": "Weekend road trip ideas near me",
+          "3": "What should I pack for Iceland in March?"
+        }
+      },
+      "builtin_interview_coach": {
+        "name": "Interview coach",
+        "description": "Runs mock interviews, gives honest feedback and helps you prepare answers.",
+        "starters": {
+          "0": "Mock interview for a product manager role",
+          "1": "How do I answer 'tell me about yourself'?",
+          "2": "Questions to ask at the end of an interview",
+          "3": "Help me prepare for a behavioural interview"
+        }
+      },
+      "builtin_social_media_manager": {
+        "name": "Social media manager",
+        "description": "Writes posts for each platform, plans content calendars and makes images.",
+        "starters": {
+          "0": "Write a launch post for Instagram and LinkedIn",
+          "1": "Plan a month of posts for a bakery",
+          "2": "Make an eye-catching image for a sale",
+          "3": "Turn this blog post into a thread"
+        }
+      },
+      "builtin_researcher": {
+        "name": "Researcher",
+        "description": "Digs into a question across many sources and writes a cited report.",
+        "starters": {
+          "0": "What does the research say about intermittent fasting?",
+          "1": "Compare the top three electric cars under $40k",
+          "2": "History of the printing press in 5 minutes",
+          "3": "Summarise the latest on fusion energy"
+        }
+      },
+      "builtin_meal_planner": {
+        "name": "Meal planner",
+        "description": "Weekly meal plans that fit your diet, even from a photo of your ingredients, with one grocery list you can tick off.",
+        "starters": {
+          "0": "Plan a vegetarian week for two",
+          "1": "High-protein meals for 5 workdays",
+          "2": "Cheap family dinners for 4, under 30 minutes",
+          "3": "I'll send a photo of my fridge: plan meals from it"
+        }
+      }
+    }
+  },
+  "prompts": {
+    "categories": {
+      "0": "Writing",
+      "1": "Study",
+      "2": "Work",
+      "3": "Social",
+      "4": "Travel",
+      "5": "Images"
+    },
+    "prompts": {
+      "w-email": {
+        "title": "Write a clear email",
+        "prompt": "Write a short, friendly email to [who] about [what]. Keep it under 150 words and end with a clear next step."
+      },
+      "w-polish": {
+        "title": "Polish my draft",
+        "prompt": "Improve the clarity and flow of this text without changing its meaning or tone:\n\n[paste text]"
+      },
+      "w-blog": {
+        "title": "Blog post outline",
+        "prompt": "Outline a blog post about [topic] for [audience]: a title, a hook, 5 sections with key points, and a conclusion."
+      },
+      "w-story": {
+        "title": "Short story",
+        "prompt": "Write a 500-word short story about [premise], in a [mood] tone, with a twist at the end."
+      },
+      "s-explain": {
+        "title": "Explain like I'm new",
+        "prompt": "Explain [concept] in simple words, with one everyday analogy and one worked example."
+      },
+      "s-quiz": {
+        "title": "Quiz me",
+        "prompt": "Give me 5 multiple-choice questions on [topic], one at a time, and explain each answer after I reply."
+      },
+      "s-summary": {
+        "title": "Summarise for revision",
+        "prompt": "Summarise [topic or pasted notes] into revision notes: key ideas, definitions, and 3 likely exam questions."
+      },
+      "s-plan": {
+        "title": "Study plan",
+        "prompt": "Make a 2-week study plan for [exam or skill], with 1 hour a day, daily goals and a review day each week."
+      },
+      "k-meeting": {
+        "title": "Meeting summary",
+        "prompt": "Summarise this meeting transcript into decisions, action items (owner + due date) and open questions:\n\n[paste transcript]"
+      },
+      "k-compare": {
+        "title": "Compare options",
+        "prompt": "Compare [option A] and [option B] for [use case] in a table: cost, strengths, weaknesses, and a recommendation."
+      },
+      "k-report": {
+        "title": "Research brief",
+        "prompt": "Research [topic] and write a one-page brief with the latest facts, key players, risks and sources."
+      },
+      "k-reply": {
+        "title": "Reply to a hard message",
+        "prompt": "Help me reply politely but firmly to this message, keeping it short:\n\n[paste message]"
+      },
+      "c-caption": {
+        "title": "Post captions",
+        "prompt": "Write 5 short captions for a [platform] post about [subject], each with a different tone and 2–3 hashtags."
+      },
+      "c-thread": {
+        "title": "Thread from an idea",
+        "prompt": "Turn this idea into a 6-post thread with a strong first line: [idea]"
+      },
+      "c-bio": {
+        "title": "Profile bio",
+        "prompt": "Write 3 options for a [platform] bio for someone who [what you do], under 150 characters each."
+      },
+      "t-itinerary": {
+        "title": "Trip itinerary",
+        "prompt": "Plan a [number]-day trip to [place] for [who], with a day-by-day itinerary, food picks and rough costs."
+      },
+      "t-pack": {
+        "title": "Packing list",
+        "prompt": "Make a packing list for [days] days in [place] in [month], for [activities]."
+      },
+      "t-phrases": {
+        "title": "Useful phrases",
+        "prompt": "Give me 15 useful phrases for a trip to [country], with pronunciation and when to use each."
+      },
+      "i-poster": {
+        "title": "Poster",
+        "prompt": "Create a poster image for [event]: bold title text \"[title]\", [style] style, [colours] colours."
+      },
+      "i-product": {
+        "title": "Product photo",
+        "prompt": "Create a clean studio product photo of [product] on a [background] background, soft light, high detail."
+      },
+      "i-edit": {
+        "title": "Edit a tagged image",
+        "prompt": "Edit @img1: [change you want], keep everything else the same."
+      },
+      "i-avatar": {
+        "title": "Avatar",
+        "prompt": "Create a friendly [style] avatar of [description], square, plain background."
+      }
+    }
+  }
+}

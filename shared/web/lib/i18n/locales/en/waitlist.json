@@ -1,0 +1,107 @@
+{
+  "inline": {
+    "problem": {
+      "incomplete": "You signed in, but we couldn’t finish creating your account. Please try again in a moment.",
+      "failed": "You signed in, but we couldn’t complete your registration. Please try again in a moment."
+    },
+    "done": {
+      "title": "You’re <accent>Almost</accent> There!",
+      "body": "Connect your <brand>X</brand> account and complete the quests to increase your chances of getting early access to HeyOpen.",
+      "exploreQuests": "Explore Quests"
+    },
+    "email": {
+      "title": "Be first to experience HeyOpen",
+      "lead": "Join the waitlist for a chance to get early access.",
+      "placeholder": "Enter your email address",
+      "label": "Email address",
+      "sending": "Sending…",
+      "signingIn": "Signing you in…",
+      "submit": "Join the waitlist"
+    },
+    "code": {
+      "title": "Verify your email",
+      "lead": "Enter the {{length}}-digit code sent to your email.",
+      "verifying": "Verifying…",
+      "submit": "Verify email",
+      "resendIn": "Resend code in {{seconds}}s",
+      "resend": "Resend code",
+      "changeEmail": "Use a different email"
+    },
+    "protectCheck": "Please complete this quick check.",
+    "or": "OR",
+    "x": {
+      "lead": "Connect your <brand>X</brand> account and complete quests for a chance to unlock exclusive benefits.",
+      "join": "Join the campaign",
+      "opening": "Opening X…"
+    },
+    "termsNotice": "By entering the campaign, you agree to the Campaign <terms>Terms & Conditions</terms>.",
+    "emailForm": {
+      "alreadyTitle": "You’re already on the list!",
+      "doneTitle": "You’re on the list!",
+      "doneBody": "We’ll email you when your access is ready.",
+      "title": "Join the waitlist and we’ll email you when it’s your turn.",
+      "placeholder": "Enter your email",
+      "emailLabel": "Email address",
+      "submitting": "Joining…",
+      "submit": "Join the waitlist"
+    }
+  },
+  "terms": {
+    "close": "Close",
+    "eyebrow": "HeyOpen Waitlist Campaign",
+    "title": "Terms and Conditions",
+    "lastUpdated": "Last Updated: {{date}}"
+  },
+  "email": {
+    "newCodeSent": "A new code is on its way.",
+    "invalidAddress": "Please enter a valid email address.",
+    "useX": "We couldn’t continue with that email. Please continue with X instead.",
+    "newAccountBlocked": "We couldn’t finish creating your account with email. Please continue with X instead.",
+    "notFinished": "We couldn’t finish signing you in. Please try again, or continue with X.",
+    "joinFailed": "You signed in, but we couldn’t complete your registration. Please try again in a moment."
+  },
+  "dialog": {
+    "titleProblem": "We couldn’t finish that",
+    "titleVerify": "Verify your email",
+    "title": "Be first to experience HeyOpen",
+    "bodyVerify": "Enter the 6-digit code sent to your email.",
+    "body": "Join the waitlist for a chance to get early access.",
+    "bodyIncomplete": "You signed in, but we couldn’t finish creating your account. Please try again in a moment.",
+    "bodyFailed": "You signed in, but we couldn’t complete your registration. Please try again in a moment.",
+    "close": "Close",
+    "emailLabel": "Email address",
+    "emailPlaceholder": "Enter your email address",
+    "signingIn": "Signing in…",
+    "sending": "Sending…",
+    "join": "Join the waitlist",
+    "signingYouIn": "Signing you in…",
+    "verifying": "Verifying…",
+    "verify": "Verify email",
+    "resendIn": "Resend code in {{seconds}}s",
+    "resend": "Resend code",
+    "differentEmail": "Use a different email",
+    "protectCheck": "Please complete this quick check.",
+    "openingApple": "Opening Apple…",
+    "continueApple": "Continue with Apple",
+    "or": "or",
+    "connectX": "Connect your <strong>X</strong> account and complete quests for a chance to unlock exclusive benefits.",
+    "joinWithXAria": "Join the campaign with X",
+    "openingX": "Opening X…",
+    "joinCampaign": "Join the campaign",
+    "terms": "By entering the campaign, you agree to the Campaign <terms>Terms & Conditions</terms>."
+  },
+  "finish": {
+    "loadingTitle": "Getting your quests ready.. ",
+    "loadingBody": "You're moments away from the {{app}} Waitlist Campaign."
+  },
+  "validation": {
+    "emailRequired": "Please enter your email address.",
+    "emailInvalid": "Please enter a valid email address."
+  },
+  "submit": {
+    "notConfigured": "Waitlist sign-up isn’t available right now. Please try again later.",
+    "invalid": "That email address wasn’t accepted. Please check it and try again.",
+    "rateLimited": "Too many attempts. Please wait a moment and try again.",
+    "unavailable": "We couldn’t reach the waitlist just now. Please try again in a moment."
+  }
+}

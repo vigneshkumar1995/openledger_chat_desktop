@@ -1,0 +1,524 @@
+{
+  "meta": {
+    "title": "{{app}} | IA multimodelo privada y sin censura de heyOpen",
+    "description": "Accede a los mejores modelos de IA, agentes, generación de imágenes y voz en tiempo real con {{app}}. IA privada y sin censura con inferencia protegida por TEE y cifrado.",
+    "pages": {
+      "agenticChat": {
+        "title": "IA agéntica: investiga, razona y ejecuta | HeyOpen",
+        "description": "Usa IA agéntica para automatizar tareas complejas, investigar, analizar datos y ejecutar flujos de trabajo de varios pasos con modelos de IA de vanguardia."
+      },
+      "soul": {
+        "title": "AI Souls: novias, compañeros y mentores de IA | HeyOpen",
+        "description": "Descubre novias, compañeros y mentores de IA. Explora personalidades de IA únicas, juegos de rol sin censura y conversaciones sin filtros."
+      },
+      "compare": {
+        "title": "Compara modelos de IA de vanguardia lado a lado | HeyOpen",
+        "description": "Compara GPT, Claude, Gemini y Grok lado a lado. Obtén varias perspectivas y una respuesta de IA unificada a partir de una sola instrucción."
+      },
+      "chat": {
+        "title": "Chat de IA sin filtros | HeyOpen",
+        "description": "Disfruta de un chat de IA sin filtros con modelos de IA gratuitos, conversaciones sin censura, creatividad sin restricciones y más privacidad."
+      }
+    }
+  },
+  "mobileEmail": {
+    "errors": {
+      "accountNotReady": "Billetera conectada, pero la cuenta no estaba lista. Inténtalo de nuevo.",
+      "inProgress": "Ya hay un inicio de sesión en curso. Aprueba la hoja de firma o inténtalo de nuevo.",
+      "noAccount": "El inicio de sesión no pudo leer la cuenta de la billetera.",
+      "timedOut": "El inicio de sesión agotó el tiempo tras aprobarlo. Cierra la hoja e inténtalo de nuevo, o usa Apple / Google / contraseña.",
+      "invalidCode": "Código no válido. Inténtalo de nuevo.",
+      "emailUnavailable": "El inicio de sesión con correo no está disponible ahora. Confirma que Reown esté configurado e inténtalo de nuevo.",
+      "noCode": "No pudimos enviarte por correo un código de acceso. Cierra esta hoja e inténtalo de nuevo."
+    },
+    "backToApp": "Volver a la app",
+    "clearing": "Iniciando una sesión nueva…",
+    "using": "Usando <email>{{email}}</email>",
+    "preparing": "Preparando el acceso por correo…",
+    "returnToApp": "Volver a {{app}}"
+  },
+  "auth": {
+    "siweStartFailed": "No pudimos iniciar sesión. Inténtalo de nuevo.",
+    "connectLabel": "Entrar / Registrarse",
+    "signIn": "Entrar",
+    "signUp": "Registrarse",
+    "loginFailed": "Error al iniciar sesión",
+    "emailUnavailable": "El acceso por correo no está disponible ahora.",
+    "deviceUnavailable": "La verificación del dispositivo no está disponible ahora.",
+    "deviceTimeout": "Se agotó el tiempo para aprobar el dispositivo. Abre el enlace de tu correo en este dispositivo o inténtalo de nuevo.",
+    "signingOut": "Cerrando tu sesión en {{app}}…"
+  },
+  "login": {
+    "title": "Inicia sesión en tu cuenta de {{app}}",
+    "email": {
+      "label": "Correo electrónico",
+      "placeholder": "Introduce tu correo electrónico",
+      "sending": "Enviando código…"
+    },
+    "otp": {
+      "title": "Introduce tu código",
+      "sentTo": "Enviado a <email>{{email}}</email>",
+      "verifying": "Verificando…",
+      "resend": "Enviar un código nuevo"
+    },
+    "device": {
+      "title": "Aprueba este dispositivo",
+      "detail": "Te enviamos un enlace a <email>{{email}}</email>. Ábrelo para continuar: esta página seguirá sola."
+    },
+    "errors": {
+      "missingCredentials": "Introduce tu nombre de usuario y contraseña."
+    },
+    "username": {
+      "label": "Nombre de usuario",
+      "placeholder": "Tu nombre de usuario"
+    },
+    "password": {
+      "label": "Contraseña",
+      "placeholder": "Tu contraseña",
+      "hide": "Ocultar contraseña",
+      "show": "Mostrar contraseña"
+    },
+    "signingIn": "Entrando…",
+    "signIn": "Entrar",
+    "withPassword": "Entrar con contraseña",
+    "continueWith": "Continuar con {{provider}}"
+  },
+  "settings": {
+    "credits": {
+      "tryAgain": "Reintentar",
+      "total": "Créditos totales",
+      "totalHint": "Disponibles para gastar",
+      "used": "Créditos usados",
+      "usedHint": "Consumidos hasta ahora",
+      "loading": "Cargando tu historial de créditos…",
+      "empty": {
+        "title": "Aún no hay actividad de créditos",
+        "detail": "Las transacciones aparecerán aquí cuando ganes o gastes créditos."
+      }
+    },
+    "billing": {
+      "unknownBalance": "Tu cuenta aún no publica este saldo.",
+      "currentPlan": "Plan actual",
+      "loadingSubscription": "Cargando tu suscripción…",
+      "freePlan": "Estás en el plan gratuito.",
+      "cancelsOn": "Se cancela el {{date}} · acceso hasta entonces",
+      "cancels": "Se cancela · acceso hasta entonces",
+      "manageSubscription": "Gestionar suscripción",
+      "extraCredits": "Créditos extra",
+      "extraCreditsTitle": "{{credits}} · ya incluidos en tu saldo restante",
+      "creditsAmount": "{{amount}} créditos",
+      "ofPurchased": "de {{amount}} comprados",
+      "buyCredits": "Comprar créditos",
+      "invoices": "Facturas",
+      "loadingInvoices": "Cargando facturas…",
+      "noInvoicesToShow": "No hay facturas que mostrar",
+      "noInvoicesYet": "Aún no hay facturas",
+      "invoicesEmpty": "Tus facturas aparecerán aquí después de tu primer pago.",
+      "cancelSubscription": "Cancelar suscripción",
+      "cancelRetainUntil": "Si cancelas, conservarás el acceso a tu plan hasta el {{date}}.",
+      "cancelRetainPeriod": "Si cancelas, conservarás el acceso a tu plan hasta el final del período de facturación.",
+      "canceling": "Cancelando…",
+      "statusOnFor": "{{status}} el {{date}} por US${{price}}",
+      "statusOn": "{{status}} el {{date}}",
+      "statusFor": "{{status}} por US${{price}}",
+      "renewsOnFor": "Se renueva el {{date}} por US${{price}}",
+      "renewsOn": "Se renueva el {{date}}",
+      "renewsFor": "Se renueva por US${{price}}",
+      "renews": "Se renueva",
+      "cancelDialog": {
+        "title": "¿Cancelar tu suscripción?",
+        "until": "Responde unas preguntas rápidas para terminar de cancelar. Conservas el acceso a {{plan}} hasta el {{date}}.",
+        "untilPeriodEnd": "Responde unas preguntas rápidas para terminar de cancelar. Conservas el acceso a {{plan}} hasta el fin de tu período de facturación actual.",
+        "keep": "Mantener suscripción",
+        "confirm": "Continuar con la cancelación"
+      }
+    },
+    "nav": {
+      "billing": "Facturación",
+      "credits": "Historial de créditos",
+      "general": "General",
+      "profile": "Perfil",
+      "appearance": "Apariencia",
+      "memory": "Memoria",
+      "behavior": "Comportamiento",
+      "customize": "Personalizar",
+      "billingGroup": "Facturación",
+      "usage": "Uso",
+      "dataPrivacy": "Datos y privacidad",
+      "storage": "Almacenamiento",
+      "privacy": "Privacidad y datos",
+      "dataControls": "Control de datos"
+    },
+    "usage": {
+      "upgradePlan": "Mejorar plan",
+      "byModel": {
+        "colCredits": "Créditos"
+      },
+      "title": "Uso",
+      "loading": "Cargando uso…",
+      "history": {
+        "product": {
+          "agentic": "Chat agéntico",
+          "quick": "Chat rápido",
+          "compare": "Comparar",
+          "other": "Otro",
+          "tool": "Herramienta de IA"
+        },
+        "kind": {
+          "image": "Imagen",
+          "video": "Video",
+          "audio": "Audio",
+          "research": "Informe de investigación",
+          "document": "Documento"
+        },
+        "title": "Historial de uso",
+        "export": "Exportar CSV",
+        "exportFailed": "No se pudo exportar tu uso. Inténtalo de nuevo.",
+        "error": "No se pudo cargar tu historial de uso.",
+        "empty": "Aún no hay uso.",
+        "moreFailed": "No se pudo cargar más. Inténtalo de nuevo.",
+        "loadMore": "Cargar más"
+      },
+      "balance": {
+        "planUsed": "{{used}} / {{limit}} usados este mes",
+        "planAria": "Créditos del plan usados",
+        "planUsedResets": "{{used}} · se renueva el {{date}}",
+        "title": "Saldo",
+        "none": "Esta cuenta aún no tiene saldo de créditos.",
+        "left": "Créditos restantes",
+        "plan": "Créditos del plan",
+        "topup": "Créditos de recarga"
+      },
+      "spending": {
+        "title": "Ajustes de gasto"
+      }
+    },
+    "loading": "Cargando…",
+    "pager": {
+      "showingRange": "Mostrando {{from}}–{{to}} de {{total}}",
+      "showingOnPage_one": "Mostrando {{count}} en la página {{page}}",
+      "showingOnPage_other": "Mostrando {{count}} en la página {{page}}",
+      "previous": "Página anterior",
+      "previousShort": "Anterior",
+      "pageOf": "Página {{page}} de {{total}}",
+      "next": "Página siguiente"
+    },
+    "table": {
+      "date": "Fecha",
+      "type": "Tipo",
+      "invoice": "Factura",
+      "amount": "Importe",
+      "status": "Estado"
+    },
+    "close": "Cerrar ajustes",
+    "upsell": {
+      "text": "Desbloquea más funciones"
+    },
+    "comingSoon": "Los ajustes de {{tab}} llegarán pronto.",
+    "chatType": {
+      "label": "Tipo de chat"
+    },
+    "privacy": {
+      "description": "Para tus conversaciones, memoria y archivos del chat agéntico."
+    },
+    "appearance": {
+      "system": "Sistema",
+      "theme": "Tema",
+      "light": "Claro",
+      "dark": "Oscuro",
+      "language": "Idioma",
+      "themeAria": "Tema {{name}}"
+    },
+    "docs": {
+      "hub": "Centro para desarrolladores",
+      "title": "Documentación para desarrolladores",
+      "description": "Referencias de API, guías de SDK, ejemplos de código y tutoriales de despliegue de nodos.",
+      "open": "Abrir documentación"
+    },
+    "storage": {
+      "subtitle": "Tu historial de chats se guarda solo en este navegador.",
+      "spaceUsed": "Espacio usado",
+      "usedOfQuota": "{{used}} de {{quota}}",
+      "chatCount_one": "{{count}} chat guardado en este dispositivo.",
+      "chatCount_other": "{{count}} chats guardados en este dispositivo.",
+      "nearFull": "Te queda poco almacenamiento. Se eliminarán las imágenes de tus chats más antiguos para liberar espacio. El texto se conservará.",
+      "whenFull": "Cuando el almacenamiento se llena, se eliminan primero las imágenes más antiguas. El texto de tus chats siempre se conserva.",
+      "others": {
+        "title": "Chats de otras cuentas en este dispositivo",
+        "bodyOneAccount_one": "{{count}} chat guardado en este navegador pertenece a otra cuenta. Es privado para esa cuenta y no se puede abrir desde aquí. Puedes eliminarlo para liberar espacio.",
+        "bodyOneAccount_other": "{{count}} chats guardados en este navegador pertenecen a otra cuenta. Son privados para esa cuenta y no se pueden abrir desde aquí. Puedes eliminarlos para liberar espacio.",
+        "bodyManyAccounts_one": "{{count}} chat guardado en este navegador pertenece a otras cuentas. Es privado para esas cuentas y no se puede abrir desde aquí. Puedes eliminarlo para liberar espacio.",
+        "bodyManyAccounts_other": "{{count}} chats guardados en este navegador pertenecen a otras cuentas. Son privados para esas cuentas y no se pueden abrir desde aquí. Puedes eliminarlos para liberar espacio.",
+        "removing": "Eliminando…",
+        "remove": "Eliminarlos",
+        "confirmTitle": "¿Eliminar los chats de otras cuentas?",
+        "confirmMessage_one": "Se eliminará de forma permanente {{count}} chat de otras cuentas de este navegador. No se puede deshacer.",
+        "confirmMessage_other": "Se eliminarán de forma permanente {{count}} chats de otras cuentas de este navegador. No se puede deshacer.",
+        "confirmButton": "Eliminar chats"
+      },
+      "deleteAll": {
+        "title": "Eliminar todo el historial de este dispositivo",
+        "description": "Elimina de forma permanente todos los chats guardados en este navegador. No se puede deshacer y no existe copia de seguridad.",
+        "deleting": "Eliminando…",
+        "button": "Eliminar todo el historial",
+        "confirmTitle": "¿Eliminar todo el historial de este dispositivo?",
+        "confirmMessage": "Todos los chats guardados en este navegador se eliminarán de forma permanente. No se puede deshacer."
+      }
+    },
+    "tryAgain": "Reintentar",
+    "memory": {
+      "chatType": {
+        "agentic": "Memoria del Chat agéntico",
+        "agenticHint": "Guardada en tu cuenta",
+        "quick": "Memoria del Chat rápido",
+        "quickHint": "Solo en este navegador"
+      }
+    },
+    "title": "Ajustes"
+  },
+  "landingAuth": {
+    "signingIn": "Iniciando sesión…"
+  },
+  "ssoCallback": {
+    "signingIn": "Iniciando tu sesión en {{app}}…",
+    "moment": "Solo tardará un momento."
+  },
+  "header": {
+    "openMenu": "Abrir menú",
+    "home": "Inicio de {{app}}",
+    "share": {
+      "label": "Compartir chat",
+      "copied": "Enlace público copiado",
+      "anyone": "Cualquiera con el enlace puede ver este chat.",
+      "omitted_one": "{{count}} imagen o video era demasiado grande y no se incluyó",
+      "omitted_other": "{{count}} imágenes o videos eran demasiado grandes y no se incluyeron"
+    }
+  },
+  "apiKeyModal": {
+    "env": {
+      "production": "Producción",
+      "staging": "Preproducción",
+      "local": "Local",
+      "development": "Desarrollo"
+    },
+    "keys": {
+      "created": "Creada el {{date}} · {{requests}} solicitudes",
+      "title": "Claves secretas activas",
+      "subtitle": "Rota tus claves con regularidad para proteger tu cuenta.",
+      "rotate": "Rotar cada 90 días",
+      "show": "Mostrar clave secreta",
+      "hide": "Ocultar clave",
+      "copy": "Copiar clave",
+      "revoke": "Revocar"
+    },
+    "iconAlt": "Clave de API",
+    "title": "Claves de API y acceso para desarrolladores",
+    "subtitle": "Gestiona tus claves de API y ajustes de desarrollador.",
+    "createKey": "Crear clave nueva",
+    "quickStart": {
+      "title": "Inicio rápido",
+      "label": "Inicio rápido del SDK ({{language}})"
+    },
+    "create": {
+      "title": "Generar una clave secreta nueva",
+      "nameLabel": "Nombre de la clave",
+      "namePlaceholder": "p. ej., Agente backend de producción",
+      "environment": "Entorno"
+    }
+  },
+  "memory": {
+    "status": {
+      "saved": "Última revisión {{when}}: {{detail}}.",
+      "savedDefault": "se guardó algo nuevo",
+      "skipped": "Última revisión {{when}}: nada nuevo.",
+      "error": "El último intento falló {{when}}.",
+      "none": "Aún no se ha revisado nada."
+    },
+    "errors": {
+      "save": "No se pudo guardar ese recuerdo.",
+      "file": "No se pudo añadir ese archivo."
+    },
+    "files": {
+      "savedTruncated": "Se guardó \"{{name}}\". Este documento supera el límite de tamaño, así que solo se añadió la primera parte a tu memoria.",
+      "saved_one": "Se guardó \"{{name}}\" ({{count}} fragmento).",
+      "saved_other": "Se guardó \"{{name}}\" ({{count}} fragmentos).",
+      "title": "Archivos",
+      "description": "Sube un PDF o un archivo de texto (hasta {{size}}). Su contenido se busca junto con tus recuerdos.",
+      "adding": "Añadiendo…",
+      "upload": "Subir",
+      "empty": "Aún no hay archivos. Sube un PDF o un archivo de texto para añadirlo a tu memoria.",
+      "meta_one": "{{size}} · {{count}} fragmento",
+      "meta_other": "{{size}} · {{count}} fragmentos",
+      "useThis": "Usar este archivo"
+    },
+    "intro": "Tu memoria se guarda en este navegador y no se sincroniza entre dispositivos. Si borras los datos del navegador, podría eliminarse.",
+    "settings": {
+      "extract": {
+        "title": "Guardar recuerdos de los chats",
+        "description": "Guarda automáticamente datos útiles sobre ti mientras chateas.",
+        "needsMemory": "Activa “Usar memoria” abajo para guardar recuerdos.",
+        "facts": "Datos: {{status}}",
+        "recaps": "Resúmenes de conversación: {{status}}"
+      },
+      "use": {
+        "title": "Usar memoria",
+        "description": "Permite que el asistente use tus recuerdos guardados en chats nuevos."
+      },
+      "share": {
+        "title": "Compartir memoria con modelos externos",
+        "description": "Activado por defecto. Si lo desactivas, tu memoria solo se usará con modelos alojados por nosotros y con modelos privados (TEE), nunca con modelos alojados por proveedores externos."
+      }
+    },
+    "add": {
+      "title": "Añadir un recuerdo",
+      "placeholder": "Por ejemplo: prefiero respuestas breves y directas",
+      "aria": "Nuevo recuerdo",
+      "button": "Añadir"
+    },
+    "saved": {
+      "title": "Recuerdos guardados",
+      "deleteAll": "Borrar todo",
+      "empty": "Aún no hay recuerdos. Aparecerán aquí mientras chateas.",
+      "manual": "Añadido por ti",
+      "fromChats": "De tus chats",
+      "importance": "Importancia {{value}}",
+      "useThis": "Usar este recuerdo"
+    },
+    "clearAll": {
+      "title": "¿Borrar todos los recuerdos de este dispositivo?",
+      "message": "Todos los recuerdos guardados en este navegador se eliminarán de forma permanente. No se puede deshacer.",
+      "confirm": "Borrar todo"
+    },
+    "title": "Memoria"
+  },
+  "networkModal": {
+    "title": "Red",
+    "tabs": {
+      "explorer": "Explorador",
+      "wallet": "Billetera",
+      "stake": "Staking",
+      "bridge": "Puente"
+    },
+    "badge": {
+      "testnet": "Testnet",
+      "mainnet": "Mainnet"
+    },
+    "wallet": {
+      "unavailable": {
+        "title": "Billetera no disponible",
+        "detail": "La conexión de billetera no está configurada en este despliegue."
+      },
+      "loading": "Cargando billetera…",
+      "none": {
+        "title": "Ninguna billetera conectada",
+        "detail": "Conecta una billetera para ver tu dirección, red y saldo."
+      },
+      "connect": "Conectar billetera",
+      "networkBalance": "Saldo en {{network}}",
+      "balance": "Saldo",
+      "connected": "Conectada",
+      "showAccount": "Ver detalles de la cuenta",
+      "assets": "Activos",
+      "nativeToken": "Token nativo",
+      "account": "Cuenta",
+      "accountType": "Tipo de cuenta",
+      "smartAccount": "Cuenta inteligente",
+      "signedInWith": "Sesión iniciada con",
+      "email": "Correo electrónico",
+      "viewOnExplorer": "Ver en el explorador",
+      "copyAddress": "Copiar dirección"
+    },
+    "explorer": {
+      "success": "ÉXITO",
+      "title": "En vivo en OpenLedger",
+      "subtitle": "Llamadas de inferencia, registros de modelos y actividad de validadores en toda la red, en vivo.",
+      "stats": {
+        "inferences": "INFERENCIAS / SEG",
+        "liveModels": "MODELOS ACTIVOS",
+        "activeNodes": "NODOS ACTIVOS",
+        "avgLatency": "LATENCIA MEDIA"
+      },
+      "recent": "Inferencias recientes",
+      "liveUpdates": "Actualizaciones en vivo"
+    },
+    "stake": {
+      "title": "Haz staking de tokens",
+      "subtitle": "Bloquea tus tokens para apoyar a los validadores, ganar recompensas y optar a airdrops del ecosistema.",
+      "yourStake": "Tu stake",
+      "rewardsEarned": "Recompensas ganadas",
+      "networkStaked": "Stake de la red",
+      "globalApy": "APY global",
+      "locked": "Bloqueado",
+      "flexible": "Flexible",
+      "amount": "Cantidad en staking",
+      "available": "Disponible: {{amount}}",
+      "lockPeriod": "Periodo de bloqueo",
+      "days_one": "{{count}} día",
+      "days_other": "{{count}} días",
+      "totalStaked": "Total en staking",
+      "lockUpPeriod": "Periodo de bloqueo",
+      "apyCompounding": "APY (compuesto)",
+      "estYearly": "Recompensas anuales est.",
+      "airdropMultiplier": "Multiplicador de airdrop",
+      "airdropHint": "Bloquea por 180 días o más para obtener un multiplicador 2x en la próxima instantánea de temporada."
+    },
+    "bridge": {
+      "title": "Puentear activos",
+      "subtitle": "Mueve activos entre redes",
+      "from": "Red de origen",
+      "balance": "Saldo: {{amount}}",
+      "to": "Red de destino",
+      "estimatedTime": "Tiempo estimado",
+      "twoMinutes": "~2 minutos",
+      "networkFee": "Comisión de red",
+      "review": "Revisar transferencia"
+    }
+  },
+  "credits": {
+    "buy": {
+      "title": "Comprar créditos extra",
+      "intro": "Los créditos extra caducan a los 3 años. Funcionan con <strong>cualquier suscripción activa</strong> y se usan cuando se agotan tus créditos habituales.",
+      "loadError": "No pudimos cargar los paquetes de créditos. Inténtalo de nuevo.",
+      "empty": "No hay paquetes de créditos disponibles ahora mismo.",
+      "customAmount": "Cantidad personalizada",
+      "extraCredits": "{{amount}} créditos extra",
+      "confirm": "Confirmar compra",
+      "packCredits": "{{amount}} <muted>créditos extra</muted>",
+      "perPack": "{{price}} / paquete"
+    },
+    "custom": {
+      "title": "Introduce una cantidad personalizada",
+      "description": "Introduce el número de créditos que quieres comprar.",
+      "placeholder": "Por ejemplo, {{amount}}",
+      "clamped": "Ajustado al máximo de {{max}} créditos.",
+      "range": "Mínimo {{min}}, máximo {{max}} créditos.",
+      "belowMin": "Introduce al menos {{min}} créditos."
+    }
+  },
+  "handoff": {
+    "currentAccount": "tu cuenta actual",
+    "verifyFailed": "No se pudo verificar este enlace de inicio de sesión. Sigues con la sesión iniciada como antes.",
+    "title": "¿Cambiar de cuenta?",
+    "body": "Un enlace intentó iniciar sesión con otra cuenta. Has iniciado sesión como {{current}}.",
+    "continueAs": "¿Continuar como {{label}}?",
+    "anotherAccount": "otra cuenta",
+    "stay": "Seguir con la sesión de {{current}}"
+  },
+  "referral": {
+    "self": {
+      "title": "¡Vaya! No puedes usar tu propio código de referido.",
+      "body": "¡Comparte tu enlace con amigos para ganar recompensas!"
+    }
+  },
+  "dock": {
+    "aria": "Dock de aplicaciones"
+  },
+  "toast": {
+    "dismiss": "Cerrar"
+  },
+  "accountDelete": {
+    "signedOut": "Debes iniciar sesión para eliminar tu cuenta.",
+    "network": "No se pudo conectar con el servidor. Revisa tu conexión e inténtalo de nuevo.",
+    "requestFailed": "La solicitud falló ({{status}})."
+  }
+}

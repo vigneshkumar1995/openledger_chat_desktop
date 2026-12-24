@@ -1,0 +1,199 @@
+/** The real app, end to end, against tests/mock-backend.mjs. Run: npm run test:e2e */
+import assert from "node:assert/strict";
+import { after, before, describe, it } from "node:test";
+import { CODE, startMockBackend } from "../mock-backend.mjs";
+import { launch } from "./harness.mjs";
+
+const text = (page, value, options) => page.getByText(value, options).first().waitFor({ timeout: 15_000 });
+const until = async (check, what, ms = 10_000) => {
+  const end = Date.now() + ms;
+  while (Date.now() < end) {
+    if (await check()) return;
+    await new Promise((r) => setTimeout(r, 100));
+  }
+  assert.fail(`Timed out: ${what}`);
+};
+const composer = (page) => page.locator("textarea:visible, [contenteditable=true]:visible").first();
+
+describe("guest", () => {
+  let t;
+  before(async () => {
+    t = await launch();
+  });
+  after(async () => {
+    await t.app.close();
+    await t.server.close();
+  });
+
+  it("the window is isolated from Node and from the session", async () => {
+    const env = await t.page.evaluate(() => ({ require: typeof window.require, process: typeof window.process, bridge: Object.keys(window.heyopen).sort(), cookie: document.cookie, origin: location.origin }));
+    assert.equal(env.require, "undefined");
+    assert.equal(env.process, "undefined");
+    assert.equal(env.cookie, "");
+    assert.ok(!env.bridge.includes("ipcRenderer"));
+    const prefs = await t.app.evaluate(({ BrowserWindow }) => BrowserWindow.getAllWindows()[0].webContents.getLastWebPreferences());
+    assert.deepEqual([prefs.sandbox, prefs.contextIsolation, prefs.nodeIntegration], [true, true, false]);
+  });
+  it("inline script is blocked", async () => {
+    const ran = await t.page.evaluate(() => {
+      const s = document.createElement("script");
+      s.textContent = "window.__ran = true";
+      document.head.append(s);
+      return Boolean(window.__ran);
+    });
+    assert.equal(ran, false);
+  });
+
+  const screens = { "/chat": "New chat", "/agentic-chat": "Agentic Chat", "/ai-tools": "Good places to start", "/ai-tools/ai-humanizer": "AI Humanizer", "/history": "Last active", "/subscription": "Simple pricing", "/settings/general": "Open at login", "/settings/storage": "Storage", "/settings/usage": "Usage", "/settings/memory": "Memory", "/settings/account": "Sign in to see this", "/login": "Sign in to your", "/signup": "Create your" };
+  for (const [path, words] of Object.entries(screens)) {
+    it(`${path} opens without crashing`, async () => {
+      await t.go(path);
+      await until(async () => (await t.page.evaluate(() => location.pathname)) === path, `address ${path}`);
+      await t.page.waitForTimeout(700);
+      if (words) await text(t.page.locator("main, body"), words);
+      assert.equal(await t.page.getByTestId("screen-error").count(), 0);
+      assert.equal(await t.page.getByTestId("screen-not-found").count(), 0);
+    });
+  }
+  it("an unknown address says so", async () => {
+    await t.go("/nowhere");
+    await t.page.getByTestId("screen-not-found").waitFor();
+  });
+  it("a website page opens in the browser", async () => {
+    await t.go("/terms");
+    await until(async () => (await t.opened()).some((u) => u.endsWith("/terms")), "terms in the browser");
+    const before = await t.page.evaluate(() => location.pathname);
+    await t.go("/soul");
+    await until(async () => (await t.opened()).some((u) => u.endsWith("/soul")), "a feature outside the app in the browser");
+    assert.equal(await t.page.evaluate(() => location.pathname), before);
+  });
+  it("nothing in the UI logged a crash", () => {
+    assert.deepEqual(t.errors.filter((e) => /TypeError|ReferenceError|Minified React|screen crashed/.test(e)), []);
+  });
+});
+
+describe("signed in", () => {
+  let t;
+  let server;
+  before(async () => {
+    server = await startMockBackend();
+    t = await launch({ backend: server });
+  });
+  after(async () => {
+    await t.app.close();
+    await server.close();
+  });
+
+  it("a wrong code is refused, the right one signs in", async () => {
+    await t.go("/login?from=/chat");
+    await t.page.locator("#login-email").fill("test@example.com");
+    await t.page.getByTestId("login-email-continue").click();
+    await text(t.page, "Enter your code");
+    const enter = async (code) => {
+      await t.page.locator("input:visible").first().click();
+      await t.page.keyboard.type(code);
+    };
+    await enter("000000");
+    await text(t.page, "That code isn’t right");
+    await enter(CODE);
+    await until(async () => (await t.page.evaluate(() => location.pathname)) === "/chat", "return to the chat");
+    await t.page.getByRole("button", { name: "Enable this later" }).click(); // the first-sign-in question
+    await t.page.getByRole("button", { name: "Account: test@example.com" }).waitFor();
+  });
+  it("the token never reaches the window", async () => {
+    const found = await t.page.evaluate(async () => {
+      const stored = JSON.stringify([{ ...localStorage }, { ...sessionStorage }]);
+      const session = await (await fetch("/api/auth/session")).text();
+      return /eyJ[\w-]+\.[\w-]+\./.test(stored + session + document.cookie);
+    });
+    assert.equal(found, false);
+    const cookies = await t.app.evaluate(async ({ session }) => (await session.fromPartition("persist:heyopen").cookies.get({ name: "ethos_session" })).map((c) => c.httpOnly));
+    assert.deepEqual(cookies, [true]);
+  });
+
+  it("Quick Chat streams an answer and keeps it", async () => {
+    await t.go("/chat");
+    await composer(t.page).fill("Hello from the test");
+    await t.page.keyboard.press("Enter");
+    await text(t.page, /word1 word2 .*word12/);
+    await until(async () => /^\/chat\/.+/.test(await t.page.evaluate(() => location.pathname)), "the chat gets its address");
+    await t.page.reload();
+    await text(t.page, /word1 word2 .*word12/);
+  });
+  it("Stop ends the request at the backend", async () => {
+    server.state.chatWords = 400;
+    server.state.chatDelay = 40;
+    await t.go("/ai-tools");
+    await t.go("/quick-chat");
+    await composer(t.page).fill("Tell me a long story");
+    await t.page.keyboard.press("Enter");
+    await text(t.page, /word3/);
+    await t.page.keyboard.press("ControlOrMeta+.");
+    await until(() => server.state.aborted > 0, "the backend sees the stop");
+    server.state.chatWords = 12;
+    server.state.chatDelay = 15;
+  });
+  it("Agentic Chat runs an agent and shows its answer", async () => {
+    await t.go("/agentic-chat");
+    await composer(t.page).fill("Do some research");
+    await t.page.keyboard.press("Enter");
+    await text(t.page, "Agent answer from the mock.");
+  });
+  it("offline says so, and recovers", async () => {
+    server.state.offline = true;
+    assert.equal(await t.page.evaluate(async () => (await fetch("/api/models")).status), 502);
+    server.state.offline = false;
+    assert.equal(await t.page.evaluate(async () => (await fetch("/api/models")).status), 200);
+  });
+  it("checkout opens in the browser and the window stays put", async () => {
+    await t.go("/subscription");
+    await text(t.page, "Simple pricing");
+    await t.page.evaluate(() => window.location.assign("https://checkout.stripe.com/c/pay/cs_test_mock"));
+    await until(async () => (await t.opened()).some((u) => u.startsWith("https://checkout.stripe.com/")), "checkout in the browser");
+    assert.equal(await t.page.evaluate(() => location.pathname), "/subscription");
+  });
+  it("coming back from checkout reloads the plan", async () => {
+    server.state.plan = "PRO";
+    const asked = () => server.seen.filter((r) => r.path.endsWith("/subscriptions/me")).length;
+    const before = asked();
+    await t.app.evaluate(({ BrowserWindow }) => BrowserWindow.getAllWindows()[0].webContents.send("app:command", { name: "checkout-returned", status: "success" }));
+    await until(() => asked() > before, "a fresh plan");
+    await until(async () => /credits\s*Pro/.test(await t.page.getByTestId("status-bar").innerText()), "Pro in the status bar");
+  });
+  it("small and large windows keep the composer on screen", async () => {
+    await t.go("/quick-chat");
+    for (const [width, height] of [[640, 480], [900, 700], [1400, 860]]) {
+      await t.app.evaluate(({ BrowserWindow }, s) => BrowserWindow.getAllWindows()[0].setSize(...s), [width, height]);
+      await t.page.waitForTimeout(500);
+      const box = await composer(t.page).boundingBox();
+      const view = await t.page.evaluate(() => [innerWidth, innerHeight, document.documentElement.scrollWidth]);
+      assert.ok(box && box.x >= 0 && box.x + box.width <= view[0] && box.y + box.height <= view[1], `composer at ${width}x${height}`);
+      assert.ok(view[2] <= view[0], `no sideways scroll at ${width}x${height}`);
+    }
+  });
+  it("every backend call looked like a native client", () => {
+    const api = server.seen.filter((r) => r.path.startsWith("/api/"));
+    assert.ok(api.length > 20);
+    assert.deepEqual(api.filter((r) => r.headers.origin || r.headers["sec-fetch-site"] === "cross-site").map((r) => r.path), []);
+    assert.deepEqual(server.seen.filter((r) => /^\/(studio|base)\//.test(r.path) && /ethos_session/.test(r.headers.cookie || "")).map((r) => r.path), []);
+  });
+
+  it("the session, chats and settings survive a restart", async () => {
+    await t.go("/settings/general");
+    await t.page.getByRole("switch", { name: "Notifications" }).click();
+    await t.app.close();
+    t = await launch({ backend: server, profile: t.profile });
+    await t.page.getByRole("button", { name: "Account: test@example.com" }).waitFor();
+    await text(t.page.getByTestId("history-pane"), "Hello from the test");
+    await t.go("/settings/general");
+    await until(async () => (await t.page.getByRole("switch", { name: "Notifications" }).getAttribute("aria-checked")) === "false", "the saved switch");
+  });
+  it("signing out clears the session here and at the backend", async () => {
+    await t.answer("Log Out");
+    await t.page.getByRole("button", { name: "Account: test@example.com" }).click();
+    await t.page.getByRole("button", { name: "Sign in / Sign up" }).waitFor();
+    const left = await t.app.evaluate(async ({ session }) => (await session.fromPartition("persist:heyopen").cookies.get({})).map((c) => c.name).filter((n) => n.startsWith("ethos_")));
+    assert.deepEqual(left, []);
+    assert.ok(server.seen.some((r) => r.method === "DELETE" && r.path === "/api/auth/session"));
+  });
+});

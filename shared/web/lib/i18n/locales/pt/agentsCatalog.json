@@ -1,0 +1,382 @@
+{
+  "templates": {
+    "groups": {
+      "0": "Convites e cartões",
+      "1": "Pôsteres e panfletos",
+      "2": "Posts para redes sociais",
+      "3": "Retratos e estilos",
+      "4": "Negócios",
+      "5": "Estudos"
+    },
+    "templates": {
+      "birthday_invite": {
+        "title": "Convite de aniversário",
+        "prompt": "Crie um convite de festa de aniversário para [nome], que vai fazer [idade] anos. Festa no dia [data], em [local]. Estilo: [divertido, elegante ou infantil]. Deixe um espaço livre para os detalhes."
+      },
+      "wedding_invite": {
+        "title": "Convite de casamento",
+        "prompt": "Crie um convite de casamento elegante para [nomes do casal], no dia [data], em [local]. Estilo: [clássico, floral ou minimalista moderno]."
+      },
+      "thank_you_card": {
+        "title": "Cartão de agradecimento",
+        "prompt": "Crie um cartão de agradecimento caloroso para [para quem], agradecendo por [motivo]. Estilo: [desenhado à mão, aquarela ou minimalista]."
+      },
+      "baby_shower_invite": {
+        "title": "Convite de chá de bebê",
+        "prompt": "Crie um convite de chá de bebê para [nomes dos pais], no dia [data], em [local]. Cores suaves, tema [tema]."
+      },
+      "holiday_card": {
+        "title": "Cartão de felicitações",
+        "prompt": "Crie um cartão de felicitações de [feriado] de [nome da família ou empresa]. Clima: [aconchegante, festivo ou elegante]."
+      },
+      "graduation_announcement": {
+        "title": "Convite de formatura",
+        "prompt": "Crie um convite de formatura para [nome], turma de [ano], [escola]. Use as cores da escola: [cores]."
+      },
+      "save_the_date": {
+        "title": "Save the date",
+        "prompt": "Crie um cartão save the date para [evento] no dia [data], em [cidade]. Estilo: [romântico, divertido ou moderno]."
+      },
+      "event_poster": {
+        "title": "Pôster de evento",
+        "prompt": "Crie um pôster marcante para [nome do evento] no dia [data], em [local]. Frase principal: [título]. Estilo: [retrô, neon, minimalista ou ilustrado]."
+      },
+      "sale_flyer": {
+        "title": "Panfleto de promoção",
+        "prompt": "Crie um panfleto de promoção para [nome da loja]: [desconto] de desconto em [o que está em promoção], [datas]. Faça a oferta ser o maior destaque da página."
+      },
+      "concert_poster": {
+        "title": "Pôster de show",
+        "prompt": "Crie um pôster de show para [banda ou artista] em [local] no dia [data]. Gênero: [gênero]. Estilo: [serigrafia, psicodélico ou limpo]."
+      },
+      "workshop_flyer": {
+        "title": "Panfleto de workshop",
+        "prompt": "Crie um panfleto para um workshop de [tema] no dia [data], em [local], com [responsável]. Inclua uma chamada clara para inscrição: [como se inscrever]."
+      },
+      "grand_opening_poster": {
+        "title": "Pôster de inauguração",
+        "prompt": "Crie um pôster de inauguração para [nome do negócio] no dia [data], em [endereço]. Destaque [oferta especial]."
+      },
+      "lost_pet_flyer": {
+        "title": "Cartaz de pet perdido",
+        "prompt": "Crie um cartaz claro de pet perdido para [nome do pet], [descrição], visto pela última vez em [onde e quando]. Contato: [telefone]."
+      },
+      "movie_poster": {
+        "title": "Pôster estilo filme",
+        "prompt": "Transforme esta foto em um pôster de cinema com o título [título], slogan [slogan] e gênero [gênero]."
+      },
+      "instagram_post": {
+        "title": "Post para Instagram",
+        "prompt": "Escreva um post para Instagram sobre [tema] para [marca ou eu]. Tom: [amigável, ousado ou inspirador]. Inclua hashtags e uma imagem combinando."
+      },
+      "linkedin_post": {
+        "title": "Post para LinkedIn",
+        "prompt": "Escreva um post para LinkedIn sobre [tema ou conquista]. Tom: profissional, mas humano, com uma mensagem final clara."
+      },
+      "x_post": {
+        "title": "Post para X",
+        "prompt": "Escreva um post curto para o X sobre [tema], com menos de 280 caracteres e uma ou duas hashtags."
+      },
+      "product_launch_post": {
+        "title": "Post de lançamento",
+        "prompt": "Escreva posts para Instagram, LinkedIn e X anunciando [produto] da [marca]: o que ele faz, para quem é e [chamada para ação]."
+      },
+      "story_post": {
+        "title": "Story do Instagram",
+        "prompt": "Crie um story vertical do Instagram anunciando [novidade] da [marca], com espaço para um sticker ou link."
+      },
+      "quote_post": {
+        "title": "Card de frase",
+        "prompt": "Crie um card de frase para compartilhar com a citação \"[frase]\", de [autor]. Estilo: [minimalista, ousado ou texturizado]."
+      },
+      "event_recap_post": {
+        "title": "Post de retrospectiva de evento",
+        "prompt": "Escreva posts para Instagram e LinkedIn com o resumo de [evento]: destaques [destaques], agradecimentos a [pessoas]."
+      },
+      "pro_headshot": {
+        "title": "Foto de perfil profissional",
+        "prompt": "Transforme esta foto em um retrato profissional: fundo [escritório, estúdio cinza ou ao ar livre], luz suave, foco nítido, pele natural."
+      },
+      "cartoon_portrait": {
+        "title": "Retrato cartoon",
+        "prompt": "Transforme esta foto em um retrato cartoon no estilo [animação 3D, quadrinhos ou anime]. Mantenha o rosto reconhecível."
+      },
+      "watercolor_portrait": {
+        "title": "Retrato em aquarela",
+        "prompt": "Transforme esta foto em uma pintura suave em aquarela sobre papel texturizado. Mantenha a semelhança."
+      },
+      "old_photo_restore": {
+        "title": "Restaurar foto antiga",
+        "prompt": "Restaure esta foto antiga: corrija arranhões, rasgos e desbotamento, mantendo fidelidade ao original."
+      },
+      "oil_painting_portrait": {
+        "title": "Retrato em óleo sobre tela",
+        "prompt": "Transforme esta foto em um retrato clássico em óleo sobre tela, com cores ricas e pinceladas visíveis."
+      },
+      "pixel_art_avatar": {
+        "title": "Avatar em pixel art",
+        "prompt": "Transforme esta foto em um avatar retrô de pixel art, estilo [16 bits ou 8 bits]."
+      },
+      "pet_portrait": {
+        "title": "Retrato real do pet",
+        "prompt": "Transforme esta foto do seu pet em um retrato majestoso no estilo renascentista, com [fantasia] e fundo pintado."
+      },
+      "logo_idea": {
+        "title": "Ideias de logo",
+        "prompt": "Crie ideias de logo para [nome do negócio], [o que o negócio faz]. Estilo: [moderno, divertido ou clássico]. Cores: [cores]. Fundo liso."
+      },
+      "product_shot": {
+        "title": "Foto de produto",
+        "prompt": "Transforme esta foto em uma foto de produto limpa, de estúdio: fundo [branco, degradê ou lifestyle], sombras suaves, detalhes nítidos."
+      },
+      "business_card": {
+        "title": "Cartão de visita",
+        "prompt": "Crie um cartão de visita para [nome], [cargo] na [empresa]. Contato: [e-mail e telefone]. Estilo: [minimalista, ousado ou elegante]."
+      },
+      "pitch_deck": {
+        "title": "Pitch deck",
+        "prompt": "Crie um pitch deck de [8] slides para [empresa]: problema, solução, mercado, produto, modelo de negócio, tração, time e o pedido de [valor]."
+      },
+      "one_page_report": {
+        "title": "Relatório de uma página",
+        "prompt": "Escreva um relatório de uma página sobre [tema] para [público], com resumo, principais conclusões e próximos passos."
+      },
+      "menu_design": {
+        "title": "Cardápio de restaurante",
+        "prompt": "Crie um cardápio para [nome do restaurante] com estes pratos e preços: [pratos]. Estilo: [rústico, moderno ou elegante]."
+      },
+      "resume_refresh": {
+        "title": "Currículo renovado",
+        "prompt": "Reescreva meu currículo para esta vaga: [cole o anúncio da vaga]. Mantenha em uma página, compatível com ATS, com títulos padrão."
+      },
+      "flashcards": {
+        "title": "Flashcards",
+        "prompt": "Crie [10] flashcards sobre [tema] em nível [iniciante, intermediário ou avançado]: um termo ou pergunta na frente e uma resposta curta no verso."
+      },
+      "quiz_practice": {
+        "title": "Quiz de prática",
+        "prompt": "Crie um quiz de prática com [5] perguntas sobre [tema] em nível [iniciante, intermediário ou avançado], com questões de múltipla escolha e de verdadeiro ou falso."
+      },
+      "summary_notes": {
+        "title": "Resumo de estudo",
+        "prompt": "Escreva um resumo claro sobre [tema ou arquivo anexado]: ideias principais, definições e uma breve revisão no final."
+      },
+      "study_plan": {
+        "title": "Plano de estudos",
+        "prompt": "Crie um plano de estudos de [2] semanas para [prova ou matéria], com [horas] horas por dia, com tópicos para cada dia e sessões de revisão."
+      },
+      "lesson_slides": {
+        "title": "Slides de aula",
+        "prompt": "Crie uma aula de [6] slides sobre [tema] para alunos de [idade ou nível], com notas do apresentador."
+      }
+    }
+  },
+  "assistants": {
+    "abilities": {
+      "web": {
+        "label": "Pesquisar na web",
+        "hint": "Busca informações e lê páginas e transcrições de vídeos."
+      },
+      "images": {
+        "label": "Imagens",
+        "hint": "Cria, edita e analisa imagens."
+      },
+      "video": {
+        "label": "Vídeo",
+        "hint": "Sugere vídeos curtos (você aprova cada um)."
+      },
+      "documents": {
+        "label": "Documentos",
+        "hint": "Escreve documentos, slides, quizzes, roteiros e posts."
+      },
+      "files": {
+        "label": "Seus arquivos",
+        "hint": "Busca e lê os arquivos que você adiciona."
+      },
+      "research": {
+        "label": "Pesquisa avançada",
+        "hint": "Relatórios de pesquisa longos, com várias fontes."
+      },
+      "math": {
+        "label": "Matemática",
+        "hint": "Cálculos exatos."
+      },
+      "google": {
+        "label": "Google (Gmail, Drive, Agenda)",
+        "hint": "Seu e-mail, arquivos do Drive e agenda conectados. Rascunhos e eventos precisam do seu OK."
+      }
+    },
+    "builtins": {
+      "builtin_tutor": {
+        "name": "Tutor",
+        "description": "Explica passo a passo, ajuda com lição de casa por foto, verifica se você entendeu e cria quizzes de prática.",
+        "starters": {
+          "0": "Explique fotossíntese como se eu tivesse 12 anos",
+          "1": "Me faça um quiz sobre a Segunda Guerra Mundial",
+          "2": "Me ajude a entender derivadas",
+          "3": "Vou mandar uma foto da minha lição de casa: me ajude a resolver passo a passo"
+        }
+      },
+      "builtin_writing_helper": {
+        "name": "Assistente de escrita",
+        "description": "Cria, edita e aprimora e-mails, redações e histórias com o seu jeito de escrever.",
+        "starters": {
+          "0": "Deixe este e-mail mais simpático",
+          "1": "Faça um roteiro de post de blog sobre trabalho remoto",
+          "2": "Deixe este parágrafo mais enxuto",
+          "3": "Escreva uma historinha curta de dormir sobre um caracol corajoso"
+        }
+      },
+      "builtin_trip_planner": {
+        "name": "Planejador de viagens",
+        "description": "Planeja viagens dia a dia com lugares, horários, orçamento e lista do que levar.",
+        "starters": {
+          "0": "Planeje 3 dias em Lisboa gastando pouco",
+          "1": "Uma semana no Japão com crianças",
+          "2": "Ideias de viagem de carro para o fim de semana perto de mim",
+          "3": "O que levar para a Islândia em março?"
+        }
+      },
+      "builtin_interview_coach": {
+        "name": "Coach de entrevistas",
+        "description": "Faz entrevistas simuladas, dá feedback sincero e ajuda você a preparar respostas.",
+        "starters": {
+          "0": "Simulação de entrevista para vaga de product manager",
+          "1": "Como respondo a \"fale sobre você\"?",
+          "2": "Perguntas para fazer no fim da entrevista",
+          "3": "Me ajude a me preparar para uma entrevista comportamental"
+        }
+      },
+      "builtin_social_media_manager": {
+        "name": "Social media",
+        "description": "Escreve posts para cada plataforma, planeja calendários de conteúdo e cria imagens.",
+        "starters": {
+          "0": "Escreva um post de lançamento para Instagram e LinkedIn",
+          "1": "Planeje um mês de posts para uma padaria",
+          "2": "Crie uma imagem chamativa para uma promoção",
+          "3": "Transforme este post de blog em uma thread"
+        }
+      },
+      "builtin_researcher": {
+        "name": "Pesquisador",
+        "description": "Investiga uma questão em várias fontes e escreve um relatório com citações.",
+        "starters": {
+          "0": "O que a ciência diz sobre jejum intermitente?",
+          "1": "Compare os três melhores carros elétricos até $40k",
+          "2": "A história da prensa de Gutenberg em 5 minutos",
+          "3": "Resuma as últimas novidades sobre energia de fusão"
+        }
+      },
+      "builtin_meal_planner": {
+        "name": "Planejador de refeições",
+        "description": "Cardápios semanais para a sua dieta, até a partir de uma foto dos ingredientes, com uma lista de compras para ir marcando.",
+        "starters": {
+          "0": "Planeje uma semana vegetariana para duas pessoas",
+          "1": "Refeições ricas em proteína para 5 dias úteis",
+          "2": "Jantares baratos para 4 pessoas, em até 30 minutos",
+          "3": "Vou mandar uma foto da geladeira: planeje as refeições com ela"
+        }
+      }
+    }
+  },
+  "prompts": {
+    "categories": {
+      "0": "Escrita",
+      "1": "Estudo",
+      "2": "Trabalho",
+      "3": "Redes sociais",
+      "4": "Viagem",
+      "5": "Imagens"
+    },
+    "prompts": {
+      "w-email": {
+        "title": "Escrever um e-mail claro",
+        "prompt": "Escreva um e-mail curto e simpático para [quem] sobre [assunto]. Use menos de 150 palavras e termine com um próximo passo claro."
+      },
+      "w-polish": {
+        "title": "Revisar meu texto",
+        "prompt": "Melhore a clareza e a fluidez deste texto sem mudar o sentido nem o tom:\n\n[cole o texto]"
+      },
+      "w-blog": {
+        "title": "Roteiro de post de blog",
+        "prompt": "Faça o roteiro de um post de blog sobre [tema] para [público]: título, gancho, 5 seções com os pontos principais e uma conclusão."
+      },
+      "w-story": {
+        "title": "Conto curto",
+        "prompt": "Escreva um conto de 500 palavras sobre [premissa], em tom [clima], com uma reviravolta no final."
+      },
+      "s-explain": {
+        "title": "Explique como se eu fosse iniciante",
+        "prompt": "Explique [conceito] com palavras simples, uma analogia do dia a dia e um exemplo resolvido."
+      },
+      "s-quiz": {
+        "title": "Me teste",
+        "prompt": "Faça 5 perguntas de múltipla escolha sobre [tema], uma de cada vez, e explique cada resposta depois que eu responder."
+      },
+      "s-summary": {
+        "title": "Resumo para revisão",
+        "prompt": "Resuma [tema ou anotações coladas] em notas de revisão: ideias principais, definições e 3 perguntas prováveis de prova."
+      },
+      "s-plan": {
+        "title": "Plano de estudos",
+        "prompt": "Monte um plano de estudos de 2 semanas para [prova ou habilidade], com 1 hora por dia, metas diárias e um dia de revisão por semana."
+      },
+      "k-meeting": {
+        "title": "Resumo de reunião",
+        "prompt": "Resuma a transcrição desta reunião em decisões, tarefas (responsável + prazo) e pontos em aberto:\n\n[cole a transcrição]"
+      },
+      "k-compare": {
+        "title": "Comparar opções",
+        "prompt": "Compare [opção A] e [opção B] para [caso de uso] em uma tabela: custo, pontos fortes, pontos fracos e uma recomendação."
+      },
+      "k-report": {
+        "title": "Resumo de pesquisa",
+        "prompt": "Pesquise [tema] e escreva um resumo de uma página com os fatos mais recentes, principais players, riscos e fontes."
+      },
+      "k-reply": {
+        "title": "Responder a uma mensagem difícil",
+        "prompt": "Me ajude a responder a esta mensagem de forma educada, mas firme, e sem se alongar:\n\n[cole a mensagem]"
+      },
+      "c-caption": {
+        "title": "Legendas para posts",
+        "prompt": "Escreva 5 legendas curtas para um post no [plataforma] sobre [assunto], cada uma com um tom diferente e 2–3 hashtags."
+      },
+      "c-thread": {
+        "title": "Thread a partir de uma ideia",
+        "prompt": "Transforme esta ideia em uma thread de 6 posts, com uma primeira linha forte: [ideia]"
+      },
+      "c-bio": {
+        "title": "Bio de perfil",
+        "prompt": "Escreva 3 opções de bio para o [plataforma] de alguém que [o que você faz], com menos de 150 caracteres cada."
+      },
+      "t-itinerary": {
+        "title": "Roteiro de viagem",
+        "prompt": "Planeje uma viagem de [número] dias para [lugar] para [quem vai], com roteiro dia a dia, dicas de restaurantes e custos aproximados."
+      },
+      "t-pack": {
+        "title": "Lista de mala",
+        "prompt": "Monte uma lista de mala para [dias] dias em [lugar] em [mês], para [atividades]."
+      },
+      "t-phrases": {
+        "title": "Frases úteis",
+        "prompt": "Me dê 15 frases úteis para uma viagem a [país], com pronúncia e quando usar cada uma."
+      },
+      "i-poster": {
+        "title": "Pôster",
+        "prompt": "Crie a imagem de um pôster para [evento]: título em destaque \"[título]\", estilo [estilo], cores [cores]."
+      },
+      "i-product": {
+        "title": "Foto de produto",
+        "prompt": "Crie uma foto de estúdio limpa de [produto] sobre fundo [fundo], com luz suave e muitos detalhes."
+      },
+      "i-edit": {
+        "title": "Editar uma imagem marcada",
+        "prompt": "Edite @img1: [mudança desejada], mantendo todo o resto igual."
+      },
+      "i-avatar": {
+        "title": "Avatar",
+        "prompt": "Crie um avatar simpático em estilo [estilo] de [descrição], quadrado, com fundo liso."
+      }
+    }
+  }
+}

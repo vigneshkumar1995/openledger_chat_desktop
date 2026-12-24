@@ -1,0 +1,55 @@
+/*
+ * How the shared chat, tool and plan screens sit in a desktop window. Only
+ * layout and density change here; the components and their logic are shared.
+ */
+
+/* ---- chat: a reading column the user can widen, and flat rows instead of bubbles */
+.wb-main { --column: 780px; }
+.wb-main[data-wide] { --column: 1200px; }
+.wb-main .max-w-3xl { max-width: var(--column); }
+.wb-main [data-message-id].items-end { flex-flow: row wrap; align-items: flex-start; justify-content: space-between; padding: 8px 8px 8px 14px; border-left: 2px solid var(--color-brand, #f16622); border-radius: 0 6px 6px 0; background: var(--bg-request); }
+.wb-main [data-message-id].items-end > .break-words { flex: 1 1 0; min-width: 0; max-width: none; padding: 2px 0; border: 0; border-radius: 0; background: none; }
+.wb-main [data-message-id].items-end > .flex-wrap { flex-basis: 100%; }
+.wb-main [data-message-id].items-end .justify-end { justify-content: flex-start; }
+
+
+/* An empty chat starts at the message box, docked at the bottom like every other chat. */
+.wb-main [data-thread-viewport] > .min-h-full { justify-content: flex-end; gap: 12px; padding-bottom: 16px; }
+.wb-main [data-thread-viewport] > .min-h-full > .text-center { text-align: left; }
+.wb-main [data-thread-viewport] > .min-h-full h1 { font: 600 18px/1.4 var(--font-sans, inherit); letter-spacing: 0; }
+.wb-main [data-thread-viewport] > .min-h-full h1 span { font-style: normal; }
+.wb-main [data-thread-viewport] > .min-h-full h1 + p { display: none; }
+.wb-main [data-testid="chat-stage"][data-centred] > [aria-hidden]:last-child { display: none; }
+
+/* ---- tools: form and result share the width by the user's divider */
+.wb-tool { padding: 8px; }
+.wb-tool .ws-cols:not(.ws-cols-wide) { gap: 12px; }
+@container ws (min-width: 760px) {
+  .wb-tool .ws-cols:not(.ws-cols-wide) { grid-template-columns: minmax(0, var(--tool-form)) minmax(0, var(--tool-result)); }
+}
+.wb-tool .ws-card { border-radius: 10px; }
+.tools-hub .wb-row { font-size: 13px; }
+
+/* ---- plans: one row per plan, to read across and compare */
+.wb-plans .sp { --paper: var(--bg-surface); --stone: var(--bg-selected); --ink: var(--text-primary); --ink2: var(--text-secondary); --ink3: var(--text-secondary); --line: var(--border-default); --feat-bg: var(--bg-surface); --feat-shadow: none; --lift: none; --lift-hover: none; --btn-ink: var(--bg-inverse); --btn-ink-fg: var(--text-on-inverse); --btn-ink-hover: var(--bg-inverse); --display: inherit; max-width: 1080px; margin: 0 auto; font: inherit; font-size: 13px; }
+.wb-plans .sp-title { font-size: 18px; font-weight: 600; letter-spacing: 0; line-height: 1.4; }
+.wb-plans .sp-title em { background: none; color: inherit; }
+.wb-plans .sp-sub { display: none; }
+.wb-plans .sp-grid { display: block; margin-top: 12px; border-top: 1px solid var(--border-default); }
+.wb-plans .sp-card { display: grid; grid-template-columns: 170px 150px minmax(0, 1fr) 190px; grid-template-areas: "name price list action" "name price usage action"; align-items: start; gap: 6px 20px; padding: 16px 8px; border: 0; border-bottom: 1px solid var(--border-default); border-radius: 0; background: none; box-shadow: none; transform: none; }
+.wb-plans .sp-card::before, .wb-plans .sp-card::after { display: none; }
+.wb-plans .sp-pn { grid-area: name; }
+.wb-plans .sp-pn h3 { font-size: 15px; font-weight: 600; letter-spacing: 0; }
+.wb-plans .sp-pp { grid-area: price; margin: 0; }
+.wb-plans .sp-act { grid-area: action; margin: 0; }
+.wb-plans .sp-card .sp-pinc { grid-area: usage; margin: 6px 0 0; font-size: 13px; padding: 0; border: 0; background: none; }
+.wb-plans .sp-card .sp-pf2 { grid-area: list; display: grid; grid-template-columns: 1fr 1fr; gap: 4px 16px; margin: 0; padding: 0; border: 0; }
+.wb-plans .sp-amt { flex-wrap: wrap; font-size: 13px; }
+.wb-plans .sp-amt [data-plan-price] { font-size: 20px; font-weight: 600; letter-spacing: 0; }
+.wb-plans .sp-pf2 li { font-size: 13px; gap: 6px; }
+.wb-plans .sp-pn p { min-height: 0; margin-top: 2px; font-size: 12px; }
+.wb-plans .sp-check { width: 14px; height: 14px; margin-top: 2px; background: none; color: var(--ink2); }
+.wb-plans .sp-btn { margin: 0; box-shadow: none !important; width: 100%; min-height: 32px; height: auto; padding: 6px 12px; border-radius: 6px; font-size: 13px; }
+@media (max-width: 1080px) {
+  .wb-plans .sp-card { grid-template-columns: 1fr 170px; grid-template-areas: "name action" "price action" "list list" "usage usage"; }
+}

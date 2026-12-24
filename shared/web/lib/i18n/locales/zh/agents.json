@@ -1,0 +1,3464 @@
+{
+  "marketplace": {
+    "eyebrow": "应用市场",
+    "title": "所有智能体，尽在这里。",
+    "subtitle": "发现各类专业 AI 智能体，了解它们的能力，为你的任务选择合适的智能体。",
+    "loading": "正在加载智能体…",
+    "error": {
+      "title": "无法加载智能体",
+      "detail": "获取应用市场时出了问题，请稍后重试。"
+    },
+    "empty": {
+      "title": "暂无智能体",
+      "detail": "已发布的智能体会显示在这里。"
+    },
+    "card": {
+      "by": "作者：{{author}}"
+    }
+  },
+  "screen": {
+    "video": {
+      "sourceGone": "此视频的图片已失效。请重新添加图片，再请求生成视频。"
+    },
+    "off": {
+      "title": "智能体聊天暂时休息中",
+      "body": "新版智能体聊天目前已关闭。",
+      "openChat": "打开聊天",
+      "classic": "使用经典版智能体聊天"
+    },
+    "signIn": {
+      "title": "登录后使用智能体聊天",
+      "openApp": "打开 heyOpen 登录",
+      "button": "登录",
+      "body": "登录或免费注册账号，即可使用智能体聊天。"
+    },
+    "pro": {
+      "title": "智能体聊天为 Pro 功能",
+      "body": "Pro 及以上套餐的会员可使用智能体聊天。",
+      "viewPlans": "查看套餐"
+    },
+    "header": {
+      "openTab": "在标签页中打开"
+    },
+    "home": {
+      "projectTitle": "在 {{project}} 中新建聊天",
+      "temporary": "临时聊天：不会保存任何内容。",
+      "subtitle": "只需问一次，智能体帮你调研、创作、搞定事务。"
+    },
+    "soul": {
+      "placeholder": "给 {{name}} 发消息…",
+      "allSouls": "全部角色",
+      "about": "关于 {{name}}"
+    },
+    "loading": "加载中…",
+    "error": {
+      "driverNotAllowed": "该模型无法在此对话中回答，请换一个模型。",
+      "matureOn": "开启成人内容",
+      "viewPlans": "查看套餐",
+      "dismiss": "关闭"
+    },
+    "laneNoticeText": "此聊天为无限制模式。请在隐私设置中开启成人内容，以继续无限制聊天。",
+    "laneNoticeOpen": "打开隐私设置",
+    "page": {
+      "askSelection": "针对所选文字提问…",
+      "askPage": "针对此页面提问…",
+      "remove": "移除页面"
+    },
+    "footnote": {
+      "hostedModels": "智能体聊天使用托管模型，因此隐私级别设置在此不适用。",
+      "souls": "角色均为 AI 虚构，并非真人。"
+    },
+    "soulSoon": {
+      "title": "即将推出",
+      "bodyNamed": "{{name}} 暂时还不能聊天。",
+      "body": "这个 Soul 暂时还不能聊天。",
+      "browse": "浏览 Soul"
+    }
+  },
+  "allowanceNotice": {
+    "viewPlans": "查看套餐"
+  },
+  "answerFooter": {
+    "readAloudFailed": "无法朗读此内容。",
+    "unfiltered": "无限制",
+    "stopReadAloud": "停止朗读",
+    "readAloud": "朗读",
+    "retryUnfiltered": "用无限制模式重试",
+    "retryingUnfiltered": "正在用无限制模式重试…",
+    "refusal": {
+      "policy": "此请求不符合我们的内容政策，无法回答。",
+      "childSafety": "此内容已根据儿童安全政策被拦截。"
+    },
+    "followups": {
+      "aria": "推荐追问",
+      "heading": "接着问"
+    },
+    "translate": {
+      "aria": "翻译为",
+      "option": "翻译"
+    },
+    "rewrite": "重写",
+    "create": {
+      "menu": "创作",
+      "image": "根据此回答生成图片",
+      "video": "根据此回答生成视频"
+    },
+    "tryAnother": "换一个回答",
+    "matureOff": {
+      "signIn": "登录",
+      "turnOn": "开启成人内容",
+      "bodyGuest": "登录后即可开启成人内容，并用无限制模式重试。",
+      "body": "开启后即可用无限制模式重试。",
+      "bodyPlain": "在隐私设置中开启成人内容，即可用无限制模式重试。",
+      "title": "此请求的成人内容已关闭",
+      "upgrade": "升级",
+      "bodyPro": "成人内容属于 Pro 套餐。升级后即可开启，并用无限制模式重试。"
+    }
+  },
+  "assistantPicker": {
+    "button": {
+      "title": "选择助手",
+      "label": "助手"
+    },
+    "list": {
+      "aria": "助手"
+    },
+    "none": "无助手",
+    "loading": "正在加载…",
+    "yours": "我的",
+    "starters": "推荐",
+    "manage": "管理助手…"
+  },
+  "assistantsScreen": {
+    "error": {
+      "load": "无法加载你的助手。",
+      "delete": "无法删除该助手。"
+    },
+    "title": "助手",
+    "subtitle": "现成的助手，各有专属指令和能力。",
+    "new": "新建助手",
+    "yours": "我的",
+    "use": "使用",
+    "deleteAria": "删除{{name}}",
+    "empty": "暂无助手。从下方模板开始，或自己创建。",
+    "starters": "模板",
+    "customise": "自定义"
+  },
+  "assistantEditor": {
+    "error": {
+      "save": "无法保存助手，请重试。"
+    },
+    "title": {
+      "edit": "编辑助手"
+    },
+    "emoji": "表情",
+    "name": "名称",
+    "description": {
+      "aria": "描述",
+      "placeholder": "它能帮你做什么"
+    },
+    "instructions": {
+      "label": "指令",
+      "hint": "设定它的行为方式，它仍会遵守安全规则。"
+    },
+    "starters": {
+      "legend": "起始提示词",
+      "item": "起始提示词 {{n}}"
+    },
+    "abilities": {
+      "legend": "它能做什么"
+    },
+    "deep": "默认开启深度模式",
+    "memory": "使用记忆"
+  },
+  "cards": {
+    "approval": {
+      "status": {
+        "approved": "已批准",
+        "rejected": "已拒绝",
+        "expired": "已过期"
+      },
+      "editField": "编辑{{field}}",
+      "showLess": "收起",
+      "showMore": "展开",
+      "limitSaveFailed": "无法保存该设置，仍将批准本次操作。",
+      "title": "批准此步骤？",
+      "newPrice": "新价格",
+      "estimatedCost": "预计费用",
+      "priceChanged": "你的修改使价格变为 {{price}}。是否再次批准？",
+      "newAmount": "新金额",
+      "prompt": "提示词",
+      "editPrompt": "编辑提示词",
+      "length": "时长（秒）",
+      "editLength": "编辑时长",
+      "aspect": "宽高比",
+      "editAspect": "编辑宽高比",
+      "expired": "此请求已过期，请重新发起。",
+      "approving": "正在批准…",
+      "approveWithChanges": "修改后批准",
+      "approveNewPrice": "批准新价格",
+      "approve": "批准",
+      "rejecting": "正在拒绝…",
+      "reject": "拒绝",
+      "dontAskUnder": "{{amount}} 以下不再询问",
+      "invalidInputs": "应用无法使用这些输入，请检查后重试。",
+      "invalidEdits": "部分修改无法使用。请检查邮箱地址和时间后重试。",
+      "task": {
+        "started": "已开始",
+        "notNow": "暂不",
+        "title_one": "这大约需要 {{count}} 分钟",
+        "title_other": "这大约需要 {{count}} 分钟",
+        "starting": "正在开始…",
+        "start": "开始"
+      },
+      "gone": "此请求已失效，请重新发起。"
+    },
+    "send": {
+      "wait": "请等待当前回答完成后再发送。",
+      "notSent": "发送失败，请重试。"
+    },
+    "document": {
+      "unavailable": "该文件暂时无法使用，请稍后重试。",
+      "download": "下载 {{format}}",
+      "title": "文档",
+      "pages_one": "{{count}} 页",
+      "pages_other": "{{count}} 页",
+      "outline": "大纲",
+      "spreadsheetTitle": "电子表格"
+    },
+    "error": {
+      "overloaded": "智能体当前繁忙。",
+      "threadBusy": "此对话仍在处理其他任务。",
+      "userBusy": "你的运行任务数已达上限。",
+      "noAccess": "你的套餐不包含此功能。",
+      "agentUnavailable": "无法连接智能体服务。",
+      "timeout": "耗时过长，已停止。",
+      "interrupted": "本次运行已中断。",
+      "fatal": "本次运行失败。",
+      "internal": "我们这边出了点问题。",
+      "noCredits": "你的额度已用完。"
+    },
+    "image": {
+      "photoActions": "照片操作",
+      "photo": "照片",
+      "newBackground": "新背景",
+      "newBackgroundPlaceholder": "例如：黄金时刻的阳光海滩",
+      "replaceBackground": "替换背景",
+      "style": "风格…",
+      "animate": "动画…",
+      "backToActions": "返回照片操作",
+      "pickStyle": "选择风格",
+      "pickMotion": "选择动作 · 视频需你先批准",
+      "good": "图片不错",
+      "bad": "不是我想要的",
+      "unsaved": "这张图片由端到端加密模型生成，因此未保存，仅在聊天打开期间显示。",
+      "altWithPrompt": "生成的图片：{{prompt}}",
+      "alt": "生成的图片",
+      "notSavedTitle": "由端到端加密模型生成：仅在当前聊天中显示，不会保存到历史记录。",
+      "notSaved": "未保存",
+      "editTitle": "编辑 @{{label}}",
+      "useTitle": "在消息中标记 @{{label}}",
+      "use": "使用",
+      "onDevice": "在此设备上",
+      "onDeviceTitle": "仅保存在此浏览器中，不会保存到你的账户。",
+      "temporaryTitle": "临时聊天：离开后这张图片会消失。",
+      "versions": "版本",
+      "original": "原图",
+      "version": "版本 {{number}}",
+      "openInStudio": "在工作室中打开",
+      "missing": "这张图片无法保存。",
+      "soulMissing": "那张图没发出来。如果还想要，再问我一次吧。",
+      "deviceMissing": "聊天关闭前，这张图片未能同步到此设备，因此没有保存。",
+      "temporaryMissing": "临时聊天：离开后图片不会保留。",
+      "unavailable": "此图片已不可用",
+      "unavailableHint": "它可能已从你的图库中删除。"
+    },
+    "itinerary": {
+      "title": "你的行程",
+      "dayCount_one": "{{count}} 天",
+      "dayCount_other": "{{count}} 天",
+      "days": "每日行程",
+      "day": "第 {{n}} 天",
+      "openStop": "打开{{name}}",
+      "placesIn": "{{destination}}的地点",
+      "places": "地点",
+      "budget": "预算",
+      "total": "总计",
+      "packing": "行李清单",
+      "downloadAs": "下载为 {{format}}"
+    },
+    "mealPlan": {
+      "title": "膳食计划",
+      "dayCount_one": "{{count}} 天",
+      "dayCount_other": "{{count}} 天",
+      "servings": "{{n}} 人份",
+      "days": "每日安排",
+      "day": "第 {{n}} 天",
+      "minutes": "{{n}} 分钟",
+      "calories": "{{n}} 千卡",
+      "groceryList": "购物清单",
+      "copyList": "复制清单"
+    },
+    "memory": {
+      "failed": "操作失败，请重试。",
+      "unavailable": "此处无法使用记忆功能。",
+      "removed": "已从记忆中移除。",
+      "notSaved": "未保存。",
+      "saved": "已存入记忆",
+      "kind": "记忆",
+      "undo": "撤销",
+      "propose": "要将此内容存入记忆吗？",
+      "dismiss": "忽略",
+      "replaces": "将替换：{{text}}",
+      "updated": "记忆已更新"
+    },
+    "plan": {
+      "title": "计划"
+    },
+    "post": {
+      "imageAlt": "帖子配图",
+      "platforms": "平台",
+      "option": "方案 {{n}}",
+      "characters": "{{n}} 个字符",
+      "tooLong": "· 超出长度"
+    },
+    "quiz": {
+      "title": "练习测验",
+      "savedScore": "你答对了 {{correct}} 题，共 {{total}} 题。",
+      "taken": "你已完成此测验。",
+      "takeAgain": "重新测验",
+      "score": "你答对了 {{correct}}/{{total}} 题。",
+      "allDone": "全部完成。",
+      "shortPending_one": "还有 {{count}} 道简答题待检查。",
+      "shortPending_other": "还有 {{count}} 道简答题待检查。",
+      "toPractise": "待练习：",
+      "practiseWeak": "练习薄弱环节",
+      "checkWritten": "检查我的简答题",
+      "tryAgain": "重试",
+      "progress": "第 {{n}} 题，共 {{total}} 题",
+      "choices": "选项",
+      "true": "正确",
+      "false": "错误",
+      "yourAnswer": "你的答案",
+      "writeAnswer": "写下你的答案",
+      "correct": "回答正确。",
+      "notQuite": "不太对。正确答案是{{answer}}。",
+      "finish": "完成",
+      "seeScore": "查看我的得分"
+    },
+    "report": {
+      "downloadMarkdown": "下载为 Markdown",
+      "downloadHtml": "下载为网页",
+      "printTitle": "打印或保存为 PDF",
+      "print": "打印 / PDF",
+      "sources_one": "来源（{{count}}）",
+      "sources_other": "来源（{{count}}）"
+    },
+    "schedule": {
+      "whenWithNext": "{{when}} · 下次：{{next}}",
+      "failed": "操作失败，请重试。",
+      "deleteFailed": "无法删除，请重试。",
+      "noLonger": "已取消定时。",
+      "deleted": "已删除“{{title}}”。",
+      "undo": "撤销",
+      "resume": "恢复",
+      "pause": "暂停",
+      "editTime": "修改时间"
+    },
+    "scheduleList": {
+      "title": "你的提醒和任务",
+      "empty": "暂无定时事项",
+      "manage": "管理",
+      "task": "任务",
+      "reminder": "提醒"
+    },
+    "slides": {
+      "title": "演示文稿",
+      "count_one": "{{count}} 张幻灯片",
+      "count_other": "{{count}} 张幻灯片",
+      "aria": "幻灯片",
+      "more": "还有 {{n}} 张"
+    },
+    "sources": {
+      "title": "来源"
+    },
+    "videoProposal": {
+      "expired": "视频生成超时已失效，请重试。",
+      "cancelled": "视频已取消。",
+      "failed": "视频生成失败。",
+      "chips": {
+        "audio": "音频",
+        "aria": "视频设置",
+        "edited": "已修改 · {{value}}",
+        "editedOnly": "已修改"
+      },
+      "editAria": "编辑视频",
+      "edit": {
+        "title": "编辑视频",
+        "prompt": "提示词",
+        "duration": "时长",
+        "seconds": "{{n}} 秒",
+        "aspect": "宽高比",
+        "resolution": "分辨率",
+        "price": "价格：<b>{{price}}</b>",
+        "secondsShort": "{{n}} 秒",
+        "switched": "已切换为 {{model}}，以支持{{value}}",
+        "topsOut": "{{model}} 最高支持{{value}}",
+        "notOffered": "{{model}} 不支持{{wanted}}，已设为{{value}}"
+      },
+      "gone": "此视频已不可用。",
+      "notStarted": "无法开始生成视频。",
+      "refused": "无法根据该描述生成视频，请修改后重试。",
+      "ready": "已就绪",
+      "skipped": "已跳过",
+      "alreadyStarting": "正在启动…",
+      "started": "已开始生成视频，完成后会出现在你的素材库中。",
+      "tryAnotherModel": "换个模型试试",
+      "tryAgain": "重试",
+      "tryingAnother": "正在尝试其他模型…",
+      "fallback": {
+        "making": "{{wanted}} 不可用，正在由 {{model}} 生成",
+        "made": "{{wanted}} 不可用，已由 {{model}} 生成"
+      },
+      "loadFailed": "无法加载视频。",
+      "loadRetry": "重试",
+      "loadRetrying": "正在准备视频…",
+      "generateVideo": "生成视频",
+      "lapsed": {
+        "expired": "此视频建议已过期。请重新提问获取新建议。你未被扣费。",
+        "missing": "此视频卡片已无法启动。请重新提问获取新卡片。你未被扣费。"
+      }
+    },
+    "credits": {
+      "notEnough": "额度不足",
+      "topUp": "充值",
+      "upgrade": "升级",
+      "upgradeHint": "升级套餐后即可继续。",
+      "topUpHint": "充值额度后即可继续。",
+      "renewHint": "每月额度会随套餐续期重置。立即升级即可继续。"
+    },
+    "askAgain": "重新提问",
+    "audio": {
+      "op": {
+        "speech": "语音",
+        "music": "音乐",
+        "podcast": "播客"
+      },
+      "title": "音频",
+      "download": "下载",
+      "voiceOver": "用作配音",
+      "openInStudio": "在工作室中打开"
+    },
+    "mediaJob": {
+      "startFailed": "无法开始，请重试。",
+      "quoteFailed": "无法计算价格，请重试。",
+      "stopFailed": "无法停止，请重试。",
+      "ready": "已就绪",
+      "skipped": "已跳过",
+      "stopped": "已停止",
+      "thisCosts": "此操作费用",
+      "smallAmount": "少量费用",
+      "atMost": "（最高 {{price}}）",
+      "notCharged": "开始前不会扣费。",
+      "requote": "价格自建议以来已变动。请重新开始，按新价格继续。",
+      "starting": "正在开始…",
+      "started": "已开始，完成后会显示在你的库中。",
+      "skip": "跳过",
+      "start": "开始",
+      "stop": "停止",
+      "openInStudio": "在工作室中打开"
+    },
+    "panel": {
+      "sent": "已发送",
+      "fillIn": "请填写{{fields}}。",
+      "send": "发送"
+    },
+    "diagram": {
+      "kind": {
+        "flowchart": "流程图",
+        "orgChart": "组织架构图",
+        "mindMap": "思维导图",
+        "sankey": "流向图"
+      },
+      "showDiagram": "显示图表",
+      "showAsText": "显示为文本"
+    },
+    "verdict": {
+      "claim": "声明：",
+      "sources": "来源"
+    },
+    "sheet": {
+      "unavailable": "该文件暂时无法使用，请稍后再试。",
+      "untitled": "电子表格",
+      "tabs_one": "{{count}} 个工作表：{{names}}",
+      "tabs_other": "{{count}} 个工作表：{{names}}",
+      "errorCells_one": "{{count}} 个单元格出错：{{cells}}",
+      "errorCells_other": "{{count}} 个单元格出错：{{cells}}",
+      "droppedCharts_one": "有一个图表无法根据其单元格生成，已省略：{{charts}}",
+      "droppedCharts_other": "有 {{count}} 个图表无法根据其单元格生成，已省略：{{charts}}",
+      "openInSheets": "在 Google 表格中打开",
+      "download": "下载 {{format}}"
+    }
+  },
+  "composer": {
+    "mode": {
+      "synced": {
+        "label": "已同步",
+        "hint": "保存到你的账户，所有设备可用。"
+      },
+      "device": {
+        "label": "仅本设备",
+        "hint": "仅保存在此浏览器中。回复仍会使用我们的服务器。"
+      },
+      "temporary": {
+        "label": "临时",
+        "hint": "不保存任何内容，离开后即清除。"
+      }
+    },
+    "notice": {
+      "maxImages": "每条消息最多添加 {{max}} 张新图片。",
+      "syncedOnly": "仅同步聊天可添加文件。此聊天中的内容不会被上传。",
+      "duplicates_one": "该文件已添加。",
+      "duplicates_other": "其中 {{count}} 个文件已添加。",
+      "imagesLeftOut_one": "每条消息最多 {{max}} 张新图片，有 1 张未添加。",
+      "imagesLeftOut_other": "每条消息最多 {{max}} 张新图片，有 {{count}} 张未添加。",
+      "filesLeftOut_one": "每条消息最多 {{max}} 个文件，有 1 个未添加。",
+      "filesLeftOut_other": "每条消息最多 {{max}} 个文件，有 {{count}} 个未添加。",
+      "templateNeedsPhoto": "此模板需要一张照片，请先添加。",
+      "tooLong": "消息过长，无法发送。请控制在 {{max}} 个字符以内（当前 {{length}} 个）。",
+      "templateNeedsPhotoOrTag": "此模板需要一张照片。请添加照片，或用 @ 标记一张。",
+      "improveTooLong": "提示词过长，无法优化。请控制在 {{max}} 个字符以内。",
+      "alreadyGood": "你的提示词已经很棒了。",
+      "improveFailed": "无法优化此提示词。",
+      "more": "另有 {{extra}} 项。",
+      "textTooLong": "{{name}} 过长，无法添加。请将文件控制在 {{max}} 个字符以内。",
+      "textEmpty": "{{name}} 为空。",
+      "textUnreadable": "无法读取 {{name}}。",
+      "textLimit": "每条消息最多 {{files}} 个文本文件，总计 {{chars}} 个字符。部分文件未添加。"
+    },
+    "libraryImage": "图库图片",
+    "removeTemplate": {
+      "aria": "移除模板 {{title}}"
+    },
+    "preparing": "准备中…",
+    "remove": {
+      "aria": "移除 {{name}}"
+    },
+    "untag": {
+      "aria": "取消标记 @{{label}}"
+    },
+    "message": {
+      "aria": "消息"
+    },
+    "placeholder": {
+      "withTags": "随便问点什么…（/ 调用提示词，@ 标记图片）",
+      "default": "随便问点什么…（/ 调用提示词）",
+      "soul": "说点什么吧…"
+    },
+    "attach": {
+      "imagesOrFiles": "添加图片或文件",
+      "image": "添加图片"
+    },
+    "tagImage": "标记图片",
+    "templates": "模板",
+    "deep": {
+      "title": "深度模式：先规划，并行研究，再撰写",
+      "label": "深度"
+    },
+    "chatMode": {
+      "aria": "聊天模式"
+    },
+    "undo": "撤销",
+    "improve": "优化提示词",
+    "dictation": {
+      "stop": "停止听写",
+      "start": "听写",
+      "error": {
+        "notAllowed": "麦克风已被禁用。请在浏览器的网站设置中允许使用，以进行听写。",
+        "noMic": "未找到麦克风。",
+        "noSpeech": "未检测到语音。请重试，并在点击麦克风后再说话。",
+        "unsupported": "此浏览器不支持听写。",
+        "generic": "听写已停止，请重试。"
+      }
+    },
+    "stop": "停止",
+    "send": "发送",
+    "checkingPlan": "正在检查你的套餐…",
+    "threadFiles": {
+      "count_one": "此聊天中有 {{count}} 个文件",
+      "count_other": "此聊天中有 {{count}} 个文件"
+    }
+  },
+  "connectorBrowse": {
+    "errors": {
+      "more": "无法加载更多，请重试。",
+      "add": "无法添加 {{title}}，请重试。",
+      "load": "无法加载连接器，请重试。"
+    },
+    "unavailable": "暂不支持浏览。你仍可在“自定义连接器”中添加你信任的服务器。",
+    "search": "搜索连接器",
+    "categories": "分类",
+    "all": "全部",
+    "loading": "加载中…",
+    "empty": "没有匹配的连接器，换个关键词试试。",
+    "featured": "精选",
+    "community": "社区",
+    "loadMore": "加载更多",
+    "card": {
+      "keyInvalid": "该访问密钥似乎不正确。",
+      "keyMissing": "粘贴访问密钥后即可添加。",
+      "verified": "已验证",
+      "unverified": "未验证",
+      "accessKey": "访问密钥",
+      "added": "已添加",
+      "adding": "添加中…",
+      "add": "添加"
+    }
+  },
+  "connectorSuggestion": {
+    "connect": "连接 {{title}} 即可在此使用",
+    "dismiss": {
+      "aria": "不再推荐 {{title}}",
+      "title": "不再推荐"
+    }
+  },
+  "connectorsScreen": {
+    "tabs": {
+      "connected": "已连接",
+      "browse": "浏览",
+      "aria": "连接器视图"
+    },
+    "state": {
+      "on": "已连接",
+      "expired": "需要重新连接",
+      "off": "未连接",
+      "soon": "即将推出"
+    },
+    "errors": {
+      "load": "无法加载你的连接器，请重试。",
+      "connectGoogle": "无法连接 Google，请重试。",
+      "disconnectGoogle": "无法断开 Google，请重试。",
+      "toggle": "无法更改该设置，请重试。",
+      "saveWallet": "无法保存该地址，请重试。",
+      "removeWallet": "无法移除该地址，请重试。",
+      "connectApp": "无法连接 {{name}}，请重试。",
+      "disconnectApp": "无法断开 {{name}}，请重试。",
+      "addCustom": "无法添加该服务器，请重试。",
+      "removeCustom": "无法移除该服务器，请重试。"
+    },
+    "loading": "加载中…",
+    "unavailable": "暂时无法使用。",
+    "confirm": {
+      "google": {
+        "title": "断开 Google？",
+        "body": "助手将不再使用你的邮件、云端硬盘和日历。已保存的草稿和日程仍会保留在你的 Google 账号中。"
+      },
+      "app": {
+        "title": "断开 {{name}}？",
+        "body": "助手将不再使用 {{name}}，你的 {{name}} 账号不会有任何变化。"
+      }
+    },
+    "title": "连接器",
+    "subtitle": "助手可代你使用的账号。",
+    "browseAdded": "{{title}} 已连接，可在任意已保存的对话中向助手询问。",
+    "list": {
+      "aria": "连接器"
+    },
+    "beta": "测试版",
+    "details": {
+      "aria": "{{name}} 详情"
+    },
+    "disconnect": "断开连接",
+    "google": {
+      "connectedAs": "已连接为 <b>{{account}}</b>",
+      "yourAccount": "你的 Google 账号",
+      "expired": "你的 Google 连接已过期，请重新连接以继续使用。",
+      "opening": "正在打开 Google…",
+      "reconnect": "重新连接 Google",
+      "connect": "连接 Google"
+    },
+    "disconnecting": "正在断开…",
+    "app": {
+      "connectedAs": "已连接为 <b>{{account}}</b>",
+      "expired": "你的 {{name}} 连接已过期，请重新连接以继续使用。",
+      "opening": "正在打开 {{name}}…",
+      "reconnect": "重新连接 {{name}}",
+      "connect": "连接 {{name}}"
+    },
+    "wallet": {
+      "watching": "正在监控 <addr>{{address}}</addr>",
+      "label": "公开钱包地址"
+    },
+    "removing": "正在移除…",
+    "remove": "移除",
+    "saving": "正在保存…",
+    "custom": {
+      "listAria": "你的服务器",
+      "verified": "已验证",
+      "allowActions": "允许执行操作",
+      "allowActionsFor": "允许 {{name}} 执行操作",
+      "name": "名称",
+      "namePlaceholder": "我的工具",
+      "url": "服务器地址",
+      "token": "访问令牌（可选）",
+      "adding": "正在添加…",
+      "add": "添加服务器"
+    },
+    "notSetUp": "连接器尚未设置，准备就绪前将显示为“即将推出”。",
+    "browseNotSetUp": "连接器尚未设置，暂时无法在此添加。"
+  },
+  "imagePicker": {
+    "aria": "标记图片",
+    "tab": {
+      "thread": "本次对话",
+      "library": "图库"
+    },
+    "threadImages": "本次对话中的图片",
+    "onlySaved": "只能标记已保存的图片",
+    "noMatch": "没有匹配的图片。",
+    "noneInChat": "本次对话还没有图片。",
+    "loading": "正在加载你的图片…",
+    "loadFailed": "无法加载你的图库。",
+    "yourImages": "你的图片",
+    "image": "图片",
+    "libraryImage": "图库图片",
+    "libraryEmpty": "你的图库还没有图片。",
+    "close": "关闭"
+  },
+  "libraryScreen": {
+    "error": {
+      "load": "无法加载你的图库，请重试。",
+      "loadMore": "无法加载更多，请重试。",
+      "delete": "无法删除，请重试。"
+    },
+    "title": "图库",
+    "subtitle": "你在智能体对话中创建或添加的所有内容。",
+    "filter": {
+      "kind": "类型",
+      "source": "来源",
+      "chat": "对话",
+      "anyChat": "所有对话",
+      "project": "项目",
+      "anyProject": "所有项目"
+    },
+    "untitled": "未命名",
+    "search": {
+      "placeholder": "按提示词或标题搜索",
+      "aria": "搜索图库"
+    },
+    "loading": "正在加载…",
+    "empty": "这里还没有内容。",
+    "item": {
+      "open": "打开 {{title}}"
+    },
+    "useInChat": "在对话中使用",
+    "loadMore": "加载更多",
+    "viewer": {
+      "uploaded": "已上传",
+      "madeHere": "在此创建",
+      "deleteForGood": "永久删除",
+      "versions": "版本",
+      "original": "原图",
+      "version": "版本 {{number}}",
+      "openInStudio": "在工作室中打开"
+    },
+    "unfiltered": "无过滤",
+    "confirmDelete": {
+      "title": "删除此项目？",
+      "body": "“{{title}}”将从你的资料库中永久删除。此操作无法撤销。"
+    }
+  },
+  "memoryPanel": {
+    "errors": {
+      "load": "无法加载你的记忆，请重试。",
+      "mode": "无法更改记忆设置。",
+      "add": "无法保存笔记。",
+      "edit": "无法保存更改。",
+      "pin": "无法置顶笔记。",
+      "delete": "无法删除笔记。",
+      "deleteAll": "无法删除你的记忆。"
+    },
+    "intro": "助手记下的关于你的笔记，无需你重复说明。留下什么，由你决定。",
+    "mode": {
+      "title": "记忆模式",
+      "label": "记忆设置"
+    },
+    "loading": "加载中…",
+    "add": {
+      "title": "添加笔记",
+      "placeholder": "添加笔记，例如：我吃素",
+      "aria": "新笔记",
+      "kind": "类型",
+      "button": "添加"
+    },
+    "saved": {
+      "title": "已保存的笔记"
+    },
+    "deleteAll": "全部删除",
+    "confirmAll_one": "删除全部 {{count}} 条笔记？此操作无法撤销。",
+    "confirmAll_other": "删除全部 {{count}} 条笔记？此操作无法撤销。",
+    "empty": "暂无已保存内容。",
+    "edit": {
+      "aria": "编辑笔记"
+    },
+    "autoSaved": {
+      "title": "根据你的聊天自动保存",
+      "label": "自动保存"
+    },
+    "unpin": "取消置顶",
+    "pin": "置顶",
+    "provenance": {
+      "private": "来自私密聊天",
+      "chat": "来自聊天",
+      "user": "由你添加"
+    }
+  },
+  "notificationBell": {
+    "loadFailed": "无法加载你的通知。",
+    "updateFailed": "无法更新你的通知。",
+    "unreadAria": "通知，{{unread}} 条未读",
+    "title": "通知",
+    "markAllRead": "全部标为已读",
+    "loading": "加载中…",
+    "unread": "未读",
+    "empty": "暂无通知。提醒和定时回答会显示在这里。",
+    "allowAlerts": "同时显示来自此浏览器的提醒"
+  },
+  "privacyPanel": {
+    "export": {
+      "failed": "导出失败，请重试。",
+      "title": "导出我的全部数据",
+      "help": "包含已同步的聊天、记忆、助手、项目、文件和生成的媒体的 ZIP 压缩包。仅保存在此设备上的聊天不包含在内。",
+      "download": "下载 ZIP",
+      "preparing": "正在准备导出…",
+      "start": "导出",
+      "linkExpiry": "链接有效期为一小时。"
+    },
+    "paths": {
+      "title": "聊天的保存位置",
+      "media": "已同步聊天中的图片和视频会保存到你的账户，使用端到端加密模型生成的除外。仅保存在本设备的聊天，其图片和视频会留在此浏览器中；临时聊天不会存入历史记录。"
+    },
+    "mature": {
+      "title": "成人内容",
+      "help": "允许未经过滤的回答、图片和视频。需要 Pro 方案。默认关闭。"
+    },
+    "saved": "已保存",
+    "saveFailed": "保存失败，请重试。",
+    "retention": {
+      "title": "同步聊天保留时长",
+      "help": "较早的聊天及其文件、生成的图片和视频会在每晚自动删除。置顶聊天和项目文件会保留。"
+    },
+    "delete": {
+      "title": "删除我的所有数据",
+      "help": "将删除所有已同步的聊天、记忆笔记、助手、项目、文件以及生成的图片和视频。此操作无法撤销。请输入 <b>{{phrase}}</b> 以确认。",
+      "done": "你的所有数据已删除。",
+      "inputAria": "输入确认内容",
+      "button": "全部删除",
+      "failed": "删除失败，请重试。"
+    }
+  },
+  "projectsScreen": {
+    "error": {
+      "load": "无法加载你的项目。"
+    },
+    "title": "项目",
+    "subtitle": "将聊天归入项目，共享指令和文件。",
+    "new": "新建项目",
+    "empty": "暂无项目。",
+    "pick": "选择一个项目，或新建一个。"
+  },
+  "projectEditor": {
+    "error": {
+      "save": "无法保存项目，请重试。",
+      "delete": "无法删除项目。"
+    },
+    "files": {
+      "tooMany_one": "一次最多添加 {{max}} 个文件，有 {{count}} 个未添加。",
+      "tooMany_other": "一次最多添加 {{max}} 个文件，有 {{count}} 个未添加。",
+      "title": "文件",
+      "add": "添加文件",
+      "empty": "暂无文件。助手会在此项目的每个聊天中读取处理完成的文件。",
+      "processing": "处理中…",
+      "removeFailed": "无法移除 {{name}}，请重试。",
+      "removeConfirm": "移除此文件？",
+      "remove": "移除",
+      "removeAria": "移除 {{name}}"
+    },
+    "emoji": "表情符号",
+    "name": "项目名称",
+    "instructions": {
+      "label": "指令",
+      "hint": "助手在此项目每个聊天中需要了解或执行的内容。助手仍会遵守安全规则。",
+      "over_one": "超出限制 {{count}} 个字符",
+      "over_other": "超出限制 {{count}} 个字符",
+      "left_one": "还可输入 {{count}} 个字符",
+      "left_other": "还可输入 {{count}} 个字符"
+    },
+    "create": "创建项目",
+    "newChat": "在此项目中新建聊天",
+    "saved": "已保存",
+    "chats": {
+      "title": "聊天",
+      "empty": "暂无聊天。",
+      "untitled": "未命名"
+    },
+    "delete": {
+      "confirm": "删除此项目？其中的聊天将移出项目并保留。",
+      "button": "删除项目"
+    }
+  },
+  "promptLibrary": {
+    "aria": "提示词库",
+    "categories": "分类",
+    "all": "全部",
+    "prompts": "提示词",
+    "noMatch": "没有与“{{query}}”匹配的提示词。",
+    "close": "关闭"
+  },
+  "publicShareView": {
+    "try": "试用 {{appName}}",
+    "notFound": {
+      "title": "找不到链接",
+      "body": "此分享的聊天不存在，或链接已关闭。"
+    },
+    "sharedOn": "分享于 {{date}}",
+    "madeWith": "由 {{appName}} 制作"
+  },
+  "scheduleEditor": {
+    "notify": {
+      "inApp": "应用内通知",
+      "email": "同时发送邮件",
+      "legend": "通知方式"
+    },
+    "errors": {
+      "save": "无法保存，请重试。"
+    },
+    "kind": {
+      "aria": "要安排的内容"
+    },
+    "title": {
+      "label": "标题",
+      "placeholderRun": "早间 AI 资讯",
+      "placeholderReminder": "给妈妈打电话"
+    },
+    "prompt": {
+      "label": "要它做什么？",
+      "placeholder": "用五个要点告诉我最新的 AI 资讯。"
+    },
+    "repeat": "重复",
+    "date": "日期",
+    "dayOfMonth": "每月几号",
+    "everyHours": "每隔（小时）",
+    "time": "时间",
+    "days": "星期",
+    "timezone": "时区",
+    "saveChanges": "保存更改",
+    "modal": {
+      "changeTime": "修改时间",
+      "editTask": "编辑任务",
+      "editReminder": "编辑提醒",
+      "new": "新建提醒或任务"
+    }
+  },
+  "scheduledScreen": {
+    "last": {
+      "failed": "上次运行未完成。",
+      "skipped": "上次运行已跳过。",
+      "ran": "上次运行：{{when}}"
+    },
+    "errors": {
+      "load": "无法加载你的提醒和任务，请重试。",
+      "action": "操作失败，请重试。"
+    },
+    "title": "定时",
+    "subtitle": "你的提醒和自动运行的任务。",
+    "new": "新建",
+    "filters": {
+      "aria": "显示"
+    },
+    "loading": "加载中…",
+    "empty": {
+      "filtered": "这里还没有内容。",
+      "none": "还没有定时内容。在聊天中说一声，比如“下午 6 点提醒我给妈妈打电话”，或点击“新建”。"
+    },
+    "next": "下次：{{when}}",
+    "seeAnswer": "查看回答",
+    "resume": "恢复",
+    "pause": "暂停",
+    "runStarted": "已开始运行，结果会发送到你的通知中。",
+    "runNow": "立即运行",
+    "confirm": {
+      "title": "删除“{{title}}”？",
+      "run": "该任务将不再运行。",
+      "reminder": "你将不再收到提醒。"
+    }
+  },
+  "shareDialog": {
+    "privateNotShareable": "私密聊天无法分享。",
+    "createFailed": "无法创建链接，请重试。",
+    "revokeFailed": "无法关闭链接，请重试。",
+    "copyFallback": "请从输入框中复制链接。",
+    "exportFailed": "无法导出聊天，请重试。",
+    "title": "分享与导出",
+    "shareLink": "分享链接",
+    "explainer": "任何拥有链接的人无需登录，即可查看此聊天的当前内容。你的记忆、文件和账户信息不会被包含在内。",
+    "copyLink": "复制链接",
+    "revoke": "关闭链接",
+    "createNew": "创建新链接",
+    "create": "创建链接",
+    "export": {
+      "title": "导出此聊天",
+      "syncedOnly": "仅已同步的聊天可导出。",
+      "download": "下载 {{format}}"
+    }
+  },
+  "soulInfo": {
+    "close": "关闭",
+    "personality": "性格",
+    "goodFor": "适用于",
+    "note": "Soul 是 AI 角色，并非真人。",
+    "newChat": "与 {{name}} 新建聊天"
+  },
+  "sidebarThreads": {
+    "error": {
+      "rename": "无法重命名聊天。",
+      "delete": "无法删除聊天。",
+      "restore": "无法恢复聊天。",
+      "move": "无法移动聊天。",
+      "pin": "无法置顶聊天。",
+      "archive": "无法归档聊天。",
+      "deleteFolder_one": "无法删除文件夹中的 {{count}} 个聊天。",
+      "deleteFolder_other": "无法删除文件夹中的 {{count}} 个聊天。",
+      "renameFolder": "部分聊天无法移至重命名后的文件夹。",
+      "moveProject": "无法将聊天移至该项目。"
+    },
+    "view": {
+      "chats": "聊天",
+      "archived": "已归档"
+    },
+    "archivedEmpty": "暂无归档内容。",
+    "section": {
+      "pinned": "置顶消息",
+      "folders": "文件夹",
+      "recent": "最近"
+    },
+    "toast": {
+      "deleted": "聊天已删除",
+      "undo": "撤销"
+    },
+    "row": {
+      "titleInput": "聊天标题",
+      "folderInput": "文件夹名称",
+      "onDevice": "{{title}} — 存于本设备",
+      "options": "{{title}}的选项"
+    },
+    "menu": {
+      "rename": "重命名",
+      "unpin": "取消置顶",
+      "pin": "置顶",
+      "move": "移至文件夹",
+      "unarchive": "取消归档",
+      "archive": "归档",
+      "removeFromFolder": "从文件夹移出",
+      "newFolder": "新建文件夹…",
+      "moveProject": "移至项目…"
+    },
+    "folder": {
+      "deleteTitle": "删除文件夹“{{name}}”？",
+      "deleteBody_one": "此操作还会永久删除该文件夹中的 {{count}} 个聊天及其所有消息，且无法撤销。",
+      "deleteBody_other": "此操作还会永久删除该文件夹中的 {{count}} 个聊天及其所有消息，且无法撤销。",
+      "deleteConfirm": "删除文件夹",
+      "options": "文件夹 {{name}} 的选项",
+      "delete": "删除文件夹",
+      "exists": "已存在同名文件夹。",
+      "newName": "新文件夹名称",
+      "deleteBodyEmpty": "该文件夹为空，仅会删除文件夹。",
+      "renameLabel": "文件夹名称",
+      "rename": "重命名文件夹",
+      "empty": "暂无内容。可通过聊天的 … 菜单将其移到此处。"
+    },
+    "loadingMore": "加载中…",
+    "showMore": "显示更早的聊天",
+    "projects": {
+      "loading": "正在加载项目…",
+      "loadFailed": "无法加载你的项目。",
+      "none": "你还没有项目。",
+      "untitled": "项目",
+      "noProject": "无项目"
+    }
+  },
+  "stepTimeline": {
+    "status": {
+      "failed": "失败",
+      "refused": "不允许",
+      "limit": "已跳过",
+      "stopped": "已停止",
+      "awaitingApproval": "等待你的批准"
+    },
+    "working": "处理中…",
+    "switchedApproach": "已更换方式",
+    "mediaAgent": "媒体智能体",
+    "researchAgent": "研究智能体",
+    "header": {
+      "worked_one": "已运行 {{duration}} · {{count}} 个步骤",
+      "worked_other": "已运行 {{duration}} · {{count}} 个步骤",
+      "steps_one": "{{count}} 个步骤",
+      "steps_other": "{{count}} 个步骤"
+    }
+  },
+  "stylesScreen": {
+    "video": {
+      "title": "照片转视频",
+      "subtitle": "让照片动起来。生成视频前会先显示价格，经你批准后才开始。",
+      "note": "视频时长 5 秒，画幅与照片一致。聊天中会先显示价格，批准后才会生成。"
+    },
+    "styles": {
+      "title": "照片风格",
+      "subtitle": "为照片换一种风格。人物不变，姿势不变，焕然一新。",
+      "note": "人脸保持可辨认，不会添加文字或水印。每种风格会在新聊天中生成一张新图片。"
+    },
+    "gallery": {
+      "aria": "图库"
+    }
+  },
+  "photoChooser": {
+    "error": {
+      "notImage": "请选择照片（JPEG、PNG、WebP 或 GIF）。",
+      "unavailable": "目前无法上传。",
+      "unreadable": "无法打开这张照片，请换一张试试。"
+    },
+    "title": "{{style}}：选择照片",
+    "intro": {
+      "video": "我们会新建一个对话并显示价格，你确认后才会生成视频。",
+      "style": "我们会新建一个对话，并立即为你的照片转换风格。"
+    },
+    "uploading": "正在上传…",
+    "upload": "上传照片",
+    "recent": {
+      "title": "或选择最近的图片",
+      "loading": "正在加载你的图片…",
+      "error": "无法加载你的图片，仍可上传新图片。",
+      "aria": "你最近的图片",
+      "picture": "图片",
+      "alt": "图片：{{prompt}}",
+      "altEmpty": "你的图片",
+      "empty": "暂无图片，上传一张开始吧。"
+    }
+  },
+  "templateGallery": {
+    "aria": "模板",
+    "search": "搜索模板",
+    "close": "关闭模板",
+    "groups": "模板分组",
+    "all": "全部",
+    "list": "模板列表",
+    "photo": "照片",
+    "noMatch": "没有与“{{query}}”匹配的模板。"
+  },
+  "threadView": {
+    "attachedImage": "附加图片",
+    "editImage": "编辑 @{{label}}",
+    "useImage": "使用 @{{label}}"
+  },
+  "toolsScreen": {
+    "all": "全部",
+    "title": "全部工具",
+    "subtitle": "选一个开始，或直接提问。智能体会自动选择合适的工具。",
+    "search": "搜索工具",
+    "groups": {
+      "aria": "工具分组"
+    },
+    "noMatch": "没有与“{{query}}”匹配的工具。试试直接在聊天中提问。",
+    "alwaysOn": "始终开启：涉及消耗额度的操作会先征求你的同意，并为每张图片选择合适的图像模型，且不会保存端到端加密模型或临时聊天中的图片。",
+    "pages": {
+      "title": "现成工具",
+      "subtitle": "每个工具都会开启一个专为某项任务设置的聊天。"
+    }
+  },
+  "turnBody": {
+    "reconnecting": "正在重新连接…",
+    "thinking": "正在思考…",
+    "stopped": "已停止",
+    "fileSources": {
+      "aria": "文件来源"
+    },
+    "budget": {
+      "paused": "为避免回答过长，我先在这里暂停了。",
+      "stillToDo": "待完成："
+    },
+    "soulWait": "{{name}} 正在回复…",
+    "soulWaitFallback": "正在回复…",
+    "soulWaitPic": "{{name}} 正在发送图片…",
+    "soulWaitPicFallback": "正在发送图片…",
+    "soulWaitLook": "{{name}} 正在查看…",
+    "soulWaitLookFallback": "正在查看…"
+  },
+  "usagePanel": {
+    "approval": {
+      "aria": "审批额度阈值（美元）",
+      "saving": "正在保存…",
+      "saved": "已保存",
+      "invalid": "请选择 $0 到 $5 之间的金额。",
+      "failed": "保存失败，请重试。",
+      "invalidCredits": "请输入 0 到 {{max}} 之间的整数积分。",
+      "invalidDecimals": "最多保留 2 位小数，例如 0.55。",
+      "ariaCredits": "审批额度阈值（积分）",
+      "unitCredits": "积分",
+      "helpCoverage": "预估费用低于该额度的代码任务、连接器操作和 Google 操作，将在本次运行中直接执行，无需询问。设为 0 则每次都先询问。图片不会询问，视频始终会显示价格供你确认。",
+      "helpCoverageUsd": "预估费用低于该额度的代码任务、连接器操作和 Google 操作，将在本次运行中直接执行，无需询问。设为 $0 则每次都先询问。图片不会询问，视频始终会显示价格供你确认。",
+      "product": "智能体对话",
+      "askCredits": "单步费用超过以下积分时先询问",
+      "askUsd": "单步费用超过以下金额时先询问 $"
+    }
+  },
+  "v2Page": {
+    "gate": {
+      "signInTitle": "登录后继续",
+      "signIn": "登录",
+      "proTitle": "智能体对话是 Pro 功能",
+      "viewPlans": "查看方案"
+    },
+    "checkingPlan": "正在检查你的方案…",
+    "back": "智能体对话"
+  },
+  "voiceMode": {
+    "phase": {
+      "connecting": "正在启动麦克风…",
+      "listening": "正在聆听…",
+      "transcribing": "正在转写…",
+      "thinking": "正在思考…",
+      "speaking": "正在说话…"
+    },
+    "turnFailed": "抱歉，出错了，请重试。",
+    "end": {
+      "aria": "结束语音模式"
+    },
+    "label": "语音模式",
+    "start": {
+      "title": "语音模式：与智能体对话"
+    },
+    "stopped": "语音模式已停止。",
+    "dismiss": "关闭",
+    "endShort": "结束"
+  },
+  "comingSoon": {
+    "badge": "即将推出"
+  },
+  "launch": {
+    "signInAll": "登录后启动智能体",
+    "signInOne": "登录后启动此智能体",
+    "button": "启动"
+  },
+  "lib": {
+    "allowance": {
+      "left": {
+        "chats_one": "今日还可对话 {{count}} 次",
+        "chats_other": "今日还可对话 {{count}} 次",
+        "images_one": "今日还可生成 {{count}} 张图片",
+        "images_other": "今日还可生成 {{count}} 张图片",
+        "videos_one": "今日还可生成 {{count}} 个视频",
+        "videos_other": "今日还可生成 {{count}} 个视频"
+      },
+      "usedUp": {
+        "chatsReset": "你已达到今日对话上限，将于{{reset}}重置。",
+        "chats": "你已达到今日对话上限。",
+        "imagesReset": "你已用完今日的图片额度，{{reset}}可再次生成。",
+        "images": "你已用完今日的图片额度。",
+        "videosReset": "你已用完今日的视频额度，{{reset}}可再次生成。",
+        "videos": "你已用完今日的视频额度。"
+      },
+      "kind": {
+        "chats": "对话",
+        "images": "图片",
+        "videos": "视频"
+      },
+      "resetAt": "{{time}}",
+      "resetOn": "{{day}} {{time}}",
+      "noneLeftReset": "今日{{list}}额度已用完，{{reset}}恢复。",
+      "noneLeft": "今日{{list}}额度已用完。"
+    },
+    "answerMeta": {
+      "otherModel": "其他",
+      "quick": {
+        "shorter": "更简短",
+        "longer": "更详细",
+        "simpler": "更简单",
+        "formal": "更正式",
+        "grammar": "修正语法"
+      },
+      "reportTitle": "研究报告",
+      "sourcesHeading": "来源"
+    },
+    "approvalParams": {
+      "field": {
+        "model": "模型",
+        "prompt": "提示词",
+        "query": "主题",
+        "seconds": "时长",
+        "aspect": "宽高比",
+        "resolution": "分辨率",
+        "size": "尺寸",
+        "n": "图片数",
+        "count": "数量",
+        "audio": "音频"
+      },
+      "typed": {
+        "to": "收件人",
+        "cc": "抄送",
+        "subject": "主题",
+        "body": "正文",
+        "title": "标题",
+        "start": "开始",
+        "end": "结束",
+        "timezone": "时区",
+        "location": "地点",
+        "attendees": "参与者",
+        "description": "详情",
+        "arguments": "输入"
+      },
+      "app": "应用",
+      "action": "操作",
+      "on": "对象",
+      "problem": {
+        "badEmail": "“{{address}}”不是有效的邮箱地址。",
+        "tooMany": "{{field}}最多可添加 {{max}} 个地址。",
+        "inputsLong": "输入内容过长。",
+        "inputsJson": "请将输入写成 JSON 对象，例如 {\"name\": \"value\"}。",
+        "pickTime": "请选择{{field}}的日期和时间。",
+        "tooLong": "{{field}}过长。",
+        "title": "请为日程添加标题。",
+        "endBeforeStart": "结束时间必须晚于开始时间。",
+        "prompt": "请输入提示词。",
+        "lengthOneOf": "时长须为 {{list}} 秒之一。",
+        "lengthRange": "时长须为 {{min}}–{{max}} 秒。",
+        "aspect": "请选择画面比例。"
+      }
+    },
+    "assistants": {
+      "errors": {
+        "name": "请为助手命名。",
+        "nameLong": "名称最多 {{max}} 个字符。",
+        "instructionsLong": "指令最多 {{max}} 个字符。",
+        "descriptionLong": "描述最多 {{max}} 个字符。",
+        "startersMany": "开场提示词最多 {{max}} 条。"
+      },
+      "defaultName": "助手"
+    },
+    "souls": {
+      "defaultName": "灵魂"
+    },
+    "connectorCatalog": {
+      "authHint": {
+        "oauth": "登录",
+        "token": "需要访问密钥",
+        "none": "无需登录"
+      },
+      "category": {
+        "productivity": "效率",
+        "developerTools": "开发者工具",
+        "data": "数据与分析",
+        "finance": "金融与加密货币",
+        "marketing": "营销与销售",
+        "communication": "通讯",
+        "design": "设计与媒体",
+        "search": "搜索与网页",
+        "other": "其他"
+      },
+      "communityWarning": "社区连接器未经我们审核，请只添加你信任的连接器。"
+    },
+    "connectors": {
+      "google": {
+        "blurb": "Gmail、云端硬盘和日历",
+        "what": "让助手搜索并读取你的邮件、云端硬盘文件和日历，并在你批准后保存 Gmail 草稿或添加日程。",
+        "steps": {
+          "1": "使用 Google 账号登录并允许访问。",
+          "2": "我们会把你的邮件、云端硬盘和日历工具添加到 Agentic Chat。",
+          "3": "在对话中提问，例如“查找关于我航班的邮件”。"
+        },
+        "note": "默认只读，除非你批准草稿或日程。临时对话不会使用。"
+      },
+      "github": {
+        "blurb": "仓库、议题和拉取请求",
+        "what": "读取你的仓库、议题和拉取请求。",
+        "steps": {
+          "1": "使用 GitHub 账号登录并允许访问。",
+          "2": "我们会把只读的 GitHub 工具添加到 Agentic Chat。",
+          "3": "在对话中提问，例如“总结我仓库中未合并的拉取请求”。"
+        },
+        "note": "只读。临时对话不会使用。"
+      },
+      "base": {
+        "blurb": "钱包余额和历史记录",
+        "what": "查看你的 Coinbase Wallet 余额、资产组合和历史记录。",
+        "steps": {
+          "1": "使用 Coinbase Wallet 登录并允许访问。",
+          "2": "我们会为 Agentic Chat 添加只读钱包工具。",
+          "3": "在对话中提问，例如“我的钱包里有什么？”。"
+        },
+        "note": "只读。不支持转账、兑换和签名。临时对话不会使用。"
+      },
+      "hyperliquid": {
+        "blurb": "价格、持仓和订单",
+        "what": "查看价格、你的持仓、未成交订单和最近成交记录。",
+        "note": "只读。不支持交易或转账。"
+      },
+      "robinhoodChain": {
+        "blurb": "余额和交易记录",
+        "what": "查看你的余额、代币和最近交易。",
+        "note": "只读。不支持交易或转账。"
+      },
+      "custom": {
+        "name": "自定义连接器",
+        "blurb": "添加你信任的服务器",
+        "what": "通过地址添加远程工具服务器。",
+        "note": "请只添加你信任的服务器。默认只读，开启操作后，每次操作都会先征求你的同意。"
+      },
+      "wallet": {
+        "secretRefusal": "切勿分享私钥或助记词。请改为粘贴钱包的公开地址（0x…）。",
+        "badAddress": "这不是钱包地址。请粘贴以 0x 开头、后接 40 位字母和数字的公开地址。"
+      },
+      "customProblem": {
+        "name": "请为服务器命名。",
+        "nameLong": "名称不得超过 {{max}} 个字符。",
+        "url": "请输入以 https:// 开头的服务器地址。",
+        "token": "该访问令牌似乎无效。"
+      },
+      "connected": {
+        "google": "Google 已连接。你可以在任何已保存的对话中询问邮件、云端硬盘或日历相关内容。",
+        "github": "GitHub 已连接。你可以在任意已保存的对话中询问仓库、议题或拉取请求。",
+        "base": "Base 已连接。你可以在任意已保存的对话中询问钱包相关问题。",
+        "custom": "你的服务器已连接。你可以在任意已保存的对话中询问相关内容。"
+      },
+      "connectFailed": "连接失败，请重试。"
+    },
+    "documents": {
+      "slide": "幻灯片 {{number}}",
+      "csvSheet": "CSV · {{sheet}}",
+      "sheets_one": "{{count}} 个工作表",
+      "sheets_other": "{{count}} 个工作表",
+      "rows_one": "{{n}} 行",
+      "rows_other": "{{n}} 行"
+    },
+    "embed": {
+      "selectionFrom": "选自 {{title}}"
+    },
+    "files": {
+      "kind": {
+        "document": "文档",
+        "spreadsheet": "电子表格",
+        "video": "视频",
+        "audio": "音频"
+      },
+      "thatFile": "该文件",
+      "tooLarge": {
+        "document": "{{name}} 超过文档大小上限 {{max}} MB（当前为 {{size}} MB）。",
+        "spreadsheet": "{{name}} 超过电子表格大小上限 {{max}} MB（当前为 {{size}} MB）。",
+        "audio": "{{name}} 超过音频文件大小上限 {{max}} MB（当前为 {{size}} MB）。",
+        "video": "{{name}} 超过视频大小上限 {{max}} MB（当前为 {{size}} MB）。",
+        "picture": "{{name}} 超过图片大小上限 {{max}} MB（当前为 {{size}} MB）。"
+      },
+      "thisFile": "此文件",
+      "empty": "{{name}} 是空文件。",
+      "about": "{{name}}：{{sentence}}",
+      "heic": "暂不支持添加 HEIC 照片（iPhone 格式）。请另存为 JPEG 或 PNG，或将相机格式设为“最兼容”后重试。",
+      "unsupportedTip": {
+        "doc": "无法读取旧版 Word 文件（.doc）。请另存为 .docx 或 PDF 后再上传。",
+        "xls": "无法读取旧版 Excel 文件（.xls）。请另存为 .xlsx 或 CSV 后再上传。",
+        "ppt": "无法读取旧版 PowerPoint 文件（.ppt）。请另存为 .pptx 或 PDF 后再上传。",
+        "key": "无法读取 Keynote 文件。请导出为 PDF 后再上传。",
+        "pages": "无法读取 Pages 文件。请导出为 PDF 或 .docx 后再上传。",
+        "numbers": "无法读取 Numbers 文件。请导出为 .xlsx 或 CSV 后再上传。",
+        "rtf": "无法读取 RTF 文件。请另存为 .docx、PDF 或 TXT 后再上传。",
+        "zip": "无法读取 zip 压缩包。请逐个上传其中的文件。"
+      },
+      "unknownKindNamed": "无法识别 {{name}} 的文件类型。支持的文件：{{supported}}。",
+      "unknownKind": "无法识别此文件的类型。支持的文件：{{supported}}。",
+      "unsupportedType": "不支持 {{name}} 的文件类型。支持的文件：{{supported}}。",
+      "svg": "无法附加 SVG 图片。请使用 PNG 或 JPEG。",
+      "notPicture": "{{name}} 不是可用的图片。请附加 JPEG、PNG、WebP 或 GIF。",
+      "detected": {
+        "pdf": "PDF 文件",
+        "zip": "zip 压缩包",
+        "cfb": "旧版或有密码保护的 Office 文件",
+        "png": "PNG 图片",
+        "jpeg": "JPEG 图片",
+        "gif": "GIF 图片",
+        "webp": "WebP 图片",
+        "heic": "HEIC 照片",
+        "avif": "AVIF 图片",
+        "bmp": "BMP 图片",
+        "wav": "WAV 文件",
+        "ogg": "OGG 文件",
+        "flac": "FLAC 文件",
+        "ebml": "WebM 文件",
+        "isobmff": "MP4、MOV 或 M4A 文件",
+        "mp3": "MP3 文件",
+        "exe": "程序",
+        "archive": "压缩包"
+      },
+      "notTextLooksLike": "{{name}} 不像文本文件，更像{{what}}。文件可能已损坏，或以其他格式保存。",
+      "notText": "{{name}} 不像文本文件。文件可能已损坏，或以其他格式保存。",
+      "oldPowerPoint": "{{name}} 已设置密码，或为旧版 PowerPoint 格式（.ppt）。请移除密码，或另存为 .pptx 后重新上传。",
+      "oldOffice": "{{name}} 已设置密码，或为旧版 Office 格式（.doc / .xls）。请移除密码，或另存为 .docx / .xlsx 后重新上传。",
+      "mismatchLooksLike": "{{name}} 与其文件类型不符，更像{{what}}。请另存为支持的格式后重试。",
+      "mismatch": "{{name}} 与文件名所示的类型不符。文件可能已损坏，或以其他格式保存。",
+      "notPictureLooksLike": "{{name}} 不是可用的图片，更像{{what}}。请添加 JPEG、PNG、WebP 或 GIF 图片。",
+      "notPictureDamaged": "{{name}} 不像图片，可能已损坏。请添加 JPEG、PNG、WebP 或 GIF 图片。",
+      "thisPicture": "这张图片",
+      "upload": {
+        "timeout": "{{name}} 上传超时，已停止。请检查网络后重试。",
+        "cancelledNamed": "已取消上传 {{name}}。",
+        "cancelled": "已取消上传。",
+        "offline": "{{name}} 未能上传完成。请检查网络后重试。",
+        "largerThan": "{{name}} 超过 {{max}} MB。",
+        "tooLarge": "{{name}} 过大，无法上传。",
+        "unsupportedImage": "不支持此类图片，请使用 JPEG 或 PNG。",
+        "unsupportedVideo": "这不是可用的视频，请上传 MP4、MOV 或 WebM 视频。",
+        "typeMismatch": "内容与文件类型不符，文件可能已损坏，或以其他格式保存。",
+        "passwordProtected": "此文件已设置密码，请移除密码后重新上传。",
+        "incomplete": "{{name}} 未上传完整，请重试。",
+        "unreadable": "无法读取此文件。",
+        "unsupportedFile": "不支持此文件类型。支持的文件：{{supported}}。",
+        "dailyLimit": "你已达到今日上传上限，请明天再试。",
+        "pending": "请等其他文件上传完成后再试。",
+        "busy": "你当前上传过于频繁，请稍候再试。",
+        "signedOut": "请重新登录后再上传文件。",
+        "linkExpired": "上传链接已过期，{{name}} 上传失败，请重试。",
+        "notPicture": "这不是可用的图片，请附加 JPEG、PNG、WebP 或 GIF 格式。",
+        "serverError": "因服务端出现问题，{{name}} 上传失败，请稍后重试。",
+        "failedNamed": "无法上传 {{name}}，请重试。",
+        "failed": "无法上传此文件，请重试。"
+      },
+      "status": {
+        "uploading": "正在上传…",
+        "transcribing": "正在转写…",
+        "watching": "正在观看…",
+        "reading": "正在读取…",
+        "failed": "无法读取此文件。",
+        "minutes_one": "{{count}} 分钟",
+        "minutes_other": "{{count}} 分钟",
+        "pages_one": "{{count}} 页",
+        "pages_other": "{{count}} 页",
+        "ready": "已就绪"
+      },
+      "slow": "此文件读取时间过长，请移除后重新上传。",
+      "gone": "此文件已不存在。",
+      "source": {
+        "page": "第 {{page}} 页",
+        "rows": "{{sheet}} 第 {{from}}–{{to}} 行",
+        "file": "文件"
+      },
+      "warning": {
+        "ocr": "部分页面或图片无法读取。",
+        "truncated": "仅读取了前半部分。"
+      }
+    },
+    "friendlyError": {
+      "limit": "你已达到当前上限。请查看你的套餐，或稍后再试。",
+      "generic": "出了点问题，请重试。",
+      "offline": "你似乎已断网。请检查网络连接后重试。",
+      "busy": "目前较为繁忙，请稍等片刻再试。",
+      "notFound": "找不到该内容，可能已被删除。",
+      "signedOut": "请重新登录后继续。",
+      "code": {
+        "tooLarge": "内容过大，无法发送。请减少图片或文件数量，或换用更小的文件。",
+        "invalidJson": "无法读取该请求。请刷新页面后重试。",
+        "fileTooLarge": "文件过大，无法上传。",
+        "emptyFile": "该文件为空。",
+        "unsupportedFile": "不支持该文件类型。",
+        "unsupportedImage": "不支持这种图片格式，请使用 JPEG 或 PNG。",
+        "unsupportedVideo": "该视频无法使用。请上传 MP4、MOV 或 WebM 格式的视频。",
+        "fileTypeMismatch": "文件内容与其类型不符，可能已损坏或被保存为其他格式。",
+        "passwordProtected": "该文件设有密码。请移除密码后重新上传。",
+        "fileUnreadable": "无法读取该文件。",
+        "uploadQuota": "你已达到当前上传上限，请稍后再试。",
+        "videoRefused": "无法根据该描述生成视频，请修改后再试。",
+        "videoNotFound": "该视频已不可用。",
+        "videoInProgress": "该视频已在生成中，稍后即会显示。",
+        "uncensoredNotShareable": "私密对话无法分享。",
+        "driverNotAllowed": "该模型无法在此对话中回答。",
+        "priceChanged": "价格已变动，请确认后重新批准。",
+        "expired": "此请求已过期，请重新发起。",
+        "approvalNotFound": "此请求已不可用。",
+        "threadNotFound": "该对话已不存在。",
+        "runNotFound": "该回答已不可用。",
+        "connectorUnavailable": "此连接器暂不可用。",
+        "sensitive": "这似乎是隐私信息，因此不会保存。",
+        "timeout": "耗时过长，已停止。请重试。",
+        "exportCooldown": "数据每天只能导出一次，请明天再试。"
+      }
+    },
+    "imagePrepare": {
+      "tooLargeSource": "{{name}}：图片过大（超过 50 MB）。",
+      "svg": "{{name}}：无法添加 SVG 图片，请使用 PNG 或 JPEG。",
+      "cantOpen": "无法打开 {{name}}。请另存为 JPEG 或 PNG 后重试。",
+      "cantShrink": "{{name}} 无法压缩到可发送的大小，请换一张较小的图片。"
+    },
+    "itinerary": {
+      "markerName": "第 {{day}} 天：{{name}}",
+      "actions": {
+        "addDay": "加一天",
+        "cheaper": "更省钱一点"
+      }
+    },
+    "library": {
+      "kinds": {
+        "all": "全部",
+        "image": "图片",
+        "video": "视频",
+        "document": "文档",
+        "file": "文件"
+      },
+      "sources": {
+        "any": "所有来源",
+        "generated": "在此生成",
+        "upload": "已上传"
+      },
+      "kind": {
+        "image": "图片",
+        "video": "视频",
+        "document": "文档",
+        "file": "文件",
+        "item": "项目"
+      }
+    },
+    "mealPlan": {
+      "slot": {
+        "breakfast": "早餐",
+        "lunch": "午餐",
+        "dinner": "晚餐",
+        "snack": "加餐",
+        "meal": "餐食"
+      },
+      "otherSection": "其他",
+      "actions": {
+        "document": "保存为 PDF",
+        "reminder": "提醒我采购",
+        "swap": "换一餐"
+      }
+    },
+    "mediaFormat": {
+      "aspect": {
+        "square": "方形",
+        "portrait": "竖版",
+        "landscape": "横版"
+      },
+      "video": "视频"
+    },
+    "memory": {
+      "mode": {
+        "auto": {
+          "label": "自动保存",
+          "hint": "助手会记住有用的信息，并每次告知你。你可以撤销。"
+        },
+        "ask": {
+          "label": "先询问我",
+          "hint": "助手会建议要记住的内容。在你同意之前不会保存。"
+        },
+        "off": {
+          "label": "关闭",
+          "hint": "不保存任何内容，也不使用已保存的记录。"
+        }
+      },
+      "kind": {
+        "fact": "关于你",
+        "preference": "偏好",
+        "project": "项目"
+      },
+      "errors": {
+        "empty": "请输入要记住的内容。",
+        "tooLong": "笔记最多 {{max}} 个字符。",
+        "sensitive": "这似乎是隐私信息（如密码、号码或密钥），无法保存。"
+      }
+    },
+    "notifications": {
+      "justNow": "刚刚",
+      "minAgo_one": "{{count}} 分钟前",
+      "minAgo_other": "{{count}} 分钟前",
+      "hAgo_one": "{{count}} 小时前",
+      "hAgo_other": "{{count}} 小时前",
+      "dAgo_one": "{{count}} 天前",
+      "dAgo_other": "{{count}} 天前"
+    },
+    "photoActions": {
+      "removeBackground": "移除背景",
+      "replaceBackground": "更换背景…",
+      "restore": "修复",
+      "enhance": "增强",
+      "colorize": "上色",
+      "upscale": "放大",
+      "operation": {
+        "removeBackground": "已移除背景",
+        "replaceBackground": "新背景",
+        "restore": "已修复",
+        "enhance": "已增强",
+        "colorize": "已上色",
+        "upscale": "已放大",
+        "restyle": "已换风格"
+      },
+      "restyledAs": "已转为{{style}}风格"
+    },
+    "photoStyles": {
+      "styles": {
+        "anime": {
+          "title": "动漫",
+          "blurb": "线条鲜明，赛璐珞明快上色"
+        },
+        "cartoon3d": {
+          "title": "3D 卡通",
+          "blurb": "柔和圆润的动画电影质感"
+        },
+        "plushToy": {
+          "title": "毛绒玩具",
+          "blurb": "把主体变成柔软的毛绒玩偶"
+        },
+        "caricature": {
+          "title": "漫画肖像",
+          "blurb": "俏皮夸张的五官，善意不恶搞"
+        },
+        "watercolor": {
+          "title": "水彩",
+          "blurb": "纹理纸上的写意晕染"
+        },
+        "oilPainting": {
+          "title": "油画",
+          "blurb": "笔触浓郁，经典肖像光影"
+        },
+        "pencilSketch": {
+          "title": "铅笔素描",
+          "blurb": "石墨线条与明暗层次"
+        },
+        "comicBook": {
+          "title": "美式漫画",
+          "blurb": "墨线勾勒、网点纹理、色彩鲜明"
+        },
+        "pixelArt": {
+          "title": "像素画",
+          "blurb": "复古 16 位游戏精灵风"
+        },
+        "claymation": {
+          "title": "黏土动画",
+          "blurb": "手工黏土人偶，影棚布光"
+        },
+        "storybook": {
+          "title": "绘本",
+          "blurb": "温柔的手绘儿童绘本插画"
+        },
+        "vintageFilm": {
+          "title": "复古胶片",
+          "blurb": "70 年代暖调胶片颗粒与褪色感"
+        },
+        "neonCyberpunk": {
+          "title": "霓虹之城",
+          "blurb": "夜晚霓虹，光彩绚丽"
+        },
+        "studioHeadshot": {
+          "title": "影棚头像",
+          "blurb": "简洁专业的人像，柔和背景"
+        },
+        "sticker": {
+          "title": "贴纸",
+          "blurb": "带白色描边的模切贴纸"
+        }
+      },
+      "motions": {
+        "gentleMotion": {
+          "title": "轻柔动态",
+          "blurb": "细微自然的动作，镜头几乎静止"
+        },
+        "slowZoom": {
+          "title": "缓慢推近",
+          "blurb": "镜头缓缓推向主体"
+        },
+        "waveHello": {
+          "title": "挥手问好",
+          "blurb": "人物向镜头挥手并微笑"
+        },
+        "smileBlink": {
+          "title": "微笑眨眼",
+          "blurb": "自然的微笑和眨眼"
+        },
+        "hairWind": {
+          "title": "微风",
+          "blurb": "发丝和衣物随微风飘动"
+        },
+        "cinematicPan": {
+          "title": "电影感平移",
+          "blurb": "镜头缓慢横移，富有层次感"
+        },
+        "parallax3d": {
+          "title": "3D 照片",
+          "blurb": "景深效果：前景从背景中浮起"
+        },
+        "fallingSnow": {
+          "title": "飘雪",
+          "blurb": "轻柔的雪花飘过画面"
+        },
+        "livingPortrait": {
+          "title": "鲜活肖像",
+          "blurb": "细微的呼吸、眼神变化和轻轻转头"
+        }
+      },
+      "presetRestyle": "重新设计 @{{label}} · {{title}}",
+      "presetAnimate": "让 @{{label}} 动起来 · {{title}}",
+      "tabs": {
+        "styles": "照片风格",
+        "video": "照片转视频"
+      }
+    },
+    "posts": {
+      "post": "发布"
+    },
+    "privacy": {
+      "retention": {
+        "days30": "30 天",
+        "days90": "90 天",
+        "year": "1 年",
+        "forever": "永久"
+      },
+      "paths": {
+        "synced": {
+          "title": "同步对话",
+          "body": "保存到你的账号，可在任何设备上打开。你添加的消息、图片、视频和文件会一直保留，直到你删除或被保留期限设置清除。"
+        },
+        "device": {
+          "title": "仅限本设备",
+          "body": "仅保存在此浏览器中，不会上传到你的账号，清除此浏览器数据后就会消失。对话时，回答仍由我们的服务生成。"
+        },
+        "temporary": {
+          "title": "临时对话",
+          "body": "不会保存在任何地方。离开页面后，对话即消失，也不会使用或更新记忆。"
+        },
+        "memory": {
+          "title": "记忆",
+          "body": "助手记录的关于你的简短笔记，例如你的名字或偏好。你可以在“记忆”中查看、编辑和删除每一条笔记。"
+        }
+      },
+      "exportNotStarted": "无法开始导出。",
+      "exportSlow": "导出耗时比预期更长，请稍后再试。"
+    },
+    "projects": {
+      "errors": {
+        "name": "请为项目命名。",
+        "nameLong": "名称最多 {{max}} 个字符。",
+        "instructionsLong": "指令最多 {{max}} 个字符。"
+      }
+    },
+    "quiz": {
+      "true": "正确",
+      "false": "错误"
+    },
+    "readAloud": {
+      "failed": "无法朗读此内容。",
+      "playFailed": "无法播放音频。"
+    },
+    "reportHtml": {
+      "sources": "来源",
+      "sourceCount_one": "{{count}} 个来源",
+      "sourceCount_other": "{{count}} 个来源",
+      "footer": "由 Agentic Chat 生成。"
+    },
+    "scheduled": {
+      "days": {
+        "mon": "周一",
+        "tue": "周二",
+        "wed": "周三",
+        "thu": "周四",
+        "fri": "周五",
+        "sat": "周六",
+        "sun": "周日"
+      },
+      "repeat": {
+        "once": "仅一次",
+        "daily": "每天",
+        "weekdays": "工作日",
+        "weekly": "每周",
+        "monthly": "每月",
+        "interval": "每隔几小时"
+      },
+      "kind": {
+        "reminder": "提醒",
+        "run": "任务"
+      },
+      "when": {
+        "today": "今天 {{time}}",
+        "tomorrow": "明天 {{time}}",
+        "date": "{{date}} {{time}}"
+      },
+      "words": {
+        "onceAt": "仅一次 · {{when}}",
+        "daily": "每天 {{time}}",
+        "weekdays": "工作日 {{time}}",
+        "weekly": "每{{days}} {{time}}",
+        "monthly_ordinal_few": "每月{{count}}日 {{time}}",
+        "monthly_ordinal_one": "每月{{count}}日 {{time}}",
+        "monthly_ordinal_other": "每月{{count}}日 {{time}}",
+        "monthly_ordinal_two": "每月{{count}}日 {{time}}",
+        "interval_one": "每小时",
+        "interval_other": "每 {{count}} 小时"
+      },
+      "status": {
+        "paused": "已暂停",
+        "done": "已完成",
+        "failed": "已停止",
+        "on": "已开启"
+      },
+      "filters": {
+        "all": "全部",
+        "reminder": "提醒",
+        "run": "任务",
+        "paused": "已暂停"
+      },
+      "errors": {
+        "title": "请输入标题。",
+        "titleLong": "标题请控制在 {{max}} 个字符以内。",
+        "prompt": "请说明任务要做什么。",
+        "promptLong": "请控制在 {{max}} 个字符以内。",
+        "timezone": "请选择时区。",
+        "repeat": "请选择重复频率。",
+        "reminderInterval": "提醒不支持按小时重复。",
+        "hours": "请选择 1 至 24 小时。",
+        "time": "请选择时间。",
+        "date": "请选择日期。",
+        "tooSoon": "请选择至少一分钟之后的时间。",
+        "tooFar": "请选择一年内的日期。",
+        "days": "请至少选择一天。",
+        "day": "请选择 1 到 28 日之间的日期。"
+      },
+      "untitled": "未命名",
+      "card": {
+        "runCancelled": "任务已取消",
+        "reminderCancelled": "提醒已取消",
+        "runUpdated": "任务已更新",
+        "reminderUpdated": "提醒已更新",
+        "runCreated": "任务已安排",
+        "reminderCreated": "提醒已设置"
+      }
+    },
+    "share": {
+      "format": {
+        "word": "Word"
+      },
+      "deviceOnly": "此对话仅保存在本设备，无法分享。",
+      "temporary": "临时对话无法分享。",
+      "empty": "请先发送消息，再分享对话。"
+    },
+    "sidebar": {
+      "untitled": "未命名"
+    },
+    "stepDetails": {
+      "tool": {
+        "webSearch": "正在搜索网页",
+        "newsSearch": "正在搜索新闻",
+        "searchNews": "正在搜索新闻",
+        "deepResearch": "正在深入研究",
+        "readUrl": "正在阅读网页",
+        "fetchUrl": "正在阅读网页",
+        "readPage": "正在阅读网页",
+        "calculate": "正在计算",
+        "generateImage": "正在生成图片",
+        "editImage": "正在编辑图片",
+        "lookAtImage": "正在查看图片",
+        "proposeVideo": "正在规划视频",
+        "searchFiles": "正在搜索你的文件",
+        "readFile": "正在读取文件",
+        "videoTranscript": "正在读取视频字幕",
+        "marketData": "正在查看市场数据",
+        "remember": "正在存入记忆",
+        "createDocument": "正在撰写文档",
+        "createSlides": "正在制作幻灯片",
+        "getDocument": "正在打开文档",
+        "photoEdit": "正在编辑照片",
+        "makeQuiz": "正在编写测验",
+        "makeItinerary": "正在规划行程",
+        "makePost": "正在撰写帖子",
+        "hyperliquidPrices": "正在查看 Hyperliquid 价格",
+        "hyperliquidAccount": "正在查看你的 Hyperliquid 账户",
+        "hyperliquidFills": "正在查看你最近的交易",
+        "chainBalances": "正在查看你的钱包余额",
+        "chainTransactions": "正在查看你的钱包记录",
+        "createSpreadsheet": "正在制作表格"
+      },
+      "appTool": "正在使用已连接的应用",
+      "working": "处理中",
+      "withPreview": "{{label}}：{{preview}}",
+      "showWorking": "显示处理过程",
+      "showPage": "显示页面",
+      "results_one": "{{count}} 条结果",
+      "results_other": "{{count}} 条结果"
+    },
+    "threadController": {
+      "lostConnection": "与本次运行的连接已断开。",
+      "runGone": "本次运行已不可用。",
+      "threadGone": "该对话已不存在。",
+      "loadFailed": "无法加载该对话。",
+      "sendFailed": "无法开始运行。",
+      "continueFailed": "无法继续。",
+      "cancelFailed": "无法停止运行。",
+      "approvalFailed": "无法记录你的决定。",
+      "loadEarlierFailed": "无法加载更早的消息。"
+    },
+    "threadRepository": {
+      "interrupted": "此回答已中断。",
+      "failed": "此回答失败。"
+    },
+    "toolCatalog": {
+      "groups": {
+        "ask": {
+          "name": "提问与研究",
+          "blurb": "附带来源的答案"
+        },
+        "create": {
+          "name": "创作",
+          "blurb": "图片、视频与写作"
+        },
+        "life": {
+          "name": "学习与日常",
+          "blurb": "解决生活中的实际问题"
+        },
+        "files": {
+          "name": "你的文件",
+          "blurb": "使用你自己的资料"
+        },
+        "auto": {
+          "name": "自动化",
+          "blurb": "你不在时也能运行"
+        },
+        "you": {
+          "name": "我的",
+          "blurb": "个人专属，私密安全"
+        }
+      },
+      "tools": {
+        "webSearch": {
+          "title": "联网搜索",
+          "blurb": "最新答案，附带链接",
+          "prompt": "在网上搜索[你想了解的内容]"
+        },
+        "deepResearch": {
+          "title": "深度研究",
+          "blurb": "综合多方来源的完整报告",
+          "prompt": "深入研究[主题]，并撰写附带来源的报告。"
+        },
+        "readLink": {
+          "title": "读取链接",
+          "blurb": "总结网页或针对网页提问",
+          "prompt": "总结这个网页：[粘贴链接]"
+        },
+        "youtube": {
+          "title": "YouTube 视频总结",
+          "blurb": "从视频链接提炼要点",
+          "prompt": "总结这个 YouTube 视频：[粘贴链接]"
+        },
+        "compare": {
+          "title": "方案对比",
+          "blurb": "并排对比，并给出推荐",
+          "prompt": "针对[你的需求]，用表格对比[选项 A]和[选项 B]，然后推荐其中一个。"
+        },
+        "maths": {
+          "title": "数学与计算",
+          "blurb": "精确计算数值、单位和金额",
+          "prompt": "计算[你的算式]"
+        },
+        "chart": {
+          "title": "图表",
+          "blurb": "把数据变成图表",
+          "prompt": "用[你的数据]制作图表"
+        },
+        "markets": {
+          "title": "价格与资讯",
+          "blurb": "今日股票与加密货币行情",
+          "prompt": "[币种或股票]的价格和最新消息是什么？"
+        },
+        "lookPhoto": {
+          "title": "看图",
+          "blurb": "识别文字、描述、讲解",
+          "prompt": "这张照片里有什么？"
+        },
+        "image": {
+          "title": "生成图片",
+          "blurb": "照片、艺术图、图中文字",
+          "prompt": "生成一张图片：[你想看到的画面]"
+        },
+        "logo": {
+          "title": "Logo 或设计",
+          "blurb": "简洁的品牌标志和海报",
+          "prompt": "为[名称]设计一个简约 Logo，它是一家[业务类型]。"
+        },
+        "editPhoto": {
+          "title": "修图",
+          "blurb": "背景、光线、尺寸、风格",
+          "prompt": "去掉这张照片的背景。"
+        },
+        "video": {
+          "title": "生成视频",
+          "blurb": "文字成片，先由你确认",
+          "prompt": "生成一段短视频：[发生的内容]"
+        },
+        "animate": {
+          "title": "让图片动起来",
+          "blurb": "让照片活起来",
+          "prompt": "让这张图片动起来：[想让什么动]"
+        },
+        "photoStyles": {
+          "title": "照片风格",
+          "blurb": "动漫、水彩、黏土等"
+        },
+        "photoToVideo": {
+          "title": "照片转视频",
+          "blurb": "挥手、缩放、飘雪，先由你确认"
+        },
+        "document": {
+          "title": "文档",
+          "blurb": "Word 或 PDF，可直接下载",
+          "prompt": "写一份关于[主题]的[文档类型]，让我可以下载。"
+        },
+        "slides": {
+          "title": "幻灯片",
+          "blurb": "根据主题或笔记生成演示文稿",
+          "prompt": "为[受众]制作一份关于[主题]的幻灯片。"
+        },
+        "social": {
+          "title": "社交媒体文案",
+          "blurb": "适配各平台的文案长度",
+          "prompt": "为[Instagram、LinkedIn 或 X]写一篇关于[主题]的帖子。"
+        },
+        "story": {
+          "title": "故事或剧本",
+          "blurb": "短篇小说、剧本、大纲",
+          "prompt": "以[故事设定]为题材，写一个短篇故事。"
+        },
+        "homework": {
+          "title": "作业辅导",
+          "blurb": "拍下题目，一步步学会",
+          "prompt": "请一步步帮我解这道题。"
+        },
+        "quiz": {
+          "title": "考考我",
+          "blurb": "练习题加评分",
+          "prompt": "围绕[主题]出 5 道题考考我。"
+        },
+        "explain": {
+          "title": "通俗讲解",
+          "blurb": "用大白话讲懂难点",
+          "prompt": "用通俗易懂的话解释[概念]。"
+        },
+        "mealPlan": {
+          "title": "饮食计划",
+          "blurb": "一周菜单和购物清单",
+          "prompt": "为[用餐对象]规划[天数]天的餐食，饮食要求：[饮食类型]，并附购物清单。"
+        },
+        "fridge": {
+          "title": "冰箱食材做饭",
+          "blurb": "拍下食材，生成菜单",
+          "prompt": "这是我现有的食材，请据此安排餐食。"
+        },
+        "trip": {
+          "title": "行程规划",
+          "blurb": "逐日行程安排",
+          "prompt": "帮[who]规划一份去[place]的[number]天行程。"
+        },
+        "email": {
+          "title": "写邮件",
+          "blurb": "清晰友好，长短合适",
+          "prompt": "帮我给[who]写一封关于[what]的简短、友好的邮件。"
+        },
+        "polish": {
+          "title": "润色文字",
+          "blurb": "优化语气、语法和行文",
+          "prompt": "在不改变原意的前提下，让这段文字更清晰流畅：[粘贴你的文字]"
+        },
+        "askDoc": {
+          "title": "文档问答",
+          "blurb": "PDF、Word、幻灯片、表格",
+          "prompt": "总结这份文件，并列出要点。"
+        },
+        "videoFile": {
+          "title": "解读视频",
+          "blurb": "按时间梳理台词与画面",
+          "prompt": "这段视频讲了什么？"
+        },
+        "transcribe": {
+          "title": "音频转文字",
+          "blurb": "带时间戳的文字",
+          "prompt": "把这段录音转成文字。"
+        },
+        "meetingNotes": {
+          "title": "会议纪要",
+          "blurb": "从录音中提取决议和待办",
+          "prompt": "把这段录音整理成会议纪要：简短摘要、决议，以及带负责人的待办事项。"
+        },
+        "searchEmail": {
+          "title": "搜索邮件",
+          "blurb": "连接 Google 后可查 Gmail",
+          "prompt": "查找最近一个月与[topic]相关的邮件。"
+        },
+        "checkCalendar": {
+          "title": "查看日历",
+          "blurb": "你的 Google 日历日程",
+          "prompt": "我[本周]的日程有什么？"
+        },
+        "myGithub": {
+          "title": "我的 GitHub",
+          "blurb": "连接 GitHub 后可用",
+          "prompt": "总结 [仓库] 中未合并的拉取请求。"
+        },
+        "myPortfolio": {
+          "title": "我的投资组合",
+          "blurb": "添加钱包地址后可用",
+          "prompt": "显示我在 Hyperliquid 的持仓和今日价格。"
+        },
+        "voice": {
+          "title": "语音对话",
+          "blurb": "说话提问，语音回答"
+        },
+        "dailyBrief": {
+          "title": "每日简报",
+          "blurb": "每天早晨推送你关注的新闻",
+          "prompt": "每天[时间]，给我发送关于[主题]的头条新闻。"
+        },
+        "reminder": {
+          "title": "提醒",
+          "blurb": "单次或重复提醒",
+          "prompt": "[时间]提醒我[做什么]。"
+        },
+        "scheduled": {
+          "title": "定时任务",
+          "blurb": "查看并调整运行安排"
+        },
+        "assistants": {
+          "title": "助手",
+          "blurb": "家教、膳食规划，或自建助手"
+        },
+        "projects": {
+          "title": "项目",
+          "blurb": "把对话和文件归在一起"
+        },
+        "library": {
+          "title": "资料库",
+          "blurb": "所有图片、视频和文档"
+        },
+        "connectors": {
+          "title": "连接器",
+          "blurb": "Google、GitHub、钱包等"
+        },
+        "memory": {
+          "title": "记忆",
+          "blurb": "它记住了你的哪些信息"
+        },
+        "temporary": {
+          "title": "临时对话",
+          "blurb": "不保存任何内容"
+        },
+        "yourData": {
+          "title": "你的数据",
+          "blurb": "导出或删除全部数据"
+        }
+      }
+    },
+    "voice": {
+      "micBlocked": "麦克风权限已被禁用。请在浏览器设置中允许使用麦克风，以使用语音对话。",
+      "noMic": "未检测到麦克风。请连接麦克风后重试。",
+      "micBusy": "麦克风正被其他应用占用。请关闭该应用后重试。",
+      "startFailed": "无法启动语音对话，请重试。",
+      "transcribeFailed": "无法转写这段语音，请重试。",
+      "network": "语音对话出现网络问题。",
+      "unsupported": "此浏览器不支持语音对话。"
+    },
+    "adapt": {
+      "untitled": "未命名智能体"
+    },
+    "videoEdit": {
+      "videoModel": "视频模型",
+      "promptTooShort": "请用几句话描述一下视频。"
+    },
+    "sandbox": {
+      "minutesUsed_one": "今日已用 {{shown}} 分钟",
+      "minutesUsed_other": "今日已用 {{shown}} 分钟",
+      "minutesUsedOf_one": "今日已用 {{shown}} / {{count}} 分钟",
+      "minutesUsedOf_other": "今日已用 {{shown}} / {{count}} 分钟",
+      "running": "当前运行 {{active}} / {{limit}}",
+      "starting": "正在启动",
+      "stepOf": "第 {{step}} 步，共 {{total}} 步",
+      "step": "第 {{step}} 步",
+      "stop": {
+        "stopped": "已停止",
+        "finished": "已完成",
+        "outOfTime": "已停止：运行超时",
+        "limit": "已停止：你已达到今日上限",
+        "problem": "出现问题，已停止"
+      },
+      "openInLibrary": "在资料库中打开",
+      "kind": {
+        "document": "文档",
+        "slides": "幻灯片",
+        "sheet": "表格",
+        "image": "图片",
+        "chart": "图表",
+        "audio": "音频",
+        "video": "视频",
+        "file": "文件"
+      }
+    },
+    "money": {
+      "underCredits": "不足 0.01 点数",
+      "credits_one": "{{amount}} 点数",
+      "credits_other": "{{amount}} 点数"
+    },
+    "mediaRunner": {
+      "quoteUnavailable": "无法计算价格，请重试。",
+      "jobFailed": "无法启动，请重试。"
+    },
+    "media": {
+      "aspect": {
+        "square": "方形",
+        "landscape43": "横版 4:3",
+        "wide": "宽屏",
+        "portrait34": "竖版 3:4",
+        "tall": "长竖版",
+        "landscape": "横向",
+        "portrait": "纵向"
+      },
+      "quality": {
+        "draft": "草稿",
+        "draftHint": "速度快，每张几分钱",
+        "best": "最佳画质",
+        "bestHint": "较慢，更清晰"
+      },
+      "op": {
+        "imageGenerate": "图片",
+        "edit": "编辑",
+        "removeBackground": "已移除背景",
+        "replaceBackground": "已更换背景",
+        "upscale": "已放大",
+        "restore": "已修复人脸",
+        "colorize": "已上色",
+        "restyle": "已换风格",
+        "videoGenerate": "视频",
+        "trim": "已剪辑",
+        "captions": "字幕",
+        "addAudio": "已添加声音",
+        "speech": "语音",
+        "music": "音乐",
+        "podcast": "播客",
+        "media": "媒体"
+      },
+      "error": {
+        "providerFailed": "服务这次没能生成，请重试。",
+        "timeout": "耗时过长，已中止，请重试。",
+        "refused": "无法根据该描述生成，请修改后再试。",
+        "notAvailable": "这张图片暂时不支持此操作，未扣费。",
+        "inputTooLarge": "文件太大，无法处理。",
+        "cancelled": "已取消。"
+      },
+      "status": {
+        "quoted": "等待你确认",
+        "queued": "等待开始",
+        "runningProgress": "处理中… {{progress}}%",
+        "running": "处理中…",
+        "done": "已完成",
+        "cancelled": "已取消",
+        "failed": "这次没成功，请重试。"
+      },
+      "free": "免费"
+    },
+    "panel": {
+      "verdict": {
+        "true": "属实",
+        "false": "不实",
+        "partlyTrue": "部分属实",
+        "unclear": "尚不明确"
+      },
+      "diagramDropped": "无法绘制此图表。请重新提问，以步骤列表形式获取。",
+      "verdictDropped": "无法显示此事实核查。请重新提问，获取结论及来源。",
+      "yes": "是",
+      "no": "否"
+    },
+    "rooms": {
+      "everyone": "房间内所有人",
+      "sendFailed": "发送失败。"
+    },
+    "sheetsApi": {
+      "meetingNotes": "会议纪要",
+      "uploadFailed": "录音上传失败，请重试。",
+      "stopped": "已停止。",
+      "fileSlow": "录音读取耗时较长，请几分钟后重试。",
+      "fileFailed": "无法读取这段录音，请换个文件试试。",
+      "runFailed": "无法开始生成笔记，请重试。"
+    },
+    "sheets": {
+      "format": {
+        "general": "自动",
+        "number": "数字（1,234.56）",
+        "integer": "整数",
+        "percent": "百分比",
+        "date": "日期",
+        "datetime": "日期和时间",
+        "text": "纯文本",
+        "currency": "货币（{{code}}）"
+      },
+      "chartType": {
+        "bar": "条形图",
+        "column": "柱形图",
+        "line": "折线图",
+        "area": "面积图",
+        "pie": "饼图",
+        "doughnut": "环形图",
+        "scatter": "散点图",
+        "stackedColumn": "堆积柱形图",
+        "stackedBar": "堆积条形图"
+      },
+      "seriesN": "系列 {{number}}",
+      "rowN": "第 {{number}} 行"
+    }
+  },
+  "projectFiles": {
+    "count_one": "{{count}} 个项目文件",
+    "count_other": "{{count}} 个项目文件",
+    "hint": "此项目中的每个对话都会读取这些文件。"
+  },
+  "matureToggle": {
+    "label": "成人内容",
+    "proOnly": "Pro 套餐专享"
+  },
+  "office": {
+    "sheet": {
+      "title": "表格",
+      "loadFailed": "无法加载此表格，请重试。",
+      "fileUnavailable": "该文件暂时无法使用，请稍后重试。",
+      "opening": "正在打开表格…",
+      "cellContents": "单元格内容",
+      "tabs": "工作表标签"
+    },
+    "askAgent": {
+      "title": "让智能体处理批注",
+      "intro": "这条消息会发送给新对话中的智能体。它会阅读批注、进行修改，并提供新版本供你查看。在你打开并保存之前，这里不会有任何改动。",
+      "messageLabel": "发给智能体的消息",
+      "open": "在智能体对话中打开",
+      "copy": "复制消息",
+      "copied": "已复制。",
+      "opened": "已打开新对话，消息已填入输入框。请检查后发送。",
+      "openedCopied": "已打开新对话。请将复制的消息粘贴到其中并发送。",
+      "copyFailed": "复制失败，请选中文本手动复制。"
+    },
+    "commentsPanel": {
+      "block": {
+        "thisOne": "此内容块",
+        "pick": "选择一个内容块即可添加批注。",
+        "onlyThis": "仅此内容块",
+        "noneHere": "此内容块暂无批注。",
+        "removed": "已删除的内容块"
+      },
+      "slide": {
+        "thisOne": "此幻灯片",
+        "pick": "选择一张幻灯片即可添加批注。",
+        "onlyThis": "仅此幻灯片",
+        "noneHere": "此幻灯片暂无批注。",
+        "removed": "已删除的幻灯片"
+      },
+      "error": {
+        "load": "无法加载批注。",
+        "notYours": "只有该批注的作者才能执行此操作。",
+        "add": "无法添加批注，请重试。",
+        "resolve": "无法标记为已解决，请重试。",
+        "reopen": "无法重新打开，请重试。",
+        "delete": "无法删除，请重试。"
+      },
+      "someone": "某人",
+      "you": "你",
+      "deleteComment": "删除批注",
+      "send": "发送",
+      "on": "位置：",
+      "addComment": "添加批注",
+      "showResolved": "显示已解决（{{n}}）",
+      "loading": "加载中…",
+      "none": "暂无批注。",
+      "reply": "回复",
+      "resolve": "解决",
+      "reopen": "重新打开",
+      "askAgent": "让智能体处理批注"
+    },
+    "docBlock": {
+      "type": {
+        "paragraph": "文本",
+        "heading": "标题",
+        "bullets": "项目符号列表",
+        "numbers": "编号列表",
+        "quote": "引用",
+        "table": "表格",
+        "image": "图片",
+        "pageBreak": "分页符"
+      },
+      "chartSource": "来源：{{source}}",
+      "bold": "加粗",
+      "italic": "斜体",
+      "link": "链接",
+      "linkAddress": "链接地址",
+      "addLink": "添加",
+      "selectBlock": "选择{{block}}{{n}}",
+      "blockFallback": "内容块",
+      "changeTo": "更改为",
+      "changeToOption": "更改为…",
+      "headingSize": "标题大小",
+      "headingLarge": "大",
+      "headingMedium": "中",
+      "headingSmall": "小",
+      "commentsCount": "批注（{{n}}）",
+      "comment": "批注",
+      "moveUp": "上移",
+      "moveDown": "下移",
+      "addBelow": "在下方添加",
+      "addBelowOption": "在下方添加…",
+      "deleteBlock": "删除内容块",
+      "openComments_one": "{{count}} 条未解决批注",
+      "openComments_other": "{{count}} 条未解决批注",
+      "headingText": "标题文字",
+      "writeSomething": "写点什么",
+      "noPicture": "暂无图片",
+      "changePicture": "更换图片",
+      "pickPicture": "选择图片",
+      "captionOptional": "图片说明（可选）",
+      "caption": "图片说明",
+      "listItem": "列表项",
+      "itemN": "第 {{n}} 项",
+      "removeColumn": "删除第 {{n}} 列",
+      "headerN": "表头 {{n}}",
+      "cellN": "第 {{row}} 行，第 {{col}} 列",
+      "removeRow": "删除第 {{n}} 行",
+      "addRow": "行",
+      "addColumn": "列",
+      "headerRow": "表头行"
+    },
+    "docs": {
+      "rewriteNeedsSave": "新建或空白的内容块需先保存，才能改写。",
+      "rewriteChangedSinceSave": "自上次保存后，你修改了其中部分内容。改写将基于已保存的文字进行，保留改写结果会覆盖你的修改。",
+      "rewriteFailed": "这次改写没有成功，请重试。",
+      "titleLabel": "文档标题",
+      "rewriteCount_one": "改写（{{count}}）",
+      "rewriteCount_other": "改写（{{count}}）",
+      "rewrite": "改写",
+      "subtitle": "副标题",
+      "emptyEditable": "此文档为空，请添加内容块开始编辑。",
+      "addLabel": "添加：",
+      "downloadsLastSaved": "下载的是最近一次保存的版本。",
+      "comments": "批注",
+      "saveFirstToComment": "请先保存，再为新内容块添加批注。",
+      "rewriteWithAi": "用 AI 重写",
+      "title": "文档",
+      "empty": "此文档为空。"
+    },
+    "common": {
+      "openInSheets": "在表格中打开",
+      "openInSlides": "在演示文稿中打开",
+      "olderVersion": "你正在查看版本 {{version}}，已有更新的版本（版本 {{newer}}）。",
+      "openNewest": "打开最新版本",
+      "loading": "加载中…",
+      "cancel": "取消",
+      "tryAgain": "重试",
+      "openInDocs": "在文档中打开"
+    },
+    "viewer": {
+      "versions": "版本",
+      "untitled": "未命名",
+      "viewOnly": "仅可查看",
+      "askForChanges": "请求修改"
+    },
+    "editorChrome": {
+      "saving": "正在保存…",
+      "unsaved": "有未保存的更改（已保留在此设备）",
+      "allSaved": "所有更改已保存",
+      "untitled": "未命名",
+      "commentsCount": "批注（{{n}}）",
+      "comments": "批注",
+      "versions": "版本",
+      "saveTitle": "保存为新版本（Ctrl+S）",
+      "save": "保存",
+      "conflict": {
+        "presentationVersion": "此演示文稿在你打开后已被修改（现为版本 {{version}}）。你的更改仍保留在这里。",
+        "presentation": "此演示文稿在你打开后已被修改，你的改动仍然保留。",
+        "documentVersion": "此文档在你打开后已被修改（现为版本 {{version}}），你的改动仍然保留。",
+        "document": "此文档在你打开后已被修改，你的改动仍然保留。"
+      },
+      "reloadLatest": "重新加载最新版",
+      "saveAsCopy": "将我的改动另存为副本",
+      "draftRestored": "已恢复你未保存的改动。",
+      "discardDraft": "放弃改动",
+      "newerVersion": "你正在查看版本 {{current}}，另有更新的版本（版本 {{newer}}）。",
+      "openNewest": "打开最新版",
+      "close": "关闭",
+      "opening": "正在打开…",
+      "tryAgain": "重试",
+      "wrongKind": "此文件需在其他编辑器中打开。"
+    },
+    "notes": {
+      "cantRecord": "此浏览器不支持录音。请在手机或电脑上录音，然后上传文件。",
+      "micUnavailable": "无法使用麦克风。请允许此网站使用麦克风，然后重试。",
+      "sizeLimit": "录音已达大小上限，已停止。",
+      "nothingRecorded": "未录到任何内容。请检查麦克风后重试。",
+      "timeLimit": "录音已达两小时，已停止。",
+      "reminder": "开始前，请告知会议中的所有人你正在录音。",
+      "recording": "录音中",
+      "stop": "停止录音",
+      "waitingForMic": "正在等待麦克风…",
+      "start": "开始录音"
+    },
+    "notesScreen": {
+      "stage": {
+        "uploading": "正在上传录音…",
+        "reading": "正在读取录音…",
+        "starting": "正在开始生成会议纪要…"
+      },
+      "pickRecording": "请选择音频或视频录制文件（MP3、M4A、WAV、OGG、WebM、MP4 或 MOV）。",
+      "startFailed": "无法开始生成纪要，请重试。",
+      "title": "会议纪要",
+      "subtitle": "录制会议或上传录音，即可获得摘要、决议、含负责人和日期的待办事项，以及待解决的问题。",
+      "newNotes": "新建会议纪要",
+      "recordHere": "在此录制",
+      "orUpload": "或上传录音",
+      "chooseFile": "选择文件",
+      "sizeLimits": "音频最大 25 MB，视频最大 100 MB。",
+      "fileSizeMb": "{{size}} MB",
+      "removeRecording": "移除此录音",
+      "titleOptional": "标题（选填）",
+      "titlePlaceholder": "团队周会",
+      "attendeesOptional": "参会人员（选填）",
+      "attendeesPlaceholder": "阿霞、小斌、卡洛斯",
+      "longRecordingPrice": "超过 20 分钟的录音会在扣费前显示价格。",
+      "make": "生成会议纪要",
+      "earlierNotesLabel": "历史会议纪要",
+      "earlierNotes": "历史纪要",
+      "loading": "加载中…",
+      "loadFailed": "无法加载历史纪要，请刷新页面重试。",
+      "empty": "暂无会议纪要。"
+    },
+    "openAsSheet": {
+      "failed": "无法将此文件作为表格打开，请重试。",
+      "label": "在表格中打开 {{name}}"
+    },
+    "picturePicker": {
+      "loadFailed": "无法加载你的图片，请重试。",
+      "loadMoreFailed": "无法加载更多，请重试。",
+      "title": "选择图片",
+      "empty": "你的图库中还没有图片。请先在智能体对话中生成或上传一张。",
+      "use": "使用 {{name}}",
+      "loadMore": "加载更多"
+    },
+    "present": {
+      "presenting": "演示中",
+      "previous": "上一张幻灯片",
+      "next": "下一张幻灯片",
+      "stop": "停止演示"
+    },
+    "slides": {
+      "slideOf": "第 {{number}} 张，共 {{total}} 张",
+      "speakerNotes": "演讲者备注",
+      "slideN": "第 {{number}} 张幻灯片",
+      "present": "演示",
+      "title": "幻灯片",
+      "slideNTitled": "第 {{number}} 张幻灯片：{{title}}",
+      "slidePreview": "第 {{number}} 张幻灯片预览"
+    },
+    "rewritePanel": {
+      "preset": {
+        "shorter": "更简短",
+        "longer": "更详细",
+        "simpler": "更简单",
+        "formal": "更正式",
+        "grammar": "修正语法"
+      },
+      "noChange": "改写没有产生可用的更改。",
+      "before": "改写前",
+      "after": "改写后",
+      "keep": "保留",
+      "discard": "放弃",
+      "keepHint": "保留会将其放入你的草稿。保存后才会生成新版本。",
+      "intro": {
+        "slide_one": "改写所选幻灯片：",
+        "slide_other": "改写所选的 {{count}} 张幻灯片：",
+        "slideNone": "选择幻灯片后即可改写。",
+        "block_one": "改写所选内容块：",
+        "block_other": "改写所选的 {{count}} 个内容块：",
+        "blockNone": "选择内容块后即可改写。"
+      },
+      "translate": "翻译",
+      "intoLanguage": "翻译成哪种语言？",
+      "language": "语言",
+      "ownPlaceholder": "或说明改写方式，例如“更亲切一些”",
+      "ownInstruction": "自定义指令",
+      "rewrite": "改写",
+      "rewriting": "正在改写…",
+      "creditsHint": "改写会消耗你套餐中的 AI 额度。"
+    },
+    "charts": {
+      "badRange": "请输入类似 A1:C10 的范围。",
+      "scatterNeedsX": "散点图的第一列也需要是数字。请试试柱状图或折线图。",
+      "noNumbersInRange": "该范围内暂无可绘制的数字。",
+      "title": "图表",
+      "limit_one": "最多 {{count}} 个图表",
+      "limit_other": "最多 {{count}} 个图表",
+      "addChart": "添加图表",
+      "type": "类型",
+      "cells": "单元格",
+      "titleOptional": "标题（可选）",
+      "add": "添加",
+      "empty": "请先选择一些含数字的单元格，再添加图表。",
+      "chart": "图表",
+      "remove": "删除图表 {{name}}",
+      "noNumbersIn": "{{range}} 中暂无数字。"
+    },
+    "sheetEditor": {
+      "format": {
+        "general": "自动",
+        "number": "数字 (1,234.56)",
+        "integer": "整数",
+        "percent": "百分比",
+        "date": "日期",
+        "datetime": "日期和时间",
+        "text": "纯文本",
+        "currency": "货币（{{code}}）"
+      },
+      "loadFailed": "无法加载此表格，请重试。",
+      "draftNotKept": "你的改动仍显示在屏幕上，但无法保存在此浏览器中，请尽快保存。",
+      "cellTooLong": "单个单元格最多可容纳 {{max}} 个字符。",
+      "tooManyCells": "一个表格最多可包含 {{max}} 个已填写的单元格。",
+      "savedAsVersion": "已保存为版本 {{version}}。",
+      "savedDot": "已保存。",
+      "saveFailed": "表格未能保存，请重试。",
+      "fileUnavailable": "该文件暂时无法使用，请稍后重试。",
+      "tryAgain": "重试",
+      "opening": "正在打开表格…",
+      "saving": "正在保存…",
+      "updatingResults": "正在更新结果…",
+      "unsaved": "有未保存的更改",
+      "saved": "已保存",
+      "save": "保存",
+      "downloadsSaved": "下载最近一次保存的版本",
+      "draftRestored": "已恢复你之前未保存的更改。",
+      "discardDraft": "放弃这些更改",
+      "conflictVersion": "自你打开后，此表格已被修改（当前为版本 {{version}}）。",
+      "conflict": "自你打开后，此表格已被修改。",
+      "openNewest": "打开最新版本",
+      "saveAnyway": "将我的版本保存为最新版本",
+      "computeBusy": "结果即将更新。",
+      "computeFailed": "无法更新结果，保存时会自动更新。",
+      "tools": "表格工具",
+      "formatLabel": "格式",
+      "tooManyToFormat": "请减少选中的单元格后再设置格式。",
+      "sortAscTitle": "按 {{col}} 列排序，从小到大",
+      "sortAsc": "升序 A–Z",
+      "sortDescTitle": "从大到小",
+      "sortDesc": "降序 Z–A",
+      "unfreeze": "取消冻结首行",
+      "freeze": "冻结首行",
+      "cellContents": "单元格内容",
+      "cellPlaceholder": "输入内容，或输入 = 使用公式",
+      "tabs": "工作表标签",
+      "addATab": "添加工作表",
+      "addTab": "添加工作表"
+    },
+    "slidesEditor": {
+      "layout": {
+        "title": "标题",
+        "section": "章节",
+        "bullets": "要点",
+        "twoColumn": "双栏",
+        "image": "图片",
+        "quote": "引用"
+      },
+      "aspect": {
+        "wide": "宽屏（16:9）",
+        "square": "方形（1:1）",
+        "portrait": "竖版（4:5）"
+      },
+      "theme": {
+        "light": "浅色主题",
+        "dark": "深色主题",
+        "brand": "品牌主题"
+      },
+      "onePointPerLine": "每行一个要点",
+      "slideN": "第 {{n}} 页",
+      "slideNamed": "第 {{n}} 页：{{name}}",
+      "rewriteSaveFirst": "请先保存，再重写新幻灯片。",
+      "rewriteNoNotes": "这页幻灯片还没有已保存的演讲者备注。",
+      "rewriteChanged": "自上次保存后，你修改了这页幻灯片。重写将基于已保存的版本；保留重写结果会替换你的修改。",
+      "rewriteFailed": "这次重写没有成功，请重试。",
+      "slides": "幻灯片",
+      "openComments_one": "{{count}} 条未处理批注",
+      "openComments_other": "{{count}} 条未处理批注",
+      "openInSheets": "在表格中打开",
+      "openInDocs": "在文档中打开",
+      "presentationTitle": "演示文稿标题",
+      "slideShape": "幻灯片比例",
+      "themeLabel": "主题",
+      "customColours": "自定义颜色",
+      "themeNamed": "{{name}}主题",
+      "rewrite": "改写",
+      "present": "演示",
+      "addSlide": "添加幻灯片",
+      "slideOf": "第 {{n}} 张，共 {{total}} 张",
+      "layoutLabel": "版式",
+      "moveUp": "上移幻灯片",
+      "moveDown": "下移幻灯片",
+      "addAfter": "在此幻灯片后添加",
+      "duplicate": "复制幻灯片",
+      "commentsOnSlide": "此幻灯片的批注",
+      "delete": "删除幻灯片",
+      "slidePreview": "第 {{n}} 张幻灯片预览",
+      "quoteWho": "说话人（若下方无内容，则填写引语）",
+      "titleOptional": "标题（选填）",
+      "title": "标题",
+      "slideTitle": "幻灯片标题",
+      "points": "要点",
+      "subtitleLines": "副标题行（选填）",
+      "leftColumn": "左栏",
+      "rightColumn": "右栏",
+      "pictureBeside": "要点旁的图片（可选）",
+      "changePicture": "更换图片",
+      "pickPicture": "选择图片",
+      "removePicture": "移除图片",
+      "speakerNotes": "演讲者备注",
+      "notesPlaceholder": "这一页要讲的内容（仅你可见）",
+      "downloadsSaved": "下载的是最近保存的版本。",
+      "comments": "批注",
+      "commentSaveFirst": "请先保存，再为新幻灯片添加批注。",
+      "versions": "版本",
+      "rewriteWithAi": "用 AI 改写",
+      "whatToRewrite": "改写内容",
+      "partSlide": "幻灯片",
+      "partNotes": "演讲者备注"
+    },
+    "versions": {
+      "cantShow": "无法显示此版本。",
+      "loadFailed": "无法加载此版本。",
+      "loading": "正在加载版本…",
+      "versionN": "版本 {{version}}",
+      "open": "打开",
+      "edited": "已编辑",
+      "byAgent": "由智能体生成",
+      "restoreConfirmDirty": "你未保存的更改将被丢弃。此操作会基于版本 {{version}} 创建一个新版本。",
+      "restoreConfirm": "此操作会基于版本 {{version}} 创建一个新版本。",
+      "restore": "恢复",
+      "restoreThis": "恢复此版本",
+      "openIt": "打开"
+    },
+    "askChanges": {
+      "introSlides": "说明要如何修改这份演示文稿。",
+      "introSheet": "说明要如何修改这份表格。",
+      "introDocument": "说明要如何修改这份文档。",
+      "opensNewChat": "将打开新对话，并填好你的请求，随时可发送。",
+      "opensMadeInChat": "将打开创建它的对话，并填好你的请求，随时可发送。",
+      "outcome": "智能体会进行修改并保存为新版本，当前版本仍保留在“版本”中。",
+      "placeholderSlides": "例如：缩短第 3 页的标题，并添加各地区收入图表",
+      "placeholderSheet": "例如：添加一列，显示较上月的增长",
+      "placeholderDocument": "例如：精简摘要，并添加风险部分",
+      "inputLabel": "修改内容",
+      "openInChat": "在对话中打开",
+      "opened": "对话已打开，你的请求已填入消息框。请检查后发送。",
+      "copied": "对话已打开。请粘贴你的请求（已复制）并发送。",
+      "failed": "无法传递请求。请从输入框中复制，并粘贴到对话中。"
+    },
+    "docModel": {
+      "problem": {
+        "noTitle": "请为文档添加标题。",
+        "titleTooLong": "标题过长。",
+        "tooManyBlocks": "一份文档最多包含 {{n}} 个内容块。",
+        "blockTooLong": "此内容块过长。",
+        "tooManyRows": "一个表格最多包含 {{n}} 行。"
+      },
+      "rewrite": {
+        "pickBlocks": "请选择要改写的内容。",
+        "tooMany": "一次最多选择 {{n}} 个部分。",
+        "pickPreset": "请选择一种改写方式。",
+        "whichLanguage": "改写为哪种语言？",
+        "languageTooLong": "只需填写语言名称。",
+        "noInstruction": "请说明如何改写。",
+        "instructionTooLong": "指令请控制在 {{n}} 个字符以内。"
+      }
+    },
+    "document": {
+      "notEditable": "此文件无法在编辑器中打开。",
+      "unavailable": "此文档不可用，可能已被删除。",
+      "loadFailed": "无法加载此文档，请重试。",
+      "saveFailed": "无法保存，请重试。",
+      "savedDropped_one": "已保存。已略去 1 个空白部分。",
+      "savedDropped_other": "已保存。已略去 {{count}} 个空白部分。",
+      "saved": "已保存。",
+      "invalidPart": "部分内容无法保存。请检查高亮部分后重试。",
+      "saveFailedKept": "无法保存。你的修改已保留在此，请重试。",
+      "noNewest": "找不到最新版本，请刷新页面。",
+      "restored": "版本 {{version}} 已恢复为新版本。",
+      "restoreFailed": "无法恢复该版本，请重试。"
+    }
+  },
+  "media": {
+    "jobs": {
+      "progress": "进度",
+      "empty": "暂无运行中的任务。",
+      "label": "你的任务",
+      "stop": "停止",
+      "open": "打开"
+    },
+    "library": {
+      "recent": "最近",
+      "loading": "正在加载…",
+      "empty": "这里还没有内容。"
+    },
+    "price": {
+      "title": "查看价格",
+      "thisCosts": "本次费用",
+      "smallAmount": "少量费用",
+      "atMost": "（最高 {{price}}）",
+      "note": "确认前不会扣费，费用将计入你的用量。",
+      "confirm": "确认",
+      "cancel": "取消"
+    },
+    "nav": {
+      "image": "图片",
+      "video": "视频",
+      "audio": "音频",
+      "label": "工作室",
+      "classic": "经典工作室"
+    }
+  },
+  "plan": {
+    "check": {
+      "title": "无法检查你的套餐",
+      "body": "通常是网络连接短暂出现问题，我们会继续重试。",
+      "retry": "重试"
+    },
+    "upgrade": {
+      "guest": {
+        "body": "登录后即可继续使用，免费。",
+        "creditsUsed": "你已用完今日免费额度",
+        "needsAccount": "需要账号才能使用"
+      },
+      "allowance": {
+        "includes_one": "免费版每天包含 {{count}} 次运行。",
+        "includes_other": "免费版每天包含 {{count}} 次运行。",
+        "includesSome": "免费版每天包含一定次数的运行。",
+        "used": "今天已使用 {{used}}/{{limit}} 次。",
+        "moreAt": "{{reset}}可获得更多次数。",
+        "moreTomorrow": "明天可获得更多次数。",
+        "proNoLimit": "Pro 不限每日运行次数。",
+        "title": "你已用完今日免费运行次数"
+      },
+      "pro": {
+        "toolTitle": "{{tool}} 需要 Pro 套餐",
+        "title": "需要 Pro 套餐才能使用",
+        "body": "升级到 Pro，即可使用它以及这里的所有工具和模型。"
+      },
+      "soon": {
+        "title": "即将推出",
+        "body": "这个 Soul 暂时还不能聊天。看看已上线的 Soul，或稍后再来。"
+      },
+      "locked": {
+        "titleUpgrade": "升级后才能使用这个 Soul",
+        "titleAccount": "需要账号才能使用这个 Soul",
+        "bodyUpgrade": "Sam、Atlas 和 Zoe 可免费试聊 3 次。升级后可与其他 Soul 对话，并发送图片。",
+        "bodyAccount": "登录后即可对话。如果你已有额度，这个 Soul 会为你开放。"
+      },
+      "trial": {
+        "picturesUpgrade": "升级后才能发送图片",
+        "picturesAccount": "需要账号才能发送图片",
+        "usedTitle": "你已用完 3 次免费 Soul 聊天",
+        "picturesBodyUpgrade": "免费试聊仅支持文字。升级后可收发图片，并与所有 Soul 对话。",
+        "picturesBodyAccount": "登录后即可发送图片。如果你已有额度，也可在这里使用。",
+        "usedBodyUpgrade": "升级后可继续与所有 Soul 对话，还能发图片。",
+        "usedBodyAccount": "登录后即可继续对话。如果你已有额度，可从这里接着聊。"
+      },
+      "noCredits": {
+        "title": "你的额度已用完",
+        "body": "充值或升级后即可继续使用。"
+      }
+    },
+    "actions": {
+      "notNow": "暂不",
+      "browseSouls": "浏览 Soul",
+      "seePlansAndPrices": "查看套餐和价格",
+      "signIn": "登录",
+      "seePlans": "查看套餐"
+    }
+  },
+  "rooms": {
+    "board": {
+      "status": {
+        "open": "开放中",
+        "claimed": "已认领",
+        "inProgress": "进行中",
+        "blocked": "受阻",
+        "done": "已完成",
+        "cancelled": "已取消"
+      },
+      "errors": {
+        "save": "无法保存更改。",
+        "delete": "无法删除任务。",
+        "add": "无法添加任务。"
+      },
+      "title": "任务板",
+      "addPlaceholder": "添加任务",
+      "newTask": "新任务",
+      "add": "添加",
+      "loading": "正在加载任务板…",
+      "empty": "暂无任务。向 HeyOpen 提出更大的需求，它会在这里规划任务，你也可以自己添加。",
+      "assigneeLabel": "任务 {{number}} 的负责人",
+      "unassigned": "未分配",
+      "statusLabel": "任务 {{number}} 的状态",
+      "openThreadLabel": "打开任务 {{number}} 的讨论串",
+      "openThread": "打开讨论串",
+      "deleteLabel": "删除任务 {{number}}"
+    },
+    "members": {
+      "replyMode": {
+        "mentions": "被提及时",
+        "all": "每条消息",
+        "owner": "仅我的消息"
+      },
+      "errors": {
+        "generic": "操作失败，请重试。"
+      },
+      "title": "成员",
+      "lead": "负责人",
+      "remove": "移除 {{name}}",
+      "replies": "回复方式",
+      "repliesLabel": "{{name}} 的回复时机",
+      "model": "模型",
+      "modelLabel": "{{name}} 的模型",
+      "automatic": "自动",
+      "currentModel": "当前模型",
+      "added": "已添加",
+      "noAssistants": "你还没有创建任何助手。",
+      "full": "除 HeyOpen 外最多可添加 {{max}} 个智能体",
+      "add": "添加智能体"
+    },
+    "roles": "角色",
+    "loading": "加载中…",
+    "yourAssistants": "你的助手",
+    "messages": {
+      "attachedImage": "附带的图片",
+      "file": "文件",
+      "notice": "通知",
+      "you": "你",
+      "agent": "智能体",
+      "sharedRequest": "向团队中任何人提出的请求",
+      "takenBy": "已由 @{{handle}} 接手",
+      "pinned": "已置顶",
+      "edited": "（已编辑）",
+      "discard": "放弃",
+      "replyInThread": "在话题中回复",
+      "unpin": "取消置顶",
+      "pin": "置顶",
+      "working": "智能体工作中",
+      "queued": "排队等待中",
+      "thinking": "思考中",
+      "showEarlier": "显示更早的消息",
+      "listLabel": "消息",
+      "jumpNew_one": "{{count}} 条新消息 — 跳到最新",
+      "jumpNew_other": "{{count}} 条新消息 — 跳到最新",
+      "jumpLatest": "跳到最新",
+      "sendingImage": "正在发送的图片"
+    },
+    "anyone": "任何人",
+    "thread": {
+      "replyCount_one": "{{count}} 条回复",
+      "replyCount_other": "{{count}} 条回复",
+      "title": "话题",
+      "repliesLabel": "回复",
+      "placeholder": "在话题中回复…"
+    },
+    "newRoomDialog": {
+      "errors": {
+        "noTitle": "请为团队聊天起个标题。",
+        "create": "无法创建团队聊天。"
+      },
+      "titleLabel": "标题",
+      "titlePlaceholder": "咖啡品牌发布",
+      "lead": "<name>HeyOpen</name><note>担任每个团队聊天的负责人：规划大型任务并分配工作</note>",
+      "picked": "已选 {{picked}}/{{max}} 个智能体。之后可随时添加或移除。",
+      "create": "创建"
+    },
+    "newRoom": "新建团队聊天",
+    "composer": {
+      "tooLong": "消息不能超过 {{max}} 个字符。",
+      "tooManyFiles": "一次最多附加 {{max}} 个。",
+      "attachFailed": "无法附加 {{name}}。",
+      "mentionList": "提及成员",
+      "removeFile": "移除 {{name}}",
+      "placeholder": "给团队发消息，输入 @ 提及智能体",
+      "inputLabel": "消息",
+      "attach": "附加图片或文件",
+      "anyoneHint": "向整个团队提问：由第一个接手的智能体回答，其余保持静默",
+      "stopping": "正在停止团队",
+      "stop": "停止团队",
+      "stopHint": "停止所有正在处理此事的智能体",
+      "send": "发送"
+    },
+    "gate": {
+      "signInTitle": "登录后继续",
+      "signIn": "登录",
+      "checking": "正在检查你的方案…",
+      "proTitle": "团队聊天为 Pro 功能",
+      "viewPlans": "查看方案"
+    },
+    "errors": {
+      "decision": "无法记录你的决定。",
+      "loadMessages": "无法加载消息。",
+      "openRoom": "无法打开此团队聊天。",
+      "send": "发送失败。",
+      "stop": "无法停止团队。",
+      "loadOlder": "无法加载更早的消息。",
+      "openThread": "无法打开该会话串。",
+      "pin": "无法更改置顶。",
+      "deleteMessage": "无法删除消息。",
+      "saveChange": "无法保存更改。"
+    },
+    "live": {
+      "anAgent": "一个智能体",
+      "announce": "{{who}}：{{text}}"
+    },
+    "gone": {
+      "title": "此团队聊天已不存在",
+      "back": "返回智能体聊天"
+    },
+    "header": {
+      "fallbackTitle": "团队聊天",
+      "agentCount_one": "{{count}} 个智能体",
+      "agentCount_other": "{{count}} 个智能体",
+      "signInAgain": "重新登录以查看新消息",
+      "reconnecting": "正在重新连接…",
+      "pinnedMessages": "置顶消息",
+      "pinnedMessage": "置顶消息"
+    },
+    "dismiss": "关闭",
+    "empty": {
+      "title": "你的团队已就位",
+      "write": "<b>直接输入</b>，由负责人 HeyOpen 来回答，或规划大型任务并分配到任务板上。",
+      "mentionExample": "<b>输入 @</b> 向某个智能体提问（如 @{{handle}}），或用 <b>@all</b> 询问所有智能体。",
+      "mention": "<b>输入 @</b> 向某个智能体提问，或用 <b>@all</b> 询问所有智能体。",
+      "anyone": "开启<b>任何人</b>，让第一个空闲的智能体接手问题。",
+      "threads": "回复消息会在侧边打开讨论串。将决定置顶，让每个智能体都牢记。",
+      "stop": "<b>停止</b>可一次性让所有智能体停下。"
+    },
+    "index": {
+      "title": "团队聊天",
+      "subtitle": "多个智能体在同一对话中协作，由 HeyOpen 带领。"
+    },
+    "sidebar": {
+      "title": "团队聊天",
+      "empty": "发起团队聊天：多个智能体，同一场对话。",
+      "errors": {
+        "rename": "无法重命名。",
+        "archive": "无法归档。",
+        "delete": "无法删除。"
+      },
+      "titleLabel": "团队聊天标题",
+      "options": "{{title}}的选项",
+      "rename": "重命名",
+      "archive": "归档",
+      "deleteTitle": "删除此团队聊天？",
+      "deleteBody": "要删除此团队聊天及其消息、任务板和置顶内容吗？此操作无法撤销。"
+    }
+  },
+  "studio": {
+    "audio": {
+      "tabs": {
+        "speech": "语音",
+        "music": "音乐",
+        "podcast": "播客"
+      },
+      "errors": {
+        "noWords": "请先写下要朗读的文字。",
+        "noMusic": "请先描述音乐。",
+        "noDocument": "请先选择文档。",
+        "noTopic": "请为播客设定主题。",
+        "noText": "请先粘贴文本。"
+      },
+      "what": {
+        "speech": "语音",
+        "music_one": "{{count}} 秒曲目",
+        "music_other": "{{count}} 秒曲目",
+        "podcast_one": "{{count}} 分钟播客",
+        "podcast_other": "{{count}} 分钟播客"
+      },
+      "title": "音频工作室",
+      "subtitle": "语音、音乐和双人播客。所有内容都会保存到你的资料库。",
+      "form": "生成音频",
+      "whatToMake": "生成内容",
+      "speech": {
+        "label": "朗读文字",
+        "paid": "较长文字需少量付费",
+        "free": "{{n}} 以内免费"
+      },
+      "voice": "声音",
+      "music": {
+        "label": "描述音乐",
+        "placeholder": "例如：欢快明亮的尤克里里广告曲",
+        "length": "时长：{{n}} 秒",
+        "instrumental": "纯音乐（无人声）"
+      },
+      "podcast": {
+        "source": {
+          "topic": "主题",
+          "text": "我的文本",
+          "document": "文档"
+        },
+        "topic": "主题",
+        "topicPlaceholder": "例如：天空为什么是蓝色的",
+        "text": "文本",
+        "document": "文档",
+        "pickDocument": "选择文档",
+        "noDocuments": "资料库中还没有文档",
+        "length": "时长：{{n}} 分钟",
+        "voice1": "第一个声音",
+        "voice2": "第二个声音"
+      },
+      "makeSpeech": "生成语音",
+      "seePrice": "查看价格",
+      "library": "我的音频",
+      "loading": "加载中…",
+      "empty": "你的语音、音乐和播客将显示在这里。",
+      "download": "下载",
+      "voiceOver": "用作配音"
+    },
+    "image": {
+      "ops": {
+        "removeBackground": "移除背景",
+        "replaceBackground": "替换背景",
+        "upscale2": "放大 2×",
+        "upscale4": "放大 4×",
+        "restore": "修复人脸",
+        "colorize": "上色",
+        "restyle": "风格重绘",
+        "edit": "按指令编辑"
+      },
+      "errors": {
+        "load": "无法加载你的图片，请重试。",
+        "noPrompt": "请先描述图片。",
+        "noStyle": "请选择风格。",
+        "noBackground": "请描述新背景。",
+        "noInstruction": "请说明要修改的内容。"
+      },
+      "what": {
+        "pictures_one": "{{count}} 张图片",
+        "pictures_other": "{{count}} 张图片",
+        "variations_one": "{{count}} 个变体",
+        "variations_other": "{{count}} 个变体"
+      },
+      "title": "图像工作室",
+      "subtitle": "生成图片，再精修完善。所有作品都会保存到你的资料库。",
+      "form": "生成图片",
+      "prompt": "描述图片",
+      "placeholder": "例如：黎明时分悬崖上的灯塔，轻柔薄雾",
+      "quality": "画质",
+      "shape": "比例",
+      "howMany": "数量",
+      "style": "风格",
+      "styles": "风格",
+      "styleNone": "无",
+      "make_one": "生成图片",
+      "make_other": "生成 {{count}} 张图片",
+      "canvas": "画布",
+      "canvasEmpty": "生成一张图片，或从图库中选择。",
+      "tools": "图片工具",
+      "variationsHint": "基于同一描述生成四个新版本",
+      "variationsOnlyPrompt": "仅适用于根据描述生成的图片",
+      "variations": "变体",
+      "pickStyle": "选择风格",
+      "newBackground": "新背景",
+      "whatToChange": "要修改的内容",
+      "backgroundPlaceholder": "例如：黄金时刻的阳光沙滩",
+      "instructionPlaceholder": "例如：把天空改成暴风雨",
+      "download": "下载",
+      "useInChat": "在聊天中使用",
+      "animate": "生成动画",
+      "versions": "版本",
+      "original": "原图",
+      "versionN": "版本 {{n}}",
+      "jobs": "任务",
+      "library": "我的图片",
+      "libraryEmpty": "你的图片会显示在这里。",
+      "version": {
+        "removeBackground": "已去除背景",
+        "replaceBackground": "新背景",
+        "upscale": "已放大",
+        "restore": "已修复人脸",
+        "colorize": "已上色",
+        "restyle": "已换风格",
+        "edit": "已编辑",
+        "generate": "变体",
+        "fallback": "版本"
+      }
+    },
+    "video": {
+      "errors": {
+        "describe": "请用几句话描述视频。",
+        "pickPhoto": "请选择一张要制作动画的照片。",
+        "trimShort": "结束时间须比开始时间晚至少 0.5 秒。",
+        "noCaptions": "请先写好字幕。",
+        "noSound": "请先从你的素材库中选择一个声音。"
+      },
+      "what": {
+        "video_one": "{{count}} 秒视频",
+        "video_other": "{{count}} 秒视频",
+        "trim": "剪辑",
+        "captions": "字幕",
+        "addSound": "添加声音"
+      },
+      "title": "视频工作室",
+      "subtitle": "制作短视频并完成后期。关闭此页面，视频仍会继续生成。",
+      "form": "制作视频",
+      "startFrom": "创作方式",
+      "mode": {
+        "text": "文字描述",
+        "photo": "照片生成"
+      },
+      "photoAlt": "要制作动画的照片",
+      "changePhoto": "更换照片",
+      "pickPhoto": "选择照片",
+      "motion": "动作",
+      "motions": "动作",
+      "promptPhoto": "补充说明（可选）",
+      "promptText": "描述视频内容",
+      "placeholderPhoto": "例如：保持背景静止",
+      "placeholderText": "例如：日落时分，海浪涌上沙滩",
+      "length": "时长",
+      "seconds": "{{n}} 秒",
+      "quality": "画质",
+      "shape": "画幅",
+      "seePrice": "查看价格",
+      "clip": "片段",
+      "clipEmpty": "选择已完成的片段，即可剪辑、添加字幕或配音。",
+      "jobs": "任务",
+      "jobsHeading": "制作中的视频",
+      "jobsEmpty": "暂无制作中的视频。",
+      "clips": "我的片段",
+      "clipsEmpty": "完成的视频会显示在这里。",
+      "chooser": {
+        "title": "照片转视频",
+        "intro": "选一张要让它动起来的照片。生成前会先显示价格。"
+      },
+      "tools": {
+        "trim": "裁剪",
+        "captions": "字幕",
+        "addSound": "添加声音"
+      },
+      "download": "下载",
+      "finishingTools": "后期工具",
+      "trim": {
+        "start": "开始（秒）",
+        "end": "结束（秒）"
+      },
+      "captions": {
+        "type": "手动输入",
+        "speech": "从视频语音生成",
+        "burn": "嵌入视频",
+        "file": "单独文件",
+        "label": "字幕",
+        "placeholder": "每行一条字幕"
+      },
+      "sound": {
+        "label": "素材库中的声音",
+        "pick": "选择声音",
+        "picked": "你选择的声音",
+        "mix": "与视频原声混合",
+        "replace": "替换原声"
+      },
+      "go": {
+        "trim": "裁剪",
+        "captions": "添加字幕",
+        "addSound": "添加声音"
+      }
+    }
+  },
+  "taskPanel": {
+    "code": {
+      "lang": "代码",
+      "run": "运行 {{n}}",
+      "label": "代码，运行 {{n}}（只读）",
+      "fold": "已运行的代码"
+    },
+    "time": "用时 {{time}}",
+    "cost": "费用 {{cost}}",
+    "steps": "步骤",
+    "output": {
+      "empty": "暂无输出。",
+      "hidden": "较早的输出已隐藏。",
+      "label": "输出（只读）",
+      "fold": "输出"
+    },
+    "files": {
+      "label": "生成的文件",
+      "downloadNamed": "下载 {{name}}",
+      "download": "下载"
+    },
+    "title": {
+      "stopped": "已停止",
+      "working": "处理中",
+      "finished": "已完成"
+    },
+    "stopping": "正在停止…",
+    "label": "代码任务",
+    "stopTask": "停止此任务",
+    "stop": "停止",
+    "stopFailed": "无法停止，请重试。",
+    "long": {
+      "label": "此对话中正在运行的任务",
+      "queued": "有任务等待开始",
+      "waiting": "有任务正等你处理",
+      "running": "有任务正在运行",
+      "steps_one": "{{count}} 个步骤",
+      "steps_other": "{{count}} 个步骤"
+    }
+  },
+  "souls": {
+    "comingSoon": "即将上线",
+    "card": {
+      "soonLabel": "{{name}}，{{role}}。即将上线",
+      "openLabel": "{{name}}，{{role}}。打开资料",
+      "viewProfile": "查看资料",
+      "linkCopied": "链接已复制",
+      "copyLink": "复制链接"
+    },
+    "continue": {
+      "title": "继续",
+      "slider": "你最近的 Soul 对话"
+    },
+    "continueWith": "继续和 {{name}} 聊",
+    "slider": {
+      "previous": "上一个{{label}}",
+      "next": "下一个{{label}}"
+    },
+    "featured": {
+      "title": "精选",
+      "slider": "精选 Soul"
+    },
+    "talkTo": "和 {{name}} 聊聊",
+    "hero": {
+      "title": "找到你的 AI Soul。",
+      "subtitle": "朋友、导师、教练、故事家，各有各的说话方式。"
+    },
+    "errors": {
+      "load": "无法加载 Soul。"
+    },
+    "catalog": {
+      "title": "全部 Soul",
+      "search": "按名称、角色或话题搜索",
+      "all": "全部",
+      "loadingMore": "加载中…",
+      "showMore": "显示更多",
+      "noMatch": "没有符合搜索的 Soul。",
+      "none": "暂无可用的 Soul。",
+      "loading": "正在加载 Soul…",
+      "disclaimer": "Soul 是 AI 角色，并非真人。"
+    },
+    "profile": {
+      "close": "关闭资料",
+      "personality": "性格",
+      "goodFor": "擅长",
+      "startWith": "开场话题",
+      "sampleChat": "对话示例",
+      "wellnessNote": "友好的 AI 角色，不提供医疗、心理健康或健身建议。",
+      "comingSoonNote": "{{name}} 即将上线。"
+    },
+    "newChatWith": "和 {{name}} 开始新对话"
+  }
+}

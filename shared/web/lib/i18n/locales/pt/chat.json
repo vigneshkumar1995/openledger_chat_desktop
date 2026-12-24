@@ -1,0 +1,1147 @@
+{
+  "agentic": {
+    "errors": {
+      "start": "Não foi possível iniciar os agentes. Tente novamente.",
+      "saveFailed": "Não foi possível salvar esta resposta localmente — ela será perdida ao atualizar a página.",
+      "generic": "Algo deu errado."
+    },
+    "composer": {
+      "placeholder": {
+        "signedOut": "Entre para usar o Chat agêntico",
+        "notAllowed": "O Chat agêntico exige o plano Pro",
+        "followUpExpanded": "Faça outra pergunta…  (Enter para quebrar linha. Ctrl+Enter, ou ⌘+Enter no Mac, para enviar.)",
+        "followUp": "Faça outra pergunta…",
+        "firstExpanded": "Faça uma pergunta que exija pesquisa aprofundada…  (Enter para quebrar linha. Ctrl+Enter, ou ⌘+Enter no Mac, para enviar.)",
+        "first": "Faça uma pergunta que exija pesquisa aprofundada…"
+      },
+      "aria": "Perguntar ao Chat agêntico"
+    },
+    "chip": "Chat agêntico",
+    "backToChat": "Voltar ao chat padrão",
+    "dictate": {
+      "stop": "Parar gravação"
+    },
+    "stop": "Parar",
+    "send": "Enviar",
+    "gate": {
+      "signIn": {
+        "title": "Entre para usar o Chat agêntico",
+        "body": "O Chat agêntico é para membros do {{appName}} com login no plano Pro ou superior.",
+        "action": "Entrar"
+      },
+      "checkingPlan": "Verificando seu plano…",
+      "pro": {
+        "title": "O Chat agêntico é um recurso Pro",
+        "body": "O Chat agêntico está disponível para membros do plano Pro ou superior.",
+        "action": "Ver planos"
+      }
+    },
+    "hero": {
+      "title": "Faça uma pergunta. Veja os agentes trabalhando juntos.",
+      "body": "Um roteador escolhe os agentes especialistas de que sua pergunta precisa. Eles pesquisam em paralelo e as descobertas se juntam em uma única resposta."
+    },
+    "graph": {
+      "status": {
+        "running": "Em andamento",
+        "done": "Concluído",
+        "failed": "Falhou"
+      },
+      "skipped_one": "{{count}} agente dispensado",
+      "skipped_other": "{{count}} agentes dispensados",
+      "routedTo_one": "Direcionado a {{count}} agente",
+      "routedTo_other": "Direcionado a {{count}} agentes",
+      "aria": "Como esta resposta foi gerada",
+      "hide": "Ocultar"
+    },
+    "nodes": {
+      "router": "Direcionando sua pergunta",
+      "general": "Raciocínio geral",
+      "webResearch": "Pesquisa na web",
+      "cryptoResearch": "Dados do mercado cripto",
+      "news": "Últimas notícias",
+      "marketSentiment": "Sentimento do mercado",
+      "synthesizer": "Escrevendo a resposta"
+    }
+  },
+  "composer": {
+    "dictate": {
+      "start": "Entrada de voz",
+      "stop": "Parar gravação"
+    },
+    "collapse": "Recolher caixa de mensagem",
+    "expand": "Expandir caixa de mensagem",
+    "disclaimer": "O {{appName}} pode cometer erros. Verifique as informações importantes.",
+    "reuse": {
+      "videoGone": "Esse vídeo não está mais disponível para reutilização. Envie um vídeo para continuar.",
+      "imageGone": "Essa imagem não está mais disponível para reutilização. Envie uma imagem para continuar."
+    },
+    "credits_one": "{{count}} de {{allowance}} crédito grátis restante",
+    "credits_other": "{{count}} de {{allowance}} créditos grátis restantes",
+    "placeholder": {
+      "contextLimited": "Inicie uma nova conversa para continuar",
+      "guestLimited": "Você usou seus chats de hoje",
+      "guestCredits": "Você usou seus créditos gratuitos",
+      "guestInsufficient": "Créditos gratuitos insuficientes para esta solicitação",
+      "expanded": "Escreva um prompt mais longo…  (Enter para quebrar linha. Ctrl+Enter, ou ⌘+Enter no Mac, para enviar.)",
+      "default": "Envie uma mensagem…"
+    },
+    "attach": {
+      "video": {
+        "aria": "Anexar vídeo de origem",
+        "title": "Anexe o vídeo a editar e envie seu prompt"
+      },
+      "image": {
+        "aria": "Anexar imagem de referência",
+        "title": "Anexe uma imagem de referência para animar (obrigatório)"
+      },
+      "file": {
+        "aria": "Anexar arquivo",
+        "title": "Anexar um arquivo ou imagem"
+      },
+      "failed": "Não foi possível anexar esse arquivo."
+    },
+    "agentChip": {
+      "title": "Conversando com {{name}}"
+    },
+    "attachment": {
+      "video": "Vídeo anexado",
+      "image": "Imagem anexada",
+      "remove": "Remover anexo"
+    },
+    "stopGenerating": "Parar geração",
+    "voiceChat": {
+      "end": "Encerrar chat de voz",
+      "start": "Iniciar chat de voz",
+      "title": "Chat de voz"
+    },
+    "send": "Enviar mensagem",
+    "sendBlocked": {
+      "contextLimit": "Você atingiu o limite de memória do chat.",
+      "guestLimit": "Você usou seus chats de hoje.",
+      "noModel": "Nenhum modelo para enviar — use “Tentar de novo” acima para recarregar a lista de modelos.",
+      "audioMissing": "Anexe ou grave um áudio para transcrever primeiro.",
+      "privacy": "{{model}} não é permitido pelo filtro de privacidade {{filter}} — escolha outro modelo ou reduza o filtro no cabeçalho.",
+      "mode": "{{model}} não está disponível em {{mode}} — escolha outro modelo ou mude o modo de velocidade para Padrão."
+    },
+    "mediaJobs": {
+      "atLimit": "{{running}} de {{max}} gerações em andamento neste chat — aguarde uma terminar",
+      "running": "{{running}} de {{max}} gerações em andamento neste chat"
+    }
+  },
+  "account": {
+    "guest": "Visitante",
+    "logOut": "Sair",
+    "signingIn": "Entrando…",
+    "authenticating": "Autenticando",
+    "menu": "Menu da conta",
+    "remainingCredits": "Créditos restantes",
+    "address": {
+      "copied": "Endereço copiado",
+      "copy": "Copiar endereço da carteira"
+    },
+    "plansAndPricing": "Planos e preços",
+    "settings": "Configurações",
+    "manageSubscription": "Gerenciar assinatura",
+    "upgradePlan": "Fazer upgrade",
+    "topUp": "Adicionar créditos",
+    "referralLink": "Link de indicação",
+    "reownMissing": "Defina NEXT_PUBLIC_REOWN_PROJECT_ID para ativar a conexão de carteira",
+    "learnMore": {
+      "home": "Página inicial da {{appName}}",
+      "discord": "Entre no nosso Discord",
+      "x": "Siga a gente no X",
+      "telegram": "Junte-se a nós no Telegram",
+      "instagram": "Siga-nos no Instagram",
+      "comingSoon": "Link em breve",
+      "label": "Saiba mais"
+    },
+    "planBudget": "{{plan}} {{remaining}} créditos",
+    "language": "Idioma",
+    "email": {
+      "copy": "Copiar e-mail",
+      "copied": "E-mail copiado"
+    },
+    "xHandle": {
+      "copy": "Copiar usuário do X",
+      "copied": "Usuário do X copiado"
+    }
+  },
+  "answer": {
+    "copy": "Copiar resposta",
+    "copyWhat": "Copiar {{what}}"
+  },
+  "thread": {
+    "regenerate": "Gerar de novo",
+    "media": {
+      "viewFullSize": "Ver em tamanho real",
+      "imageFailed": "Não foi possível carregar esta imagem.",
+      "videoGone": "Este vídeo não está mais disponível. Os vídeos gerados ficam armazenados no provedor por tempo limitado.",
+      "generatedImage": "Imagem gerada",
+      "downloadFile": "Baixar {{name}}",
+      "fileFallback": "arquivo"
+    },
+    "generateImage": "Gerar imagem",
+    "generateVideo": "Gerar vídeo",
+    "regenerateWith": "Gerar de novo com {{model}}",
+    "deleteResponse": {
+      "title": "Excluir esta resposta?",
+      "body": "Isso remove a resposta da conversa. Não dá para desfazer."
+    }
+  },
+  "screen": {
+    "notFound": {
+      "title": "Chat não encontrado.",
+      "body": "Este chat está vazio ou não está mais disponível.",
+      "newChat": "Novo chat"
+    }
+  },
+  "checkout": {
+    "noLink": "O checkout não retornou um link de pagamento.",
+    "signInToContinue": "Entre para continuar",
+    "connectToContinue": "Conecte sua carteira para continuar",
+    "redirecting": "Redirecionando você para o Stripe…",
+    "dismiss": "Dispensar",
+    "dialogLabel": "Checkout — {{plan}}",
+    "heading": "Checkout",
+    "paymentMethod": "Forma de pagamento",
+    "methods": {
+      "card": "Cartão",
+      "crypto": "Cripto"
+    },
+    "card": {
+      "title": "Checkout seguro com Stripe",
+      "body": "Você será redirecionado ao Stripe para concluir o pagamento.",
+      "pay": "Pagar {{price}}"
+    },
+    "preparing": "Preparando o checkout…",
+    "footer": "Pagamento seguro com tecnologia Stripe",
+    "upi": {
+      "title": "Pague com UPI via Stripe",
+      "body": "Você será redirecionado ao Stripe. Aprove o pagamento no seu app de UPI.",
+      "noteRecurring": "A cobrança é feita em rupias indianas (INR), e o valor exato aparece no Stripe. Pagamentos via UPI são renovados automaticamente todo mês. O QR code expira em 5 minutos.",
+      "noteOneTime": "A cobrança é feita em rupias indianas (INR), e o valor exato aparece no Stripe. Este é um pagamento único. O QR code expira em 5 minutos.",
+      "pay": "Pagar {{price}} com UPI"
+    },
+    "crypto": {
+      "select": "Escolha uma forma de pagamento em cripto",
+      "viaStripe": "via Stripe",
+      "comingSoon": "Em breve",
+      "redirect": "Você será redirecionado ao Stripe para concluir seu pagamento em stablecoin com segurança.",
+      "noRenew": "Pagamentos em cripto não são renovados automaticamente. Você precisará renovar sua assinatura manualmente todo mês.",
+      "pay": "Pagar {{price}} em USDC / USDT",
+      "unavailable": "{{note}} Use <b>Cartão</b> para fazer o upgrade hoje."
+    }
+  },
+  "code": {
+    "lines_one": "{{count}} linha",
+    "lines_other": "{{count}} linhas",
+    "copied": "Código copiado",
+    "copy": "Copiar código",
+    "showLess": "Mostrar menos",
+    "showAll_one": "Mostrar {{count}} linha",
+    "showAll_other": "Mostrar todas as {{count}} linhas"
+  },
+  "audioPanel": {
+    "remove": "Remover esta gravação",
+    "attachFailed": "Não foi possível anexar esse arquivo.",
+    "notAudio": "Esse arquivo não é de áudio.",
+    "skipped_one": "{{count}} arquivo que não é de áudio foi ignorado.",
+    "skipped_other": "{{count}} arquivos que não são de áudio foram ignorados.",
+    "recordingFailed": "Não foi possível anexar essa gravação.",
+    "stop": {
+      "aria": "Parar gravação",
+      "title": "Parar a gravação e anexar o clipe",
+      "label": "Parar"
+    },
+    "drop": "Solte um arquivo de áudio aqui",
+    "attach": "Anexar áudio",
+    "chooseFile": "Escolher arquivo",
+    "record": {
+      "aria": "Gravar áudio",
+      "label": "Gravar"
+    }
+  },
+  "contactSales": {
+    "errors": {
+      "email": "Digite um e-mail válido.",
+      "descriptionMissing": "Conte o que você precisa.",
+      "descriptionShort": "Adicione um pouco mais de detalhes (mínimo de {{min}} caracteres)."
+    },
+    "title": "Fale com vendas",
+    "eyebrow": "Enterprise",
+    "subtitle": "Conte sobre sua organização e nossa equipe entrará em contato.",
+    "email": {
+      "label": "E-mail corporativo",
+      "hint": "Responderemos para este endereço."
+    },
+    "description": {
+      "label": "Como podemos ajudar sua organização?",
+      "placeholder": "Informe o tamanho da equipe, os modelos ou agentes de que precisa e requisitos de segurança ou conformidade…"
+    },
+    "sending": "Enviando…",
+    "submit": "Enviar solicitação"
+  },
+  "contextLimit": {
+    "newChat": "Novo chat"
+  },
+  "credits": {
+    "topUp": "Recarregar",
+    "outVideo": "Seus créditos acabaram. Recarregue para gerar mais vídeos.",
+    "outImage": "Seus créditos acabaram. Recarregue para gerar mais imagens.",
+    "outText": "Seus créditos acabaram. Recarregue seu saldo para continuar a conversa.",
+    "needHave": "Isso exige {{need}} créditos e você tem {{have}}.",
+    "upgrade": "Fazer upgrade",
+    "outVideoFree": "Seus créditos acabaram. Faça upgrade do plano para gerar mais vídeos.",
+    "outImageFree": "Seus créditos acabaram. Faça upgrade do plano para gerar mais imagens.",
+    "outTextFree": "Seus créditos acabaram. Faça upgrade do plano para continuar a conversa."
+  },
+  "creditBlock": {
+    "needHave": "É preciso ter mais créditos para enviar — são necessários {{need}} e você tem {{have}}.",
+    "generic": "É preciso ter mais créditos para enviar esta mensagem."
+  },
+  "loader": {
+    "loadingImage": "Carregando imagem",
+    "loadingVideo": "Carregando vídeo",
+    "octa": {
+      "image": {
+        "notice": "Não feche esta janela: a geração pode ser interrompida.",
+        "aria": "A HeyOpen cria. Você joga! Mantenha esta janela aberta. Sua solicitação está sendo gerada. Fechar esta janela pode interromper a geração, e os créditos usados não serão reembolsados. Jogo opcional: toque em Jogar, depois segure Espaço para mergulhar e pressione X para ativar um escudo.",
+        "subtitle": "Aproveite um jogo rápido enquanto a HeyOpen dá vida à sua criação.",
+        "noticeTitle": "Mantenha esta janela aberta",
+        "noticeBody": "Sua solicitação está sendo gerada. Fechar esta janela pode interromper a geração, e os créditos usados não serão reembolsados."
+      },
+      "video": {
+        "notice": "Não feche esta janela: a geração pode ser interrompida.",
+        "aria": "A HeyOpen cria. Você joga! Mantenha esta janela aberta. Sua solicitação está sendo gerada. Fechar esta janela pode interromper a geração, e os créditos usados não serão reembolsados. Jogo opcional: toque em Jogar, depois segure Espaço para mergulhar e pressione X para ativar um escudo.",
+        "subtitle": "Aproveite um jogo rápido enquanto a HeyOpen dá vida à sua criação.",
+        "noticeTitle": "Mantenha esta janela aberta",
+        "noticeBody": "Sua solicitação está sendo gerada. Fechar esta janela pode interromper a geração, e os créditos usados não serão reembolsados."
+      },
+      "play": "Jogar",
+      "metres": "{{metres}} m",
+      "title": "A HeyOpen cria. Você joga!",
+      "playAgain": "Jogar de novo",
+      "spottedTitle": "Você foi visto!",
+      "newBest": "Novo recorde!",
+      "inkFull": "Tinta cheia! Toque duas vezes para ativar um escudo",
+      "hint": "Segure para mergulhar · Solte para subir",
+      "recordDive": "Você mergulhou {{metres}} m. Ninguém te viu.",
+      "scoreDive": "Você mergulhou {{metres}} m · Recorde {{best}} m"
+    },
+    "image": {
+      "finishing": "Finalizando",
+      "creating": "Criando imagem",
+      "notice": "Sua solicitação está sendo gerada. Fechar esta janela pode interromper a geração, e os créditos usados não serão reembolsados.",
+      "downloading": "Carregando imagem",
+      "queued": "Aguardando para começar"
+    },
+    "video": {
+      "creating": "Criando vídeo"
+    }
+  },
+  "blockedCard": {
+    "refund": "Fique tranquilo! Se seus créditos forem descontados por uma geração com falha, eles serão reembolsados automaticamente na sua conta.",
+    "flavour": {
+      "sensored": "Com censura",
+      "unsensored": "Sem censura"
+    },
+    "tryFor": "para conteúdo {{flavour}}, experimente",
+    "tryInstead": "experimente",
+    "contentBlocked": {
+      "video": "{{model}} bloqueou este conteúdo. O modelo não conseguiu gerar seu vídeo por causa das restrições de conteúdo.",
+      "image": "{{model}} não conseguiu gerar esta imagem por causa das restrições de conteúdo.",
+      "text": "{{model}} não conseguiu responder a isto por causa das restrições de conteúdo."
+    },
+    "failed": {
+      "video": "{{model}} não conseguiu gerar seu vídeo. O modelo não concluiu esta solicitação.",
+      "image": "{{model}} não conseguiu gerar esta imagem. O modelo não concluiu esta solicitação."
+    },
+    "upstreamUnavailable": "{{model}} está indisponível agora — o provedor recusou as credenciais do gateway. Isso não tem relação com sua conta, seu plano ou seus créditos."
+  },
+  "notices": {
+    "dismiss": "Dispensar",
+    "catalogFailure": {
+      "retry": "Tentar de novo",
+      "body": "Não foi possível carregar a lista de modelos, então não há modelo para enviar."
+    },
+    "privacyConflict": "{{model}} não é permitido pelo filtro de privacidade {{filter}}. Escolha outro modelo ou reduza o filtro no cabeçalho.",
+    "modeConflict": "{{model}} não está disponível em {{mode}}. Escolha outro modelo ou volte o modo de velocidade para Padrão.",
+    "contextLimit": "Você atingiu o limite de memória do chat. Comece uma nova conversa para continuar.",
+    "e2eeRedaction": "Mensagens criptografadas anteriores não são compartilhadas com este modelo.",
+    "slowResponse": "Esta resposta está demorando mais que o esperado. Aguarde enquanto esperamos a resposta."
+  },
+  "progress": {
+    "failedAria": "A geração falhou. Tente novamente.",
+    "creatingAria": "Criando seu conteúdo",
+    "failed": "Algo deu errado. Tente novamente.",
+    "remainingSeconds": "~{{seconds}}s restantes",
+    "remainingMinutes": "~{{minutes}}min restantes"
+  },
+  "mediaJobs": {
+    "stopped": "Geração interrompida.",
+    "stillWaiting": "Ainda aguardando o provedor. Pode demorar um pouco.",
+    "retry": "Tentar de novo",
+    "referenceImage": "Imagem de referência",
+    "cancel": "Cancelar geração",
+    "failed": "Não foi possível concluir essa geração.",
+    "generatedImageN": "Imagem gerada {{n}}",
+    "generatedImage": "Imagem gerada",
+    "viewFullSize": "Ver em tamanho real",
+    "imagesReady": "{{ready}} de {{expected}} imagens prontas…",
+    "noImage": "A geração terminou, mas nenhuma imagem foi retornada. Tente novamente."
+  },
+  "mediaActions": {
+    "downloadVideo": "Baixar vídeo",
+    "downloadImage": "Baixar imagem",
+    "downloadFailed": "Não foi possível baixar este arquivo. Tente novamente.",
+    "imageCopied": "Imagem copiada",
+    "copyImage": "Copiar imagem",
+    "copyFailed": "Não foi possível copiar esta imagem. Tente novamente.",
+    "copiedHint": "Imagem copiada. Cole na caixa de mensagem.",
+    "copyHint": "Copie a imagem para usar em uma mensagem",
+    "shareExternal": "Compartilhar em outro app",
+    "shareUnavailable": "O compartilhamento não está disponível neste dispositivo."
+  },
+  "memoryToggle": {
+    "settings": "Configurações de memória",
+    "label": "Memória",
+    "on": "A memória está ativada — o assistente pode usar suas memórias salvas.",
+    "off": "A memória está desativada — as memórias salvas não são usadas e nenhuma nova é salva.",
+    "extraction": {
+      "title": "Salvar memórias das conversas",
+      "description": "Salva automaticamente detalhes úteis sobre você durante as conversas.",
+      "needsMemory": "Requer Usar memória"
+    },
+    "use": {
+      "title": "Usar memória",
+      "description": "Permite que o assistente use suas memórias salvas em novas conversas."
+    }
+  },
+  "modePill": {
+    "label": "Modo da solicitação",
+    "triggerAria": "Modo da solicitação: {{mode}}"
+  },
+  "modelInfo": {
+    "size": "Tamanho",
+    "upTo": "Até {{max}}",
+    "sizes": "Tamanhos: {{sizes}}",
+    "duration": "Duração",
+    "capabilities": "Recursos",
+    "plan": "Plano",
+    "about": "Sobre {{model}}",
+    "costFrom": "a partir de {{price}}",
+    "costPerImage": "Custo / imagem",
+    "costPerSecondAt": "Custo / seg. em {{resolution}}",
+    "costPerSecond": "Custo / segundo",
+    "inputCost": "Entrada / 1M tokens",
+    "outputCost": "Saída / 1M tokens"
+  },
+  "picker": {
+    "lock": {
+      "signIn": "Entrar",
+      "signInTitle": "Entre para usar este modelo",
+      "planTitle": "Disponível no plano {{plan}}"
+    },
+    "visibility": {
+      "aria": "Visibilidade: {{filter}}",
+      "title": "Filtrar por visibilidade"
+    },
+    "capability": {
+      "aria": "Tipo de geração: {{filter}}",
+      "title": "Filtrar por tipo",
+      "notYet": "Ainda não disponível"
+    },
+    "sort": {
+      "nameAsc": {
+        "label": "Nome (A a Z)",
+        "short": "A a Z",
+        "aria": "Ordenar por nome (A a Z)"
+      },
+      "nameDesc": {
+        "label": "Nome (Z a A)",
+        "short": "Z a A",
+        "aria": "Ordenar por nome (Z a A)"
+      },
+      "cost": {
+        "label": "Custo",
+        "aria": "Ordenar por custo"
+      },
+      "time": {
+        "label": "Tempo",
+        "aria": "Ordenar por tempo"
+      },
+      "rating": {
+        "label": "Avaliação",
+        "aria": "Ordenar por avaliação"
+      },
+      "soon": "em breve"
+    },
+    "close": "Fechar seletor de modelo",
+    "search": {
+      "placeholder": "Buscar modelos…",
+      "clear": "Limpar busca"
+    },
+    "favourites": {
+      "showingOnly": "Mostrando só favoritos",
+      "showOnly": "Mostrar só favoritos",
+      "unavailable": "Este modelo está indisponível e não pode ser adicionado aos favoritos.",
+      "remove": "Remover dos favoritos",
+      "add": "Adicionar aos favoritos"
+    },
+    "tabs": {
+      "favoriteAria": "Favorito",
+      "favourite": "Favoritos",
+      "all": "Todos",
+      "offers": "Ofertas",
+      "text": "Texto",
+      "textImage": "Texto-Imagem",
+      "imageImage": "Imagem-Imagem",
+      "textVideo": "Texto-Vídeo",
+      "imageVideo": "Imagem-Vídeo",
+      "videoVideo": "Vídeo-Vídeo",
+      "audio": "Áudio",
+      "image": "Imagem",
+      "video": "Vídeo"
+    },
+    "empty": {
+      "favourites": "Nenhum favorito por aqui ainda. Toque em uma estrela para adicionar.",
+      "search": "Nenhum modelo corresponde à sua busca.",
+      "loading": "Carregando modelos…",
+      "error": "Não foi possível carregar a lista de modelos. Verifique sua conexão e tente de novo.",
+      "none": "Nenhum modelo disponível.",
+      "retry": "Tentar de novo"
+    },
+    "row": {
+      "unavailable": {
+        "label": "Indisponível",
+        "title": "Este modelo está temporariamente indisponível."
+      },
+      "modeBlocked": {
+        "label": "Não está em {{mode}}",
+        "title": "Este modelo não funciona no modo de velocidade {{mode}}. Mude para Padrão ou escolha outro modelo."
+      },
+      "privacyBlocked": {
+        "label": "Fora da privacidade {{filter}}",
+        "title": "Este modelo não está marcado para o filtro de privacidade {{filter}}. Reduza o filtro no cabeçalho do chat ou escolha outro modelo."
+      }
+    },
+    "pill": {
+      "loading": "Carregando modelos",
+      "select": "Selecionar modelo"
+    },
+    "filters": {
+      "allImages": "Todas as imagens",
+      "allVideos": "Todos os vídeos",
+      "all": "Todos",
+      "textToImage": "Texto para imagem",
+      "imageToImage": "Imagem para imagem",
+      "textToVideo": "Texto para vídeo",
+      "imageToVideo": "Imagem para vídeo",
+      "videoToVideo": "Vídeo para vídeo"
+    },
+    "comingSoon": "Esses modelos chegam em breve.",
+    "price": {
+      "imageFrom": "a partir de {{price}} / imagem",
+      "image": "{{price}} / imagem",
+      "videoAt": "{{price}} / s em {{resolution}}",
+      "perMessage": "Cerca de {{price}} por mensagem",
+      "perMessageUnder": "Menos de {{price}} por mensagem"
+    },
+    "promo": {
+      "off": "{{percent}}% OFF",
+      "was": "antes {{price}}"
+    },
+    "pricePerSecond": "{{price}} por segundo",
+    "provider": {
+      "other": "Outros",
+      "aria": "Filtrar por provedor"
+    }
+  },
+  "planNotice": {
+    "upgrade": "Fazer upgrade",
+    "amount_one": "{{shown}} crédito",
+    "amount_other": "{{shown}} créditos",
+    "low": "Seu saldo de créditos está acabando — restam <amount>{{amount}}</amount>. Recarregue para evitar interrupções.",
+    "freePlan": "Você está no plano Free. Faça upgrade para ter mais créditos."
+  },
+  "privacy": {
+    "triggerAria": "Filtro de privacidade: {{level}}",
+    "label": "Privacidade",
+    "filter": "Filtro de privacidade",
+    "levels": {
+      "min": {
+        "label": "Mín.",
+        "description": "Todos os modelos, independentemente da etiqueta."
+      },
+      "mid": {
+        "label": "Médio",
+        "description": "Apenas modelos privados, TEE e E2EE."
+      },
+      "max": {
+        "label": "Máx.",
+        "description": "Apenas modelos TEE e E2EE — prompts protegidos por hardware."
+      }
+    }
+  },
+  "promptImprove": {
+    "requestFailed": "Falha na solicitação ({{status}})",
+    "noSuggestions": "Nenhuma sugestão disponível. Tente reformular seu prompt.",
+    "failed": "Não foi possível melhorar este prompt. Tente novamente.",
+    "title": "Prompts sugeridos",
+    "close": "Fechar sugestões",
+    "loading": "Melhorando seu prompt…",
+    "retry": "Tentar novamente"
+  },
+  "login": {
+    "reownMissing": "Defina NEXT_PUBLIC_REOWN_PROJECT_ID para ativar o login",
+    "configureAppKit": "{{label}} (configurar AppKit)",
+    "manage": "Gerenciar",
+    "methods": "Carteira · Google"
+  },
+  "request": {
+    "attachmentAlt": "anexo",
+    "copyImage": "Copiar imagem",
+    "copyRequest": "Copiar solicitação",
+    "editRequest": "Editar mensagem",
+    "editInput": "Edite sua mensagem",
+    "editSend": "Enviar"
+  },
+  "search": {
+    "groups": {
+      "today": "Hoje",
+      "yesterday": "Ontem",
+      "previous7Days": "Últimos 7 dias",
+      "older": "Mais antigos"
+    },
+    "dialogLabel": "Buscar chats",
+    "placeholder": "Buscar chats...",
+    "close": "Fechar busca",
+    "searching": "Buscando…",
+    "noMatches": "Nenhum chat encontrado.",
+    "empty": "Nenhum chat ainda. Inicie um novo chat para vê-lo aqui.",
+    "untitled": "Novo chat",
+    "newCompare": "Novo chat em Comparar",
+    "newAgentic": "Novo chat agêntico",
+    "newQuick": "Novo chat rápido"
+  },
+  "share": {
+    "shared": "Compartilhado no Feed da Comunidade",
+    "aria": "Compartilhar no Feed da Comunidade",
+    "title": "Publicar no Feed da Comunidade",
+    "sharing": "Compartilhando…",
+    "label": "Compartilhar na comunidade"
+  },
+  "sidebar": {
+    "nav": {
+      "compare": "Modo Comparar",
+      "agenticChat": "Chat agêntico",
+      "soul": "Soul",
+      "home": "Início",
+      "agents": "Agentes",
+      "feed": "Feed da Comunidade",
+      "discover": "Descobrir",
+      "projects": "Projetos",
+      "tokenDashboard": "Painel de Tokens",
+      "modelFactory": "Model Factory",
+      "quickChat": "Chat rápido",
+      "library": "Biblioteca"
+    },
+    "badge": {
+      "new": "Novo"
+    },
+    "studio": {
+      "image": {
+        "title": "Estúdio de Imagem",
+        "description": "Crie, edite e transforme imagens com IA"
+      },
+      "audio": {
+        "title": "Estúdio de Áudio",
+        "description": "Gere voz, música e transcrições"
+      },
+      "toolCount_one": "{{count}} ferramenta",
+      "toolCount_other": "{{count}} ferramentas",
+      "closeMenu": "Fechar menu"
+    },
+    "dock": {
+      "settings": "Configurações",
+      "network": "Rede",
+      "apiKeys": "Chaves de API",
+      "memory": "Memória"
+    },
+    "expand": "Expandir barra lateral",
+    "homeLink": "Início do {{appName}}",
+    "collapse": "Recolher barra lateral",
+    "search": {
+      "aria": "Buscar chats",
+      "placeholder": "Buscar chats…"
+    },
+    "sections": {
+      "workspace": "Espaço de trabalho",
+      "aiStudio": "Estúdio de IA",
+      "aiTools": "Ferramentas de IA",
+      "history": "Histórico"
+    },
+    "section": {
+      "collapse": "Recolher seção",
+      "expand": "Expandir seção"
+    },
+    "more": "Mais",
+    "newChat": "Novo chat",
+    "empty": "Nenhum chat ainda. Inicie um novo chat para vê-lo aqui.",
+    "history": {
+      "agentTitle": "{{title}} — {{agent}}",
+      "agentChat": "Chat com agente",
+      "compareTitle_one": "{{title}} · Comparar · {{count}} modelo",
+      "compareTitle_other": "{{title}} · Comparar · {{count}} modelos",
+      "agenticTitle": "{{title}} — Chat agêntico",
+      "untitled": "Sem título",
+      "deleteTitle": "Excluir \"{{title}}\"?",
+      "deleteBody": "Este chat e todas as mensagens dele serão excluídos permanentemente. Esta ação não pode ser desfeita.",
+      "kind": {
+        "compare": "Comparar",
+        "agentic": "Chat agêntico",
+        "agent": "Chat com agente",
+        "quick": "Chat rápido"
+      }
+    },
+    "storage": {
+      "evicted_one": "O armazenamento estava cheio, então {{count}} chat antigo foi removido para liberar espaço.",
+      "evicted_other": "O armazenamento estava cheio, então {{count}} chats antigos foram removidos para liberar espaço.",
+      "unavailable": "O histórico não está sendo salvo neste navegador (janela privada ou armazenamento bloqueado).",
+      "full": "O armazenamento deste navegador está cheio, então as novas mensagens não estão sendo salvas."
+    },
+    "aiTools": {
+      "all": "Ferramentas de IA",
+      "uncensored": "IA sem censura"
+    },
+    "newFolder": "Nova pasta"
+  },
+  "citations": {
+    "count_one": "{{count}} fonte",
+    "count_other": "{{count}} fontes",
+    "citedBy": "Citada por {{shared}} de {{total}} modelos"
+  },
+  "theme": {
+    "label": "Tema",
+    "light": "Claro",
+    "dark": "Escuro",
+    "switchToLight": "Mudar para o modo claro",
+    "switchToDark": "Mudar para o modo escuro"
+  },
+  "suggestions": {
+    "weather": {
+      "label": "Clima",
+      "prompt": "Como está o clima hoje?"
+    },
+    "code": {
+      "label": "Código",
+      "prompt": "Me ajude a escrever uma função que"
+    },
+    "write": {
+      "label": "Escrever",
+      "prompt": "Me ajude a escrever"
+    },
+    "analyze": {
+      "label": "Analisar",
+      "prompt": "Analise os seguintes dados:"
+    },
+    "brainstorm": {
+      "label": "Ideias",
+      "prompt": "Faça um brainstorm de ideias para"
+    }
+  },
+  "welcome": {
+    "title": "HeyOpen.",
+    "subtitle": "Uma experiência de IA privada e multimodelo, sem precisar de conta para começar."
+  },
+  "errors": {
+    "creditsNeededGenerate": "Você precisa de mais créditos para gerar isso."
+  },
+  "voiceChat": {
+    "status": {
+      "connecting": "Conectando…",
+      "listening": "Ouvindo…",
+      "transcribing": "Transcrevendo…",
+      "thinking": "Pensando…",
+      "speaking": "Falando…"
+    },
+    "label": "Chat de voz",
+    "stopped": "Chat de voz encerrado",
+    "retry": "Tentar novamente",
+    "hint": "Fale a qualquer momento para interromper. Toque em ✕ para encerrar."
+  },
+  "widgets": {
+    "alert": {
+      "info": "Info",
+      "success": "Sucesso",
+      "warning": "Aviso",
+      "error": "Erro"
+    },
+    "titles": {
+      "news": "Notícias",
+      "searchResults": "Resultados da busca",
+      "products": "Produtos",
+      "restaurants": "Restaurantes",
+      "hotels": "Hotéis",
+      "vehicles": "Veículos",
+      "chart": "Gráfico",
+      "weather": "Clima",
+      "markets": "Mercados",
+      "location": "Localização",
+      "places": "Lugares",
+      "diagram": "Diagrama",
+      "checklist": "Checklist",
+      "schedule": "Agenda",
+      "terminal": "Terminal",
+      "toolResult": "Resultado da ferramenta",
+      "audio": "Áudio",
+      "calculation": "Cálculo",
+      "form": "Formulário",
+      "list": "Lista",
+      "timeline": "Linha do tempo",
+      "table": "Tabela",
+      "comparison": "Comparação",
+      "structure": "Estrutura",
+      "dataPreview": "Prévia dos dados",
+      "time": "Hora",
+      "confirm": "Confirmar"
+    },
+    "chart": {
+      "droppedSeries_one": "{{count}} série a mais não exibida",
+      "droppedSeries_other": "{{count}} séries a mais não exibidas",
+      "downloaded": {
+        "aria": "Gráfico baixado",
+        "title": "Baixado"
+      },
+      "download": {
+        "aria": "Baixar gráfico como PNG",
+        "title": "Baixar gráfico"
+      },
+      "showChart": "Mostrar gráfico",
+      "showTable": "Mostrar como tabela",
+      "table": {
+        "item": "Item",
+        "value": "Valor"
+      },
+      "ariaWithTitle": "Gráfico de {{type}}: {{title}}",
+      "aria": "Gráfico de {{type}}",
+      "xAxis": "Eixo X",
+      "yAxis": "Eixo Y"
+    },
+    "weather": {
+      "fetching": "Buscando o clima atual…",
+      "feelsLike": "Sensação térmica",
+      "humidity": "Umidade",
+      "wind": "Vento",
+      "precipitation": "Precipitação"
+    },
+    "map": {
+      "openInMaps": "Abrir no Maps",
+      "openPlace": "Abrir {{name}} no Google Maps",
+      "openArea": "Abrir área do mapa"
+    },
+    "location": {
+      "hours": "Horário",
+      "phone": "Telefone",
+      "category": "Categoria"
+    },
+    "document": {
+      "pages": "{{pages}} páginas"
+    },
+    "unsourced": "Não verificado. Estes detalhes foram fornecidos pelo assistente e podem estar desatualizados ou imprecisos.",
+    "checklist": {
+      "progress": "{{completed}} de {{total}} concluídos"
+    },
+    "calendar": {
+      "eventCount_one": "{{count}} evento",
+      "eventCount_other": "{{count}} eventos"
+    },
+    "terminal": {
+      "exited": "encerrado {{code}}"
+    },
+    "audio": {
+      "unsupported": "Seu navegador não suporta este formato de áudio."
+    },
+    "calculator": {
+      "total": "Total"
+    },
+    "form": {
+      "copied": "Copiado — cole para enviar",
+      "copyAnswers": "Copiar respostas",
+      "hint": "Suas respostas são copiadas para a área de transferência para você colar na próxima mensagem."
+    },
+    "table": {
+      "sortBy": "Ordenar por {{column}}"
+    },
+    "preview": {
+      "label": "Prévia",
+      "rowCount_one": "{{count}} linha",
+      "rowCount_other": "{{count}} linhas",
+      "truncated": "Mostrando as primeiras 50 de {{total}} linhas."
+    },
+    "confirm": {
+      "yes": "Sim",
+      "no": "Não",
+      "copied": "\"{{choice}}\" copiado — envie como sua próxima mensagem para responder.",
+      "hint": "Sua escolha foi copiada para a área de transferência para você enviá-la como próxima mensagem."
+    },
+    "videoSuggestion": {
+      "generated": "Vídeo gerado",
+      "generating": "Gerando…",
+      "generate": "Gerar vídeo",
+      "signIn": "Entrar"
+    },
+    "frame": {
+      "copyData": "Copiar dados"
+    },
+    "skeleton": {
+      "table": "Tabela",
+      "comparison": "Comparação",
+      "list": "Lista",
+      "timeline": "Linha do tempo",
+      "tree": "Árvore",
+      "preview": "Prévia",
+      "chart": "Gráfico",
+      "stats": "Estatísticas",
+      "markets": "Mercados",
+      "weather": "Clima",
+      "news": "Notícias",
+      "results": "Resultados",
+      "places": "Locais",
+      "map": "Mapa",
+      "products": "Produtos",
+      "restaurants": "Restaurantes",
+      "hotels": "Hotéis",
+      "vehicles": "Veículos",
+      "terminal": "Terminal",
+      "toolResult": "Resultado da ferramenta",
+      "diagram": "Diagrama",
+      "audio": "Áudio",
+      "document": "Documento",
+      "profile": "Perfil",
+      "link": "Link",
+      "checklist": "Checklist",
+      "schedule": "Agenda",
+      "calculation": "Cálculo",
+      "form": "Formulário",
+      "confirm": "Confirmar",
+      "time": "Hora",
+      "alert": "Alerta",
+      "loading": "Carregando",
+      "titleLoading": "Carregando {{title}}"
+    },
+    "cards": {
+      "resultCount_one": "{{count}} resultado",
+      "resultCount_other": "{{count}} resultados"
+    },
+    "tree": {
+      "items_one": "{{count}} item",
+      "items_other": "{{count}} itens",
+      "keys_one": "{{count}} chave",
+      "keys_other": "{{count}} chaves"
+    }
+  },
+  "workTrace": {
+    "summary_one": "Trabalhou por {{duration}} · {{count}} etapa",
+    "summary_other": "Trabalhou por {{duration}} · {{count}} etapas",
+    "thought": "Pensou",
+    "calculated": "Calculou {{expression}}",
+    "checkedTime": "Verificou a hora",
+    "used": "Usou {{name}}"
+  },
+  "audio": {
+    "voicePickerPending": {
+      "label": "Seletor de voz em breve",
+      "title": "Este modelo lê texto em voz alta, mas o Quick Chat ainda não tem seletor de voz. Use Texto para fala no canvas de Ferramentas."
+    },
+    "transcription": {
+      "placeholder": "Anexe ou grave um áudio para transcrever…",
+      "hintPlaceholder": "Palavras para melhorar a precisão — nomes, jargões (opcional)",
+      "attachLabel": "Anexar áudio",
+      "attachTitle": "Anexe um arquivo de áudio para transcrever"
+    },
+    "speech": {
+      "placeholder": "Digite o texto a ser lido em voz alta…",
+      "attachLabel": "Anexar arquivo",
+      "attachTitle": "Anexar um arquivo"
+    }
+  },
+  "generationOptions": {
+    "imageCount": "{{count}} imagens"
+  },
+  "visibility": {
+    "incognito": {
+      "description": "O provedor do modelo pode reter os dados do seu prompt, mas eles não são associados à sua identidade.",
+      "label": "Anônimo"
+    },
+    "tee": {
+      "description": "Os prompts são processados em um Ambiente de Execução Confiável (TEE) seguro, então o provedor do modelo não acessa seus dados."
+    },
+    "anonymous": {
+      "description": "Suas solicitações são enviadas ao provedor sem nenhuma informação de conta ou identidade.",
+      "label": "Anônimo"
+    },
+    "web": {
+      "description": "Este modelo pode pesquisar na web, então partes do seu prompt podem ser compartilhadas com provedores de busca.",
+      "label": "Web"
+    },
+    "uncensored": {
+      "description": "Este modelo aplica pouca ou nenhuma filtragem de conteúdo. As respostas podem ser explícitas ou ofensivas.",
+      "label": "Sem censura"
+    },
+    "vision": {
+      "label": "Visão"
+    },
+    "all": "Todos os modelos"
+  },
+  "modes": {
+    "lazy": {
+      "label": "Econômico",
+      "description": "Provedores mais baratos primeiro."
+    },
+    "mid": {
+      "label": "Equilibrado",
+      "description": "Equilíbrio entre velocidade e custo."
+    },
+    "boost": {
+      "label": "Boost",
+      "description": "Provedores mais rápidos primeiro."
+    }
+  },
+  "attachments": {
+    "readFailed": "Não foi possível ler o arquivo.",
+    "imageNotAccepted": "Este modelo não aceita imagens. Escolha um modelo que aceite imagem ou remova o anexo.",
+    "notVideo": "{{name}} não é um vídeo. Este modelo edita vídeo — anexe um arquivo .mp4, .webm ou .mov.",
+    "thatFile": "Esse arquivo",
+    "videoTooLarge": "Esse vídeo tem {{size}}. O limite é {{limit}}MB — corte o vídeo ou exporte em uma resolução menor e anexe novamente."
+  },
+  "guestLimit": {
+    "fallback": "Você atingiu o número máximo de solicitações permitidas para hoje. Tente novamente amanhã ou crie uma conta para ter um limite diário maior.",
+    "scope": {
+      "guest": "para acesso de visitante",
+      "plan": "no plano {{plan}}",
+      "currentPlan": "atual"
+    },
+    "reached": "Você atingiu o número máximo de solicitações permitidas para hoje ({{perDay}}/dia) {{scope}}.. Tente novamente amanhã ou crie uma conta para ter um limite diário maior",
+    "credits": "Você usou todos os seus créditos grátis de convidado. Entre ou crie uma conta para continuar conversando.",
+    "insufficient": "Você não tem créditos gratuitos de convidado suficientes para esta solicitação. Entre ou crie uma conta para continuar conversando."
+  },
+  "media": {
+    "shareTitle": "Gerado com OpenLedger"
+  },
+  "modelLock": {
+    "freeModelFallback": "o modelo gratuito",
+    "guest": "Faça upgrade da sua assinatura para acessar este modelo. Para chats gratuitos, selecione {{model}}.",
+    "upgrade": "Faça upgrade da sua assinatura para acessar este modelo. Para chats gratuitos, selecione o modelo Auto.",
+    "action": {
+      "signUp": "Cadastrar"
+    }
+  },
+  "requiredInput": {
+    "video": "Este modelo de vídeo para vídeo exige um vídeo. Envie um vídeo para continuar.",
+    "imageForVideo": "Este modelo exige uma imagem de entrada. Envie uma imagem para começar a gerar vídeo.",
+    "image": "Este modelo exige uma imagem de entrada. Envie uma imagem para começar."
+  },
+  "stages": {
+    "routing": "Encaminhando seu pedido",
+    "thinking": "Pensando",
+    "slow": "Ainda pensando",
+    "writing": "Escrevendo a resposta",
+    "searching": "Pesquisando na web",
+    "searched": "Pesquisou na web",
+    "waiting": "Aguardando…",
+    "reasoning": "Raciocinando",
+    "image": "Criando sua imagem…",
+    "video": "Criando seu vídeo…",
+    "tool": {
+      "calculating": "Calculando",
+      "checkingTime": "Verificando a hora",
+      "using": "Usando {{name}}"
+    },
+    "reading_one": "Lendo {{count}} fonte",
+    "reading_other": "Lendo {{count}} fontes",
+    "searchedFor": "Pesquisou \"{{query}}\"",
+    "calculatedExpr": "Calculou {{expression}}",
+    "calculated": "Calculou",
+    "checkedTime": "Verificou a hora",
+    "used": "Usou {{name}}",
+    "sourceCount_one": "{{count}} fonte",
+    "sourceCount_other": "{{count}} fontes"
+  },
+  "voice": {
+    "errors": {
+      "micBlocked": "O acesso ao microfone está bloqueado. Permita o acesso nas configurações do navegador para usar o chat de voz.",
+      "noMic": "Nenhum microfone detectado. Conecte um microfone e tente novamente.",
+      "micBusy": "Seu microfone está sendo usado por outro app. Feche esse app e tente novamente.",
+      "startFailed": "Não foi possível iniciar o chat de voz. Tente novamente.",
+      "transcribeFailed": "Não foi possível transcrever o áudio.",
+      "network": "Problema de rede durante o chat de voz.",
+      "unsupported": "O chat de voz não é compatível com este navegador."
+    }
+  },
+  "e2ee": {
+    "unverified": "Não foi possível verificar o modelo E2EE.",
+    "hardwareUnverified": "Não foi possível verificar o hardware do modelo E2EE, então nada foi enviado."
+  },
+  "memory": {
+    "errors": {
+      "signIn": "Entre para usar a memória.",
+      "unsupportedFile": "Tipo de arquivo não compatível. Envie um arquivo PDF, .txt ou .md.",
+      "fileTooLarge": "Este arquivo é grande demais ({{size}} MB). O tamanho máximo é {{max}} MB.",
+      "noText": "Nenhum texto legível encontrado nesse arquivo.",
+      "embedFailed": "Não foi possível incorporar o conteúdo desse arquivo."
+    }
+  },
+  "toolsHub": {
+    "ask": {
+      "kicker": "Pergunte ao HeyOpen"
+    }
+  },
+  "mediaCost": {
+    "cancel": "Cancelar",
+    "unknown": "O preço ainda não está disponível. Você ainda pode gerar.",
+    "autoApprove": "Não perguntar de novo abaixo de {{amount}}",
+    "title": "Confirmar geração",
+    "leftAfter": "Restam {{amount}} depois disso",
+    "generateVideo": "Gerar vídeo",
+    "generateImage": "Gerar imagem",
+    "checking": "Verificando o preço…",
+    "priceUnknown": "Preço ainda indisponível",
+    "aboutUpTo": "Cerca de {{price}} · até {{max}}",
+    "about": "Cerca de {{price}}",
+    "images_one": "{{count}} imagem",
+    "images_other": "{{count}} imagens",
+    "seconds_one": "{{count}}s",
+    "seconds_other": "{{count}}s",
+    "generateImages": "Gerar imagens"
+  },
+  "backgroundAnswer": {
+    "pending": "Sua resposta ainda está sendo escrita. Ela vai aparecer aqui quando estiver pronta."
+  },
+  "videoFailureNote": {
+    "refund": "Não foi possível criar este vídeo. Se créditos foram descontados, um reembolso será iniciado.",
+    "notCharged": "Não foi possível criar este vídeo. Você não foi cobrado."
+  },
+  "matureConsent": {
+    "thisModel": "Este modelo",
+    "pro": {
+      "title": "Conteúdo adulto exige o Pro",
+      "body": "Modelos sem censura fazem parte do plano Pro.",
+      "viewPlans": "Ver planos"
+    },
+    "notNow": "Agora não",
+    "turnOn": {
+      "title": "Ativar conteúdo adulto?",
+      "body": "{{model}} pode dar respostas, imagens e vídeos sem filtro. Ative o conteúdo adulto para usá-lo. Você pode desativar quando quiser em Configurações, Privacidade.",
+      "confirm": "Ativar"
+    },
+    "saveFailed": "Não foi possível salvar. Tente novamente.",
+    "under18": "O conteúdo adulto é apenas para pessoas com 18 anos ou mais."
+  },
+  "generationCard": {
+    "video": "Vídeo",
+    "image": "Imagem",
+    "chat": "Chat",
+    "notEnough": "Créditos insuficientes"
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "language": {
+    "menuLabel": "Language: {{language}}. Change language"
+  },
+  "nav": {
+    "models": "Models",
+    "memory": "Memory",
+    "privateAi": "Private AI",
+    "compare": "Compare",
+    "pricing": "Pricing",
+    "token": "Token",
+    "comingSoon": "Coming Soon",
+    "home": "Home",
+    "mainAria": "Main navigation",
+    "closeMenu": "Close navigation menu",
+    "openMenu": "Open navigation menu",
+    "backHome": "← Home"
+  },
+  "cta": {
+    "startChat": "Start a chat",
+    "getApiKey": "Get an API key"
+  },
+  "footer": {
+    "cta": {
+      "badge": "Start",
+      "title": "You shouldn’t have to bet on one model.",
+      "subtitle": "Use all of them.",
+      "note": "Free to start · No card · Nothing retained"
+    },
+    "tagline": "One private layer for every model. Chat anywhere, keep your memory, leave no trace.",
+    "social": {
+      "ariaLabel": "HeyOpen on {{platform}} (opens in a new tab)",
+      "title": "HeyOpen on {{platform}}"
+    },
+    "columns": {
+      "product": "Product",
+      "platform": "Platform"
+    },
+    "links": {
+      "models": "Models",
+      "compare": "Compare",
+      "universalMemory": "Universal Memory",
+      "privateAi": "Private AI",
+      "pricing": "Pricing",
+      "api": "API"
+    },
+    "copyright": "© {{year}} HeyOpen. All rights reserved."
+  },
+  "legal": {
+    "privacyDescription": "What HeyOpen collects, what leaves our service, and what you can delete.",
+    "termsDescription": "The terms that apply when you use HeyOpen.",
+    "draftNote": "Drafting note — not for publication",
+    "onThisPage": "On this page",
+    "effective": "Effective: {{date}}",
+    "updated": "{{label}}: {{date}}",
+    "lastUpdated": "Last updated",
+    "englishGoverns": "This is a translation provided for convenience. If it differs from the English version, the English version governs.",
+    "pending": "We are finalising the wording of this document. If you need it before it is published here, write to us and we will send you the current version."
+  },
+  "actions": {
+    "copied": "Copied",
+    "copy": "Copy",
+    "cancel": "Cancel",
+    "share": "Share",
+    "edit": "Edit",
+    "save": "Save",
+    "done": "Done",
+    "retry": "Retry",
+    "next": "Next",
+    "download": "Download",
+    "delete": "Delete",
+    "close": "Close",
+    "continue": "Continue",
+    "back": "Back",
+    "upgrade": "Upgrade",
+    "confirm": "Confirm"
+  },
+  "leaveWarning": {
+    "title": {
+      "image": "Your image is still generating",
+      "video": "Your video is still generating",
+      "text": "Your text is still generating"
+    },
+    "body": {
+      "image": "Currently, if you close the application while your image request is being processed or the image is still generating, the image rendering will stop, but the consumed credits will not be refunded.",
+      "video": "Currently, if you close the application while your video request is being processed or the video is still generating, the video rendering will stop, but the consumed credits will not be refunded.",
+      "text": "Currently, if you close the application while your text request is being processed or the text is still generating, the text rendering will stop, but the consumed credits will not be refunded."
+    },
+    "ok": "It's Okay"
+  },
+  "dictation": {
+    "recording": "Recording…"
+  },
+  "settings": {
+    "usage": {
+      "history": {
+        "titleQuoted": "\"{{title}}\"",
+        "messages_one": "{{count}} message",
+        "messages_other": "{{count}} messages",
+        "today": "Today {{time}}",
+        "yesterday": "Yesterday {{time}}"
+      }
+    }
+  },
+  "privacyPanel": {
+    "mature": {
+      "under18": "Mature content is only for people 18 or older."
+    },
+    "saveFailed": "Could not save. Try again."
+  }
+}

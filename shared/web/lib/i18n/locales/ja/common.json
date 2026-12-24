@@ -1,0 +1,111 @@
+{
+  "language": {
+    "menuLabel": "言語: {{language}}。言語を変更"
+  },
+  "nav": {
+    "models": "モデル",
+    "memory": "メモリー",
+    "privateAi": "プライベートAI",
+    "compare": "比較",
+    "pricing": "料金",
+    "token": "トークン",
+    "comingSoon": "近日公開",
+    "home": "ホーム",
+    "mainAria": "メインナビゲーション",
+    "closeMenu": "ナビゲーションメニューを閉じる",
+    "openMenu": "ナビゲーションメニューを開く",
+    "backHome": "← ホーム"
+  },
+  "cta": {
+    "startChat": "チャットを始める",
+    "getApiKey": "APIキーを取得"
+  },
+  "footer": {
+    "cta": {
+      "badge": "はじめる",
+      "title": "ひとつのモデルに賭ける必要はありません。",
+      "subtitle": "すべてを使いましょう。",
+      "note": "無料で開始 · カード不要 · データ保存なし"
+    },
+    "tagline": "すべてのモデルをひとつのプライベートな層で。どこでもチャットでき、メモリーは引き継がれ、痕跡は残りません。",
+    "social": {
+      "ariaLabel": "{{platform}}のHeyOpen（新しいタブで開きます）",
+      "title": "{{platform}}のHeyOpen"
+    },
+    "columns": {
+      "product": "製品",
+      "platform": "プラットフォーム"
+    },
+    "links": {
+      "models": "モデル",
+      "compare": "比較",
+      "universalMemory": "ユニバーサルメモリー",
+      "privateAi": "プライベートAI",
+      "pricing": "料金",
+      "api": "API"
+    },
+    "copyright": "© {{year}} HeyOpen. All rights reserved."
+  },
+  "legal": {
+    "privacyDescription": "HeyOpenが収集する情報、当社サービスの外部に送信される情報、および削除できる情報について説明します。",
+    "termsDescription": "HeyOpenをご利用いただく際に適用される規約です。",
+    "draftNote": "編集メモ — 公開不可",
+    "onThisPage": "このページの内容",
+    "effective": "施行日: {{date}}",
+    "updated": "{{label}}: {{date}}",
+    "lastUpdated": "最終更新日",
+    "englishGoverns": "この翻訳は利便性のために提供されています。英語版と内容が異なる場合は、英語版が優先されます。",
+    "pending": "この文書の文言は現在最終調整中です。こちらで公開される前に必要な場合は、お問い合わせください。最新版をお送りします。"
+  },
+  "actions": {
+    "copied": "コピーしました",
+    "copy": "コピー",
+    "cancel": "キャンセル",
+    "share": "共有",
+    "edit": "編集",
+    "save": "保存",
+    "done": "完了",
+    "retry": "再試行",
+    "next": "次へ",
+    "download": "ダウンロード",
+    "delete": "削除",
+    "close": "閉じる",
+    "continue": "続ける",
+    "back": "戻る",
+    "upgrade": "アップグレード",
+    "confirm": "確認"
+  },
+  "leaveWarning": {
+    "title": {
+      "image": "画像はまだ生成中です",
+      "video": "動画はまだ生成中です",
+      "text": "テキストはまだ生成中です"
+    },
+    "body": {
+      "image": "現在、画像のリクエストを処理中、または画像を生成中にアプリを閉じると、画像のレンダリングは停止しますが、消費したクレジットは返金されません。",
+      "video": "現在、動画のリクエストを処理中、または動画を生成中にアプリを閉じると、動画のレンダリングは停止しますが、消費したクレジットは返金されません。",
+      "text": "現在、テキストのリクエストを処理中、またはテキストを生成中にアプリを閉じると、テキストのレンダリングは停止しますが、消費したクレジットは返金されません。"
+    },
+    "ok": "大丈夫です"
+  },
+  "dictation": {
+    "recording": "録音中…"
+  },
+  "settings": {
+    "usage": {
+      "history": {
+        "titleQuoted": "「{{title}}」",
+        "messages_one": "{{count}}件のメッセージ",
+        "messages_other": "{{count}}件のメッセージ",
+        "today": "今日 {{time}}",
+        "yesterday": "昨日 {{time}}"
+      }
+    }
+  },
+  "privacyPanel": {
+    "mature": {
+      "under18": "成人向けコンテンツは18歳以上の方のみご利用いただけます。"
+    },
+    "saveFailed": "保存できませんでした。もう一度お試しください。"
+  }
+}

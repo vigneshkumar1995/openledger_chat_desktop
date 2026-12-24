@@ -1,0 +1,260 @@
+{
+  "meta": {
+    "title": "HeyOpen Waitlist Campaign | Free Access to Top AI Models",
+    "description": "Be part of what's next with HeyOpen. Complete social quests, collect points and climb the leaderboard for a chance to unlock free access to top frontier AI models."
+  },
+  "topbar": {
+    "sections": {
+      "quests": "Quests",
+      "rewards": "Rewards & Rules"
+    },
+    "sectionsAria": "Sections",
+    "homeAria": "HeyOpen home",
+    "yourPoints": "Your points",
+    "loadingPoints": "Loading points",
+    "ptsUnit_one": "pts",
+    "ptsUnit_other": "pts"
+  },
+  "account": {
+    "join": "Join the campaign",
+    "signingIn": "Signing in…",
+    "reownOff": "Set NEXT_PUBLIC_REOWN_PROJECT_ID to enable sign-in",
+    "loading": "Loading account",
+    "logOut": "Log Out"
+  },
+  "footer": {
+    "rights": "© {{year}} HeyOpen. All rights reserved.",
+    "terms": "Terms & Conditions",
+    "socialAria": "HeyOpen on {{name}} (opens in a new tab)",
+    "socialTitle": "HeyOpen on {{name}}"
+  },
+  "banner": {
+    "aria": "Join the waitlist",
+    "alt": "Stop paying for every AI — free access to top frontier models. Private, uncensored, unified memory. 100+ frontier AI models in one plan, including ChatGPT, Claude, Gemini, Grok, DeepSeek, Midjourney and Llama: total $200/mo, now free. Waitlist now open."
+  },
+  "terms": {
+    "eyebrow": "HeyOpen Waitlist Campaign",
+    "title": "Terms and Conditions",
+    "lastUpdated": "Last Updated: {{date}}"
+  },
+  "shared": {
+    "close": "Close",
+    "copy": "Copy",
+    "copied": "Copied",
+    "pointsPlus_one": "+{{count}} pts",
+    "pointsPlus_other": "+{{count}} pts"
+  },
+  "countdown": {
+    "aria": "Time left in the campaign",
+    "ended": "Campaign ended",
+    "left": "{{d}}d {{h}}h {{m}}m left",
+    "short": {
+      "d": "D",
+      "h": "H",
+      "m": "M",
+      "s": "S"
+    },
+    "days": "Days",
+    "hrs": "Hrs",
+    "hours": "Hours",
+    "min": "Min",
+    "sec": "Sec"
+  },
+  "dashboard": {
+    "waysToEarn": "Ways to earn",
+    "plusEach": "+{{points}} each",
+    "processing": "Processing",
+    "rewardPool": "Reward pool",
+    "rewardHeadline": "Free AI Credits to Top Frontier Models",
+    "rewardBody": "Complete quests, earn points, and unlock free AI credits to frontier models worth of <accent> $200.</accent>",
+    "campaignEndsIn": "Campaign ends in",
+    "live": "Live",
+    "totalPoints": "Total points",
+    "rulesAria": "Campaign rules",
+    "rules": "Rules",
+    "yourTasks": "Your tasks",
+    "tasksIntro": "Complete them to earn points. Tap the i for the rules.",
+    "updatingTasks": "Updating tasks",
+    "loadError": "Couldn't load your tasks. Please try again.",
+    "retry": "Retry",
+    "loadingTasks": "Loading tasks",
+    "noTasks": "No tasks right now. Check back soon.",
+    "lock": {
+      "both": "Connect your X account and submit your email first to unlock this task.",
+      "x": "Connect your X account first to unlock this task.",
+      "email": "Submit your email first to unlock this task."
+    },
+    "card": {
+      "title": "Flex your Alpha Pass",
+      "alt": "HeyOpen Alpha Pass",
+      "generateHint": "Generate it in the Post Twitter Card task.",
+      "signInHint": "Sign in to generate your card"
+    }
+  },
+  "rules": {
+    "oneAccount": "One X account and one wallet per participant.",
+    "wallet": "Connect your wallet anytime before rewards distribution.",
+    "public": "Keep all quest-related posts public until verification is complete.",
+    "spam": "Spam, copied or invalid submissions won't earn points.",
+    "fake": "Fake or duplicate referral signups will be disqualified.",
+    "regional": "Regional eligibility is subject to legal review."
+  },
+  "verification": {
+    "connect": {
+      "title": "Connect your X account",
+      "text": "Link your X account to your campaign profile to get started."
+    },
+    "email": {
+      "title": "Connect your email",
+      "text": "Submit your email ID and complete the verification process."
+    },
+    "follow": {
+      "title": "Follow @HeyOpenAI on X",
+      "text": "Your follow status will be checked after submission."
+    },
+    "card": {
+      "title": "Claim Your Alpha Pass",
+      "text": "Share it publicly on X using the preset caption."
+    },
+    "video": {
+      "title": "Your Daily Pulse",
+      "text": "Your post must be public to qualify. One eligible post per day counts."
+    },
+    "invite": {
+      "title": "Invite friends",
+      "text": "Share your unique referral link. Your referral counts once your invited friend joins and successfully completes the Follow HeyOpen quest."
+    }
+  },
+  "rewards": {
+    "eyebrow": "Rewards & rules",
+    "title": "The Reward pool & How it's earned",
+    "totalPool": "Total reward pool",
+    "poolHeadline": "Free Access to Top Frontier Models",
+    "poolBody": "Create images, generate videos, and bring your ideas to life with top frontier AI models.",
+    "rulesTitle": "Rules & fair play",
+    "verifyTitle": "How each quest is verified",
+    "faqTitle": "FAQ",
+    "faq": {
+      "rewardsQ": "How are rewards decided?",
+      "rewardsA": "Rewards are based on task completion. Only the top 100 participants on the leaderboard will qualify for free AI access.",
+      "verifyQ": "How are my quests verified?",
+      "verifyA": "Each quest is checked against its specific requirements, so make sure your submissions are valid and your X posts remain public until verification.",
+      "referralQ": "When does a referral count?",
+      "referralA_one": "Your referral counts once your friend joins through your unique link and successfully completes the Follow HeyOpen quest, earning you {{count}} points.",
+      "referralA_other": "Your referral counts once your friend joins through your unique link and successfully completes the Follow HeyOpen quest, earning you {{count}} points.",
+      "accountsQ": "Can I use more than one X account?",
+      "accountsA": "No, only one X account is allowed per participant; multiple accounts may lead to disqualification."
+    }
+  },
+  "quest": {
+    "connectSignIn": "Sign in first, then connect your X account.",
+    "followAccount": "Follow {{account}}",
+    "followed": "Followed",
+    "follow": "Follow",
+    "submitForReview": "Submit for review",
+    "followedCount": "{{done}} / {{total}} followed",
+    "socialsHint": "Follow each one, then submit. Your status updates a few hours after you submit.",
+    "presetCaption": "Preset caption",
+    "cardSignIn": "Sign in to generate your card.",
+    "cardGenerateError": "Couldn't generate your card. Please try again.",
+    "generating": "Generating…",
+    "generateCard": "Generate Card to Join Waitlist",
+    "connectXForCard": "Connect your X to generate your card.",
+    "usernameUnavailable": "Your username isn't available yet.",
+    "cardCheckError": "Couldn't check your card right now. Please try again later.",
+    "postOnXAria": "Post on X",
+    "postOn": "Post on <x></x>",
+    "copyText": "Copy text",
+    "videoBy": "Video post by {{handle}}",
+    "watchOnX": "Watch on X",
+    "openPostAria": "Open post on X",
+    "openPostOn": "Open post on <x></x>",
+    "emailRequired": "Enter your email address.",
+    "emailInvalid": "Enter a valid email, like name@example.com.",
+    "yourEmail": "Your email",
+    "emailPlaceholder": "name@example.com",
+    "saving": "Saving…",
+    "submit": "Submit",
+    "emailSignIn": "Sign in to submit your email.",
+    "offSignIn": "Sign in to unlock this task.",
+    "offLocked": "Complete the tasks above first to unlock this task.",
+    "verifySignIn": "Sign in to verify this task.",
+    "notCompleted": "Not completed yet. Finish the task, then verify again.",
+    "alreadyCompleted": "Already completed. It can take a moment to show here.",
+    "alreadyCompletedRefresh": "Already completed. Refresh the page to see it.",
+    "verifyError": "Couldn't verify right now. Please try again.",
+    "emailSaved": "Email saved. It can take a moment to show as completed.",
+    "emailError": "Couldn't save your email right now. Please try again.",
+    "verified": "Verified",
+    "submittedNote": "Submitted. Points will be awarded after verification.",
+    "processing": "Processing",
+    "doThisNow": "Do this now",
+    "taskNumber": "Task {{n}}",
+    "checking": "Checking…",
+    "perInvite_one": "+{{count}} / invite",
+    "perInvite_other": "+{{count}} / invite",
+    "points_one": "{{count}} pts",
+    "points_other": "{{count}} pts",
+    "locked": "Locked",
+    "verify": "Verify",
+    "howWeVerify": "How we verify",
+    "connectYourXAria": "Connect your X",
+    "connecting": "Connecting…",
+    "connectYour": "Connect your <x></x>",
+    "finishLinking": "Finish linking in the X tab. This updates on its own."
+  },
+  "referral": {
+    "signIn": "Sign in to get your referral link",
+    "unavailable": "Your referral link isn’t available right now. Please try again later.",
+    "loading": "Loading…",
+    "linkAria": "Your referral link",
+    "copyLink": "Copy referral link",
+    "shareLink": "Share referral link",
+    "copiedLink": "Referral link copied",
+    "notQualified": "Not qualified",
+    "waiting": "Waiting",
+    "title": "BRING YOUR CIRCLE",
+    "intro_one": "Invite your friends to explore HeyOpen and earn +{{count}} points for every successful referral.",
+    "intro_other": "Invite your friends to explore HeyOpen and earn +{{count}} points for every successful referral.",
+    "friendsJoined": "Friends joined",
+    "pointsEarned": "Points earned",
+    "loadError": "Couldn't load your referrals right now.",
+    "step1": "Share your link",
+    "step2": "A friend joins with it",
+    "step3": "They finish the Follow quest, you get +{{points}}",
+    "inviteAria": "Invite on X",
+    "needLink": "Your referral link is needed to share",
+    "inviteOn": "Invite on <x></x>",
+    "fakeNote": "* Fake or duplicate signups are disqualified.",
+    "friend": "Friend"
+  },
+  "card": {
+    "altWithRef": "Your HeyOpen card {{ref}}",
+    "alt": "Your HeyOpen card",
+    "altFor": "HeyOpen card for @{{handle}}",
+    "postCard": "Post card",
+    "downloadPng": "Download PNG",
+    "savedNote": "Card saved. Attach the PNG to your post.",
+    "joinedTitle": "You joined the waitlist",
+    "joinedBody": "Your HeyOpen card is ready. Post it on X to earn +10 points.",
+    "joinedBodyNumber": "Your HeyOpen card is ready (<mono>{{number}}</mono>). Post it on X to earn +10 points.",
+    "done": "Done",
+    "generateFailed": "The card could not be generated."
+  },
+  "xConnect": {
+    "emailVerified": "Email verified",
+    "title": "You’re <accent>Almost</accent> There!",
+    "body": "Connect your X account and complete the quests to increase your chances of getting early access to HeyOpen.",
+    "connecting": "Connecting…",
+    "connectContinue": "Connect<x></x> & Continue",
+    "maybeLater": "Maybe later",
+    "error": "We couldn’t connect your X account. Please try again.",
+    "noTask": "Connecting X isn’t available right now. Please try again later.",
+    "noSession": "Your session has expired. Sign in again, then connect X.",
+    "linkFailed": "Couldn't confirm your X link. Please try again."
+  },
+  "store": {
+    "videoLinkInvalid": "Paste the link to your post, like https://x.com/yourname/status/123…",
+    "videoLinkOriginal": "That's the original video post. Paste the link to your own post."
+  }
+}

@@ -1,0 +1,246 @@
+{
+  "discover": {
+    "categories": {
+      "all": "전체",
+      "development": "개발",
+      "research": "리서치",
+      "finance": "금융",
+      "trading": "트레이딩",
+      "crypto": "크립토",
+      "education": "교육",
+      "healthcare": "헬스케어",
+      "marketing": "마케팅",
+      "legal": "법률",
+      "productivity": "생산성",
+      "design": "디자인",
+      "automation": "자동화",
+      "productDesign": "프로덕트 디자인",
+      "coding": "코딩",
+      "posts": "게시글 {{posts}}개"
+    },
+    "popular": {
+      "deepseek": "DeepSeek V3 성능 분석",
+      "cryptoDashboard": "자동 업데이트되는 크립토 대시보드",
+      "tailwindPrompts": "Tailwind CSS 컴포넌트용 베스트 프롬프트",
+      "claudeVsGpt": "코딩 대결: Claude 3.5 Sonnet vs GPT-4o"
+    },
+    "trending": {
+      "contentResearch": "AI로 콘텐츠 리서치 워크플로를 전부 자동화했어요",
+      "financeAssistant": "멀티 에이전트 시스템으로 개인 재무 어시스턴트 만들기",
+      "saas": "Next.js와 Supabase로 SaaS를 만들고 키운 방법",
+      "productivity": "주 20시간 이상 아껴준 AI 생산성 시스템"
+    },
+    "agents": {
+      "codeArchitect": {
+        "name": "코드 아키텍트",
+        "desc": "코드를 리뷰하고 리팩터링하며 품질을 높여줘요."
+      },
+      "researchAssistant": {
+        "name": "리서치 어시스턴트",
+        "desc": "정보를 읽고 분석하고 요약해요."
+      },
+      "startupAdvisor": {
+        "name": "스타트업 어드바이저",
+        "desc": "스타트업의 전략과 성장을 안내해요."
+      },
+      "uxReviewer": {
+        "name": "UX 리뷰어",
+        "desc": "UI/UX를 검토하고 사용성을 개선해요."
+      },
+      "launch": "실행"
+    },
+    "workflows": {
+      "marketResearch": "시장 조사 파이프라인",
+      "prd": "아이디어로 PRD 생성",
+      "landingPage": "랜딩 페이지 빌더",
+      "competitor": "경쟁사 분석",
+      "byAuthor": "by @{{author}}",
+      "clone": "복제"
+    },
+    "recent": {
+      "rag": "멀티 벡터 검색을 지원하는 고급 RAG 시스템",
+      "hoursAgo": "{{hours}}시간 전",
+      "sql": "설명까지 해주는 LLM 기반 SQL 생성기",
+      "scraper": "웹사이트를 수집하고 요약하는 AI 에이전트",
+      "notion": "AI로 5분 만에 Notion을 웹사이트로"
+    },
+    "viewAll": "전체 보기",
+    "title": "탐색",
+    "subtitle": "{{appName}} 커뮤니티가 공유한 대화, 에이전트, 프롬프트, 워크플로를 둘러보세요.",
+    "searchPlaceholder": "대화, 에이전트, 프롬프트 검색...",
+    "sections": {
+      "popular": "지금 인기 있는 항목",
+      "trendingConversations": "인기 대화",
+      "featuredAgents": "추천 에이전트",
+      "promptCollections": "프롬프트 컬렉션",
+      "communityWorkflows": "커뮤니티 워크플로",
+      "featuredCreators": "추천 크리에이터",
+      "recentlyPublished": "최근 게시됨",
+      "trendingCategories": "인기 카테고리"
+    },
+    "creators": {
+      "followers": "팔로워 {{followers}}명",
+      "follow": "팔로우"
+    }
+  },
+  "feed": {
+    "page": {
+      "title": "커뮤니티 피드",
+      "subtitle": "{{appName}} 커뮤니티의 멋진 작품을 둘러보세요."
+    },
+    "card": {
+      "video": "동영상",
+      "image": "이미지",
+      "imageUnavailable": "이미지를 불러올 수 없어요",
+      "videoUnavailable": "동영상을 불러올 수 없어요",
+      "imageAlt": "생성된 이미지"
+    },
+    "loading": "피드를 불러오는 중…",
+    "error": {
+      "title": "피드를 불러오지 못했어요",
+      "detail": "게시된 작품을 가져오는 중 문제가 발생했어요. 잠시 후 다시 시도해 주세요."
+    },
+    "loadingMore": "더 불러오는 중…",
+    "loadMoreError": "작품을 더 불러오지 못했어요. 다시 시도해 주세요.",
+    "tryAgain": "다시 시도",
+    "caughtUp": "모두 확인했어요.",
+    "actions": {
+      "signInToDownload": "미디어를 다운로드하려면 로그인하세요.",
+      "downloadFailed": "다운로드에 실패했어요",
+      "saved": "저장됨",
+      "linkCopied": "링크를 복사했어요",
+      "copyLink": "링크 복사",
+      "viewFullSize": "원본 크기로 보기"
+    },
+    "video": {
+      "mute": "동영상 음소거",
+      "unmute": "동영상 음소거 해제",
+      "exitFullscreen": "전체 화면 종료",
+      "seek": "탐색"
+    }
+  },
+  "share": {
+    "chat": {
+      "tryApp": "{{appName}} 사용해 보기",
+      "imageAlt": "생성된 이미지",
+      "footer": "{{appName}}에서 공유됨 — 프라이빗 멀티 모델 AI 채팅"
+    },
+    "notFound": {
+      "title": "링크를 찾을 수 없어요",
+      "body": "공유된 대화가 없거나 더 이상 볼 수 없어요."
+    },
+    "video": {
+      "unavailable": "공유 링크에서는 이 동영상을 볼 수 없어요.",
+      "loading": "동영상 불러오는 중"
+    },
+    "agentic": {
+      "metaTitle": "공유된 채팅 · {{appName}}"
+    },
+    "errors": {
+      "readFailed": "이 파일을 읽을 수 없어요 ({{status}}).",
+      "unsupportedType": "{{type}} 파일은 커뮤니티 피드에 공유할 수 없어요.",
+      "unsupportedUnknown": "이 파일 형식은 커뮤니티 피드에 공유할 수 없어요.",
+      "signIn": "커뮤니티에 공유하려면 로그인하세요.",
+      "tooLarge": "파일이 너무 커서 공유할 수 없어요.",
+      "generic": "커뮤니티에 공유하지 못했어요."
+    }
+  },
+  "home": {
+    "feed": {
+      "title": "커뮤니티 피드",
+      "viewAll": "전체 피드 보기"
+    },
+    "suggestions": {
+      "weather": {
+        "label": "날씨",
+        "prompt": "오늘 날씨 어때?"
+      },
+      "code": {
+        "label": "코드",
+        "prompt": "다음 기능을 하는 함수를 작성하도록 도와줘:"
+      },
+      "write": {
+        "label": "글쓰기",
+        "prompt": "다음 글을 쓰도록 도와줘:"
+      },
+      "analyze": {
+        "label": "분석",
+        "prompt": "다음 데이터를 분석해 줘:"
+      },
+      "brainstorm": {
+        "label": "브레인스토밍",
+        "prompt": "다음에 대한 아이디어를 브레인스토밍해 줘:"
+      }
+    },
+    "hero": {
+      "subtitle": "가입 없이 바로 시작하는 프라이빗 멀티 모델 AI 경험.",
+      "tabs": {
+        "agents": "에이전트",
+        "studio": "스튜디오"
+      },
+      "openInChat": "채팅에서 열기",
+      "placeholder": "메시지 보내기…",
+      "send": {
+        "aria": "메시지 보내기"
+      },
+      "voiceInput": "음성 입력 사용"
+    },
+    "pinned": {
+      "title": "고정된 에이전트",
+      "byAuthor": "{{author}} 제작",
+      "loading": "고정된 에이전트 불러오는 중…"
+    },
+    "quickActions": {
+      "title": "빠른 실행",
+      "newChat": {
+        "title": "새 채팅",
+        "desc": "100개 이상의 AI 모델을 한곳에서 만나보세요.",
+        "badge": "빠른 채팅"
+      },
+      "launchAgent": {
+        "title": "에이전트 실행",
+        "desc": "에이전트를 찾아보거나 직접 만들어 보세요.",
+        "badge": "에이전트 마켓플레이스"
+      },
+      "generateImage": {
+        "title": "이미지 생성",
+        "desc": "AI로 아이디어를 이미지로 만들어 보세요.",
+        "badge": "이미지 생성"
+      },
+      "voiceChat": {
+        "title": "음성 채팅",
+        "desc": "실시간으로 자연스럽게 대화해 보세요.",
+        "comingSoon": "출시 예정",
+        "comingSoonTitle": "음성 채팅이 곧 출시돼요.",
+        "realtime": "실시간 음성",
+        "signIn": "음성 채팅을 사용하려면 로그인하세요"
+      }
+    },
+    "glance": {
+      "title": "오늘의 요약",
+      "mostUsedModel": "가장 많이 쓴 모델",
+      "costSaved": "절약한 비용",
+      "avgLatency": "평균 지연 시간",
+      "tokens": "토큰"
+    },
+    "tools": {
+      "categories": {
+        "popular": "인기",
+        "image": "이미지 스튜디오",
+        "audio": "오디오 스튜디오"
+      }
+    },
+    "trending": {
+      "title": "인기 모델"
+    }
+  },
+  "time": {
+    "justNow": "방금 전",
+    "minutesAgo_one": "{{count}}분 전",
+    "minutesAgo_other": "{{count}}분 전",
+    "hoursAgo_one": "{{count}}시간 전",
+    "hoursAgo_other": "{{count}}시간 전",
+    "daysAgo_one": "{{count}}일 전",
+    "daysAgo_other": "{{count}}일 전"
+  }
+}

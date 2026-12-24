@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "categories": ["Writing", "Study", "Work", "Social", "Travel", "Images"],
+  "prompts": [
+    { "id": "w-email", "category": "Writing", "title": "Write a clear email", "prompt": "Write a short, friendly email to [who] about [what]. Keep it under 150 words and end with a clear next step." },
+    { "id": "w-polish", "category": "Writing", "title": "Polish my draft", "prompt": "Improve the clarity and flow of this text without changing its meaning or tone:\n\n[paste text]" },
+    { "id": "w-blog", "category": "Writing", "title": "Blog post outline", "prompt": "Outline a blog post about [topic] for [audience]: a title, a hook, 5 sections with key points, and a conclusion." },
+    { "id": "w-story", "category": "Writing", "title": "Short story", "prompt": "Write a 500-word short story about [premise], in a [mood] tone, with a twist at the end." },
+    { "id": "s-explain", "category": "Study", "title": "Explain like I'm new", "prompt": "Explain [concept] in simple words, with one everyday analogy and one worked example." },
+    { "id": "s-quiz", "category": "Study", "title": "Quiz me", "prompt": "Give me 5 multiple-choice questions on [topic], one at a time, and explain each answer after I reply." },
+    { "id": "s-summary", "category": "Study", "title": "Summarise for revision", "prompt": "Summarise [topic or pasted notes] into revision notes: key ideas, definitions, and 3 likely exam questions." },
+    { "id": "s-plan", "category": "Study", "title": "Study plan", "prompt": "Make a 2-week study plan for [exam or skill], with 1 hour a day, daily goals and a review day each week." },
+    { "id": "k-meeting", "category": "Work", "title": "Meeting summary", "prompt": "Summarise this meeting transcript into decisions, action items (owner + due date) and open questions:\n\n[paste transcript]" },
+    { "id": "k-compare", "category": "Work", "title": "Compare options", "prompt": "Compare [option A] and [option B] for [use case] in a table: cost, strengths, weaknesses, and a recommendation." },
+    { "id": "k-report", "category": "Work", "title": "Research brief", "prompt": "Research [topic] and write a one-page brief with the latest facts, key players, risks and sources." },
+    { "id": "k-reply", "category": "Work", "title": "Reply to a hard message", "prompt": "Help me reply politely but firmly to this message, keeping it short:\n\n[paste message]" },
+    { "id": "c-caption", "category": "Social", "title": "Post captions", "prompt": "Write 5 short captions for a [platform] post about [subject], each with a different tone and 2–3 hashtags." },
+    { "id": "c-thread", "category": "Social", "title": "Thread from an idea", "prompt": "Turn this idea into a 6-post thread with a strong first line: [idea]" },
+    { "id": "c-bio", "category": "Social", "title": "Profile bio", "prompt": "Write 3 options for a [platform] bio for someone who [what you do], under 150 characters each." },
+    { "id": "t-itinerary", "category": "Travel", "title": "Trip itinerary", "prompt": "Plan a [number]-day trip to [place] for [who], with a day-by-day itinerary, food picks and rough costs." },
+    { "id": "t-pack", "category": "Travel", "title": "Packing list", "prompt": "Make a packing list for [days] days in [place] in [month], for [activities]." },
+    { "id": "t-phrases", "category": "Travel", "title": "Useful phrases", "prompt": "Give me 15 useful phrases for a trip to [country], with pronunciation and when to use each." },
+    { "id": "i-poster", "category": "Images", "title": "Poster", "prompt": "Create a poster image for [event]: bold title text \"[title]\", [style] style, [colours] colours." },
+    { "id": "i-product", "category": "Images", "title": "Product photo", "prompt": "Create a clean studio product photo of [product] on a [background] background, soft light, high detail." },
+    { "id": "i-edit", "category": "Images", "title": "Edit a tagged image", "prompt": "Edit @img1: [change you want], keep everything else the same." },
+    { "id": "i-avatar", "category": "Images", "title": "Avatar", "prompt": "Create a friendly [style] avatar of [description], square, plain background." }
+  ]
+}

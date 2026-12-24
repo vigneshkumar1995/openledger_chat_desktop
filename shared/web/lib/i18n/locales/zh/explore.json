@@ -1,0 +1,246 @@
+{
+  "discover": {
+    "categories": {
+      "all": "全部",
+      "development": "开发",
+      "research": "研究",
+      "finance": "金融",
+      "trading": "交易",
+      "crypto": "加密货币",
+      "education": "教育",
+      "healthcare": "医疗健康",
+      "marketing": "营销",
+      "legal": "法律",
+      "productivity": "效率",
+      "design": "设计",
+      "automation": "自动化",
+      "productDesign": "产品设计",
+      "coding": "编程",
+      "posts": "{{posts}} 篇帖子"
+    },
+    "popular": {
+      "deepseek": "DeepSeek V3 性能分析",
+      "cryptoDashboard": "自动更新的加密货币看板",
+      "tailwindPrompts": "Tailwind CSS 组件最佳提示词",
+      "claudeVsGpt": "编程对比：Claude 3.5 Sonnet 与 GPT-4o"
+    },
+    "trending": {
+      "contentResearch": "我用 AI 自动化了整个内容调研流程",
+      "financeAssistant": "用多智能体系统打造个人理财助手",
+      "saas": "我如何用 Next.js 和 Supabase 搭建并扩展 SaaS",
+      "productivity": "AI 效率系统，每周节省 20+ 小时"
+    },
+    "agents": {
+      "codeArchitect": {
+        "name": "代码架构师",
+        "desc": "审查、重构代码，提升代码质量。"
+      },
+      "researchAssistant": {
+        "name": "研究助手",
+        "desc": "阅读、分析并总结信息。"
+      },
+      "startupAdvisor": {
+        "name": "创业顾问",
+        "desc": "为初创公司提供战略与增长指导。"
+      },
+      "uxReviewer": {
+        "name": "UX 评审员",
+        "desc": "评审 UI/UX，提升易用性。"
+      },
+      "launch": "启动"
+    },
+    "workflows": {
+      "marketResearch": "市场调研流程",
+      "prd": "从创意生成 PRD",
+      "landingPage": "落地页构建器",
+      "competitor": "竞品分析",
+      "byAuthor": "作者 @{{author}}",
+      "clone": "克隆"
+    },
+    "recent": {
+      "rag": "支持多向量搜索的高级 RAG 系统",
+      "hoursAgo": "{{hours}}小时前",
+      "sql": "基于 LLM 的 SQL 生成器，附带解释",
+      "scraper": "可抓取并总结网站的 AI 智能体",
+      "notion": "借助 AI，5 分钟将 Notion 变成网站"
+    },
+    "viewAll": "查看全部",
+    "title": "发现",
+    "subtitle": "探索 {{appName}} 社区分享的对话、智能体、提示词和工作流。",
+    "searchPlaceholder": "搜索对话、智能体、提示词...",
+    "sections": {
+      "popular": "当前热门",
+      "trendingConversations": "热门对话",
+      "featuredAgents": "精选智能体",
+      "promptCollections": "提示词合集",
+      "communityWorkflows": "社区工作流",
+      "featuredCreators": "精选创作者",
+      "recentlyPublished": "最新发布",
+      "trendingCategories": "热门分类"
+    },
+    "creators": {
+      "followers": "{{followers}} 位关注者",
+      "follow": "关注"
+    }
+  },
+  "feed": {
+    "page": {
+      "title": "社区动态",
+      "subtitle": "探索 {{appName}} 社区的精彩作品。"
+    },
+    "card": {
+      "video": "视频",
+      "image": "图片",
+      "imageUnavailable": "图片无法显示",
+      "videoUnavailable": "视频无法播放",
+      "imageAlt": "生成的图片"
+    },
+    "loading": "正在加载动态…",
+    "error": {
+      "title": "无法加载动态",
+      "detail": "获取已发布作品时出错，请稍后重试。"
+    },
+    "loadingMore": "正在加载更多…",
+    "loadMoreError": "无法加载更多作品，请重试。",
+    "tryAgain": "重试",
+    "caughtUp": "你已看完所有内容。",
+    "actions": {
+      "signInToDownload": "登录后即可下载媒体文件。",
+      "downloadFailed": "下载失败",
+      "saved": "已保存",
+      "linkCopied": "链接已复制",
+      "copyLink": "复制链接",
+      "viewFullSize": "查看原图"
+    },
+    "video": {
+      "mute": "将视频静音",
+      "unmute": "取消视频静音",
+      "exitFullscreen": "退出全屏",
+      "seek": "进度"
+    }
+  },
+  "share": {
+    "chat": {
+      "tryApp": "试用 {{appName}}",
+      "imageAlt": "生成的图片",
+      "footer": "分享自 {{appName}}——私密的多模型 AI 聊天。"
+    },
+    "notFound": {
+      "title": "找不到链接",
+      "body": "此分享的对话不存在或已无法访问。"
+    },
+    "video": {
+      "unavailable": "分享链接中无法播放此视频。",
+      "loading": "正在加载视频"
+    },
+    "agentic": {
+      "metaTitle": "分享的聊天 · {{appName}}"
+    },
+    "errors": {
+      "readFailed": "无法读取此文件（{{status}}）。",
+      "unsupportedType": "{{type}} 无法分享到社区动态。",
+      "unsupportedUnknown": "此文件类型无法分享到社区动态。",
+      "signIn": "登录后即可分享到社区。",
+      "tooLarge": "文件过大，无法分享。",
+      "generic": "无法分享到社区。"
+    }
+  },
+  "home": {
+    "feed": {
+      "title": "社区动态",
+      "viewAll": "查看全部动态"
+    },
+    "suggestions": {
+      "weather": {
+        "label": "天气",
+        "prompt": "今天天气怎么样？"
+      },
+      "code": {
+        "label": "代码",
+        "prompt": "帮我写一个函数，用来"
+      },
+      "write": {
+        "label": "写作",
+        "prompt": "帮我写"
+      },
+      "analyze": {
+        "label": "分析",
+        "prompt": "分析以下数据："
+      },
+      "brainstorm": {
+        "label": "头脑风暴",
+        "prompt": "帮我头脑风暴，想一些关于以下主题的创意："
+      }
+    },
+    "hero": {
+      "subtitle": "私密的多模型 AI 体验，无需账号即可开始。",
+      "tabs": {
+        "agents": "智能体",
+        "studio": "工作室"
+      },
+      "openInChat": "在聊天中打开",
+      "placeholder": "发送消息…",
+      "send": {
+        "aria": "发送消息"
+      },
+      "voiceInput": "使用语音输入"
+    },
+    "pinned": {
+      "title": "置顶智能体",
+      "byAuthor": "作者：{{author}}",
+      "loading": "正在加载置顶智能体…"
+    },
+    "quickActions": {
+      "title": "快捷操作",
+      "newChat": {
+        "title": "新对话",
+        "desc": "一站畅用 100+ AI 模型。",
+        "badge": "快速聊天"
+      },
+      "launchAgent": {
+        "title": "启动智能体",
+        "desc": "发现智能体，或打造你自己的。",
+        "badge": "智能体市场"
+      },
+      "generateImage": {
+        "title": "生成图片",
+        "desc": "用 AI 把你的创意变成画面。",
+        "badge": "图片生成"
+      },
+      "voiceChat": {
+        "title": "语音聊天",
+        "desc": "自然流畅的实时对话。",
+        "comingSoon": "即将推出",
+        "comingSoonTitle": "语音聊天即将推出。",
+        "realtime": "实时语音",
+        "signIn": "登录后使用语音聊天"
+      }
+    },
+    "glance": {
+      "title": "今日概览",
+      "mostUsedModel": "最常用模型",
+      "costSaved": "节省费用",
+      "avgLatency": "平均延迟",
+      "tokens": "Token"
+    },
+    "tools": {
+      "categories": {
+        "popular": "热门",
+        "image": "图像工坊",
+        "audio": "音频工坊"
+      }
+    },
+    "trending": {
+      "title": "热门模型"
+    }
+  },
+  "time": {
+    "justNow": "刚刚",
+    "minutesAgo_one": "{{count}} 分钟前",
+    "minutesAgo_other": "{{count}} 分钟前",
+    "hoursAgo_one": "{{count}} 小时前",
+    "hoursAgo_other": "{{count}} 小时前",
+    "daysAgo_one": "{{count}} 天前",
+    "daysAgo_other": "{{count}} 天前"
+  }
+}

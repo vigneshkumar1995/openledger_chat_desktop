@@ -1,0 +1,3 @@
+export const THEME_STORAGE_KEY = "ethos:theme";
+
+export const THEME_INIT_SCRIPT = `(function(){try{var q=new URLSearchParams(location.search).get("theme");var s=(q==="light"||q==="dark"||q==="system")?q:localStorage.getItem("${THEME_STORAGE_KEY}");if(q==="light"||q==="dark"||q==="system"){try{localStorage.setItem("${THEME_STORAGE_KEY}",q)}catch(x){}}var dark=s==="system"?window.matchMedia("(prefers-color-scheme: dark)").matches:(s?s==="dark":true);document.documentElement.classList.toggle("dark",!!dark);if(s==="light"||s==="dark"||s==="system"){document.documentElement.dataset.theme=s}}catch(e){}})();`;

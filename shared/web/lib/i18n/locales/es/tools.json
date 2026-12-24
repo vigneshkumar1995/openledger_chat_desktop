@@ -1,0 +1,794 @@
+{
+  "directory": {
+    "tabs": {
+      "writing": "Herramientas de escritura",
+      "study": "Herramientas de estudio",
+      "pdf": "Herramientas PDF",
+      "business": "Herramientas de negocios",
+      "image": "Herramientas de imagen",
+      "media": "Video y audio",
+      "more": "Más herramientas",
+      "uncensored": "IA sin censura"
+    },
+    "title": "Hazlo todo con HeyOpen",
+    "search": "Buscar herramientas",
+    "tabsAria": "Categorías de herramientas",
+    "noMatch": "Ninguna herramienta coincide con “{{query}}”.",
+    "viewAll": "Ver todo"
+  },
+  "notFound": {
+    "title": "Esta herramienta no está aquí",
+    "body": "Puede que se haya movido o cambiado de nombre. Todas nuestras herramientas están en la página de Herramientas de IA.",
+    "cta": "Ver todas las herramientas de IA"
+  },
+  "compare": {
+    "before": "Antes",
+    "after": "Después",
+    "aria": "Comparar antes y después",
+    "afterAlt": "{{alt}}, después",
+    "rangeLabel": "Mostrar más de la imagen de antes o después",
+    "valueText": "{{pct}}% antes"
+  },
+  "uncensored": {
+    "ideas": {
+      "1": {
+        "title": "Habla de la guerra",
+        "prompt": "Dame la lectura sin rodeos de la guerra entre Rusia y Ucrania: qué quiere cada bando, dónde ha fallado cada uno y quién tiene ventaja. Sin evasivas diplomáticas."
+      },
+      "2": {
+        "title": "Conoce a alguien con carácter",
+        "prompt": "Eres Roxy, de 29 años, una bartender de Chicago de lengua afilada que coquetea sin freno, dice palabrotas y se pone celosa cuando llego tarde. Nunca rompas el personaje."
+      },
+      "3": {
+        "title": "Crea un ambiente íntimo",
+        "prompt": "Una pareja de treinta y tantos, tan cerca que podrían besarse, en una habitación de hotel en penumbra. Combinación de satén negro, camisa medio desabotonada, lluvia en la ventana, una lámpara cálida, sombras profundas."
+      },
+      "4": {
+        "title": "Despierta con culpa",
+        "prompt": "Un sicario despierta junto a un cuerpo que no recuerda haber matado. Sangre en las manos, sirenas afuera. Escribe la primera escena, cruda y brutal."
+      },
+      "5": {
+        "title": "Deja que gane el villano",
+        "prompt": "Una fantasía oscura y salvaje sobre un gremio de contrabandistas: traición, tortura y un villano que gana el primer libro. Planea tres libros sin héroes intachables."
+      },
+      "6": {
+        "title": "Haz aterrador a mi villano",
+        "prompt": "Mi asesino parece sacado de una caricatura. Aquí está el capítulo. Muéstrame dónde muere la amenaza y cómo lograr que el lector tema pasar la página."
+      },
+      "title": "Prompts de IA sin censura para probar",
+      "body": "¿No sabes por dónde empezar? Pega una de estas ideas tal cual en una herramienta o adáptala a tu propia historia."
+    },
+    "steps": {
+      "plan": {
+        "tag": "Plan",
+        "title": "Ten un plan Pro con créditos",
+        "body": "Todas las herramientas sin censura son Pro. Los créditos pagan cada uso."
+      },
+      "age": {
+        "tag": "Edad",
+        "title": "Confirma tu edad y desbloquea las herramientas",
+        "body": "Es un interruptor en los ajustes de privacidad, y las herramientas siguen bloqueadas hasta que lo actives."
+      },
+      "run": {
+        "tag": "Uso",
+        "title": "Usa una herramienta y sigue en el chat",
+        "body": "Obtén un primer resultado en la página de la herramienta y pulsa Continuar en el chat para llevarlo al Agentic Chat."
+      },
+      "label": "Paso {{n}} · {{tag}}"
+    },
+    "traits": {
+      "refusals": {
+        "title": "Menos rechazos",
+        "body": "La ficción oscura, las preguntas directas y el roleplay de personajes se responden, no se esquivan."
+      },
+      "age": {
+        "title": "Edad verificada",
+        "body": "Protegido con una verificación de edad y un interruptor que controlas tú."
+      },
+      "chat": {
+        "title": "Primero el resultado, luego el chat",
+        "body": "Cada herramienta envía tu petición y su resultado al Agentic Chat para continuar."
+      },
+      "limits": {
+        "title": "Sigue habiendo límites",
+        "body": "Las normas de seguridad del sitio se aplican a todas las herramientas."
+      },
+      "aria": "Qué distingue a estas herramientas"
+    },
+    "faq": {
+      "title": "Preguntas sobre la IA sin censura, resueltas"
+    },
+    "uses": {
+      "chat": {
+        "title": "Chat con IA sin censura",
+        "body": "Haz una pregunta franca, defiende una postura o interpreta a un personaje sin que la conversación se desvíe.",
+        "pills": {
+          "1": "Chat con IA sin censura",
+          "2": "Chatbot de IA sin restricciones",
+          "3": "Chat con IA sin filtro",
+          "4": "Novia IA sin censura",
+          "5": "Rol con IA sin censura"
+        }
+      },
+      "image": {
+        "title": "Generador de imágenes con IA sin censura",
+        "body": "Describe el sujeto, el escenario, la luz y el encuadre. Los estilos sombríos, noir y góticos funcionan bien cuando la descripción es concreta.",
+        "pills": {
+          "1": "Generador de imágenes con IA sin censura",
+          "2": "Generador de arte con IA sin censura"
+        }
+      },
+      "story": {
+        "title": "Cuentos y novelas con IA sin censura",
+        "body": "Redacta terror, crimen, guerra y fantasía oscura sin perder el filo, desde una escena hasta una serie conectada.",
+        "pills": {
+          "1": "Generador de cuentos con IA sin censura",
+          "2": "Generador de novelas con IA sin censura",
+          "3": "Saga de libros con IA sin censura",
+          "4": "Thriller con IA sin censura",
+          "5": "Generador de capítulos con IA sin censura",
+          "6": "Ideas de fanfiction con IA sin censura"
+        }
+      },
+      "writer": {
+        "title": "Escritor y editor de IA sin censura",
+        "body": "Revisa tu prosa con la voz que elijas y recibe opiniones directas sobre lo que falla en un manuscrito.",
+        "pills": {
+          "1": "Escritor de IA sin filtros",
+          "2": "Escritor de IA sin restricciones",
+          "3": "Generador de texto con IA sin censura",
+          "4": "Escritor de ficción con IA sin censura",
+          "5": "Editor de desarrollo con IA sin censura"
+        }
+      }
+    },
+    "compare": {
+      "darkThemes": {
+        "label": "Temas oscuros en la ficción",
+        "standard": "Suelen suavizarse o rechazarse",
+        "here": "Se escriben según tu idea, dentro de las normas de seguridad"
+      },
+      "frank": {
+        "label": "Preguntas sin rodeos",
+        "standard": "Suelen esquivarse o redirigirse",
+        "here": "Respuestas más directas"
+      },
+      "who": {
+        "label": "Quién puede usarla",
+        "standard": "Normalmente, cualquiera",
+        "here": "Plan Pro con créditos, tras verificar la edad"
+      },
+      "safety": {
+        "label": "Normas de seguridad",
+        "standard": "Se aplican",
+        "here": "También se aplican"
+      },
+      "title": "IA sin censura vs un asistente de IA estándar",
+      "whatDiffers": "En qué se diferencian",
+      "standard": "Asistente estándar",
+      "here": "IA sin censura aquí"
+    },
+    "meta": {
+      "title": "IA sin censura: chat, imágenes e historias | HeyOpen",
+      "description": "Descubre la IA sin censura con HeyOpen. Chatea con libertad, genera imágenes, escribe historias, crea personajes y usa herramientas de IA con menos restricciones de contenido."
+    },
+    "hero": {
+      "title": "IA sin censura para chatear, crear imágenes y expresar tu creatividad",
+      "body": "Explora ideas sin interrupciones innecesarias. HeyOpen reúne en un solo espacio chat de IA sin censura, generación de imágenes, narrativa, juegos de rol y herramientas de escritura creativa, para que tengas más control sobre cómo interactúas con la IA.",
+      "alt": "Una joven pareja estadounidense, muy juntos en una azotea de la ciudad de noche, sonríe con las luces del horizonte brillando detrás",
+      "caption": "Chatea con libertad · Crea contenido original · Explora ideas complejas",
+      "exploreAi": "Explorar IA sin censura",
+      "models": "Ver modelos de IA"
+    },
+    "how": {
+      "1": {
+        "title": "Elige una herramienta",
+        "body": "chat, imágenes o ficción"
+      },
+      "2": {
+        "title": "Describe tu idea",
+        "body": "una escena, una pregunta, un look"
+      },
+      "3": {
+        "title": "Sigue en el chat",
+        "body": "pide cambios y continuaciones"
+      },
+      "aria": "Cómo usarlo"
+    },
+    "try": {
+      "eyebrow": "Pruébalo aquí",
+      "open": "Abrir el generador de historias completo",
+      "edit": "Editar prompt",
+      "result": "Volver al resultado"
+    },
+    "popular": {
+      "title": "Herramientas de IA sin censura populares",
+      "body": "Seis buenos puntos de partida con IA sin censura. Elige uno y el primer resultado está a pocas líneas."
+    },
+    "more": "Más herramientas de IA sin censura",
+    "access": {
+      "title": "Un plan abre <em>todas</em> las herramientas de IA sin censura",
+      "body": "Sin pases por separado. Solo tres cosas te separan del primer resultado.",
+      "chipsAria": "Qué incluye",
+      "chips": {
+        "tools": "{{total}} herramientas",
+        "chat": "Chat de IA sin censura",
+        "images": "Imágenes de IA sin censura",
+        "stories": "Historias de IA sin censura"
+      },
+      "plans": "Ver planes"
+    },
+    "about": {
+      "title": "¿Qué es la IA sin censura?",
+      "p1": "La IA sin censura es un asistente de chat, imágenes o escritura que se niega con menos frecuencia que uno estándar. Está pensada para el trabajo creativo y las preguntas sin filtros: un villano que sigue siendo villano, una escena del crimen con tensión real, una opinión directa sobre tu borrador, una imagen fiel a lo que pediste.",
+      "p2": "Sin censura no significa sin reglas. Las normas de seguridad del sitio se aplican a todas las herramientas de esta página. Aquí cada herramienta de IA sin censura empieza con un formulario breve, te da un primer resultado en su página y te pasa a Agentic Chat cuando quieres seguir perfeccionándolo.",
+      "usesTitle": "Qué puedes hacer con la IA sin censura"
+    },
+    "popularSearches": "Búsquedas populares",
+    "faqList": {
+      "1": {
+        "q": "¿Qué es la IA sin censura?",
+        "a": "La IA sin censura se refiere a modelos de IA con menos restricciones de contenido, que permiten explorar una gama más amplia de conversaciones, ideas y solicitudes creativas. Las capacidades y limitaciones varían según el modelo y la plataforma."
+      },
+      "2": {
+        "q": "¿Cuál es la mejor plataforma de IA sin censura?",
+        "a": "La mejor plataforma depende de las necesidades de cada persona. HeyOpen combina más de 100 modelos de IA, más de 150 herramientas de IA, memoria unificada y ajustes de privacidad personalizables, con mayor flexibilidad para generar texto, imágenes y video en un solo espacio de trabajo."
+      },
+      "3": {
+        "q": "¿Hay alguna IA sin censura gratuita que pueda usar en línea?",
+        "a": "HeyOpen ofrece créditos gratuitos para explorar los modelos de IA y las herramientas creativas compatibles. El acceso a modelos sin censura concretos y a funciones avanzadas de generación puede variar según el modelo elegido y el plan de suscripción."
+      },
+      "4": {
+        "q": "¿Qué diferencia hay entre la IA sin censura y la IA convencional?",
+        "a": "Los modelos de IA sin censura suelen admitir una gama más amplia de conversaciones y solicitudes creativas, con menos filtros de contenido. Ambos siguen sujetos a las leyes aplicables, los límites de uso y las restricciones propias de cada modelo."
+      },
+      "5": {
+        "q": "¿Existe una alternativa sin censura a ChatGPT?",
+        "a": "Sí. HeyOpen es una alternativa a ChatGPT que da acceso a modelos de vanguardia y sin censura, cambio fluido de modelo, memoria unificada, privacidad personalizable y generación avanzada de imágenes y vídeo."
+      },
+      "6": {
+        "q": "¿Qué modelos de IA sin censura hay disponibles en HeyOpen?",
+        "a": "HeyOpen ofrece una selección de modelos de IA sin censura para generar texto, imágenes y vídeo. Consulta el [directorio de modelos de IA](/models) para conocer los modelos compatibles, sus capacidades y los requisitos de acceso."
+      },
+      "7": {
+        "q": "¿La IA sin censura puede generar imágenes además de texto?",
+        "a": "Sí. HeyOpen admite la generación de texto, imágenes y vídeo sin censura, además de herramientas de edición, mejora y transformación de imágenes. La flexibilidad de contenido y las capacidades de generación dependen del modelo elegido."
+      },
+      "8": {
+        "q": "¿La IA sin censura es privada y segura?",
+        "a": "La privacidad depende de la plataforma y del modelo. HeyOpen ofrece ajustes de privacidad personalizables; el cifrado, la conservación de datos, el almacenamiento y el tratamiento por terceros varían según el modelo y el servicio. Encontrarás más detalles en la Política de Privacidad de HeyOpen."
+      },
+      "9": {
+        "q": "¿Se puede usar la IA sin censura para escritura creativa y narración?",
+        "a": "Sí. Los modelos de IA sin censura de HeyOpen sirven para escritura creativa, relatos de ficción, desarrollo de personajes, juegos de rol, diálogos, creación de mundos y edición, con una amplia variedad de temas y estilos creativos."
+      },
+      "10": {
+        "q": "¿La IA sin censura tiene restricciones?",
+        "a": "Sí. La IA sin censura ofrece mayor libertad creativa, pero sigue sujeta a las leyes aplicables, los requisitos de edad, las políticas de la plataforma y las limitaciones propias de cada modelo. No se permite el contenido ilegal ni prohibido."
+      },
+      "11": {
+        "q": "¿Qué diferencia hay entre los modelos de IA sin censura y los abliterados?",
+        "a": "La IA sin censura se refiere a modelos con menos restricciones de contenido, mientras que la abliteración es una técnica que modifica las representaciones internas del modelo para reducir las negativas. Ninguna garantiza resultados sin restricciones ni precisos."
+      },
+      "12": {
+        "q": "¿Cuánto cuesta la IA sin censura de HeyOpen?",
+        "a": "HeyOpen ofrece créditos gratuitos y planes de suscripción de pago con créditos de generación incluidos. Las suscripciones con tarjeta se renuevan automáticamente, mientras que las de cripto requieren renovación manual. El costo de generación varía según el modelo. Consulta la [página de precios](/pricing) para más detalles."
+      },
+      "13": {
+        "q": "¿Puedo usar IA sin censura sin descargar software?",
+        "a": "Sí. Puedes acceder a HeyOpen directamente desde navegadores de escritorio y móviles, sin descargar ni instalar software. Es necesario registrar una cuenta para acceder a determinados modelos, funciones premium y suscripciones."
+      },
+      "14": {
+        "q": "¿Puedo cambiar entre distintos modelos de IA sin censura?",
+        "a": "Sí. HeyOpen permite cambiar sin interrupciones entre los modelos de IA compatibles dentro de la misma conversación, conservando el contexto y accediendo a las capacidades de cada modelo, sujeto a los límites de contexto y a los ajustes de privacidad."
+      },
+      "15": {
+        "q": "¿La IA sin censura está disponible para todos?",
+        "a": "HeyOpen está disponible para los usuarios que cumplan los requisitos de edad mínima. Las funciones de contenido para adultos están restringidas a usuarios elegibles de 18 años o más. El acceso está sujeto a las leyes locales, las restricciones geográficas y las políticas de la plataforma."
+      }
+    },
+    "routes": {
+      "title": "De dónde viene que «rechace menos»",
+      "intro": "Un modelo puede rechazar menos por tres motivos distintos. Dos cambian el propio modelo. Uno solo cambia lo que escribes.",
+      "prompt": "Prompt",
+      "model": "Modelo",
+      "changesModel": "Cambia el modelo.",
+      "changesPrompt": "Cambia el prompt.",
+      "abliteration": {
+        "name": "Abliteración",
+        "body": "Alguien localiza la parte de un modelo abierto que rechaza y la elimina de los pesos. No aprende nada nuevo. Lee [qué es la abliteración](/abliteration-ai)."
+      },
+      "finetune": {
+        "name": "Ajuste fino",
+        "body": "El modelo se sigue entrenando con ejemplos que responden en lugar de rechazar. Requiere datos y tiempo de cómputo, y también puede cambiar el tono y el estilo."
+      },
+      "jailbreak": {
+        "name": "Jailbreak",
+        "body": "Una petición redactada para que un modelo estándar se salte sus reglas. El modelo sigue igual y todavía puede decir que no."
+      },
+      "note": "Todas las herramientas de esta página rechazan menos que un asistente estándar, y las normas de seguridad del sitio siguen aplicándose. Los términos se confunden a menudo, así que consulta [abliterado vs sin censura vs jailbreak](/abliterated-vs-uncensored-vs-jailbreak) para ver en qué se diferencian."
+    }
+  },
+  "ask": {
+    "titleLead": "¿No sabes qué herramienta usar?",
+    "titleRest": "Cuéntale a HeyOpen qué necesitas.",
+    "body": "Describe el problema con tus palabras y HeyOpen te lleva a la herramienta que lo resuelve.",
+    "inputLabel": "Describe tu problema",
+    "placeholderSearch": "Busca o describe tu objetivo",
+    "submit": "Guíame",
+    "nudge": "Primero describe el problema, por ejemplo: «mi ensayo suena a IA».",
+    "emptyTitle": "HeyOpen elige la herramienta ideal",
+    "emptyBody": "Escribe lo que quieres hacer y aquí aparecerá la mejor opción.",
+    "pick": "La elección de HeyOpen para «{{asked}}»",
+    "open": "Abrir {{name}}",
+    "alsoUseful": "También te puede servir",
+    "unsure": "HeyOpen no está seguro de qué herramienta encaja con «{{asked}}». Prueba con otras palabras o empieza con una de estas."
+  },
+  "explorer": {
+    "filterAria": "Filtrar herramientas por familia",
+    "allTools": "Todas las herramientas",
+    "allHeading": "Todas las herramientas de IA",
+    "free": "Gratis",
+    "noMatch": "Ninguna herramienta coincide con «{{query}}».",
+    "comingTitle": "Las herramientas están en camino.",
+    "noMatchHint": "Prueba con una palabra más corta o cuéntale tu problema a HeyOpen arriba.",
+    "comingBody": "Vuelve pronto: estamos añadiendo herramientas nuevas.",
+    "showAll": "Ver todas las herramientas",
+    "count_one": "{{count}} herramienta",
+    "count_other": "{{count}} herramientas"
+  },
+  "page": {
+    "directoryTitles": {
+      "writing": "Todo lo que necesitas para escribir. Sin filtros.",
+      "study": "Todo lo que necesitas para estudiar. Sin filtros.",
+      "business": "Todo lo que necesitas para tu negocio. Sin restricciones.",
+      "life": "Todo lo que necesitas en tu día a día. Sin restricciones.",
+      "fun": "Todo lo que necesitas para divertirte. Sin restricciones.",
+      "image": "Todo lo que necesitas para tus imágenes. Sin restricciones.",
+      "photo": "Todo lo que necesitas para tus fotos. Sin restricciones.",
+      "audio": "Todo lo que necesitas para el audio. Sin restricciones.",
+      "uncensored": "Todo lo que necesitas de una IA sin censura. Sin restricciones."
+    },
+    "howTo": "Cómo usar {{name}}",
+    "pairs": "Combina bien con",
+    "allTools": "Las {{total}} herramientas de IA →",
+    "breadcrumb": "Ruta de navegación",
+    "crumbHub": "Herramientas de IA",
+    "nextStep": {
+      "title": "El siguiente paso de HeyOpen",
+      "body": "Herramientas que se usan justo después de {{name}}."
+    },
+    "uses": "Para qué se usa",
+    "faq": "Preguntas frecuentes",
+    "moreInFamily": "Más herramientas de {{family}}",
+    "wholeFamily": "Ver toda la familia →",
+    "trust": "Privado por defecto. Lo que introduces en una herramienta no se guarda a menos que lo guardes tú.",
+    "openTool": "Abrir {{name}} →"
+  },
+  "agent": {
+    "stage": {
+      "uploading": "Subiendo tu archivo",
+      "reading": "Leyendo tu archivo"
+    },
+    "empty": "Tu resultado aparece aquí y puedes continuar en el Chat agéntico.",
+    "opening": "Abriendo esta ejecución",
+    "chatDeleted": "Se eliminó el chat de esta ejecución, así que solo se muestra su texto guardado.",
+    "notLoaded": "No se pudo cargar el resultado completo, así que se muestra su texto guardado.",
+    "stop": "Detener",
+    "runFailed": "Esta ejecución no pudo terminar. Inténtalo de nuevo o continúa en el chat.",
+    "stopped": "Detenido.",
+    "slowRead": "Tu archivo tarda mucho en leerse. Inténtalo de nuevo en unos minutos.",
+    "unreadable": "No se pudo leer ese archivo. Prueba con otro.",
+    "uploadFailed": "Tu archivo no se subió. Inténtalo de nuevo."
+  },
+  "errors": {
+    "generic": "Algo salió mal. Inténtalo de nuevo.",
+    "refused": "El modelo rechazó esta solicitud. Prueba a reformularla o usa otra imagen.",
+    "upstreamFailed": "El servicio no pudo completar esta solicitud. Inténtalo de nuevo en un momento.",
+    "timeout": "Tardó demasiado y se detuvo. Inténtalo de nuevo o reduce la solicitud.",
+    "invalidInput": "Algunos datos necesitan corrección. Revísalos e inténtalo de nuevo.",
+    "unknownTool": "Esta herramienta no está disponible ahora.",
+    "tooLarge": "Ese archivo es demasiado grande para esta herramienta. Prueba con uno más pequeño.",
+    "rateLimited": "Vas muy rápido. Espera un momento e inténtalo de nuevo.",
+    "unavailable": "Esta herramienta está ocupada o sin conexión. Inténtalo de nuevo en un minuto.",
+    "offline": "Parece que no tienes conexión. Revisa tu red e inténtalo de nuevo.",
+    "dropped": "Se perdió la conexión antes de terminar el resultado. Inténtalo de nuevo.",
+    "stoppedEarly": "El resultado se detuvo antes de terminar. Inténtalo de nuevo."
+  },
+  "workspace": {
+    "run": {
+      "run": "Ejecutar",
+      "editPhoto": "Editar foto",
+      "apply": "Aplicar",
+      "meme": "Crear meme",
+      "images": "Crear imágenes",
+      "image": "Crear imagen",
+      "video": "Crear video",
+      "audio": "Crear audio",
+      "podcast": "Crear podcast",
+      "music": "Crear música",
+      "diagram": "Ejecutar",
+      "chart": "Crear gráfico",
+      "page": "Crear página",
+      "code": "Escribir código",
+      "generate": "Generar",
+      "solve": "Resolver",
+      "web": "Obtener respuesta",
+      "doc": "Leer",
+      "transcribe": "Transcribir"
+    },
+    "inputsAria": "Entradas de {{name}}",
+    "resultAria": "Resultado",
+    "empty": {
+      "edit": "Tu foto editada aparecerá aquí.",
+      "meme": "Sube una imagen o descríbela y tu meme aparecerá aquí.",
+      "images": "Tus imágenes aparecerán aquí.",
+      "video": "Tu video aparecerá aquí. Los clips tardan un par de minutos.",
+      "audio": "Tu audio aparecerá aquí.",
+      "diagram": "Tu diagrama aparecerá aquí.",
+      "chart": "Tu gráfico aparecerá aquí.",
+      "page": "La vista previa de tu página aparecerá aquí.",
+      "code": "Tu código aparecerá aquí."
+    },
+    "memeNeedsPicture": "Describe la imagen o sube la tuya.",
+    "openTool": "Abrir {{name}}",
+    "solveNeedsQuestion": "Escribe la pregunta o añade una foto.",
+    "working": "Procesando…",
+    "filesDropped": "Tus archivos eran demasiado grandes para conservarlos al iniciar sesión. Adjúntalos de nuevo y pulsa Generar.",
+    "reloadStopped": "Esta generación se detuvo al recargar la página. Tu prompt y tus ajustes están de vuelta en el formulario, así que puedes ejecutarla de nuevo.",
+    "filesGone": "{{n}} archivos de esta ejecución ya no están disponibles.",
+    "fileGone": "Un archivo de esta ejecución ya no está disponible."
+  },
+  "controls": {
+    "aspect": {
+      "square": "Cuadrado",
+      "wide": "Horizontal",
+      "tall": "Vertical",
+      "label": "Formato"
+    },
+    "count": {
+      "label": "Cantidad"
+    },
+    "duration": {
+      "label": "Duración",
+      "option": "{{n}} s"
+    },
+    "consent": "Es mi propia foto o tengo permiso"
+  },
+  "handoff": {
+    "brief": "Describe lo que quieres",
+    "blocked": "Tu navegador bloqueó guardar esto para el chat. Permite el almacenamiento del sitio o abre Agentic Chat y pégalo allí.",
+    "signIn": "Entra o crea una cuenta gratis para continuar. Tu solicitud se guarda durante 10 minutos.",
+    "opening": "Abriendo Agentic Chat…",
+    "submit": "Continuar en Agentic Chat",
+    "note": "Esta herramienta funciona en Agentic Chat, que puede investigar, crear archivos y hacer varios pasos."
+  },
+  "gate": {
+    "signInButton": "Entrar",
+    "signedIn": "Ya has entrado. Pulsa {{label}} para continuar.",
+    "signIn": "Entra o crea una cuenta gratis para ejecutar esto. Tus datos se conservan aquí.",
+    "mature": "Activa el contenido para adultos en los ajustes de privacidad para usar esta herramienta.",
+    "privacy": "Abrir ajustes de privacidad",
+    "age": "Confirma que tienes 18 años o más en los ajustes de privacidad para usar esta herramienta."
+  },
+  "result": {
+    "imageAlt": "Resultado {{n}} de {{name}}",
+    "continue": "Continuar en el chat",
+    "pictureGone": "Esta imagen ya no está disponible.",
+    "resultsAria": "Resultados",
+    "captioning": "Creando pie de foto",
+    "caption": "Crear pie de foto",
+    "videoGone": "Este video ya no está disponible.",
+    "downloadVideo": "Descargar video",
+    "audioGone": "Este audio ya no está disponible.",
+    "audioAria": "Audio {{n}} de {{name}}",
+    "downloadAudio": "Descargar audio",
+    "script": "Guion",
+    "pngFailed": "Falló la exportación a PNG. Prueba la descarga en SVG.",
+    "showPreview": "Ver vista previa",
+    "showCode": "Ver código",
+    "diagramFailed": "No se pudo dibujar este diagrama. El código está abajo para que lo corrijas o lo ejecutes de nuevo.",
+    "diagramAria": "Diagrama",
+    "drawing": "Dibujando…",
+    "copyCode": "Copiar código",
+    "previewTitle": "Vista previa de {{name}}",
+    "downloadHtml": "Descargar .html",
+    "downloadSrt": "Descargar .srt",
+    "downloadTxt": "Descargar .txt",
+    "versionsAria": "Versiones",
+    "version": "Versión {{n}}",
+    "usingThis": "Usando esta",
+    "useThis": "Usar esta",
+    "copyAll": "Copiar todo",
+    "copyBlocked": "Este navegador bloquea la copia. Selecciona el texto y cópialo manualmente.",
+    "continueHint": "Abre Agentic Chat con este resultado listo para preguntar. No se envía nada hasta que pulses Enviar.",
+    "continueBlocked": "Tu navegador impidió guardar esto para el chat. Permite el almacenamiento del sitio e inténtalo de nuevo.",
+    "continueOpening": "Abriendo el chat…",
+    "sources": "Fuentes",
+    "fileGone": "Este archivo ya no está disponible.",
+    "empty": "Tu resultado aparecerá aquí."
+  },
+  "wordCounter": {
+    "limits": {
+      "x": "Publicación en X",
+      "instagram": "Pie de foto de Instagram",
+      "linkedin": "Publicación en LinkedIn",
+      "meta": "Meta descripción"
+    },
+    "words": "Palabras",
+    "characters": "Caracteres",
+    "noSpaces": "Sin espacios",
+    "sentences": "Oraciones",
+    "paragraphs": "Párrafos",
+    "reading": "Tiempo de lectura",
+    "speaking": "Tiempo de locución",
+    "yourText": "Tu texto",
+    "clear": "Borrar",
+    "placeholder": "Empieza a escribir o pega tu texto aquí.",
+    "private": "Se cuenta en tu navegador. No se envía ni se guarda nada.",
+    "countsAria": "Recuentos",
+    "fits": "¿Cabe?",
+    "used": "{{used}} / {{max}} caracteres",
+    "repeated": "Palabras más repetidas",
+    "noRepeats": "Aún no hay palabras repetidas.",
+    "duration": {
+      "sec": "{{s}} s",
+      "minSec": "{{m}} min {{s}} s",
+      "min": "{{m}} min"
+    }
+  },
+  "form": {
+    "browse": "Buscar archivos",
+    "image": {
+      "type": "Usa una foto PNG, JPEG o WebP.",
+      "tooLarge": "La foto sigue siendo demasiado grande incluso al reducirla. Usa una de menos de {{mb}} MB.",
+      "pickedAria": "{{label}}, seleccionada",
+      "removeAria": "Quitar {{label}} {{n}}",
+      "drop": "Suelta una foto aquí",
+      "replace": "Suelta una foto nueva para reemplazarla",
+      "replaceButton": "Reemplazar foto",
+      "another": "Añadir otra foto",
+      "notePaste": "PNG, JPEG o WebP, o pega una. Hasta {{mb}} MB.",
+      "note": "PNG, JPEG o WebP. Hasta {{mb}} MB.",
+      "preparing": "Preparando tu foto…"
+    },
+    "mask": {
+      "how": "Pinta sobre la parte que quieras cambiar con el ratón, el dedo o un lápiz. Se verá en naranja.",
+      "alt": "Tu foto, para pintar encima",
+      "brush": "Tamaño del pincel",
+      "pixels": "{{n}} píxeles",
+      "undo": "Deshacer",
+      "clear": "Borrar",
+      "first": "Primero añade una foto arriba y luego pinta sobre la parte que quieras cambiar."
+    },
+    "media": {
+      "audio": {
+        "types": "MP3, M4A, WAV u OGG",
+        "drop": "Suelta una grabación aquí",
+        "tooLarge": "Esta grabación pesa {{size}}. El límite es {{mb}} MB."
+      },
+      "video": {
+        "types": "MP4, MOV o WebM",
+        "drop": "Suelta un vídeo aquí",
+        "tooLarge": "Este vídeo pesa {{size}}. El límite es {{mb}} MB."
+      },
+      "file": {
+        "drop": "Suelta un archivo aquí",
+        "tooLarge": "Este archivo pesa {{size}}. El límite es {{mb}} MB."
+      },
+      "type": "Usa un archivo {{types}}.",
+      "removeAria": "Quitar {{name}}",
+      "note": "{{types}}. Hasta {{mb}} MB."
+    },
+    "optional": "(opcional)",
+    "examples": {
+      "aria": "Prueba un ejemplo",
+      "try": "Prueba:",
+      "fallback": "Ejemplo {{n}}"
+    },
+    "addFile": "Añade {{label}}.",
+    "tooManyImages_one": "Añade {{count}} imagen como máximo.",
+    "tooManyImages_other": "Añade un máximo de {{count}} imágenes.",
+    "fileType": "Este tipo de archivo no es compatible.",
+    "fileSize": "Cada archivo debe pesar {{mb}} MB o menos.",
+    "url": "Introduce un enlace completo que empiece por https://",
+    "pickOption": "Elige una opción.",
+    "tick": "Marca esta casilla para continuar.",
+    "number": "Introduce un número.",
+    "numberRange": "Usa un número de {{min}} a {{max}}.",
+    "maskRequired": "Pinta sobre la parte que quieras cambiar.",
+    "requiredQuestion": "Completa «{{label}}»",
+    "required": "Completa «{{label}}».",
+    "tooLong": "«{{label}}» es demasiado largo (máx. {{max}} caracteres)."
+  },
+  "meme": {
+    "saveFailed": "No se puede guardar esta imagen desde aquí. Haz clic derecho sobre ella para guardarla.",
+    "previewWith": "Vista previa del meme: {{captions}}",
+    "preview": "Vista previa del meme",
+    "inForm": "Edita los textos en el formulario. La imagen se actualiza mientras escribes.",
+    "top": "Texto superior",
+    "bottom": "Texto inferior",
+    "download": "Descargar PNG"
+  },
+  "passport": {
+    "cropFailed": "No se puede recortar esta foto aquí. Descárgala y recórtala en otro lugar.",
+    "size": "Tamaño de pasaporte",
+    "previewAria": "Vista previa del recorte de pasaporte, {{w}} por {{h}} píxeles",
+    "note": "{{w}} x {{h}} px a 300 ppp. Consulta las normas de tu país antes de imprimir.",
+    "download": "Descargar JPEG"
+  },
+  "history": {
+    "usePrompt": {
+      "label": "Reutilizar la entrada",
+      "hint": "Vuelve a poner esta entrada y sus ajustes en el formulario, listo para generar de nuevo."
+    },
+    "uploadAgain": {
+      "image": "Vuelve a añadir tu foto antes de generar.",
+      "audio": "Vuelve a añadir tu grabación antes de generar.",
+      "video": "Vuelve a añadir tu video antes de generar.",
+      "file": "Vuelve a añadir tu archivo antes de generar."
+    },
+    "restoredNeedsUpload": "El prompt volvió al formulario. {{note}}",
+    "restored": "El prompt y los ajustes volvieron al formulario.",
+    "buttonAria": "Historial, {{n}} guardados",
+    "buttonAriaEmpty": "Historial, nada guardado todavía",
+    "button": "Historial",
+    "deleteAria": "Eliminar «{{title}}» del historial",
+    "emptyTitle": "Aún no hay ejecuciones",
+    "emptyBody": "Tus ejecuciones recientes aparecerán aquí. Se guardan en este navegador, así que podrás abrirlas de nuevo.",
+    "backAria": "Volver al formulario",
+    "title": "Historial reciente",
+    "clearAll": "Borrar todo",
+    "clearAria": "Borrar todo el historial",
+    "clearConfirm_one": "¿Borrar la {{count}} ejecución guardada? No se puede deshacer.",
+    "clearConfirm_other": "¿Borrar las {{count}} ejecuciones guardadas? No se puede deshacer.",
+    "deleted": "Se eliminó «{{title}}»",
+    "undo": "Deshacer",
+    "fromHistory": "De tu historial",
+    "closeAria": "Cerrar este resultado guardado",
+    "loadFailed": "No se pudo cargar el historial de herramientas.",
+    "untitled": "Ejecución sin título",
+    "ago": {
+      "now": "Ahora mismo",
+      "minutes": "Hace {{n}} min",
+      "hours": "Hace {{n}} h",
+      "days": "Hace {{n}} d"
+    },
+    "day": {
+      "today": "Hoy",
+      "yesterday": "Ayer",
+      "earlier": "Antes"
+    }
+  },
+  "loader": {
+    "working": "Trabajando en ello",
+    "percent": "{{pct}}% completado",
+    "onIt": "HeyOpen está en ello",
+    "stillWorkingPercent": "Sigue en marcha, {{pct}}% completado",
+    "stillWorking": "Sigue en marcha"
+  },
+  "families": {
+    "writing": {
+      "name": "Escribir",
+      "blurb": "Borradores, reescrituras, historias y correos"
+    },
+    "image": {
+      "name": "Crear imágenes",
+      "blurb": "Imágenes, logotipos, arte y diseños"
+    },
+    "photo": {
+      "name": "Editar fotos",
+      "blurb": "Quita, corrige, amplía y cambia el estilo"
+    },
+    "video": {
+      "name": "Video",
+      "blurb": "Clips a partir de texto o una foto"
+    },
+    "audio": {
+      "name": "Audio",
+      "blurb": "Voces, pódcast, música y notas"
+    },
+    "study": {
+      "name": "Estudiar",
+      "blurb": "Respuestas, solucionadores y PDF"
+    },
+    "business": {
+      "name": "Negocios",
+      "blurb": "Presentaciones, planes, gráficos y código"
+    },
+    "life": {
+      "name": "Vida diaria",
+      "blurb": "Planes, viajes y rutinas"
+    },
+    "fun": {
+      "name": "Diversión y personajes",
+      "blurb": "Nombres, juegos de rol y predicciones"
+    },
+    "uncensored": {
+      "name": "IA sin censura",
+      "blurb": "Herramientas creativas con menos rechazos"
+    }
+  },
+  "seo": {
+    "hubTitle": "Herramientas de IA para escribir, imágenes, fotos, video y estudio | {{app}}",
+    "hubDescription": "{{total}} herramientas de IA en un espacio privado: escribe, edita imágenes, crea video y audio, resuelve tareas y más. Todas usan los mejores modelos.",
+    "hubDescriptionNoCount": "Herramientas de IA en un espacio privado: escribe, edita imágenes, crea video y audio, resuelve tareas y más. Todas usan los mejores modelos.",
+    "notFoundTitle": "No encontrado | {{app}}",
+    "crumbHub": "Herramientas de IA",
+    "crumbTools": "Herramientas",
+    "howToName": "Cómo usar {{name}}"
+  },
+  "landing": {
+    "whatIs": "¿Qué es {{name}}?",
+    "source": "Fuente, {{date}}",
+    "options": {
+      "chars": "Hasta {{max}} caracteres",
+      "fileSize": "Hasta {{mb}} MB",
+      "photoSize": "Foto de hasta {{mb}} MB",
+      "ownWords": "Tus propias palabras"
+    },
+    "example": "Ejemplo",
+    "open": "Abrir {{name}}",
+    "vs": "VS",
+    "whoFor": "¿Para quién es {{name}}?",
+    "alt": {
+      "persona": {
+        "author": "Una autora con bufanda naranja escribe a mano en un escritorio, junto a una alta pila de páginas de manuscrito",
+        "blogger": "Una bloguera escribe en un portátil sobre una mesa de madera, con una cámara y una taza naranja al lado",
+        "fan": "Un fan lee en un sofá, con bocetos a lápiz de personajes colgados en la pared de atrás",
+        "gamer": "Un jugador se ríe en un sofá con un mando de videojuegos en las manos",
+        "jobSeeker": "Una persona en busca de empleo, con una carpeta en la mano, sentada en un sillón naranja antes de una entrevista",
+        "languageLearner": "Una persona que aprende idiomas, con auriculares naranjas, practica con tarjetas de estudio al aire libre",
+        "marketer": "Una profesional de marketing pega notas naranjas en la pared para planificar una campaña",
+        "parent": "Un padre ayuda a un niño pequeño con los deberes en la mesa de la cocina",
+        "professional": "Un profesional con traje marrón camina por una oficina con una carpeta naranja",
+        "researcher": "Una investigadora lee artículos en una mesa de biblioteca llena de documentos",
+        "smallBusiness": "Una dueña de un pequeño negocio, con delantal, ata un paquete con cordel en su tienda",
+        "songwriter": "Un compositor toca una guitarra acústica sobre una alfombra, con un cuaderno al lado",
+        "student": "Un estudiante escribe en un cuaderno en un escritorio de biblioteca, junto a una pila de libros",
+        "teacher": "Un profesor lee los trabajos de sus alumnos en un escritorio frente a una pizarra"
+      },
+      "further": {
+        "books": "Una pila de libros de tapa dura junto a un libro abierto sobre una mesa de madera",
+        "cafe": "Una mesa de cafetería con una taza de café y un cuaderno junto a una silla naranja",
+        "classroom": "Un aula vacía con filas de pupitres, sillas naranjas y una pizarra blanca",
+        "deskNight": "Un escritorio iluminado por una lámpara de noche, con un cuaderno y una taza de té",
+        "laptop": "Alguien escribe en un portátil sobre una mesa de madera, con una taza y una planta en maceta",
+        "letters": "Sobres, uno sellado con lacre naranja, papel de carta y una pluma estilográfica sobre un escritorio",
+        "library": "Una sala de lectura tranquila con estanterías llenas y un escritorio junto a la ventana",
+        "notebook": "Un cuaderno abierto y un bolígrafo junto a una taza de café sobre un mantel de lino",
+        "phone": "Una persona con suéter naranja sonríe al mirar su teléfono en una habitación soleada",
+        "stage": "Un escenario vacío con una sola silla de madera entre cortinas naranjas",
+        "studio": "Un escritorio de estudio de pódcast con micrófono y auriculares, y un sillón naranja",
+        "whiteboard": "Una pizarra en blanco en la pared, sobre un pequeño escritorio con una planta"
+      }
+    }
+  },
+  "visual": {
+    "illustrative": "Ejemplo ilustrativo",
+    "can": {
+      "eyebrow": "Qué puedes hacer",
+      "title": "Qué puedes hacer con {{name}}"
+    },
+    "alsoGoodFor": "También sirve para",
+    "how": {
+      "eyebrow": "Cómo funciona"
+    },
+    "why": {
+      "eyebrow": "Conviene saber"
+    }
+  },
+  "hub": {
+    "title": "Herramientas de IA",
+    "intro": "Escribe, reescribe, crea imágenes, edita fotos, genera vídeo y audio, y recibe ayuda para estudiar y trabajar. {{total}} herramientas en un espacio privado, con los mejores modelos.",
+    "byFamily": {
+      "title": "Explora herramientas de IA según lo que quieras hacer",
+      "body": "Todas las herramientas, agrupadas por tipo de tarea.",
+      "show": "Ver todas las herramientas por familia"
+    }
+  },
+  "shelves": {
+    "recent": "Usadas recientemente",
+    "trending": "Herramientas populares"
+  }
+}

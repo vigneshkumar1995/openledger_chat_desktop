@@ -1,0 +1,111 @@
+{
+  "language": {
+    "menuLabel": "언어: {{language}}. 언어 변경"
+  },
+  "nav": {
+    "models": "모델",
+    "memory": "메모리",
+    "privateAi": "프라이빗 AI",
+    "compare": "비교",
+    "pricing": "요금제",
+    "token": "토큰",
+    "comingSoon": "출시 예정",
+    "home": "홈",
+    "mainAria": "메인 내비게이션",
+    "closeMenu": "내비게이션 메뉴 닫기",
+    "openMenu": "내비게이션 메뉴 열기",
+    "backHome": "← 홈"
+  },
+  "cta": {
+    "startChat": "채팅 시작",
+    "getApiKey": "API 키 받기"
+  },
+  "footer": {
+    "cta": {
+      "badge": "시작하기",
+      "title": "하나의 모델에만 걸 필요는 없어요.",
+      "subtitle": "모두 쓰세요.",
+      "note": "무료로 시작 · 카드 불필요 · 데이터 미보관"
+    },
+    "tagline": "모든 모델을 위한 하나의 프라이빗 레이어. 어디서든 대화하고, 메모리는 이어 가고, 흔적은 남기지 마세요.",
+    "social": {
+      "ariaLabel": "{{platform}}의 HeyOpen (새 탭에서 열림)",
+      "title": "{{platform}}의 HeyOpen"
+    },
+    "columns": {
+      "product": "제품",
+      "platform": "플랫폼"
+    },
+    "links": {
+      "models": "모델",
+      "compare": "비교",
+      "universalMemory": "유니버설 메모리",
+      "privateAi": "프라이빗 AI",
+      "pricing": "요금제",
+      "api": "API"
+    },
+    "copyright": "© {{year}} HeyOpen. 모든 권리 보유."
+  },
+  "legal": {
+    "privacyDescription": "HeyOpen이 수집하는 정보, 서비스 외부로 전달되는 정보, 삭제할 수 있는 정보를 안내해요.",
+    "termsDescription": "HeyOpen을 이용할 때 적용되는 약관이에요.",
+    "draftNote": "작성 메모 — 게시 금지",
+    "onThisPage": "이 페이지의 내용",
+    "effective": "시행일: {{date}}",
+    "updated": "{{label}}: {{date}}",
+    "lastUpdated": "최종 업데이트",
+    "englishGoverns": "이 번역은 편의를 위해 제공돼요. 영어 버전과 내용이 다를 경우 영어 버전이 우선해요.",
+    "pending": "이 문서의 문구를 최종 정리하고 있어요. 여기에 게시되기 전에 필요하시면 문의해 주세요. 현재 버전을 보내드릴게요."
+  },
+  "actions": {
+    "copied": "복사됨",
+    "copy": "복사",
+    "cancel": "취소",
+    "share": "공유",
+    "edit": "편집",
+    "save": "저장",
+    "done": "완료",
+    "retry": "다시 시도",
+    "next": "다음",
+    "download": "다운로드",
+    "delete": "삭제",
+    "close": "닫기",
+    "continue": "계속",
+    "back": "뒤로",
+    "upgrade": "업그레이드",
+    "confirm": "확인"
+  },
+  "leaveWarning": {
+    "title": {
+      "image": "이미지를 아직 생성하고 있어요",
+      "video": "동영상을 아직 생성하고 있어요",
+      "text": "텍스트를 아직 생성하고 있어요"
+    },
+    "body": {
+      "image": "지금 이미지 요청을 처리하는 중이거나 이미지를 생성하는 중에 앱을 닫으면 이미지 렌더링이 중단되지만, 이미 사용한 크레딧은 환불되지 않습니다.",
+      "video": "지금 동영상 요청을 처리하는 중이거나 동영상을 생성하는 중에 앱을 닫으면 동영상 렌더링이 중단되지만, 이미 사용한 크레딧은 환불되지 않습니다.",
+      "text": "지금 텍스트 요청을 처리하는 중이거나 텍스트를 생성하는 중에 앱을 닫으면 텍스트 렌더링이 중단되지만, 이미 사용한 크레딧은 환불되지 않습니다."
+    },
+    "ok": "괜찮아요"
+  },
+  "dictation": {
+    "recording": "녹음 중…"
+  },
+  "settings": {
+    "usage": {
+      "history": {
+        "titleQuoted": "\"{{title}}\"",
+        "messages_one": "메시지 {{count}}개",
+        "messages_other": "메시지 {{count}}개",
+        "today": "오늘 {{time}}",
+        "yesterday": "어제 {{time}}"
+      }
+    }
+  },
+  "privacyPanel": {
+    "mature": {
+      "under18": "성인 콘텐츠는 만 18세 이상만 이용할 수 있어요."
+    },
+    "saveFailed": "저장하지 못했어요. 다시 시도해 주세요."
+  }
+}

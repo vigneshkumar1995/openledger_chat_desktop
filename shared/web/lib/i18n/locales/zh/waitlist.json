@@ -1,0 +1,107 @@
+{
+  "inline": {
+    "problem": {
+      "incomplete": "你已登录，但我们未能完成账户创建。请稍后重试。",
+      "failed": "你已登录，但我们未能完成注册。请稍后重试。"
+    },
+    "done": {
+      "title": "<accent>就差</accent>一步了！",
+      "body": "绑定你的 <brand>X</brand> 账号并完成任务，提高获得 HeyOpen 抢先体验资格的几率。",
+      "exploreQuests": "探索任务"
+    },
+    "email": {
+      "title": "抢先体验 HeyOpen",
+      "lead": "加入候补名单，有机会获得抢先体验资格。",
+      "placeholder": "输入你的邮箱地址",
+      "label": "邮箱地址",
+      "sending": "发送中…",
+      "signingIn": "正在登录…",
+      "submit": "加入候补名单"
+    },
+    "code": {
+      "title": "验证你的邮箱",
+      "lead": "输入发送到你邮箱的 {{length}} 位验证码。",
+      "verifying": "验证中…",
+      "submit": "验证邮箱",
+      "resendIn": "{{seconds}} 秒后重新发送",
+      "resend": "重新发送验证码",
+      "changeEmail": "换一个邮箱"
+    },
+    "protectCheck": "请完成此安全验证。",
+    "or": "或",
+    "x": {
+      "lead": "绑定你的 <brand>X</brand> 账号并完成任务，有机会解锁专属权益。",
+      "join": "参与活动",
+      "opening": "正在打开 X…"
+    },
+    "termsNotice": "参与活动即表示你同意活动<terms>条款与条件</terms>。",
+    "emailForm": {
+      "alreadyTitle": "你已在候补名单中！",
+      "doneTitle": "你已加入候补名单！",
+      "doneBody": "轮到你时，我们会通过邮件通知你。",
+      "title": "加入候补名单，轮到你时我们会发邮件通知。",
+      "placeholder": "输入你的邮箱",
+      "emailLabel": "邮箱地址",
+      "submitting": "加入中…",
+      "submit": "加入候补名单"
+    }
+  },
+  "terms": {
+    "close": "关闭",
+    "eyebrow": "HeyOpen 候补名单活动",
+    "title": "条款与条件",
+    "lastUpdated": "最后更新：{{date}}"
+  },
+  "email": {
+    "newCodeSent": "新验证码已发送。",
+    "invalidAddress": "请输入有效的邮箱地址。",
+    "useX": "该邮箱无法继续使用，请改用 X 继续。",
+    "newAccountBlocked": "我们未能使用邮箱完成账户创建，请改用 X 继续。",
+    "notFinished": "我们未能完成登录。请重试，或改用 X 继续。",
+    "joinFailed": "你已登录，但我们未能完成注册。请稍后重试。"
+  },
+  "dialog": {
+    "titleProblem": "未能完成操作",
+    "titleVerify": "验证你的邮箱",
+    "title": "抢先体验 HeyOpen",
+    "bodyVerify": "输入发送到你邮箱的 6 位验证码。",
+    "body": "加入候补名单，有机会获得抢先体验资格。",
+    "bodyIncomplete": "你已登录，但我们未能完成账户创建。请稍后重试。",
+    "bodyFailed": "你已登录，但我们未能完成注册。请稍后重试。",
+    "close": "关闭",
+    "emailLabel": "邮箱地址",
+    "emailPlaceholder": "输入你的邮箱地址",
+    "signingIn": "正在登录…",
+    "sending": "正在发送…",
+    "join": "加入候补名单",
+    "signingYouIn": "正在登录…",
+    "verifying": "正在验证…",
+    "verify": "验证邮箱",
+    "resendIn": "{{seconds}} 秒后重新发送验证码",
+    "resend": "重新发送验证码",
+    "differentEmail": "使用其他邮箱",
+    "protectCheck": "请完成这项快速验证。",
+    "openingApple": "正在打开 Apple…",
+    "continueApple": "通过 Apple 继续",
+    "or": "或",
+    "connectX": "关联你的 <strong>X</strong> 账号并完成任务，有机会解锁专属福利。",
+    "joinWithXAria": "通过 X 加入活动",
+    "openingX": "正在打开 X…",
+    "joinCampaign": "加入活动",
+    "terms": "参与活动即表示你同意活动<terms>条款与条件</terms>。"
+  },
+  "finish": {
+    "loadingTitle": "正在准备你的任务…",
+    "loadingBody": "即将进入 {{app}} 候补名单活动。"
+  },
+  "validation": {
+    "emailRequired": "请输入你的邮箱地址。",
+    "emailInvalid": "请输入有效的邮箱地址。"
+  },
+  "submit": {
+    "notConfigured": "候补名单注册暂不可用，请稍后重试。",
+    "invalid": "该邮箱地址未被接受，请检查后重试。",
+    "rateLimited": "尝试次数过多，请稍等片刻后重试。",
+    "unavailable": "暂时无法连接候补名单，请稍后重试。"
+  }
+}

@@ -1,0 +1,464 @@
+{
+  "meta": {
+    "title": "Studio 画布 | HeyOpen",
+    "description": "使用 HeyOpen Studio 创作、编辑并生成 AI 图像和音频。"
+  },
+  "lightbox": {
+    "aria": "媒体预览",
+    "previous": "上一张图片",
+    "next": "下一张图片",
+    "close": "关闭预览",
+    "generatedImage": "生成的图片",
+    "zoomOut": "缩小",
+    "zoomIn": "放大",
+    "resetZoom": "重置缩放"
+  },
+  "preview": {
+    "audioUnavailable": "音频生成功能尚未接入，因此此结果没有音频文件。",
+    "sourceAlt": "识别此文字所用的图片",
+    "expand": "展开",
+    "example": {
+      "alt": "{{tool}} 的生成效果示例",
+      "badge": "示例",
+      "note": "这是该工具的输出示例，你的结果会显示在这里。"
+    },
+    "before": "处理前",
+    "beforeAlt": "发送给此工具的图片",
+    "after": "处理后",
+    "unchanged": "模型返回的图片未发生变化",
+    "source": "原图",
+    "result": "结果",
+    "transcription": "输出转写文本",
+    "noAudioFile": "暂无可下载的音频文件。",
+    "noImage": "无图片",
+    "expandAria": {
+      "before": "展开处理前的图片",
+      "after": "展开处理后的图片",
+      "source": "展开原图",
+      "result": "展开结果图片"
+    },
+    "showcase": {
+      "image-enhancer": "借助先进的超分辨率神经网络模型，提升分辨率、还原细微细节、增强清晰度。",
+      "image-to-image": "通过精准的参考图和创意提示词，修改细节，打磨你的生成作品。",
+      "text-to-image": "只需一段描述文字，即可直接生成写实图像、艺术作品和视觉概念设计。",
+      "image-unblur": "消除抖动和运动模糊，让边缘、五官和细腻纹理清晰呈现。",
+      "headshots": "将普通人像照片转为影棚级职业形象照，支持商务与创意光效。",
+      "image-to-anime": "把人像、风景和场景重新演绎为迷人的日式赛璐璐动画风格。",
+      "image-to-cartoon": "将照片变成表情生动、个性十足的 3D 动画角色。",
+      "image-to-text": "深入分析视觉场景，识别 OCR 文字，并生成完整的语义描述。",
+      "background-removal": "像素级边缘检测，瞬间抠出主体，并输出透明 Alpha 背景。",
+      "text-to-speech": "生成自然逼真的语音，语调抑扬自如，并提供多种录音棚音色。",
+      "text-to-music": "根据情绪和风格提示词，创作完整的纯音乐、主题旋律和节奏鼓点。",
+      "voice-to-text": "将语音备忘、访谈和语音录音转写为干净、标点准确的文字稿。",
+      "default": "创作、编辑和转换高保真的生成式视觉媒体。"
+    }
+  },
+  "storage": {
+    "evicted_one": "存储空间已满，已删除 {{count}} 条较早的结果以腾出空间。",
+    "evicted_other": "存储空间已满，已删除 {{count}} 条较早的结果以腾出空间。",
+    "unavailable": "此浏览器无法保存历史记录（可能是无痕窗口，或存储被禁用），刷新后结果将不会保留。",
+    "full": "此浏览器存储空间已满，新结果无法保存。",
+    "notSaved": "该结果无法保存到此设备，刷新后将不会保留。"
+  },
+  "header": {
+    "lockedWhileGenerating": "当前生成完成后可用",
+    "imageStudio": "图像 Studio",
+    "audioStudio": "音频 Studio",
+    "topUp": "充值积分",
+    "topUpAria": "充值积分，当前余额 {{credits}}",
+    "back": "返回 HeyOpen",
+    "upgradeForCredits": "升级获取更多积分",
+    "upgradeForCreditsAria": "升级获取更多积分，当前余额 {{credits}}"
+  },
+  "drawer": {
+    "title": "参数与设置"
+  },
+  "workspace": {
+    "fixedInstruction": "{{tool}} 使用固定指令，只需添加图片并点击生成。",
+    "promptPlaceholder": "描述你的创意...",
+    "uploadedAlt": "已上传",
+    "inputAttached": "已添加输入图片",
+    "add": "添加",
+    "generating": "生成中...",
+    "dismiss": "关闭",
+    "plan": {
+      "current": "你当前使用的是 {{plan}} 方案。",
+      "top": "你可使用所有模型，享有最高生成额度和私密生成。",
+      "upsell": "升级即可使用所有模型、获得更多额度、私密生成等更多权益！",
+      "upgrade": "升级方案"
+    }
+  },
+  "sidebar": {
+    "generate": "生成",
+    "heroAlt": "工具预览",
+    "enhancerSubtitle": "提升图片分辨率",
+    "image": {
+      "label": "图片",
+      "uploadedAlt": "已上传的目标图片",
+      "change": "更换图片",
+      "removeAria": "移除图片",
+      "upload": "上传图片或拖放至此",
+      "formats": "JPG、JPEG、PNG 和 WEBP · 最大 {{mb}}MB"
+    },
+    "remove": "移除",
+    "headshots": {
+      "label": "人脸照片（需 4 张）",
+      "hint": "光线清晰",
+      "photoAlt": "照片 {{n}}",
+      "removeAria": "移除照片 {{n}}",
+      "slot": "位置 {{n}}"
+    },
+    "prompt": {
+      "transformLabel": "转换提示词",
+      "transformPlaceholder": "描述你想要的修改效果...",
+      "speakLabel": "朗读文本",
+      "label": "提示词",
+      "speakPlaceholder": "输入想让 AI 语音朗读的文字...",
+      "musicPlaceholder": "描述音乐风格、节奏、乐器和情绪...",
+      "imagePlaceholder": "例如：一只坐在墙上的猫，电影感动态光效..."
+    },
+    "audio": {
+      "inputLabel": "音频输入",
+      "options": "选项",
+      "record": "录制",
+      "upload": "上传",
+      "recording": "录制中：{{time}}（点击停止）",
+      "startRecording": "点击开始录制",
+      "recordHint": "已开启降噪和自动标点",
+      "uploadPrompt": "上传音频或拖放至此",
+      "formats": "MP3、WAV、M4A 和 OGG · 最大 30MB",
+      "recordingOptions": "录音选项",
+      "noiseSuppression": "降噪",
+      "autoPunctuation": "自动标点与大小写"
+    },
+    "model": {
+      "label": "选择模型",
+      "auto": "Auto — 跟随画质设置"
+    },
+    "shape": {
+      "label": "形状"
+    },
+    "quality": {
+      "label": "画质",
+      "standard": "标准",
+      "hdNote": "高清将使用更大的模型以 4K 渲染，速度更慢，文件也大得多。",
+      "hdUnavailable": "此模型仅支持标准画质渲染，请选择 Auto 或带“· 4K”的模型以使用高清。"
+    },
+    "parameters": {
+      "title": "参数",
+      "faceEnhance": "面部增强",
+      "faceEnhanceHint": "修复面部特征和眼睛",
+      "negativePrompt": "负面提示词",
+      "negativePlaceholder": "模糊、变形、结构错误、低质量……",
+      "negativeHint": "将作为需避免的内容添加到指令中。模型仅将其视为参考，不保证一定生效。"
+    },
+    "duration": "时长",
+    "speechSpeed": "语速",
+    "voice": {
+      "label": "AI 语音",
+      "rachel": "Rachel（温暖自然）",
+      "adam": "Adam（低沉权威）",
+      "emily": "Emily（富有表现力且平静）",
+      "sam": "Sam（活力商业风）"
+    },
+    "genre": {
+      "label": "风格 / 氛围",
+      "synthwave": "80 年代复古合成器波",
+      "lofi": "舒缓 Lo-Fi 嘻哈",
+      "cinematic": "史诗管弦电影配乐",
+      "acoustic": "原声独立民谣",
+      "ambient": "平静氛围冥想"
+    },
+    "language": {
+      "label": "音频语言",
+      "auto": "自动检测",
+      "en": "英语",
+      "es": "西班牙语",
+      "fr": "法语",
+      "de": "德语",
+      "ja": "日语"
+    },
+    "notWired": "此工具尚未连接模型。"
+  },
+  "voice": {
+    "whisperReady": "Whisper 已就绪",
+    "noMicrophone": "未检测到可用麦克风，此片段没有音频。",
+    "reRecord": "重新录制",
+    "discard": "放弃音频",
+    "transcribing": "正在转写音频...",
+    "transcribe": "转写音频",
+    "paused": "录音已暂停",
+    "live": "正在录音",
+    "liveHint": "请对着麦克风清晰说话 · 已开启降噪",
+    "resume": "继续",
+    "stopSave": "停止并保存音频",
+    "idle": {
+      "title": "录制语音或上传音频",
+      "body": "借助 AI 转写语音备忘、访谈或会议，自动添加标点并识别说话人。"
+    },
+    "record": "录制音频",
+    "upload": "上传音频",
+    "options": "录音选项",
+    "optionsTitle": "麦克风与转写选项",
+    "device": {
+      "label": "音频输入设备",
+      "default": "系统默认麦克风",
+      "builtIn": "内置麦克风 (CoreAudio)",
+      "external": "USB 耳机 / 外接麦克风"
+    },
+    "language": {
+      "label": "口语语言",
+      "auto": "自动检测（100+ 种语言）",
+      "english": "英语（美式 / 英式）",
+      "spanish": "西班牙语 (Español)",
+      "french": "法语 (Français)",
+      "german": "德语 (Deutsch)",
+      "japanese": "日语 (日本語)",
+      "mandarin": "普通话 (中文)",
+      "hindi": "印地语 (हिन्दी)"
+    },
+    "toggles": {
+      "noise": "降噪",
+      "punctuation": "自动标点",
+      "speakers": "识别说话人"
+    }
+  },
+  "audioPlayer": {
+    "unavailable": "此片段没有可播放的音频。",
+    "pause": "暂停",
+    "noAudio": "无音频",
+    "cantPlay": "无法播放",
+    "play": "播放",
+    "undecodable": "此音频无法解码。"
+  },
+  "time": {
+    "today": "今天",
+    "yesterday": "昨天",
+    "todayAt": "今天 · {{time}}",
+    "yesterdayAt": "昨天 · {{time}}"
+  },
+  "history": {
+    "recent": "最近",
+    "count_one": "{{count}} 次生成",
+    "count_other": "{{count}} 次生成",
+    "copyPrompt": "复制提示词",
+    "feedback": {
+      "question": "这次生成效果如何？",
+      "good": "生成效果好",
+      "poor": "生成效果差"
+    },
+    "expandSource": "展开原图",
+    "expandImage": "展开图片",
+    "transcription": "输出转写",
+    "inputs": "输入（{{n}}）：",
+    "refAlt": "参考图 {{n}}",
+    "inputRef": "输入参考：",
+    "referenceAlt": "参考图",
+    "copyResult": "复制结果",
+    "loadingMore": "正在加载更多结果…",
+    "showAll": "显示全部历史（{{n}}）",
+    "showLess": "收起",
+    "backToTop": "回到顶部"
+  },
+  "delete": {
+    "titleAudio": "删除此音频？",
+    "titleResult": "删除此结果？",
+    "titleImage": "删除此图片？",
+    "message": "此结果将从本设备的 Studio 历史记录中永久删除，且无法撤销。",
+    "confirm": "确认删除"
+  },
+  "generation": {
+    "progress": {
+      "working": "{{tool}} 正在处理你的请求。",
+      "processing": "正在处理你的请求。",
+      "elapsed": "已用时 {{time}}"
+    },
+    "errors": {
+      "unreadableImage": "无法读取该图片，请重新上传。",
+      "needsImage": "{{tool}} 需要一张原图，请先上传。",
+      "needsPrompt": "{{tool}} 需要提示词，请描述你想要的内容。",
+      "needsRecording": "{{tool}} 需要一段录音，请先上传或录制。",
+      "noText": "模型未返回文本，请重试。",
+      "noAudio": "模型未返回音频，请重试。",
+      "noImage": "模型未返回图片，请重试。",
+      "notConnected": "{{tool}} 尚未接入。设置可正常使用，但服务上线前无法生成内容。",
+      "notConnectedThisTool": "此工具尚未接入。设置可正常使用，但服务上线前无法生成内容。",
+      "startFailed": "无法开始生成，请重试。"
+    },
+    "status": {
+      "starting": "正在启动…",
+      "generating": "正在生成…"
+    }
+  },
+  "results": {
+    "download": {
+      "transcript": "下载转写文本",
+      "result": "下载结果",
+      "failed": "无法下载此文件，请重试。"
+    },
+    "copy": {
+      "text": "复制文本",
+      "image": "复制图片",
+      "failed": "无法复制，请重试。"
+    },
+    "delete": {
+      "aria": "删除结果",
+      "title": "删除此结果"
+    }
+  },
+  "planNotice": {
+    "upgradeMessage": "Pro 及以上套餐包含 Studio 工具。升级后即可生成。"
+  },
+  "gate": {
+    "backTo": "返回 {{appName}}",
+    "checking": "正在检查你的套餐",
+    "signedOut": {
+      "title": "登录后使用 Studio",
+      "body": "图像和音频工具包含在 Pro、Pro+ 或 Enterprise 中。登录以查看你的套餐。",
+      "signIn": "登录"
+    },
+    "goTo": "前往 {{appName}}",
+    "seePlans": "查看套餐",
+    "error": {
+      "title": "无法检查你的套餐",
+      "body": "暂时无法获取你的订阅信息，为避免账号权限出错，Studio 已暂时关闭。请稍后重试。",
+      "tryAgain": "重试"
+    },
+    "unpaid": {
+      "title": "Studio 为付费功能",
+      "bodyFree": "Pro、Pro+ 或 Enterprise 套餐可使用图像和音频工具。你当前使用的是免费套餐。",
+      "bodyPlan": "Pro、Pro+ 或 Enterprise 套餐可使用图像和音频工具。你当前使用的是 {{plan}} 套餐。",
+      "upgrade": "升级套餐"
+    }
+  },
+  "catalogue": {
+    "text-to-image": {
+      "title": "文生图",
+      "subtitle": "根据文字提示生成视觉图像",
+      "panel": {
+        "subtitle": "根据文字提示生成图片"
+      },
+      "menu": {
+        "subtitle": "根据提示词生成图像"
+      }
+    },
+    "image-to-image": {
+      "title": "图生图",
+      "subtitle": "将现有图片转换为新风格",
+      "panel": {
+        "subtitle": "根据参考图片生成新图片"
+      },
+      "menu": {
+        "subtitle": "转换现有图片"
+      }
+    },
+    "image-enhancer": {
+      "title": "图片放大",
+      "shortTitle": "放大",
+      "subtitle": "提升图片分辨率和清晰度",
+      "panel": {
+        "title": "图片增强",
+        "subtitle": "提升分辨率，增强细节和清晰度"
+      },
+      "menu": {
+        "title": "图片增强",
+        "subtitle": "提升分辨率和清晰度"
+      }
+    },
+    "image-unblur": {
+      "title": "图片去模糊",
+      "shortTitle": "去模糊",
+      "subtitle": "消除运动模糊，锐化细节",
+      "panel": {
+        "subtitle": "锐化运动模糊的细节，还原清晰画面"
+      },
+      "menu": {
+        "subtitle": "锐化运动模糊的细节"
+      }
+    },
+    "image-to-anime": {
+      "title": "图转动漫",
+      "shortTitle": "动漫",
+      "subtitle": "将照片转换为动漫插画风格",
+      "menu": {
+        "subtitle": "将照片转换为动漫风格"
+      }
+    },
+    "image-to-cartoon": {
+      "title": "图转卡通",
+      "shortTitle": "卡通",
+      "subtitle": "将人像变成 3D 卡通角色",
+      "panel": {
+        "subtitle": "将人像变成 3D 动画卡通角色"
+      },
+      "menu": {
+        "subtitle": "将人像变成 3D 卡通"
+      }
+    },
+    "image-to-text": {
+      "title": "图转文",
+      "subtitle": "分析图片并提取内容描述",
+      "panel": {
+        "subtitle": "分析、转录并提取图片中的描述"
+      },
+      "menu": {
+        "subtitle": "分析并提取描述"
+      }
+    },
+    "headshots": {
+      "title": "形象照",
+      "subtitle": "影棚级专业人像照片",
+      "panel": {
+        "subtitle": "生成影棚级专业人像照片"
+      },
+      "menu": {
+        "subtitle": "影棚级人像照片"
+      }
+    },
+    "background-removal": {
+      "title": "背景移除",
+      "shortTitle": "移除背景",
+      "subtitle": "一键抠出主体，快速去除背景",
+      "panel": {
+        "subtitle": "一键抠出主体并移除背景"
+      },
+      "menu": {
+        "subtitle": "一键抠出主体"
+      }
+    },
+    "text-to-speech": {
+      "title": "文字转语音",
+      "subtitle": "自然流畅的 AI 语音合成",
+      "panel": {
+        "subtitle": "将文字转换为自然的真人语音"
+      }
+    },
+    "text-to-music": {
+      "title": "文生音乐",
+      "subtitle": "根据文字提示创作原创歌曲",
+      "panel": {
+        "subtitle": "根据提示词创作原创歌曲和配乐"
+      },
+      "menu": {
+        "subtitle": "根据提示词创作歌曲"
+      }
+    },
+    "voice-to-text": {
+      "title": "语音转文字",
+      "subtitle": "将语音音频精准转录为文字",
+      "panel": {
+        "subtitle": "将语音音频精准转录为文字"
+      },
+      "menu": {
+        "subtitle": "将语音转录为文字"
+      }
+    }
+  },
+  "ratios": {
+    "square": "方形",
+    "portrait": "竖版",
+    "landscape": "横版",
+    "story": "快拍",
+    "widescreen": "宽屏"
+  }
+}

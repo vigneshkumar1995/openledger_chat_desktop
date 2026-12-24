@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:; media-src data: blob:; font-src data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+</head>
+<body>
+<script>
+(function () {
+  if (self.origin !== "null" || window.parent === window) return;
+  addEventListener("message", function onMessage(event) {
+    var data = event.data;
+    if (event.source !== window.parent || !data || data.type !== "heyopen-html-preview" || typeof data.html !== "string") return;
+    removeEventListener("message", onMessage);
+    document.open();
+    document.write(data.html);
+    document.close();
+  });
+  window.parent.postMessage({ type: "heyopen-html-preview-ready" }, "*");
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,246 @@
+{
+  "discover": {
+    "categories": {
+      "all": "すべて",
+      "development": "開発",
+      "research": "リサーチ",
+      "finance": "金融",
+      "trading": "トレード",
+      "crypto": "暗号資産",
+      "education": "教育",
+      "healthcare": "ヘルスケア",
+      "marketing": "マーケティング",
+      "legal": "法務",
+      "productivity": "生産性",
+      "design": "デザイン",
+      "automation": "自動化",
+      "productDesign": "プロダクトデザイン",
+      "coding": "コーディング",
+      "posts": "{{posts}}件の投稿"
+    },
+    "popular": {
+      "deepseek": "DeepSeek V3のパフォーマンス分析",
+      "cryptoDashboard": "自動更新の暗号資産ダッシュボード",
+      "tailwindPrompts": "Tailwind CSSコンポーネント向けのおすすめプロンプト",
+      "claudeVsGpt": "コーディングで比較：Claude 3.5 Sonnet vs GPT-4o"
+    },
+    "trending": {
+      "contentResearch": "AIでコンテンツリサーチの全工程を自動化しました",
+      "financeAssistant": "マルチエージェントで作る個人向け家計アシスタント",
+      "saas": "Next.jsとSupabaseでSaaSを構築し拡大した方法",
+      "productivity": "週20時間以上を節約できたAI活用の生産性システム"
+    },
+    "agents": {
+      "codeArchitect": {
+        "name": "コードアーキテクト",
+        "desc": "コードをレビューし、リファクタリングして品質を高めます。"
+      },
+      "researchAssistant": {
+        "name": "リサーチアシスタント",
+        "desc": "情報を読み取り、分析し、要約します。"
+      },
+      "startupAdvisor": {
+        "name": "スタートアップアドバイザー",
+        "desc": "スタートアップの戦略と成長をサポートします。"
+      },
+      "uxReviewer": {
+        "name": "UXレビュアー",
+        "desc": "UI/UXをレビューし、使いやすさを改善します。"
+      },
+      "launch": "起動"
+    },
+    "workflows": {
+      "marketResearch": "市場調査パイプライン",
+      "prd": "アイデアからPRDを生成",
+      "landingPage": "ランディングページビルダー",
+      "competitor": "競合分析",
+      "byAuthor": "作成者: @{{author}}",
+      "clone": "複製"
+    },
+    "recent": {
+      "rag": "マルチベクトル検索対応の高度なRAGシステム",
+      "hoursAgo": "{{hours}}時間前",
+      "sql": "解説付きのLLMベースSQLジェネレーター",
+      "scraper": "Webサイトを収集して要約するAIエージェント",
+      "notion": "AIでNotionを5分でWebサイトに"
+    },
+    "viewAll": "すべて表示",
+    "title": "発見",
+    "subtitle": "{{appName}}コミュニティが共有する会話、エージェント、プロンプト、ワークフローを探索できます。",
+    "searchPlaceholder": "会話、エージェント、プロンプトを検索...",
+    "sections": {
+      "popular": "いま人気",
+      "trendingConversations": "話題の会話",
+      "featuredAgents": "注目のエージェント",
+      "promptCollections": "プロンプトコレクション",
+      "communityWorkflows": "コミュニティのワークフロー",
+      "featuredCreators": "注目のクリエイター",
+      "recentlyPublished": "最近公開された作品",
+      "trendingCategories": "トレンドのカテゴリー"
+    },
+    "creators": {
+      "followers": "フォロワー{{followers}}人",
+      "follow": "フォロー"
+    }
+  },
+  "feed": {
+    "page": {
+      "title": "コミュニティフィード",
+      "subtitle": "{{appName}}コミュニティの優れた作品をご覧ください。"
+    },
+    "card": {
+      "video": "動画",
+      "image": "画像",
+      "imageUnavailable": "画像を表示できません",
+      "videoUnavailable": "動画を再生できません",
+      "imageAlt": "生成された画像"
+    },
+    "loading": "フィードを読み込み中…",
+    "error": {
+      "title": "フィードを読み込めませんでした",
+      "detail": "公開された作品の取得中に問題が発生しました。しばらくしてからもう一度お試しください。"
+    },
+    "loadingMore": "さらに読み込み中…",
+    "loadMoreError": "作品をこれ以上読み込めませんでした。もう一度お試しください。",
+    "tryAgain": "再試行",
+    "caughtUp": "すべて確認済みです。",
+    "actions": {
+      "signInToDownload": "メディアをダウンロードするにはログインしてください。",
+      "downloadFailed": "ダウンロードに失敗しました",
+      "saved": "保存しました",
+      "linkCopied": "リンクをコピーしました",
+      "copyLink": "リンクをコピー",
+      "viewFullSize": "原寸大で表示"
+    },
+    "video": {
+      "mute": "動画をミュート",
+      "unmute": "動画のミュートを解除",
+      "exitFullscreen": "全画面表示を終了",
+      "seek": "シーク"
+    }
+  },
+  "share": {
+    "chat": {
+      "tryApp": "{{appName}}を試す",
+      "imageAlt": "生成された画像",
+      "footer": "{{appName}}から共有されました — プライベートなマルチモデルAIチャットです。"
+    },
+    "notFound": {
+      "title": "リンクが見つかりません",
+      "body": "この共有された会話は存在しないか、利用できなくなりました。"
+    },
+    "video": {
+      "unavailable": "この動画は共有リンクでは利用できません。",
+      "loading": "動画を読み込み中"
+    },
+    "agentic": {
+      "metaTitle": "共有チャット · {{appName}}"
+    },
+    "errors": {
+      "readFailed": "このファイルを読み込めませんでした（{{status}}）。",
+      "unsupportedType": "{{type}}はコミュニティフィードに共有できません。",
+      "unsupportedUnknown": "この形式のファイルはコミュニティフィードに共有できません。",
+      "signIn": "コミュニティに共有するにはログインしてください。",
+      "tooLarge": "ファイルが大きすぎて共有できません。",
+      "generic": "コミュニティに共有できませんでした。"
+    }
+  },
+  "home": {
+    "feed": {
+      "title": "コミュニティフィード",
+      "viewAll": "フィードをすべて見る"
+    },
+    "suggestions": {
+      "weather": {
+        "label": "天気",
+        "prompt": "今日の天気はどうですか？"
+      },
+      "code": {
+        "label": "コード",
+        "prompt": "次のような関数を書くのを手伝ってください："
+      },
+      "write": {
+        "label": "文章作成",
+        "prompt": "次の文章を書くのを手伝ってください："
+      },
+      "analyze": {
+        "label": "分析",
+        "prompt": "次のデータを分析してください："
+      },
+      "brainstorm": {
+        "label": "アイデア出し",
+        "prompt": "次のテーマについてアイデアを出してください："
+      }
+    },
+    "hero": {
+      "subtitle": "アカウント不要で始められる、プライベートなマルチモデルAI体験。",
+      "tabs": {
+        "agents": "エージェント",
+        "studio": "スタジオ"
+      },
+      "openInChat": "チャットで開く",
+      "placeholder": "メッセージを送信…",
+      "send": {
+        "aria": "メッセージを送信"
+      },
+      "voiceInput": "音声入力を使う"
+    },
+    "pinned": {
+      "title": "ピン留めしたエージェント",
+      "byAuthor": "作成者：{{author}}",
+      "loading": "ピン留めしたエージェントを読み込み中…"
+    },
+    "quickActions": {
+      "title": "クイックアクション",
+      "newChat": {
+        "title": "新しいチャット",
+        "desc": "100以上のAIモデルをひとつの場所で。",
+        "badge": "クイックチャット"
+      },
+      "launchAgent": {
+        "title": "エージェントを起動",
+        "desc": "エージェントを探すか、自分で作成できます。",
+        "badge": "エージェントマーケット"
+      },
+      "generateImage": {
+        "title": "画像を生成",
+        "desc": "AIでアイデアをビジュアルに。",
+        "badge": "画像生成"
+      },
+      "voiceChat": {
+        "title": "音声チャット",
+        "desc": "自然なリアルタイム会話ができます。",
+        "comingSoon": "近日公開",
+        "comingSoonTitle": "音声チャットは近日公開です。",
+        "realtime": "リアルタイム音声",
+        "signIn": "音声チャットを使うにはログインしてください"
+      }
+    },
+    "glance": {
+      "title": "今日のまとめ",
+      "mostUsedModel": "最も使ったモデル",
+      "costSaved": "節約額",
+      "avgLatency": "平均レイテンシ",
+      "tokens": "トークン"
+    },
+    "tools": {
+      "categories": {
+        "popular": "人気",
+        "image": "画像スタジオ",
+        "audio": "オーディオスタジオ"
+      }
+    },
+    "trending": {
+      "title": "トレンドモデル"
+    }
+  },
+  "time": {
+    "justNow": "たった今",
+    "minutesAgo_one": "{{count}}分前",
+    "minutesAgo_other": "{{count}}分前",
+    "hoursAgo_one": "{{count}}時間前",
+    "hoursAgo_other": "{{count}}時間前",
+    "daysAgo_one": "{{count}}日前",
+    "daysAgo_other": "{{count}}日前"
+  }
+}

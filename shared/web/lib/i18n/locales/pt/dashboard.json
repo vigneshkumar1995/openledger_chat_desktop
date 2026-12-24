@@ -1,0 +1,511 @@
+{
+  "credits": {
+    "label": {
+      "extra": "{{credits}} créditos extras",
+      "usd": "{{amount}} créditos"
+    },
+    "empty": {
+      "title": "Compre créditos extras",
+      "body": "Abra Comprar mais no app {{appName}} para escolher um pacote e confirmar — você virá para cá para finalizar o pagamento."
+    },
+    "backToChat": "Voltar ao chat",
+    "homeAria": "Início do {{appName}}",
+    "finish": "Finalize a compra de créditos",
+    "signIn": "Entre para continuar",
+    "continueToPayment": "Continuar para o pagamento"
+  },
+  "deploy": {
+    "title": "Deploy",
+    "description": "Faça o deploy dos seus agentes em ambientes de produção."
+  },
+  "comingSoon": "Em breve",
+  "modelFactory": {
+    "title": "Model Factory",
+    "description": "Personalize e treine seus próprios modelos de IA."
+  },
+  "propose": {
+    "title": "Propor modelo",
+    "description": "Envie um novo modelo para ser listado na rede OpenLedger."
+  },
+  "activity": {
+    "aria": "Atividade recente de queimas",
+    "title": "Por trás de cada queima.",
+    "live": "Ao vivo",
+    "filterLabel": "Filtrar origem da queima",
+    "allSources": "Todas as origens",
+    "export": "Exportar ↓",
+    "columns": {
+      "activity": "ATIVIDADE",
+      "source": "ORIGEM",
+      "amount": "VALOR QUEIMADO",
+      "status": "STATUS",
+      "when": "QUANDO",
+      "details": "Detalhes"
+    },
+    "row": {
+      "kind": "Queima de $OPEN",
+      "usage": "${{amount}} em uso",
+      "detailsAria": "Ver transação de queima {{id}}"
+    },
+    "footer": "Queimas on-chain · {{shown}} de {{total}} · atualizando ao vivo",
+    "showLess": "Mostrar menos ↑",
+    "viewAll": "Ver toda a atividade ↓"
+  },
+  "event": {
+    "settling": "Liquidando…",
+    "confirmed": "Confirmada",
+    "burning": "Queimando…",
+    "title": "Por trás desta queima.",
+    "intro": "Uma queima de $OPEN registrada on-chain. Siga o hash até o explorador de blocos para conferir por conta própria.",
+    "amountBurned": "Valor queimado",
+    "value": "Valor",
+    "plan": "Plano",
+    "source": "Origem",
+    "status": "Status",
+    "transaction": "Transação",
+    "viewOnExplorer": "Ver no explorador ↗",
+    "closeDetails": "Fechar detalhes"
+  },
+  "analytics": {
+    "chart": {
+      "names": {
+        "bought": "comprados",
+        "spending": "gastos",
+        "wallets": "carteiras",
+        "rewards": "recompensas"
+      },
+      "cumulativeUnit": "{{unit}} acumulados",
+      "dailyUnit": "{{unit}} por dia",
+      "observations": "{{n}} observações diárias",
+      "groupAriaCumulative": "{{name}}: {{unit}} acumulados, de {{from}} a {{to}}",
+      "groupAriaDaily": "{{name}}: {{unit}} por dia, de {{from}} a {{to}}",
+      "pointAriaCumulative": "{{date}}: {{amount}} {{unit}} acumulados",
+      "pointAria": "{{date}}: {{amount}} {{unit}}",
+      "axisCaption": "Data · UTC",
+      "readout": {
+        "cumulativePinned": "Acumulado · valor do dia: {{amount}}",
+        "cumulative": "Período até agora · Passe o mouse ou toque para ver",
+        "dailyPinned": "Total do dia · UTC",
+        "daily": "Total diário · Passe o mouse ou toque para ver"
+      }
+    },
+    "unit": {
+      "wallets": "carteiras"
+    },
+    "sampleData": "DADOS DE EXEMPLO",
+    "periodAria": "Período do gráfico de {{name}}",
+    "daysShort": "{{n}}D",
+    "modeAria": "Tipo do gráfico de {{name}}",
+    "mode": {
+      "daily": "Diário",
+      "cumulative": "Acumulado"
+    },
+    "howCalculated": "Como isso é calculado",
+    "columns": {
+      "bought": "OPEN comprados",
+      "usd": "Recompra em USD",
+      "staked": "OPEN em staking",
+      "wallets": "Carteiras ativas",
+      "rewards": "Recompensas em OPEN",
+      "date": "Data"
+    },
+    "table": {
+      "view": "Ver dados diários exatos",
+      "days": "{{n}} dias · UTC",
+      "captionStaking": "Dados de exemplo de staking. {{period}}.",
+      "captionBuyback": "Dados de exemplo de recompra. {{period}}."
+    },
+    "footnote": "Dados ilustrativos · Todos os pontos dos gráficos, totais e detalhamentos são calculados a partir dos mesmos registros datados. Sem conexão com dados on-chain.",
+    "snapshot": "Retrato · 2 de nov de 2026",
+    "periodLabel": "{{from}} – {{to}} de 2026 · UTC"
+  },
+  "chart": {
+    "burnAria": "Volume de OPEN queimados, {{period}}",
+    "pointAria": "{{label}}: {{amount}} OPEN queimados",
+    "pointFallback": "Ponto {{n}}",
+    "pointTitle": "{{amount}} OPEN · {{label}}",
+    "pointFallbackLower": "ponto {{n}}"
+  },
+  "burn": {
+    "periods": {
+      "1W": "1S",
+      "1M": "1M",
+      "3M": "3M",
+      "1Y": "1A"
+    },
+    "sectionLabel": "<b>02</b> O OUTRO LADO DA EQUAÇÃO",
+    "title": "Um pouco menos de oferta.<br/><em>Muito mais transparência.</em>",
+    "subtitle": "Acompanhe a recompra e queima do $OPEN, junto dos seus tokens.",
+    "trackerLive": "Monitor de queima · ao vivo",
+    "totalBurned": "Total de $OPEN queimados",
+    "allTime": "OPEN · DESDE O INÍCIO",
+    "supplyLabel": "De 1B de oferta fixa · 0% de inflação",
+    "last24": "Últimas 24 horas",
+    "followActivity": "Acompanhe a atividade",
+    "volume": "Volume de queima",
+    "periodAria": "Período do gráfico de queima",
+    "noQuarterTitle": "Ainda não há intervalo trimestral no serviço de queima.",
+    "openBurned": "OPEN queimados",
+    "daysOfActivity": "{{days}} dias de atividade",
+    "noQuarter": "O serviço de queima ainda não oferece intervalo trimestral. Escolha 1S, 1M ou 1A.",
+    "waiting": "Aguardando o histórico de queima…",
+    "transactions": "<n>{{amount}}</n> <b>transações de queima</b>",
+    "readout": "{{label}}: {{amount}} OPEN",
+    "avgPerDay": "Méd. <b><avg/></b> / dia",
+    "explanation": "<strong>Use IA. Impulsione o ecossistema.</strong> As taxas do protocolo compram $OPEN no mercado aberto. Os provedores são recompensados primeiro, e o excedente é queimado para sempre.",
+    "howItWorks": "Como funciona ↗"
+  },
+  "buyback": {
+    "eyebrow": "ATIVIDADE DE RECOMPRA",
+    "title": "Cada recompra. <em>Em números.</em>",
+    "bought": {
+      "title": "Total de $OPEN recomprados",
+      "subtitle": "Comprados nos {{n}} dias selecionados",
+      "allTime": "Total recomprado desde o início",
+      "peak": "Pico de compra diária",
+      "explainDaily": "Cada barra mostra o volume de tokens neste conjunto de dados de exemplo.",
+      "explainCumulative": "As compras acumuladas reiniciam no começo do período selecionado.",
+      "explainAllTime": "O total desde o início inclui compras anteriores a esta janela."
+    },
+    "usd": {
+      "title": "Valor das recompras",
+      "subtitle": "Gasto em compras nos {{n}} dias selecionados",
+      "average": "Gasto médio / dia",
+      "latest": "Último gasto diário",
+      "explainCumulative": "Soma acumulada do gasto diário em USD, a partir do primeiro dia do período selecionado.",
+      "explainDaily": "Cada ponto representa o valor em USD gasto naquela data.",
+      "explainAggregate": "Gasto agregado; nenhum preço de token é exibido."
+    }
+  },
+  "supply": {
+    "title": "Oferta restante de tokens",
+    "subtitle": "Conciliação da oferta · posição em 2 de nov. de 2026",
+    "allTime": "DESDE O INÍCIO",
+    "remains": "{{pct}}% da oferta inicial restante",
+    "trackAria": "{{remaining}}% restante, {{burned}}% queimado",
+    "legend": {
+      "remaining": "Restante · 987.51M",
+      "burned": "Queimado · 12.49M"
+    },
+    "explain": "Os segmentos usam a mesma escala de 1B de tokens. A oferta restante inclui tokens em staking e na tesouraria.",
+    "ledger": {
+      "initial": "Oferta fixa inicial",
+      "burned": "− Queimado permanentemente",
+      "remaining": "= Oferta restante"
+    },
+    "reconcile": {
+      "label": "Conciliação das recompras",
+      "value": "13.32M recomprados = 12.49M queimados + 0.83M aguardando queima"
+    }
+  },
+  "claim": {
+    "empty": {
+      "title": "Nada para resgatar ainda.",
+      "cooling": "Uma posição ainda está em espera. O resgate abre assim que o período de espera terminar.",
+      "withdrawFirst": "Saque uma posição primeiro — ela fica disponível para resgate quando o período de espera terminar."
+    },
+    "title": "Seu $OPEN está pronto.",
+    "intro": "Resgate esta posição para sua carteira, junto com os juros rendidos.",
+    "principal": "Principal",
+    "worthAtWithdrawal": "Valor no saque",
+    "position": "Posição",
+    "confirm": "Resgatar para a carteira"
+  },
+  "gotIt": "Entendi",
+  "stake": {
+    "confirming": "Confirmando…",
+    "errors": {
+      "enterAmount": "Digite um valor.",
+      "minimum": "O stake mínimo é {{amount}} OPEN.",
+      "overBalance": "Esse valor é maior que o seu saldo disponível.",
+      "overMax": "Esse valor excede o máximo que uma carteira pode stakear."
+    },
+    "title": "Stake de $OPEN",
+    "intro": "Faça stake de $OPEN para ganhar a taxa anual base de {{rate}} e desbloquear o HeyOpen Pro com {{amount}} em stake.",
+    "amount": {
+      "label": "Valor",
+      "available": "Disponível: <b>{{amount}}</b> OPEN",
+      "maxParen": "(Máx.)",
+      "sliderAria": "Controle deslizante do valor do stake",
+      "max": "Máx."
+    },
+    "facts": {
+      "stakedAfter": "Em stake depois",
+      "unlocked": "Desbloqueado",
+      "toGo": "Faltam {{amount}} OPEN"
+    },
+    "callout": "O stake faz seus $OPEN trabalharem para você. Mantenha {{amount}} $OPEN em stake para desbloquear o HeyOpen Pro — o mínimo é reajustado todo mês.",
+    "confirm": "Confirmar stake",
+    "busyNote": "Aprove na sua carteira e aguarde a transação ser concluída. Na primeira vez, são necessárias duas assinaturas: uma para aprovar o valor exato e outra para fazer o stake."
+  },
+  "estimate": {
+    "title": "Quanto você pode ganhar?",
+    "intro": "Veja uma estimativa das suas recompensas em $OPEN com rendimento anual de {{rate}}%.",
+    "amountLabel": "Valor para stake",
+    "result": "Recompensas estimadas em um ano",
+    "note": "Estimativa anual simples à taxa atual. Não inclui juros compostos, taxas nem mudanças no saldo em stake."
+  },
+  "help": {
+    "burn": {
+      "title": "Como funciona a queima.",
+      "usage": {
+        "title": "Uso da plataforma",
+        "body": "O uso de IA gera taxas da plataforma."
+      },
+      "buy": {
+        "title": "Compra de $OPEN",
+        "body": "As taxas de uso compram $OPEN no mercado aberto."
+      },
+      "burn": {
+        "title": "Queima de $OPEN",
+        "body": "Os tokens comprados são queimados e removidos para sempre da oferta. Acompanhe essa atividade neste painel."
+      }
+    },
+    "staking": {
+      "title": "Faça stake. Ganhe. Desbloqueie.",
+      "stake": {
+        "title": "Faça stake dos seus $OPEN",
+        "body": "Faça stake de $OPEN e ganhe a taxa anual base de {{rate}}%, paga em $OPEN."
+      },
+      "pro": {
+        "title": "Desbloqueie o HeyOpen Pro",
+        "body": "Mantenha {{amount}} $OPEN em stake e o HeyOpen Pro está incluso, sem custo. O mínimo acompanha um valor fixo em dólar, então é reajustado todo mês."
+      },
+      "withdraw": {
+        "title": "Retire e resgate",
+        "body": "Ao retirar uma posição, começa um período de espera de {{days}} dias. Quando terminar, resgate a posição e os juros para a sua carteira."
+      }
+    }
+  },
+  "overview": {
+    "eyebrow": "ANÁLISE DE STAKING",
+    "title": "Seus tokens. <em>Tudo sob controle.</em>",
+    "staked": {
+      "title": "Total de $OPEN em stake",
+      "subtitle": "Saldo em stake no último snapshot",
+      "chartAria": "{{pct}}% da oferta inicial de 1 bilhão de OPEN está em stake",
+      "ofInitial": "DA OFERTA INICIAL",
+      "staked": "Em stake",
+      "outside": "Fora do staking",
+      "initialSupply": "Oferta inicial",
+      "baseYield": "Rendimento anual base",
+      "explain": "Em stake ÷ oferta inicial. “Fora do staking” inclui todas as outras categorias da oferta, inclusive tokens queimados."
+    },
+    "wallets": {
+      "title": "Carteiras em staking ativo",
+      "unit": "CARTEIRAS",
+      "subtitle": "{{date}} · endereços com stake ativo",
+      "periodStart": "Início do período",
+      "netChange": "Variação líquida",
+      "explain": "Snapshots diários dos endereços em staking ativo; as contagens não são somadas entre os dias."
+    },
+    "rewards": {
+      "title": "Recompensas distribuídas",
+      "subtitle": "$OPEN pagos aos stakers no período selecionado",
+      "dailyAverage": "Média diária",
+      "highest": "Maior pagamento",
+      "peakDay": "Dia de pico",
+      "explainDaily": "As barras mostram os tokens pagos em cada dia. A soma é igual ao total do período acima.",
+      "explainCumulative": "Cada ponto soma os pagamentos desde o início do período selecionado. O último ponto é igual ao total do período.",
+      "explainTokens": "As recompensas são quantidades de tokens, não preços de tokens."
+    }
+  },
+  "flow": {
+    "eyebrow": "O ECOSSISTEMA OPEN",
+    "title": "Seu stake. <em>Utilidade real.</em>",
+    "intro": "Faça stake de $OPEN para ter rendimento e liberar o Pro. As taxas de uso da plataforma compram $OPEN no mercado e queimam.",
+    "baseRate": "taxa anual base",
+    "proFree": "O HeyOpen Pro é grátis com {{amount}} $OPEN em stake.",
+    "burnChip": "QUEIMA",
+    "burnTitle": "O uso compra e queima $OPEN",
+    "supplyBurned": "da oferta de {{n}} bi queimada",
+    "burnBody": "As taxas de uso compram $OPEN no mercado e o removem permanentemente da oferta.",
+    "trackBurn": "Acompanhe a queima"
+  },
+  "card": {
+    "stakeOpen": "Fazer stake de $OPEN",
+    "aria": "Stake de OPEN",
+    "pill": "O TOKEN QUE RENDE",
+    "availableBalance": "Saldo disponível",
+    "annualYieldCaps": "RENDIMENTO ANUAL",
+    "staked": "Em stake",
+    "interestEarned": "Juros ganhos",
+    "stake": "Stake",
+    "withdraw": {
+      "disabled": "Você não tem $OPEN em stake para sacar.",
+      "label": "Sacar"
+    },
+    "claim": {
+      "cooling": "Ainda em resfriamento. O resgate abre quando o período terminar.",
+      "nothing": "Não há nada para resgatar.",
+      "label": "Resgatar"
+    },
+    "annualYield": "Rendimento anual",
+    "paidInOpen": "Pago em $OPEN",
+    "noWallet": {
+      "body": "Conecte uma carteira para ver sua posição.<br/>Seu saldo e seu stake ficam na blockchain,<br/>não na sua conta.",
+      "checking": "Verificando se há carteira conectada…"
+    },
+    "connectWallet": "Conectar carteira",
+    "estimateRewards": "Estimar recompensas ↗",
+    "signedOut": {
+      "body": "Dê um propósito ao seu $OPEN.<br/>Faça stake e ganhe recompensas.<br/>O HeyOpen Pro é grátis com {{amount}} em stake."
+    },
+    "note": {
+      "ready": "{{amount}} OPEN terminou o resfriamento e está pronto para resgate.",
+      "unlocksIn": "{{amount}} OPEN será liberado em {{time}}.",
+      "cooldown": "O saque tem um período de resfriamento de {{days}} dias."
+    },
+    "foot": {
+      "proGrace": "HeyOpen Pro em período de carência",
+      "proUnlocked": "HeyOpen Pro desbloqueado",
+      "shortfall": "Faça stake de mais {{amount}} para o HeyOpen Pro",
+      "keepWorking": "Seus tokens continuam rendendo."
+    },
+    "howStakingWorks": "Como funciona o stake ↗",
+    "until": {
+      "moment": "instantes",
+      "daysHours": "{{days}}d {{hours}}h",
+      "hoursMinutes": "{{hours}}h {{minutes}}m",
+      "minutes": "{{minutes}}m"
+    },
+    "pro": {
+      "unlocked": "Desbloqueado",
+      "grace": "Em carência",
+      "locked": "Ainda não desbloqueado"
+    }
+  },
+  "hero": {
+    "eyebrow": "UM POUCO MAIS ABERTO.",
+    "title": "Ponha seus tokens<br/>para <em>render.</em>",
+    "body": "Ganhe com $OPEN. Acompanhe a queima.<br/>Sua participação em um ecossistema aberto.",
+    "note": "Seu $OPEN.<br/>Um ecossistema aberto.",
+    "exploreBurn": "Explorar a queima"
+  },
+  "modal": {
+    "closeAria": "Fechar janela"
+  },
+  "comingCard": {
+    "aria": "Recurso em breve",
+    "tag": "EM BREVE",
+    "title": "Algo novo<br/>está no horizonte.",
+    "body": "Um pouco de mistério. Vem mais por aí."
+  },
+  "projection": {
+    "heading": "RETORNO ESTIMADO",
+    "periodAria": "Período da projeção",
+    "horizonShort": "{{n}}A",
+    "rewardsOver_one": "de recompensas em {{count}} ano",
+    "rewardsOver_other": "de recompensas em {{count}} anos",
+    "new": "novo",
+    "vsCurrent": "vs. stake atual",
+    "currentStake": "Stake atual: {{amount}}",
+    "chartAria_one": "Recompensas projetadas em {{count}} ano",
+    "chartAria_other": "Recompensas projetadas em {{count}} anos",
+    "axis": {
+      "today": "Hoje",
+      "months": "{{n}} m",
+      "years": "{{n}} a"
+    },
+    "legend": {
+      "after": "Após esta mudança",
+      "yours": "Seu stake",
+      "current": "Stake atual"
+    },
+    "stats": {
+      "perDay": "Por dia",
+      "perMonth": "Por mês",
+      "rate": "Taxa",
+      "rateValue": "{{rate}}% base"
+    },
+    "nudge": {
+      "empty": "Digite um valor para ver como suas recompensas projetadas mudam.",
+      "added": {
+        "other": "Recompensas adicionais estimadas: <b>{{amount}} OPEN</b> em {{years}} anos.",
+        "one": "Recompensas adicionais estimadas: <b>{{amount}} OPEN</b> em {{years}} ano."
+      },
+      "reduced": {
+        "other": "Redução estimada das recompensas: <b>{{amount}} OPEN</b> em {{years}} anos.",
+        "one": "Redução estimada das recompensas: <b>{{amount}} OPEN</b> em {{years}} ano."
+      }
+    },
+    "note": "Estimativa com a taxa base de {{rate}}% e recompensas reinvestidas todo mês. Sem garantia."
+  },
+  "withdraw": {
+    "title": "Sacar $OPEN",
+    "intro": "Ao sacar, começa um período de espera de {{days}} dias. Nesse período, seus $OPEN não rendem juros e ficam disponíveis para resgate quando ele terminar.",
+    "whichPosition": "Qual posição?",
+    "position": "Posição",
+    "optionDetail": "Vale {{amount}} OPEN · iniciada em {{date}}",
+    "facts": {
+      "withdrawing": "Sacando",
+      "claimableIn": "Disponível em",
+      "days": "{{days}} dias"
+    },
+    "callout": {
+      "pro": "Isso vale para a posição inteira, não para um valor. Ficar abaixo de {{amount}} em stake também desativa o HeyOpen Pro.",
+      "whole": "Isso saca a posição inteira. Não é possível fazer saque parcial."
+    },
+    "confirm": "Iniciar período de espera"
+  },
+  "toast": {
+    "walletUnavailable": "A conexão de carteira não está disponível nesta versão.",
+    "staked": "{{amount}} OPEN em stake.",
+    "coolingStarted": "Período de espera iniciado. Resgate em {{days}} dias.",
+    "claimed": "{{amount}} OPEN resgatados para sua carteira.",
+    "exported": "Atividade de queima exportada."
+  },
+  "position": {
+    "sectionLabel": "<b>01</b> SEUS TOKENS, EM AÇÃO",
+    "status": {
+      "connectWallet": "Conecte uma carteira para ver sua posição",
+      "connect": "Conecte para ver sua posição"
+    },
+    "sectionAria": "Sua posição em OPEN e recurso em breve"
+  },
+  "bottomNote": {
+    "title": "Feito para ter utilidade. Sustentado por transparência.",
+    "body": "Faça stake e acompanhe a queima — tudo pela sua carteira.",
+    "cta": "Bora criar algo"
+  },
+  "footer": {
+    "tagline": "Inteligência do seu jeito.",
+    "dataNote": "Saldos e queimas são em tempo real. A análise de recompra usa dados de exemplo."
+  },
+  "breadcrumb": {
+    "studio": "AI Studio",
+    "page": "Painel do token"
+  },
+  "networkPill": "Ecossistema {{appName}}",
+  "ago": {
+    "seconds": "há {{n}}s",
+    "minutes": "há {{n}}min",
+    "hours": "há {{n}}h"
+  },
+  "feed": {
+    "labels": {
+      "credits": "Créditos",
+      "stake": "Stake",
+      "manual": "Manual",
+      "plan": "Plano",
+      "burn": "Queima"
+    }
+  },
+  "txErrors": {
+    "stakeAmountTooSmall": "O stake mínimo é 1 $OPEN.",
+    "stakeAmountExceeded": "Esse valor passa do máximo que uma carteira pode fazer stake.",
+    "cooldownNotPassed": "Ainda não dá para resgatar — o período de espera continua.",
+    "mismatchedRecipient": "Esse stake pertence a outra carteira.",
+    "alreadyWithdrawn": "Já foi sacado. Recarregando sua posição.",
+    "zeroAmount": "Informe um valor.",
+    "inactive": "O staking não está disponível no momento.",
+    "generic": "Algo deu errado. Tente novamente.",
+    "declined": "Você recusou a transação na sua carteira.",
+    "insufficientGas": "Não há tBNB suficiente nesta carteira para pagar o gas.",
+    "stillConfirming": "Ainda confirmando na rede. Verifique sua carteira ou o explorer daqui a pouco.",
+    "failed": "Não foi possível concluir a transação. Tente novamente."
+  },
+  "wallet": {
+    "yourAccount": "Sua conta"
+  }
+}

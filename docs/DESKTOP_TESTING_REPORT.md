@@ -1,0 +1,82 @@
+# Testing report
+
+Date: 24 December 2026. Version 0.1.0, Electron 45.8.2.
+Where: Linux x64 container, as an ordinary user with the sandbox on, against `tests/mock-backend.mjs`.
+
+**Not production-ready yet.** The app has not been run against the live backend, or on macOS or Windows. My build environment could not reach heyopen.ai.
+
+## Results
+
+| Suite | Result |
+|---|---|
+| Unit (`npm test`) | 141 of 141 passed |
+| End to end (`npm run test:e2e`) | 50 of 50 passed: 30 app, 20 workbench |
+| Fresh sync, build, then both suites | Passed |
+| Packaged Linux app starts (`npm run test:packaged`) | Passed |
+| AppImage and deb | Built from the previous version; not rebuilt since the workbench |
+| macOS and Windows app folders | Assembled on Linux, unsigned, **never run** |
+| `npm audit`, shipped main-process packages | 0 known vulnerabilities |
+| `npm audit`, everything | 11 (5 low, 6 moderate): build tools, and KaTeX at the web app's version |
+
+## Feature parity
+
+*Tested* = exercised end to end with the mock. *Opens* = the screen renders without errors; its live data flow has not been run.
+
+| Feature | State |
+|---|---|
+| Quick Chat: send, stream, stop, save, reload | Tested |
+| Agentic Chat: run and answer | Tested |
+| Agentic Chat: approvals, plans, media, files | Shared code, not run |
+| Email sign-in, wrong code, sign-out, session after restart | Tested |
+| Google, Apple, Discord, X sign-in | Unit-tested with a mock; not run live |
+| Plan reload after checkout; checkout opens in the browser | Tested, with a mock URL |
+| Offline and recovery | Tested |
+| Panes: drag, keyboard, reset, collapse, remembered | Tested |
+| Shortcuts, native menu, command palette, search in messages | Tested |
+| History: rename, pin, folders, drag to folder, multi-select, delete, refused delete | Tested |
+| Model list and message outline in the inspector | Tested |
+| A chat in its own window, same session | Tested |
+| Context menus and confirmations | Tested with a stand-in: a test cannot click a native menu |
+| AI Tools, Plans, Settings (general, storage, usage, memory, account) | Opens |
+| Settings (billing, credits, privacy, connected apps), top-up | Built; no automatic test |
+| Documents, sheets, slides | Built; not opened |
+| Attachments, uploads, dictation, read aloud | Not run |
+| Tray, native menu, notifications, auto-update | Not checked by hand |
+
+## Bugs found and fixed
+
+| Bug | Fix |
+|---|---|
+| Guests were told their credits had run out | An unknown balance is now treated as unknown |
+| A reloaded chat came up empty | A fresh load follows the address, not the saved screen |
+| The raw tool catalogue would have shipped server prompts | Public catalogue generated at sync, with a test |
+| A sync through a symlink copied 146 of 997 files and reported success | Real paths, and a completeness check |
+| An unknown service name returned the page instead of an error | Now refused |
+| A finished chat left the history list when you left the chat screen | The list is held until storage has been read again |
+| The current model was not marked in the model list | Fixed, with a test |
+| Electron 39 had known high-severity advisories | Moved to 45.8.2 |
+
+## Performance (Linux container, 2 cores, no GPU; first version, not measured again)
+
+| Measure | Value |
+|---|---|
+| Launch to usable sidebar | 1.6 s |
+| Memory after launch, all processes | About 460 MB (shared memory counted more than once) |
+| Memory after a 1,500-chunk answer | About 700 MB, before cleanup |
+| That answer, sent at about 1 ms per chunk | 3.5 s, no dropped text |
+
+## Live checklist
+
+Use a test account and Stripe **test mode**.
+
+- [ ] Email sign-in; each of Google, Apple, Discord, X
+- [ ] Is it the same account as on the website? (email, plan, credits)
+- [ ] Quick Chat: answer, image, video, attachment, stop
+- [ ] Agentic Chat: a run with an approval; a document, a sheet, slides
+- [ ] One tool of each kind; share a chat and open the link
+- [ ] Dictation and read aloud: the system asks for the microphone once
+- [ ] Upgrade, cancel at Stripe, top up; the plan updates when you return
+- [ ] Connect one app of each kind, including Google
+- [ ] Close and reopen; restart the computer; go offline mid-answer
+- [ ] On each OS: every shortcut in the shortcuts sheet, right-click menus, two windows side by side, dragging the dividers
+- [ ] On each OS: menu, shortcuts, tray, notification click, second launch focuses the first window

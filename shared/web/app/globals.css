@@ -1,0 +1,1477 @@
+/* ------------------------------------------------------------------ *
+ * Ethos design system
+ * ------------------------------------------------------------------ *
+ * 1. Tailwind v4 engine (scans our source files, generates utilities)
+ * 2. HeroUI v3 component styles (precompiled CSS + default theme)
+ * 3. Ethos semantic tokens (light + dark) from the Figma variables
+ * 4. Token -> Tailwind color/font mapping (so `bg-surface`, `text-ink`,
+ *    `border-line`, `text-accent`, `font-display` etc. all work)
+ * ------------------------------------------------------------------ */
+
+@import "tailwindcss";
+@import "@heroui/styles";
+
+/* Dark mode is driven by a `.dark` class on <html> (see ThemeToggle). */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* ---- Ethos semantic tokens : LIGHT (default) --------------------- */
+:root,
+.theme-light {
+  --bg-canvas: #f5f4f0;
+  --bg-surface: #ffffff;
+  --bg-surface-raised: #ffffff;
+  --bg-surface-sunken: #f1f1f1;
+  --bg-overlay: #262626;
+  --bg-inverse: #171717;
+  --bg-selected: #e9e8e4;
+  /**
+   * The header band of a table — markdown answers and the `table` widget
+   * alike.
+   *
+   * ⚠️ MIXED FROM THE TEXT COLOUR, NOT FROM A SURFACE, AND DECLARED ONLY
+   * HERE. This used to be --bg-surface-raised, which is #ffffff in light
+   * and #1c1c1f in dark — so the same rule made the header the LIGHTEST
+   * thing in a light table (a white band above grey rows, hierarchy
+   * upside down) and correctly the lightest-of-a-dark-set in dark. A
+   * few percent of --text-primary inverts by construction instead: a
+   * dark wash on light, a light wash on dark, the same perceptual step
+   * either way. It is the same reasoning as the row striping below, and
+   * needs no .dark override — var() resolves --text-primary at use.
+   *
+   * 7% sits deliberately between the 4% stripe and the 9% hover, so the
+   * header outranks the rows without competing with the pointer.
+   */
+  --bg-table-head: color-mix(in srgb, var(--text-primary) 7%, transparent);
+  /**
+   * The label colour ON that band.
+   *
+   * ⚠️ NOT --text-secondary, AND THAT IS A CONSEQUENCE OF THE BAND.
+   * #6d6c6a cleared 4.5:1 only because the old header was pure white
+   * (5.25:1); against any tinted band it fails — measured at 4.44:1 even
+   * at 4%, and 4.20:1 at the 7% used here. A header label is 12px, so
+   * 4.5:1 applies, not the 3:1 large-text allowance. This is a step
+   * darker, clearing 5.19:1 while still reading quieter than the body.
+   * Dark needs no such step: #a1a1aa on the dark band is already 6.92:1.
+   */
+  --text-table-head: #5f5e5b;
+  /**
+   * The ground under a user's own message.
+   *
+   * ⚠️ NOT --bg-surface-raised, FOR THE SAME REASON THE TABLE HEADER IS
+   * NOT. That token is #ffffff in light, so a request bubble sat on the
+   * canvas as a hard white card — the one pure-white object on the page,
+   * reading as detached rather than as part of the conversation. Mixed
+   * from --text-primary it inverts by construction: a soft grey in
+   * light, and within a shade of where dark already was.
+   *
+   * 5%, a step below the table header's 7%: a bubble is a large area,
+   * and the same value that reads as a crisp band across a header reads
+   * as a heavy slab down a message.
+   */
+  --bg-request: color-mix(in srgb, var(--text-primary) 5%, transparent);
+
+  /**
+   * The chat composer's own ground.
+   *
+   * ⚠️ NOT --bg-surface, WHICH IS PURE WHITE HERE. A white box on the
+   * warm #f5f4f0 canvas clashes on HUE, not just on lightness: white is
+   * neutral and the page is warm, so the input read as a cut-out pasted
+   * over the page rather than part of it. This is the same off-white one
+   * step above the canvas, in the canvas's own warm family.
+   *
+   * ⚠️ THE DARK VALUE IS PINNED TO WHAT --bg-surface ALREADY RESOLVES TO
+   * (#18181b), not derived. Dark mode was explicitly to stay unchanged,
+   * and an identical literal is a claim that can be measured rather than
+   * a mix that happens to land nearby.
+   */
+  --bg-composer: #fbfaf7;
+
+  /**
+   * Weather icons — the ONLY chromatic marks in the conversation area.
+   *
+   * ⚠️ A DELIBERATE EXCEPTION TO A MONOCHROME SYSTEM, kept to four hues.
+   * Cloud and fog are not here on purpose: grey IS the colour of cloud,
+   * so they stay on --text-secondary and the card stays calm. Colour is
+   * spent only where it carries meaning a reader already knows — sun is
+   * warm, rain is blue.
+   *
+   * ⚠️ MEASURED AGAINST --bg-surface-sunken (#f1f1f1 / #09090b), the card
+   * these actually sit on, at the 3:1 an icon needs as non-text content.
+   * The light sun is a deep gold rather than the obvious amber for the
+   * reason the chart palette hit twice: a bright yellow-orange cannot
+   * reach 3:1 on a near-white ground. #b8860b measured 2.88:1.
+   */
+
+
+  --text-primary: #262626;
+  --text-secondary: #6d6c6a;
+  --text-tertiary: #8c8b87;
+  /* Foreground for anything sitting ON --accent-default.
+     ⚠️ ALWAYS use `text-on-accent` (or `icon-on-accent`) on a
+     `bg-accent` element — never a literal `text-white`/`text-black`.
+     Accent is BLACK in light and WHITE in dark, so a hardcoded
+     foreground is guaranteed to be invisible in one of the two themes.
+     That is exactly how the composer's send button ended up white-on-
+     white once the accent ramp flipped. */
+  --text-on-accent: #ffffff;
+  --text-on-inverse: #f5f4f0;
+  --text-link: #000000;
+
+  --border-default: #e9e8e4;
+  --border-subtle: #f1f1f1;
+  --border-strong: #c2c0bb;
+  --border-focus: #000000;
+
+  /*
+   * Widget skeleton bars. A SEMANTIC PAIR, not a surface reused.
+   *
+   * ⚠️ WHICH PALETTE STEP READS AS "A BAR" IS NOT THE SAME IN BOTH
+   * THEMES, which is the whole reason these exist. Light pages are
+   * #f5f4f0, so --border-default (#e9e8e4) is a 1.11:1 ghost on them —
+   * measured, and invisible on screen. Dark pages are #09090b, where
+   * that very same token is a clear 1.34:1. So light starts a step
+   * stronger and dark does not, and both sweep LIGHTER for the sheen.
+   */
+  --skeleton-base: var(--border-strong);
+  --skeleton-sheen: var(--border-default);
+
+  /* Accent is black in the light theme. hover/pressed step AWAY from
+     pure black rather than toward it — a pure-black button that stays
+     pure black on hover gives no feedback at all. */
+  --accent-default: #000000;
+  --accent-hover: #262626;
+  --accent-pressed: #404040;
+  --accent-subtle: #f1f1f1;
+  --accent-subtle-hover: #e5e5e5;
+  --accent-border: #c2c0bb;
+
+  --status-danger: #e5484d;
+  --status-warning: #f5a623;
+
+  /**
+   * INFORMATIONAL, the third status after danger and warning.
+   *
+   * ⚠️ IT EXISTS BECAUSE THERE WAS NOTHING TO SAY "this is
+   * guidance" WITH. The guest daily-cap and model-lock panels report
+   * something true about the session rather than something that went
+   * wrong, so neither --status-danger nor --status-warning is honest
+   * for them — and the alternative, --neon-blue, is a display hue
+   * (#00f0ff in dark) that reads as decoration, not as a status.
+   *
+   * ⚠️ ONE VALUE FOR BOTH THEMES, like danger and warning above
+   * it. The two derived tokens are what carry the theme: each mixes the
+   * hue into the surface and border THIS theme already uses, so the
+   * panel is a tint of its own background in either one.
+   */
+  --status-info: #0090ff;
+  --status-info-surface: color-mix(in srgb, var(--status-info) 7%, var(--bg-surface));
+  --status-info-border: color-mix(in srgb, var(--status-info) 35%, var(--border-default));
+
+  /* …and the same two derivations for warning, so an amber panel is a
+     tint of ITS theme's surface rather than a fixed colour laid on
+     top of it. Mixed a little stronger than info: #f5a623 is far
+     lighter than #0090ff, so an equal percentage reads weaker. */
+  --status-warning-surface: color-mix(in srgb, var(--status-warning) 8%, var(--bg-surface));
+  --status-warning-border: color-mix(in srgb, var(--status-warning) 38%, var(--border-default));
+
+  --icon-default: #5c5b57;
+  --icon-muted: #8c8b87;
+  --icon-on-accent: #ffffff;
+
+  --neon-green: #9acd32;
+  --neon-pink: #d81b60;
+  --neon-purple: #8e24aa;
+  --neon-blue: #00acc1;
+
+  /**
+   * Text selection. TRANSLUCENT on purpose: it composites over whatever
+   * is behind it, so one value covers canvas, surface, sunken, raised,
+   * code blocks, inputs and images alike.
+   *
+   * This used to be --accent-subtle, which is a HOVER tint and therefore
+   * sits a couple of percent from the background it covers — 1.03:1
+   * against the canvas, 1.00:1 against the sunken surface. The highlight
+   * was invisible; the text was never the problem.
+   *
+   * 55% puts the highlight at 1.60:1 against the worst-case surface,
+   * ahead of macOS's own 1.51:1 — a selection reads on the hue shift as
+   * much as on luminance, which is why a saturated tint beats a darker
+   * grey here.
+   */
+  --selection-bg: color-mix(in srgb, var(--neon-blue) 55%, transparent);
+
+  /**
+   * Code widget. Its own scale rather than the UI tokens: syntax colour
+   * has to separate a dozen token classes from each other, which the
+   * app's near-monochrome palette cannot do. Kept as variables so both
+   * themes are defined in one place — see .dark for the counterpart the
+   * reference design shows.
+   */
+  --code-comment: #8a8f98;
+  --code-keyword: #c2185b;
+  --code-string: #2e7d32;
+  --code-number: #b45309;
+  --code-function: #6d28d9;
+  --code-type: #00707d;
+  --code-variable: #a15c07;
+  --code-operator: #5c5b57;
+  --code-punctuation: #6d6c6a;
+
+  /**
+   * Chart series — categorical, fixed order, NEVER cycled.
+   *
+   * Validated against this app's chart surface (--bg-surface-sunken,
+   * #f1f1f1) rather than adopted on looks. All eight clear the 3:1
+   * minimum for non-text contrast (WCAG 2.1 SC 1.4.11); across all 28
+   * pairs the closest is ΔE 13.3, and ΔE 6.1 under simulated
+   * colour-vision deficiency.
+   *
+   * ⚠️ MEASURE ALL 28 PAIRS, NOT JUST ADJACENT ONES. An earlier revision
+   * measured neighbours only and so recorded a healthy palette while
+   * series 5 and 7 sat ΔE 1.6 apart under protanopia — the same colour
+   * to a red-blind reader. Slots that are not neighbours still appear
+   * together in every chart with more than two series.
+   *
+   * ⚠️ SERIES 4 IS BRONZE, AND CANNOT BE BRIGHTER. A saturated
+   * yellow-orange is intrinsically light: searching every hue within
+   * ±12° and every chroma down to 55%, nothing recognisably amber
+   * reaches 3:1 on this ground. The previous #eda100 measured 1.92:1,
+   * the worst of the eight. Re-brightening this slot re-breaks it.
+   *
+   * ⚠️ SERIES 6 IS PINNED. --series-6 is also the success alert's tick
+   * (components/chat/widgets/alert-widget.jsx), where green is semantic
+   * rather than categorical. It already cleared 3:1, and pinning it
+   * measured BETTER than letting it move, so it stays put.
+   */
+  --series-1: #2a78d6;
+  --series-2: #be3b0e;
+  --series-3: #5b956f;
+  --series-4: #c47a14;
+  --series-5: #ae5d8c;
+  --series-6: #008300;
+  --series-7: #2a33a2;
+  --series-8: #f14c63;
+  --chart-grid: #d9d8d4;
+}
+
+/* ---- Ethos semantic tokens : DARK -------------------------------- */
+.dark {
+  --bg-canvas: #09090b;
+  --bg-surface: #18181b;
+  --bg-surface-raised: #1c1c1f;
+  --bg-surface-sunken: #09090b;
+  --bg-overlay: #09090b;
+  --bg-inverse: #fafafa;
+  --bg-selected: #27272a;
+
+  --text-primary: #dcdcdc;  /* //eeede4 */
+  /* The band inverts by construction, so the label only needs the
+     ordinary secondary here — 6.92:1, measured. */
+  --text-table-head: #a1a1aa;
+  /* Unchanged: this is what --bg-surface already gives the composer. */
+  --bg-composer: #18181b;
+
+  --text-secondary: #a1a1aa;
+  --text-tertiary: #52525b;
+  /* White accent: text/icons sitting ON it must go dark, or every
+     primary button label would be white on white. */
+  --text-on-accent: #09090b;
+  --text-on-inverse: #18181b;
+  --text-link: #ffffff;
+
+  --border-default: #27272a;
+  --border-subtle: #1c1c1f;
+  --border-strong: #3f3f46;
+  --border-focus: #ffffff;
+
+  /* See the note in the light block: dark reads one step quieter. */
+  --skeleton-base: var(--border-default);
+  --skeleton-sheen: var(--border-strong);
+
+  --accent-default: #ffffff;
+  --accent-hover: #e4e4e7;
+  --accent-pressed: #d4d4d8;
+  --accent-subtle: #1c1c1f;
+  --accent-subtle-hover: #27272a;
+  --accent-border: #3f3f46;
+
+  --status-danger: #e5484d;
+  --status-warning: #f5a623;
+
+  /* Informational — see the light block. Same hue in both themes; the
+     surface mix is a touch stronger here because a 7% wash of #0090ff
+     over #18181b is all but invisible. */
+  --status-info: #0090ff;
+  --status-info-surface: color-mix(in srgb, var(--status-info) 10%, var(--bg-surface));
+  --status-info-border: color-mix(in srgb, var(--status-info) 32%, var(--border-default));
+  --status-warning-surface: color-mix(in srgb, var(--status-warning) 11%, var(--bg-surface));
+  --status-warning-border: color-mix(in srgb, var(--status-warning) 34%, var(--border-default));
+
+  --icon-default: #d4d4d8;
+  --icon-muted: #52525b;
+  --icon-on-accent: #09090b;
+
+  --neon-green: #c0fa42;
+  --neon-pink: #f21b7f;
+  --neon-purple: #a855f7;
+  --neon-blue: #00f0ff;
+
+  /**
+   * 35%, NOT the light theme's 55% — dark redefines --neon-blue to a far
+   * brighter #00f0ff, so the same alpha would wash the highlight out to
+   * 3.86:1 behind the text. At 35% the highlight is 2.47:1 against the
+   * worst-case surface and the text stays at 5.77:1.
+   */
+  --selection-bg: color-mix(in srgb, var(--neon-blue) 35%, transparent);
+
+  /* Code widget — the palette in the reference design. */
+  --code-comment: #6b7280;
+  --code-keyword: #f07178;
+  --code-string: #c3e88d;
+  --code-number: #f78c6c;
+  --code-function: #c792ea;
+  --code-type: #89ddff;
+  --code-variable: #f0b37e;
+  --code-operator: #a1a1aa;
+  --code-punctuation: #b6b8bf;
+
+  /**
+   * The SAME eight hues re-stepped for the dark surface (#09090b), not a
+   * flipped palette — chosen for the dark lightness band and validated
+   * as a set: all eight clear 3:1, closest of all 28 pairs ΔE 14.0, and
+   * ΔE 6.9 under simulated colour-vision deficiency.
+   *
+   * ⚠️ CONTRAST WAS NEVER THIS PALETTE'S PROBLEM — separation was, and
+   * passing 3:1 throughout is exactly what kept it hidden. Series 1 and
+   * 7 previously sat ΔE 0.4 apart under deuteranopia: not close, the
+   * same colour, in the app's DEFAULT theme. Because no lightness change
+   * was needed to pull them apart, the repair cost almost no identity —
+   * nothing moved further than ΔE 5.9.
+   *
+   * Series 6 is pinned for the same reason as in light: it is the
+   * success alert's tick, where the green is semantic.
+   */
+  --series-1: #0d81c4;
+  --series-2: #cc3f28;
+  --series-3: #4cac69;
+  --series-4: #ad8537;
+  --series-5: #d04f97;
+  --series-6: #008300;
+  --series-7: #8394fc;
+  --series-8: #f77557;
+  --chart-grid: #2a2a2e;
+}
+
+/* ---- Expose tokens to Tailwind utilities ------------------------- *
+ * `@theme inline` turns each --color-* into bg-/text-/border- utils.  */
+@theme inline {
+  --color-canvas: var(--bg-canvas);
+  --color-surface: var(--bg-surface);
+  --color-raised: var(--bg-surface-raised);
+  --color-sunken: var(--bg-surface-sunken);
+  --color-overlay: var(--bg-overlay);
+  --color-inverse: var(--bg-inverse);
+  --color-selected: var(--bg-selected);
+  --color-tablehead: var(--bg-table-head);
+  --color-tablehead-ink: var(--text-table-head);
+  --color-request: var(--bg-request);
+  --color-composer: var(--bg-composer);
+
+  --color-ink: var(--text-primary);
+  --color-muted: var(--text-secondary);
+  --color-faint: var(--text-tertiary);
+  --color-on-accent: var(--text-on-accent);
+  --color-on-inverse: var(--text-on-inverse);
+  --color-link: var(--text-link);
+
+  --color-line: var(--border-default);
+  --color-line-subtle: var(--border-subtle);
+  --color-line-strong: var(--border-strong);
+
+  --color-accent: var(--accent-default);
+  --color-accent-hover: var(--accent-hover);
+  --color-accent-pressed: var(--accent-pressed);
+  --color-accent-subtle: var(--accent-subtle);
+  --color-accent-border: var(--accent-border);
+
+  /* The HeyOpen logo's orange: the same #f16622 in the black and white
+   * wordmarks, so one value serves both themes (≈3.2:1 on white, ≈6:1 on
+   * the dark surfaces — above the 3:1 an icon needs). `text-brand`. */
+  --color-brand: #f16622;
+
+  --color-danger: var(--status-danger);
+  --color-warning: var(--status-warning);
+  --color-info: var(--status-info);
+  --color-info-surface: var(--status-info-surface);
+  --color-info-line: var(--status-info-border);
+  --color-warning-surface: var(--status-warning-surface);
+  --color-warning-line: var(--status-warning-border);
+
+  --color-neon-green: var(--neon-green);
+  --color-neon-pink: var(--neon-pink);
+  --color-neon-purple: var(--neon-purple);
+  --color-neon-blue: var(--neon-blue);
+
+  --font-sans: var(--font-geist), var(--font-cjk);
+  --font-display: var(--font-fraunces);
+  --font-mono: var(--font-roboto-mono);
+
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --radius-2xl: 28px;
+}
+
+/* ---- Base element defaults --------------------------------------- *
+ * Wrapped in @layer base so Tailwind utilities (e.g. `outline-none` on
+ * the composer input) can still override these.                        */
+@layer base {
+  html,
+  body {
+    height: 100%;
+  }
+
+  body {
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    font-family: var(--font-geist), var(--font-cjk), ui-sans-serif, system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* ---- Languages (lib/i18n) ----
+     --font-cjk follows Geist in both stacks above. It must always hold a
+     font (an undefined var() invalidates the whole declaration); Korean
+     and Japanese point it at their Noto Sans from app/layout.js. */
+  :root {
+    --font-cjk: ui-sans-serif;
+  }
+  html:lang(ko) {
+    --font-cjk: var(--font-noto-kr);
+  }
+  html:lang(ja) {
+    --font-cjk: var(--font-noto-jp);
+  }
+  html:lang(zh) {
+    --font-cjk: var(--font-noto-sc);
+  }
+  /* Not CJK, but the same slot: Geist's Latin cut has no Cyrillic. */
+  html:lang(ru) {
+    --font-cjk: var(--font-geist-cyrillic);
+  }
+  /* Chinese: no "。" or "、" at a line start. */
+  html:lang(zh) body {
+    line-break: strict;
+    overflow-wrap: break-word;
+  }
+  /* Korean wraps between words, not inside them. */
+  html:lang(ko) body {
+    word-break: keep-all;
+    overflow-wrap: break-word;
+  }
+  /* Japanese: break headings at phrases, not mid-word (Chrome; Safari
+     ignores auto-phrase), and keep "ー"/small kana off a line start. */
+  html:lang(ja) body {
+    line-break: strict;
+    /* All text, not only headings: a two-line subtitle broke "プ / ライベート".
+       break-word is the fallback for a phrase wider than its box. */
+    word-break: auto-phrase;
+    overflow-wrap: break-word;
+  }
+
+  /**
+   * NO `color` HERE, deliberately. The light theme has a DARK panel token
+   * (--bg-overlay #262626, text --text-on-inverse), and forcing
+   * --text-primary onto a selection inside one dropped the contrast to
+   * 2.61:1. Leaving the colour alone lets every element keep the text
+   * colour already tuned for its own background — 5.26:1 in that same
+   * panel. The tint is translucent, so it works over all of them.
+   */
+  ::selection {
+    background-color: var(--selection-bg);
+  }
+
+  /* Keyboard focus ring for interactive elements that don't opt out. */
+  :focus-visible {
+    outline: 2px solid var(--border-focus);
+    outline-offset: 2px;
+  }
+
+  /* Pointer cursor on everything clickable (2026-12-17). Tailwind v4
+     dropped the pointer that buttons used to get, so every button
+     without its own `cursor-pointer` showed the arrow. Disabled buttons
+     are left out (they keep the arrow, or their own `cursor-not-allowed`).
+     ⚠️ KEEP IT IN @layer base: a component's own cursor utility
+     (`cursor-default`, `cursor-grab`, `disabled:cursor-not-allowed`) must
+     still win. The landing/marketing CSS is unlayered and wins too. */
+  button:not(:disabled):not([aria-disabled="true"]),
+  [role="button"]:not([aria-disabled="true"]),
+  input:is([type="button"], [type="submit"], [type="reset"]):not(:disabled),
+  a[href] {
+    cursor: pointer;
+  }
+}
+
+/* ---- Markdown rendering (assistant messages) --------------------- *
+ * assistant-ui streams tokens into these elements; keep them tidy.    */
+.ethos-markdown {
+  /**
+   * ⚠️ NO font-size HERE, AND THAT IS DELIBERATE.
+   *
+   * This block used to say `font-size: var(--text-md)`. Nothing ever
+   * defined --text-md — not this file, not Tailwind, whose scale runs
+   * xs/sm/base/lg with no `md` — so the declaration was invalid and the
+   * property fell back to the inherited value. The answer body has
+   * therefore always been sized by its container, the `text-[15px]`
+   * wrapper in thread.jsx AssistantMessage.
+   *
+   * Defining the variable "to fix the dangling reference" is what NOT to
+   * do: at 1rem it silently grew every answer from 15px to 16px. The
+   * size has one home, the wrapper, and the request bubble matches it by
+   * setting the same 15px and borrowing these same rules.
+   */
+  line-height: 1.6;
+  color: var(--text-primary);
+  /**
+   * ⚠️ SO A LINK CANNOT PUSH THE CARD OPEN. A URL is one unbreakable
+   * word, and nothing here used to let it break: measured inside a
+   * Council answer card, a single <a> came out 767px wide against a
+   * 616px body and carried the content 163px past the card's edge.
+   *
+   * `break-word`, not `anywhere`: this only breaks a word that cannot
+   * fit on a line of its own, so ordinary prose wraps exactly as before.
+   * Tables are left alone — they keep their min-width and scroll inside
+   * the body, which is what the rule further down already intends.
+   */
+  overflow-wrap: break-word;
+}
+
+.ethos-markdown > * + * {
+  margin-top: 0.85em;
+}
+.ethos-markdown h1,
+.ethos-markdown h2,
+.ethos-markdown h3 {
+  font-weight: 600;
+  line-height: 1.25;
+  padding: 0.5rem 0;
+}
+.ethos-markdown h1 { font-size: 1.5rem; }
+.ethos-markdown h2 { font-size: 1.25rem; }
+.ethos-markdown h3 { font-size: 1.1rem; }
+.ethos-markdown a {
+  color: var(--text-link);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.ethos-markdown ul,
+.ethos-markdown ol {
+  padding-left: 1.4em;
+  margin-top: 0.25rem;
+  margin-bottom: 0;
+  padding-left: 1.25rem;
+  list-style-type: disc;
+}
+.ethos-markdown ul { list-style: disc; }
+.ethos-markdown ol { list-style: decimal; }
+/* Numbered markers sit OUTSIDE the text, in this padding, so it has to fit
+   the widest number. A fixed 1.25rem fits "9." but not "11." or "20.", and
+   where the text box clips its overflow (the AI tools' result, .ws-md, is
+   overflow-x:auto) the first digit was cut off. In em so it follows the
+   text size; wider once a list reaches two or three digits. `[start]` is a
+   list continued after a break ("11." onwards). :where() keeps these at
+   the base rule's specificity, so `.ethos-widget ol` (padding 0, below)
+   still wins inside a widget. Bullet lists take the same 1.75em so the
+   two kinds of list line up (user, 2026-12-15). */
+.ethos-markdown ul,
+.ethos-markdown ol { padding-left: 1.75em; }
+.ethos-markdown ol:where([start], :has(> li:nth-child(10))) { padding-left: 2.4em; }
+.ethos-markdown ol:where(:has(> li:nth-child(100))) { padding-left: 3em; }
+
+.ethos-markdown ul li,
+.ethos-markdown ol li {
+    margin-top: 0.25rem;
+    margin-bottom: 0;
+}
+.ethos-markdown ul li strong,
+.ethos-markdown ol li strong {
+    padding-right: 0.25rem;
+    font-weight: 600;
+}
+.ethos-markdown code {
+  font-family: var(--font-roboto-mono), ui-monospace, monospace;
+  font-size: 0.85em;
+  background: var(--bg-surface-sunken);
+  border: 1px solid var(--border-subtle);
+  border-radius: 6px;
+  padding: 0.1em 0.35em;
+}
+.ethos-markdown p{
+   padding: 0.25em 0;
+   margin-bottom: 0.25rem;
+   
+}
+.ethos-markdown p:first-child {
+    margin-top: 0 !important;
+    margin-bottom: 0rem !important;
+}
+/**
+ * ⚠️ THE TYPE METRICS BELONG ON THE <pre>, NOT THE <code>.
+ *
+ * <code> is an INLINE box, so its line-height does not lay out the
+ * lines — the block container's strut does. With 13px/1.5 set on the
+ * code and the <pre> left inheriting the prose 15px/1.6, every line of
+ * code sat 24px apart instead of 19.5px: a full 4.5px of air per line,
+ * which reads as a code block that has been double-spaced.
+ *
+ * The font-family matters for the same reason: the strut is measured
+ * from the BLOCK's font, so a sans-serif <pre> wrapping a monospace
+ * <code> sizes its lines against the wrong face.
+ */
+.ethos-markdown pre {
+  background: var(--bg-surface-sunken);
+  border: 1px solid var(--border-default);
+  border-radius: 12px;
+  padding: 14px 16px;
+  overflow-x: auto;
+  font-family: var(--font-roboto-mono), ui-monospace, monospace;
+  font-size: 13px;
+  line-height: 1.5;
+}
+/**
+ * ⚠️ A WIDGET FRAME *IS* THE CARD — WHAT SITS INSIDE IT IS CONTENT.
+ *
+ * The rule above dresses every <pre> in an answer as a standalone code
+ * card: a surface, a border, a radius and its own padding. That is right
+ * for a fenced block sitting on its own in the prose, and wrong the
+ * moment a widget embeds one — JsonWidget renders a <pre> inside
+ * WidgetFrame, so the reader got a bordered box inside a bordered box,
+ * with the two paddings stacked and two scroll containers fighting over
+ * the same overflow.
+ *
+ * Written against `.ethos-widget` rather than patched into that one
+ * component on purpose: the nesting is a hierarchy mistake, not a
+ * JsonWidget quirk, so any widget that embeds code from now on inherits
+ * the correct behaviour instead of rediscovering the bug.
+ *
+ * `overflow: visible` hands the scroll back to the frame's own wrapper,
+ * so one element owns it rather than two.
+ */
+.ethos-markdown .ethos-widget pre {
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  padding: 0;
+  margin: 0;
+  overflow: visible;
+}
+
+.ethos-markdown pre code {
+  background: transparent;
+  border: 0;
+  padding: 0;
+  /* Inherited from the <pre> above, which is what actually lays out. */
+  font-size: inherit;
+  line-height: inherit;
+      line-height: 1.8;
+}
+
+/* ---- Response widgets -------------------------------------------- *
+ * A widget's lists are UI, not prose. Without this they inherit the
+ * markdown `list-style: disc` and `padding-left` above, which put bullet
+ * points down the side of a weather forecast and indented every card
+ * list. Scoped to .ethos-widget so one rule covers every widget there
+ * will ever be.                                                        */
+.ethos-markdown .ethos-widget ul,
+.ethos-markdown .ethos-widget ol {
+  list-style: none;
+  padding-left: 0;
+}
+.ethos-markdown .ethos-widget li {
+  margin-top: 0;
+}
+/* Widget cards carry their own spacing; the prose rhythm would double it. */
+.ethos-markdown > .ethos-widget + .ethos-widget {
+  margin-top: 0.75rem;
+}
+
+/* ---- Code widget ------------------------------------------------- *
+ * The header and the <pre> are SIBLINGS, not nested: assistant-ui
+ * renders <CodeHeader/> then the highlighted body (see
+ * components/chat/code-block.jsx). They are welded into one card here
+ * rather than in markup so a language-less fence — which gets no header
+ * — still renders as an ordinary rounded block.                       */
+.ethos-code-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 6px 8px 6px 16px;
+  background: var(--bg-surface-sunken);
+  border: 1px solid var(--border-default);
+  border-bottom: 0;
+  border-radius: 12px 12px 0 0;
+}
+.ethos-code-lang {
+  font-family: var(--font-roboto-mono), ui-monospace, monospace;
+  font-size: 12px;
+  line-height: 1;
+  color: var(--text-secondary);
+  user-select: none;
+}
+.ethos-code-copy {
+  display: grid;
+  place-items: center;
+  height: 30px;
+  width: 30px;
+  flex-shrink: 0;
+  border-radius: 8px;
+  color: var(--icon-default);
+  transition:
+    background-color 0.15s ease,
+    color 0.15s ease;
+}
+.ethos-code-copy:hover {
+  background: var(--bg-selected);
+  color: var(--text-primary);
+}
+/* Pushes the copy button to the right now that the header can also
+   carry a line count beside the language. */
+.ethos-code-spacer {
+  flex: 1 1 auto;
+}
+.ethos-code-meta {
+  font-size: 11px;
+  line-height: 1;
+  color: var(--text-tertiary, var(--text-secondary));
+  user-select: none;
+}
+
+/**
+ * A long block is CLIPPED, never truncated — every line stays in the
+ * DOM so Copy and find-in-page still see it (see SyntaxHighlighter).
+ */
+.ethos-code-collapsible {
+  position: relative;
+}
+.ethos-code-collapsible:not(.is-expanded) > pre {
+  max-height: 26rem;
+  overflow: hidden;
+}
+/* A fade rather than a hard cut, so it reads as "there is more" instead
+   of as the block simply ending. */
+.ethos-code-collapsible:not(.is-expanded)::after {
+  content: "";
+  position: absolute;
+  left: 1px;
+  right: 1px;
+  bottom: 2.5rem;
+  height: 4rem;
+  pointer-events: none;
+  background: linear-gradient(to bottom, transparent, var(--bg-surface-sunken));
+}
+.ethos-code-expand {
+  display: block;
+  width: 100%;
+  padding: 8px 16px;
+  font-size: 12px;
+  color: var(--text-secondary);
+  text-align: left;
+  background: var(--bg-surface-sunken);
+  border: 1px solid var(--border-default);
+  border-top: 0;
+  border-radius: 0 0 12px 12px;
+  transition: color 0.15s ease;
+}
+.ethos-code-expand:hover {
+  color: var(--text-primary);
+}
+/* The expander now closes the card, so the body above it must not. */
+.ethos-code-collapsible > pre {
+  margin-bottom: 0;
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
+}
+
+/**
+ * The body closes the card the header opened.
+ *
+ * ⚠️ THE SECOND SELECTOR IS NOT OPTIONAL. A collapsible block wraps its
+ * <pre> in .ethos-code-collapsible, so the <pre> stops being the
+ * header's ADJACENT SIBLING and the first rule silently stops matching —
+ * a long block would carry a rounded, doubled border under its header
+ * while a short one looked right.
+ */
+.ethos-markdown .ethos-code-header + pre,
+.ethos-markdown .ethos-code-header + .ethos-code-collapsible > pre {
+  margin-top: 0;
+  border-top: 0;
+  border-top-left-radius: 0;
+  border-top-right-radius: 0;
+}
+
+/* ---- Syntax tokens ----------------------------------------------- *
+ * Prism emits these classes because the highlighter runs with
+ * `useInlineStyles={false}`, so the theme is CSS rather than a baked-in
+ * JS object and follows light/dark like everything else.              */
+.ethos-markdown .token.comment,
+.ethos-markdown .token.prolog,
+.ethos-markdown .token.doctype,
+.ethos-markdown .token.cdata {
+  color: var(--code-comment);
+}
+.ethos-markdown .token.punctuation {
+  color: var(--code-punctuation);
+}
+.ethos-markdown .token.keyword,
+.ethos-markdown .token.rule,
+.ethos-markdown .token.important,
+.ethos-markdown .token.atrule {
+  color: var(--code-keyword);
+}
+.ethos-markdown .token.string,
+.ethos-markdown .token.char,
+.ethos-markdown .token.attr-value,
+.ethos-markdown .token.regex {
+  color: var(--code-string);
+}
+.ethos-markdown .token.number,
+.ethos-markdown .token.boolean,
+.ethos-markdown .token.constant,
+.ethos-markdown .token.symbol {
+  color: var(--code-number);
+}
+.ethos-markdown .token.function,
+.ethos-markdown .token.method,
+.ethos-markdown .token.function-name {
+  color: var(--code-function);
+}
+.ethos-markdown .token.class-name,
+.ethos-markdown .token.builtin,
+.ethos-markdown .token.tag,
+.ethos-markdown .token.selector {
+  color: var(--code-type);
+}
+.ethos-markdown .token.parameter,
+.ethos-markdown .token.property,
+.ethos-markdown .token.attr-name,
+.ethos-markdown .token.variable {
+  color: var(--code-variable);
+}
+.ethos-markdown .token.operator,
+.ethos-markdown .token.entity,
+.ethos-markdown .token.url {
+  color: var(--code-operator);
+}
+.ethos-markdown .token.deleted {
+  color: var(--status-danger);
+}
+.ethos-markdown blockquote {
+  border-left: 3px solid var(--accent-border);
+  padding-left: 1em;
+  color: var(--text-secondary);
+}
+/**
+ * A table in an assistant answer.
+ *
+ * ⚠️ DELIBERATELY THE SAME LANGUAGE AS THE `table` WIDGET (see
+ * components/chat/widgets/table-widget.jsx). The two render the same
+ * kind of object and used to look nothing alike — the widget had a
+ * filled header band, striping and room to breathe, while this was a
+ * full cell grid at 6px padding. A reader met both in one conversation.
+ *
+ * The grid is gone because it was the loudest thing on screen: nine rows
+ * of two columns is forty-odd border segments drawn over the content
+ * they are supposed to organise. Horizontal rules alone separate rows
+ * perfectly well, and the striping does the across-the-row scanning the
+ * vertical borders were failing at.
+ */
+.ethos-markdown table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  /* Never crushed: below this the container scrolls instead. */
+  min-width: 28rem;
+}
+.ethos-markdown thead tr {
+  background: var(--bg-table-head);
+}
+.ethos-markdown th {
+  /* 12px, not 11: the `table` widget's header is text-xs, and a reader
+     meets both in one conversation. Against the 14px body this still
+     reads as the smaller of the two — uppercase and letter-spacing do
+     more of that work than a third size would. */
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-table-head);
+}
+/* The band ends on a real edge rather than the hairline that separates
+   one body row from the next. */
+.ethos-markdown thead th {
+  border-bottom: 1px solid var(--border-default);
+}
+/**
+ * Striping, not a rule per row: on a table whose cells wrap to two or
+ * three lines a hairline stops tracking, and a band keeps working.
+ *
+ * ⚠️ MIXED FROM THE TEXT COLOUR, NOT FROM A SURFACE. Blending
+ * --bg-surface-raised over the canvas made the stripe depend on how far
+ * apart those two surfaces happen to sit, and that distance is not the
+ * same in both themes: measured, the light stripe was twelve times
+ * stronger than the dark one, from identical CSS. --text-primary
+ * inverts with the theme by construction, so a few percent of it is a
+ * light wash on dark and a dark wash on light — the same perceptual
+ * step either way.
+ */
+.ethos-markdown tbody tr:nth-child(even) {
+  background: color-mix(in srgb, var(--text-primary) 4%, transparent);
+}
+.ethos-markdown tbody tr {
+  transition: background-color 120ms ease;
+}
+/* Background only — nothing that moves, so scanning a wide row costs no
+   layout and no frame. */
+.ethos-markdown tbody tr:hover {
+  background: color-mix(in srgb, var(--text-primary) 9%, transparent);
+}
+.ethos-markdown img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin-top: 0.75rem;
+  border-radius: 0.75rem;
+  border: 1px solid var(--border-default);
+}
+.ethos-markdown th,
+.ethos-markdown td {
+  /* Rows only. `text-align` here is the DEFAULT, not an override:
+     remark-gfm emits `:---:` alignment as an inline style, which still
+     wins, so an author who asked for centred numbers keeps them. */
+  border: 0;
+  border-bottom: 1px solid var(--border-subtle);
+  padding: 14px 20px;
+  text-align: left;
+  vertical-align: top;
+  line-height: 1.6;
+}
+/* The container draws the last edge, so the final row does not sit on a
+   rule that then doubles with the border below it. */
+.ethos-markdown tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+/**
+ * Weather icon colours.
+ * ------------------------------------------------------------------
+ * ⚠️ PLAIN CLASSES, NOT TOKENS, AND THE SAME IN BOTH THEMES. These were
+ * per-theme --wx-* tokens re-stepped for each card; the request is one
+ * fixed value each, so a token pair carrying identical values in both
+ * blocks would only imply a variation that no longer exists.
+ *
+ * ⚠️ AND NOT AN OVERRIDE OF .text-muted. The cloud's grey arrives as its
+ * own class: `.text-muted` is a Tailwind utility used across the whole
+ * app — captions, labels, other widgets' icons — and redefining it to
+ * recolour one cloud would repaint all of that with it.
+ *
+ * On the LIGHT card these sit below the 3:1 that non-text content
+ * normally wants (sun 1.45:1, rain 2.03:1, measured). That is a
+ * deliberate, informed choice, and defensible: every icon sits beside a
+ * label naming the condition in words, so the picture carries nothing
+ * the text does not — WCAG 1.4.11 exempts exactly that. Meaning is never
+ * left to the colour alone.
+ */
+.text-wx-sun {
+  color: #ffc002;
+}
+.text-wx-rain {
+  color: #00bcd4;
+}
+.text-wx-cloud {
+  color: #939291;
+}
+/* Not specified with the others; chosen in the same bright register. */
+.text-wx-snow {
+  color: #4dd0e1;
+}
+.text-wx-storm {
+  color: #b388ff;
+}
+
+/* ---- Thin, on-brand scrollbars ------------------------------------ *
+ * ⚠️ `:not(.scrollbar-none)` IS LOAD-BEARING, AND SPECIFICITY IS NOT
+ * WHY. This rule is UNLAYERED; `@utility scrollbar-none` below compiles
+ * into `@layer utilities`, and unlayered styles beat layered ones no
+ * matter how specific the layered selector is. So `*` was winning over
+ * `.scrollbar-none` and every "hidden" strip computed
+ * `scrollbar-width: thin`. Measured on the tab strip: it still read
+ * `thin` with the class applied.
+ *
+ * ⚠️ AND IT KILLED THE FALLBACK TOO, which is why the bug outlived an
+ * earlier fix for it. From Chrome 121 a non-`auto` `scrollbar-width`
+ * makes the browser IGNORE `::-webkit-scrollbar` rules — so setting
+ * `thin` here did not merely compete with the utility, it switched off
+ * the `display: none` half as well. Both halves were dead, and the
+ * model picker's tab strip showed a bar across the tabs.
+ *
+ * Opting the class out here, rather than layering this rule, keeps the
+ * change to the elements that ask for it: moving this into a layer
+ * would re-order it against every other unlayered rule in this file.
+ *
+ * `.ethos-quiet-scroll` still matches and is unaffected — it wants the
+ * thin track and only overrides the thumb's colour.                   */
+*:not(.scrollbar-none) {
+  scrollbar-width: thin;
+  scrollbar-color: var(--border-strong) transparent;
+}
+
+/* ---- Scrollbars that appear only while scrolling ------------------ *
+ * For the composer, whose height is capped: once a prompt outgrows the
+ * cap the rule above paints a thumb that then sits there permanently.
+ * On macOS that is easy to miss (overlay scrollbars auto-hide already);
+ * on Windows and Linux, where classic scrollbars are the default, it is
+ * a bar parked next to the send button.
+ *
+ * ⚠️ THE TRACK KEEPS ITS WIDTH — ONLY THE THUMB HIDES. The obvious
+ * implementation is `scrollbar-width: none` at rest and `thin` while
+ * scrolling, and it is wrong: on classic-scrollbar platforms the
+ * scrollbar occupies layout, so toggling its WIDTH reflows the text on
+ * every scroll start and stop. Jitter under the cursor is worse than the
+ * bar it removes. Making the thumb transparent leaves the box geometry
+ * untouched by construction rather than by measurement.                */
+.ethos-quiet-scroll {
+  scrollbar-color: transparent transparent;
+}
+.ethos-quiet-scroll.is-scrolling {
+  scrollbar-color: var(--border-strong) transparent;
+}
+.ethos-quiet-scroll::-webkit-scrollbar-thumb {
+  background-color: transparent;
+  border-radius: 9999px;
+  /* Fades out when scrolling stops, so it does not blink away. */
+  transition: background-color 200ms ease-out;
+}
+.ethos-quiet-scroll.is-scrolling::-webkit-scrollbar-thumb {
+  background-color: var(--border-strong);
+}
+/**
+ * ⚠️ FORCED COLOURS KEEP THEIR SCROLLBAR. High-contrast modes replace
+ * author colours precisely so controls stay visible; hiding one a user
+ * has asked the OS to show would be overriding an accessibility choice.
+ */
+@media (forced-colors: active) {
+  .ethos-quiet-scroll,
+  .ethos-quiet-scroll.is-scrolling {
+    scrollbar-color: auto;
+  }
+}
+
+/* ---- scrollbar-none ---------------------------------------------- *
+ * A scrollable strip with no visible scrollbar.
+ *
+ * ⚠️ THIS EXTENDS TAILWIND'S OWN `scrollbar-none`, IT DOES NOT CREATE
+ * IT. Tailwind 4.3 ships the utility, but it emits ONLY
+ * `scrollbar-width: none` — verified against the compiled bundle and
+ * against the package, which contains no `::-webkit-scrollbar` rule
+ * anywhere. That one property covers Firefox and Chrome 121+, and
+ * covers nothing in Safari or in any older Chromium, where the bar is
+ * still painted. Three elements rely on this class — the model
+ * picker's tab strip, the settings modal's mobile tab strip and
+ * Discover's filter pills — so on those browsers all three have been
+ * showing a scrollbar the author believed was hidden.
+ *
+ * The `-webkit-` pseudo-element is therefore the part that matters
+ * here; `-ms-overflow-style` covers legacy Edge, and `scrollbar-width`
+ * is repeated so the rule stands on its own if Tailwind's ever moves.
+ *
+ * ⚠️ HIDING THE BAR MUST NOT REMOVE THE SCROLLING. The content stays
+ * reachable by trackpad, touch and keyboard; the model picker adds a
+ * wheel handler on top, because a vertical mouse wheel does not scroll
+ * a horizontal container on its own.
+ */
+@utility scrollbar-none {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+/**
+ * ⚠️ FORCED COLOURS KEEP THEIR SCROLLBAR — same reasoning as
+ * .ethos-quiet-scroll above: a user who asked the OS for visible
+ * controls outranks our preference for a clean strip.
+ */
+@media (forced-colors: active) {
+  .scrollbar-none {
+    scrollbar-width: auto;
+    -ms-overflow-style: auto;
+  }
+  .scrollbar-none::-webkit-scrollbar {
+    display: block;
+  }
+}
+
+/* ---- Landing hero atmosphere ------------------------------------- *
+ * A serene, self-contained backdrop (no external image): layered soft
+ * light pools + a faint film grain, tuned for both themes.            */
+.ethos-hero {
+  position: relative;
+  isolation: isolate;
+}
+.ethos-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  background:
+    radial-gradient(115% 75% at 50% -8%, #ffffff 0%, rgba(255, 255, 255, 0) 52%),
+    radial-gradient(70% 55% at 16% 16%, rgba(168, 217, 201, 0.30) 0%, rgba(168, 217, 201, 0) 62%),
+    radial-gradient(62% 50% at 85% 24%, rgba(232, 245, 240, 0.70) 0%, rgba(232, 245, 240, 0) 60%),
+    radial-gradient(130% 85% at 50% 118%, #e7e3d9 0%, rgba(231, 227, 217, 0) 55%),
+    linear-gradient(180deg, #f6f5f1 0%, #efeee8 100%);
+}
+.dark .ethos-hero::before {
+  background:
+    radial-gradient(115% 75% at 50% -10%, rgba(64, 168, 133, 0.14) 0%, rgba(64, 168, 133, 0) 50%),
+    radial-gradient(70% 55% at 15% 12%, rgba(64, 168, 133, 0.14) 0%, rgba(64, 168, 133, 0) 60%),
+    radial-gradient(60% 50% at 86% 28%, rgba(93, 184, 154, 0.10) 0%, rgba(93, 184, 154, 0) 60%),
+    radial-gradient(130% 90% at 50% 120%, #000000 0%, rgba(0, 0, 0, 0) 55%),
+    linear-gradient(180deg, #0c0c0e 0%, #09090b 100%);
+}
+.ethos-hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  opacity: 0.04;
+  background-size: 140px 140px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+.dark .ethos-hero::after {
+  opacity: 0.07;
+}
+
+@keyframes hero-drift {
+  0%,
+  100% {
+    transform: translate3d(-50%, -50%, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(-50%, calc(-50% - 20px), 0) scale(1.07);
+  }
+}
+
+/* Media generation progress card (image / video) */
+@keyframes ethos-shimmer {
+  0% {
+    background-position: 100% 0;
+  }
+  100% {
+    background-position: -100% 0;
+  }
+}
+@keyframes ethos-indeterminate {
+  0% {
+    transform: translateX(-120%);
+  }
+  100% {
+    transform: translateX(320%);
+  }
+}
+
+/*
+ * Agentic Chat run diagram (components/agentic-chat/run-graph.jsx).
+ *
+ * ⚠️ THE RAIL IS A 1px DIV, NOT AN SVG PATH, and its dashes flow by
+ * moving a repeating gradient rather than by animating a dash offset.
+ * The diagram this replaced drew measured SVG curves between nodes,
+ * which is what let them cross each other and lag the cards they
+ * connected. A background position has no geometry to get wrong.
+ */
+.rail-flow {
+  background-color: transparent;
+  background-image: repeating-linear-gradient(
+    to bottom,
+    var(--color-accent) 0 4px,
+    transparent 4px 10px
+  );
+  background-size: 1px 10px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .rail-flow {
+    animation: rail-flow 0.5s linear infinite;
+  }
+}
+
+@keyframes rail-flow {
+  to {
+    background-position-y: 10px;
+  }
+}
+
+/*
+ * The breathing ring on the step that is running.
+ *
+ * ⚠️ IT IS A RING, NOT A GLOW ON THE TILE ITSELF, so it cannot shift
+ * anything: the pseudo-element is absolutely positioned outside the
+ * tile's box and scales within its own layer. A box-shadow that grew
+ * would be free too, but it would also sit under the neighbouring row
+ * rather than around this one.
+ */
+.node-live::after {
+  content: "";
+  position: absolute;
+  inset: -3px;
+  border-radius: inherit;
+  border: 1px solid var(--color-accent);
+  opacity: 0.25;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .node-live::after {
+    animation: node-breathe 1.8s ease-in-out infinite;
+  }
+}
+
+@keyframes node-breathe {
+  0%,
+  100% {
+    opacity: 0.12;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.45;
+    transform: scale(1.09);
+  }
+}
+
+/*
+ * Widget skeletons — the shape a payload is about to take, shown while
+ * it streams (components/chat/widgets/widget-skeleton.jsx).
+ *
+ * ⚠️ THE BLOCK STAYS WHEN THE MOTION GOES. Under a reduced-motion
+ * preference only the sweep stops: the bars keep their colour and their
+ * layout, because what the reader needs from this is the SHAPE — "a
+ * table is coming" — and the shape reads perfectly well standing still.
+ * Removing the element instead would collapse the box it is holding
+ * open and bring back the layout jump it exists to prevent.
+ *
+ * The gradient is 400% wide so the highlight has somewhere to travel;
+ * ethos-shimmer moves background-position across it.
+ *
+ * ⚠️ THE BORDER TOKENS, NOT THE SURFACE ONES, AND THAT IS THE WHOLE
+ * POINT OF THIS COMMENT.
+ *
+ * Built on sunken/raised these bars were INVISIBLE, in both themes, in
+ * mirror image: --color-sunken IS the page background in dark (#09090b
+ * on #09090b) and --color-raised IS the page background in light
+ * (#ffffff on #ffffff). A table widget uses variant="plain", so its
+ * frame is transparent and the bars sit straight on that background
+ * with nothing between them. Measured: a 264x12 bar, correct size,
+ * correct animation, zero contrast — a card that reserved space and
+ * showed nothing.
+ *
+ * --skeleton-base / --skeleton-sheen are a semantic pair defined per
+ * theme (see the token blocks) precisely because no single palette step
+ * reads as "a bar" against both page colours.
+ */
+.ethos-skeleton {
+  background-color: var(--skeleton-base);
+  background-image: linear-gradient(
+    90deg,
+    var(--skeleton-base) 25%,
+    var(--skeleton-sheen) 37%,
+    var(--skeleton-base) 63%
+  );
+  background-size: 400% 100%;
+  border-radius: 0.375rem;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .ethos-skeleton {
+    animation: ethos-shimmer 1.6s ease-in-out infinite;
+  }
+}
+
+/*
+ * The streaming caret: a soft block after the last paragraph while the
+ * answer is still being written.
+ *
+ * ⚠️ TWO DEPTHS, BECAUSE THE BLOCKS ARE NOT WHERE THEY LOOK.
+ * MarkdownTextPrimitive renders its own wrapper inside ours —
+ * `.ethos-markdown > div[data-status] > p` — so a rule written against
+ * the direct child matched that wrapper, which `:not(div)` then
+ * excluded, and the caret never appeared at all. Measured: zero matches
+ * for the whole of a prose answer. Both depths are covered rather than
+ * naming the library's wrapper attribute, so a change in its markup
+ * costs the caret and nothing else.
+ *
+ * ⚠️ `:not()` IS WHAT KEEPS IT OUT OF THE WRONG BOXES. Tables, widgets
+ * and skeletons are wrapped in divs and code in <pre>; a caret after one
+ * of those would hang below a bordered card rather than following the
+ * text, so it is limited to the flowing blocks it belongs to.
+ *
+ * `inline-block` on an ::after of a block element sits on the last line
+ * of text, which is where a caret has to be — the end of the words, not
+ * the end of the box.
+ */
+.ethos-streaming > :last-child:not(div):not(pre):not(table)::after,
+.ethos-streaming > * > :last-child:not(div):not(pre):not(table)::after {
+  content: "";
+  display: inline-block;
+  width: 0.45em;
+  height: 1em;
+  margin-left: 0.12em;
+  border-radius: 0.125rem;
+  background-color: var(--color-accent);
+  opacity: 0.45;
+  vertical-align: text-bottom;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .ethos-streaming > :last-child:not(div):not(pre):not(table)::after,
+  .ethos-streaming > * > :last-child:not(div):not(pre):not(table)::after {
+    animation: ethos-caret 1.1s ease-in-out infinite;
+  }
+}
+
+@keyframes ethos-caret {
+  0%,
+  100% {
+    opacity: 0.15;
+  }
+  50% {
+    opacity: 0.6;
+  }
+}
+/*
+ * The model picker as a bottom sheet (under 520px wide).
+ * ------------------------------------------------------------------
+ * A sheet that simply appears reads as a jump cut; rising from the edge
+ * it came from is what makes it feel like a sheet rather than a dialog.
+ * The easing is decelerate-only — fast off the edge, settling at the top
+ * — which is what stops it feeling elastic on a phone.
+ *
+ * ⚠️ OPENING ONLY. The panel unmounts the moment it closes (the callers
+ * render it behind `{open ? … : null}`), so there is nothing left on
+ * screen to animate out. Dismissal is instant by construction.
+ */
+/* components/ui/app-toast.jsx — the toast's lifetime bar. */
+@keyframes app-toast-drain {
+  from { transform: scaleX(1); }
+  to { transform: scaleX(0); }
+}
+
+@keyframes picker-sheet-up {
+  from {
+    transform: translateY(100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+/*
+ * ...and back down again. Mirrors picker-sheet-up in duration so the two
+ * read as one movement, but ACCELERATES where the entrance decelerates:
+ * a sheet arriving settles into place, a sheet leaving is thrown off the
+ * edge. The same curve both ways makes the exit feel like it is dragging.
+ *
+ * `forwards` matters — without it the sheet snaps back to its open
+ * position for the frame between the animation ending and the component
+ * unmounting.
+ */
+@keyframes picker-sheet-down {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(100%);
+  }
+}
+
+@keyframes picker-fade-out {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes picker-fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ethos-glow {
+    animation: none !important;
+  }
+}
+
+/*
+ * The LiveAgent contact-form button (components/support/liveagent-widget.jsx).
+ * LiveAgent names its element b_<button id>_<n> and styles it inline.
+ *   - Hidden on the pages that must not show it (lib/support/liveagent.js):
+ *     the widget sets data-liveagent-hidden on <html> there. LiveAgent has
+ *     no hide call of its own.
+ *   - z 30, the Support button's level (LIVEAGENT_Z_INDEX), so drawers and
+ *     dialogs cover it; LiveAgent's default (999997) sits over them all.
+ *     Its contact form keeps LiveAgent's level: it is a popup.
+ * !important because LiveAgent sets both inline, on every animation frame.
+ */
+[id^="b_6gakm2ru_"] {
+  z-index: 30 !important;
+}
+html[data-liveagent-hidden] [id^="b_6gakm2ru_"] {
+  display: none !important;
+}
+/* /chat, /agentic-chat, /compare: desktop only (user, 2026-12-15), hidden
+   on phones and tablets. 1023.98px = below Tailwind's lg (1024px),
+   LIVEAGENT_DESKTOP_MIN_WIDTH. */
+@media (max-width: 1023.98px) {
+  html[data-liveagent-desktop-only] [id^="b_6gakm2ru_"] {
+    display: none !important;
+  }
+}
+
+/* The contact button on phones: smaller and tucked into the corner so it covers less (tester, 2026-12-16). LiveAgent sets right/bottom inline, hence !important. */
+@media (max-width: 760px) {
+  [id^="b_6gakm2ru_"] > div:first-child {
+    right: 10px !important;
+    bottom: 10px !important;
+    transform: scale(0.68) !important;
+  }
+}
+
+/* Image generation loader pill (components/chat/gen-loader-image.jsx,
+   2026-12-16, from reff/heyopen-image-loader.tsx): a light sweep across
+   the status text. Still for reduced motion. */
+@keyframes gen-image-sweep {
+  from { background-position: 100% 0; }
+  to { background-position: -150% 0; }
+}
+.gen-image-shimmer {
+  background: linear-gradient(90deg, #a3a3a3 0 40%, #171717 50%, #a3a3a3 60% 100%) 0 0 / 250% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: gen-image-sweep 2.2s linear infinite;
+}
+.dark .gen-image-shimmer {
+  background-image: linear-gradient(90deg, #737373 0 40%, #fafafa 50%, #737373 60% 100%);
+}
+@media (prefers-reduced-motion: reduce) {
+  .gen-image-shimmer { animation: none; background: none; color: #737373; }
+}

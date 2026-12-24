@@ -1,0 +1,255 @@
+{
+  "remembers": {
+    "preferences": {
+      "term": "Preferencias",
+      "detail": "Cómo te gusta que se hagan las cosas, desde el tono y el formato hasta tu forma de trabajar.",
+      "entries": {
+        "vegetarian": "Vegetariano",
+        "concise": "Respuestas concisas",
+        "crowds": "Evitar lugares concurridos"
+      }
+    },
+    "context": {
+      "term": "Contexto en curso",
+      "detail": "Los proyectos, planes y tareas que ya tienes entre manos.",
+      "entries": {
+        "trip": "Viaje a Japón",
+        "october": "Octubre",
+        "days": "7 días"
+      }
+    },
+    "details": {
+      "term": "Datos importantes",
+      "detail": "Los datos que importan, para que no tengas que repetirlos.",
+      "entries": {
+        "budget": "Presupuesto: $2,000",
+        "solo": "Viaje en solitario"
+      }
+    },
+    "decisions": {
+      "term": "Decisiones",
+      "detail": "Las decisiones que ya tomaste, para que no tengas que tomarlas dos veces.",
+      "entries": {
+        "kyoto": "Kioto añadido",
+        "hotel": "Hotel elegido"
+      }
+    },
+    "label": "Lo que se mantiene"
+  },
+  "controls": {
+    "manual": {
+      "kind": "ENTRADA MANUAL",
+      "term": "Añádelo tú",
+      "detail": "Escribe un dato directamente. Sin esperar a que surja en una conversación."
+    },
+    "automatic": {
+      "kind": "AUTOMÁTICO",
+      "term": "Deja que se acumule",
+      "detail": "Los datos duraderos se guardan mientras chateas. Si lo desactivas, no se guarda nada nuevo."
+    },
+    "thirdParties": {
+      "kind": "TERCEROS",
+      "term": "Retenla",
+      "detail": "La memoria no se envía a modelos que usan proveedores externos, salvo que lo actives."
+    },
+    "deletion": {
+      "kind": "ELIMINACIÓN",
+      "term": "Borra lo que quieras",
+      "detail": "Elimina cualquier entrada. Se guarda en este navegador, así que al borrar los datos del sitio se borra todo."
+    },
+    "eyebrow": "TÚ DECIDES",
+    "title": "Tú decides qué guarda.",
+    "lead": "Nada se recuerda a tus espaldas. Puedes leer, añadir o eliminar cada entrada, y la memoria no sale de tu navegador si no lo permites."
+  },
+  "mechanics": {
+    "remember": {
+      "term": "Recordar",
+      "line": "Contexto que vale la pena guardar.",
+      "detail": "HeyOpen recuerda preferencias, proyectos, decisiones y datos útiles."
+    },
+    "unify": {
+      "term": "Unificar",
+      "line": "Una sola memoria para todos los modelos.",
+      "detail": "Tu contexto no queda atrapado en un modelo ni en una conversación."
+    },
+    "retrieve": {
+      "term": "Recuperar",
+      "line": "El contexto justo, cuando lo necesitas.",
+      "detail": "HeyOpen recupera lo importante para la conversación que tienes ahora."
+    },
+    "control": {
+      "term": "Control",
+      "line": "Tú decides qué se queda.",
+      "detail": "Controla lo que tu IA recuerda y lo que puede usar."
+    }
+  },
+  "stack": {
+    "facts": {
+      "preferences": "Preferencias",
+      "projects": "Proyectos",
+      "decisions": "Decisiones",
+      "context": "Contexto"
+    },
+    "title": "Arquitectura",
+    "you": "Tú (dispositivo local)",
+    "layer": "Tu capa de Memoria universal",
+    "encrypted": "Cifrada y local",
+    "relevant": "Contexto relevante (solo lo que el prompt necesita)",
+    "footer": "Los modelos van y vienen. <strong>Tu memoria se queda contigo.</strong>"
+  },
+  "hero": {
+    "store": {
+      "preference": {
+        "label": "Preferencia",
+        "value": "Respuestas concisas"
+      },
+      "project": {
+        "label": "Proyecto activo",
+        "value": "Reescritura de la API de pagos"
+      },
+      "constraint": {
+        "label": "Restricción",
+        "value": "Postgres, no Mongo"
+      },
+      "decision": {
+        "label": "Decisión",
+        "value": "Stripe en lugar de Adyen"
+      },
+      "title": "Memoria universal",
+      "badge": "Cifrada en el dispositivo",
+      "footer": "Se escribe una vez. La lee cada modelo al que cambies."
+    },
+    "eyebrow": "MEMORIA UNIVERSAL",
+    "title": "Dilo una vez. <accent>Continúa donde sea.</accent>",
+    "lead": "Tus preferencias, proyectos y contexto te acompañan, incluso cuando cambias de modelo.",
+    "tryCta": "Probar Memoria ↓",
+    "chatCta": "Iniciar un chat →",
+    "spec": {
+      "private": "PRIVADA POR DEFECTO",
+      "crossModel": "MEMORIA ENTRE MODELOS",
+      "yours": "TU MEMORIA, SOLO TUYA"
+    }
+  },
+  "meta": {
+    "title": "Memoria de IA que funciona en todos los modelos | HeyOpen",
+    "description": "Dilo una vez y todos los modelos lo saben. Tus preferencias, proyectos activos y decisiones viven en una capa de memoria privada, sin importar con qué modelo chatees."
+  },
+  "demo": {
+    "eyebrow": "MISMO CONTEXTO. OTRO MODELO.",
+    "title": "Cambia de modelo. Conserva el contexto.",
+    "lead": "Cuéntaselo a un modelo. Continúa con otro. HeyOpen lleva contigo el contexto adecuado, para que no tengas que explicarlo todo otra vez.",
+    "caption": "Nuevo modelo. Mismo contexto.",
+    "tags": {
+      "incognito": "Incógnito",
+      "web": "web"
+    },
+    "memory": {
+      "veg": "Vegetariana",
+      "budget": "Presupuesto: $2,000",
+      "quiet": "Prefiere lugares tranquilos",
+      "trip": "Japón · 7 días · octubre"
+    },
+    "script": {
+      "user1": "Estoy planeando un viaje de 7 días a Japón en octubre. Mi presupuesto es de $2,000, soy vegetariano y prefiero evitar las multitudes.",
+      "reply1": "Entendido. He guardado cuatro cosas: Japón durante 7 días en octubre, un presupuesto de $2,000, vegetariano y lugares más tranquilos. Cualquier modelo al que cambies lee las mismas notas, así que no tendrás que repetirlo.",
+      "user2": "¿Dónde me conviene alojarme en Kioto?",
+      "reply2": "Higashiyama y el norte de Kioto se mantienen <chip>tranquilos</chip> cuando se van los visitantes de un día. Allí, los ryokan pequeños cuestan unos ¥12,000 la noche, así que la semana sigue <chip>dentro de $2,000</chip>, y ambas zonas tienen lugares <chip>vegetarianos</chip> a poca distancia a pie.",
+      "user3": "Continúa donde lo dejé. ¿Qué hago el segundo día?",
+      "reply3": "Empieza en Nanzen-ji a la hora de apertura y luego camina por el Camino del Filósofo hacia el norte hasta Shisen-dō. Es una ruta más <chip>tranquila</chip> que Fushimi Inari, y todo se hace a pie. A principios de <chip>octubre</chip> es el mejor momento, antes de que lleguen las multitudes del otoño."
+    },
+    "switchedTo": "Cambiado a {{model}}",
+    "picker": {
+      "all": "Todos",
+      "text": "Texto",
+      "image": "Imagen",
+      "search": "Buscar modelos…"
+    },
+    "reading": "{{model}} está leyendo tu memoria",
+    "status": {
+      "reading": "Leyendo",
+      "used": "Usado",
+      "saved": "Guardado"
+    },
+    "composer": "Envía un mensaje…  (@ para mencionar, / para comandos)",
+    "addPlaceholder": "p. ej., Prefiero respuestas concisas"
+  },
+  "why": {
+    "eyebrow": "POR QUÉ MEMORIA UNIVERSAL",
+    "title": "La mayoría de las memorias de IA <accent>se queda en la app.</accent>",
+    "lead": "Cambias de app o de modelo y, de pronto, tienes que explicarte otra vez desde cero.",
+    "without": {
+      "label": "SIN MEMORIA UNIVERSAL",
+      "scratch": "Cada modelo empieza de cero.",
+      "scattered": "Tu contexto queda disperso.",
+      "repeat": "Repites los mismos datos.",
+      "startOver": "Cambiar de modelo es empezar de nuevo."
+    },
+    "with": {
+      "label": "CON MEMORIA UNIVERSAL",
+      "pickUp": "Continúa donde lo dejaste.",
+      "follows": "El contexto sigue la conversación.",
+      "available": "Los datos importantes siguen disponibles.",
+      "switch": "Cambia de modelo sin empezar de nuevo."
+    }
+  },
+  "how": {
+    "eyebrow": "CÓMO FUNCIONA LA MEMORIA UNIVERSAL",
+    "title": "Tu memoria te pertenece.<br/><accent>No al modelo.</accent>",
+    "lead": "Tu contexto vive en una memoria privada que funciona con todos los modelos. Cambia de modelo y el contexto adecuado te acompaña."
+  },
+  "cta": {
+    "tags": {
+      "memory": "Memoria universal",
+      "private": "Privada por defecto",
+      "crossModel": "Funciona con todos los modelos"
+    },
+    "title": "Deja de empezar de cero con la IA.",
+    "lead": "Lleva contigo tus proyectos, preferencias y contexto, sin importar qué modelo uses después.",
+    "chat": "Chatear con memoria →",
+    "models": "Ver todos los modelos"
+  },
+  "settings": {
+    "title": "Memoria",
+    "storageNote": "La memoria se guarda solo en este navegador. Nunca se sincroniza y se elimina si borras los datos del sitio.",
+    "toggles": {
+      "use": {
+        "label": "Usar memoria",
+        "detail": "Permite que el asistente use lo que sabe de ti en chats nuevos."
+      },
+      "generate": {
+        "label": "Generar memoria desde los chats",
+        "detail": "Guarda automáticamente datos duraderos mientras chateas."
+      },
+      "share": {
+        "label": "Compartir memoria con modelos externos",
+        "detail": "Desactivado por defecto. Si está desactivado, la memoria no se envía a modelos de proveedores externos (OpenAI, Anthropic, Google, OpenRouter…)."
+      }
+    },
+    "savedCount": "Recuerdos guardados <muted>({{n}})</muted>",
+    "add": "Añadir",
+    "nav": {
+      "general": "General",
+      "appearance": "Apariencia",
+      "memory": "Memoria",
+      "payments": "Pagos",
+      "billing": "Facturación",
+      "usage": "Uso",
+      "data": "Datos e información",
+      "storage": "Almacenamiento"
+    },
+    "saved": {
+      "concise": "Prefiere respuestas concisas, sin preámbulos",
+      "vegetarian": "Vegetariano",
+      "trip": "Planea un viaje de 7 días a Japón en octubre",
+      "budget": "El presupuesto del viaje es de $2,000",
+      "kyoto": "Kioto añadido al itinerario"
+    },
+    "openAria": "Abrir HeyOpen y gestionar lo que recuerda",
+    "unlock": "Desbloquea más funciones",
+    "addTitle": "Añadir un recuerdo",
+    "addPlaceholder": "p. ej., prefiero respuestas concisas y uso pnpm",
+    "filesCount": "Archivos <muted>({{n}})</muted>",
+    "filesDetail": "Sube un PDF o un archivo de texto. Su contenido se divide en fragmentos y se busca junto con tus recuerdos. Hasta 10,0 MB por archivo.",
+    "upload": "Subir"
+  }
+}

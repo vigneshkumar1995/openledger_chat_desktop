@@ -1,0 +1,107 @@
+{
+  "inline": {
+    "problem": {
+      "incomplete": "Você entrou, mas não conseguimos terminar de criar sua conta. Tente novamente em instantes.",
+      "failed": "Você entrou, mas não conseguimos concluir seu cadastro. Tente novamente em instantes."
+    },
+    "done": {
+      "title": "Você está <accent>quase</accent> lá!",
+      "body": "Conecte sua conta do <brand>X</brand> e complete as missões para aumentar suas chances de ter acesso antecipado ao HeyOpen.",
+      "exploreQuests": "Explorar missões"
+    },
+    "email": {
+      "title": "Seja o primeiro a conhecer o HeyOpen",
+      "lead": "Entre na lista de espera e concorra a um acesso antecipado.",
+      "placeholder": "Digite seu e-mail",
+      "label": "E-mail",
+      "sending": "Enviando…",
+      "signingIn": "Entrando…",
+      "submit": "Entrar na lista de espera"
+    },
+    "code": {
+      "title": "Confirme seu e-mail",
+      "lead": "Digite o código de {{length}} dígitos enviado para seu e-mail.",
+      "verifying": "Verificando…",
+      "submit": "Confirmar e-mail",
+      "resendIn": "Reenviar código em {{seconds}}s",
+      "resend": "Reenviar código",
+      "changeEmail": "Usar outro e-mail"
+    },
+    "protectCheck": "Conclua esta verificação rápida.",
+    "or": "OU",
+    "x": {
+      "lead": "Conecte sua conta do <brand>X</brand> e complete missões para concorrer a benefícios exclusivos.",
+      "join": "Participar da campanha",
+      "opening": "Abrindo o X…"
+    },
+    "termsNotice": "Ao participar da campanha, você concorda com os <terms>Termos e Condições</terms> da campanha.",
+    "emailForm": {
+      "alreadyTitle": "Você já está na lista!",
+      "doneTitle": "Você está na lista!",
+      "doneBody": "Avisaremos por e-mail quando seu acesso estiver pronto.",
+      "title": "Entre na lista de espera e avisaremos por e-mail quando chegar sua vez.",
+      "placeholder": "Digite seu e-mail",
+      "emailLabel": "E-mail",
+      "submitting": "Entrando…",
+      "submit": "Entrar na lista de espera"
+    }
+  },
+  "terms": {
+    "close": "Fechar",
+    "eyebrow": "Campanha da lista de espera do HeyOpen",
+    "title": "Termos e Condições",
+    "lastUpdated": "Última atualização: {{date}}"
+  },
+  "email": {
+    "newCodeSent": "Um novo código está a caminho.",
+    "invalidAddress": "Digite um e-mail válido.",
+    "useX": "Não conseguimos continuar com esse e-mail. Continue com o X.",
+    "newAccountBlocked": "Não conseguimos terminar de criar sua conta com e-mail. Continue com o X.",
+    "notFinished": "Não conseguimos concluir sua entrada. Tente novamente ou continue com o X.",
+    "joinFailed": "Você entrou, mas não conseguimos concluir seu cadastro. Tente novamente em instantes."
+  },
+  "dialog": {
+    "titleProblem": "Não conseguimos concluir",
+    "titleVerify": "Confirme seu e-mail",
+    "title": "Seja o primeiro a conhecer o HeyOpen",
+    "bodyVerify": "Digite o código de 6 dígitos enviado para o seu e-mail.",
+    "body": "Entre na lista de espera e concorra a um acesso antecipado.",
+    "bodyIncomplete": "Você entrou, mas não conseguimos terminar de criar sua conta. Tente novamente em instantes.",
+    "bodyFailed": "Você entrou, mas não conseguimos concluir seu cadastro. Tente novamente em instantes.",
+    "close": "Fechar",
+    "emailLabel": "E-mail",
+    "emailPlaceholder": "Digite seu e-mail",
+    "signingIn": "Entrando…",
+    "sending": "Enviando…",
+    "join": "Entrar na lista de espera",
+    "signingYouIn": "Entrando…",
+    "verifying": "Verificando…",
+    "verify": "Confirmar e-mail",
+    "resendIn": "Reenviar código em {{seconds}}s",
+    "resend": "Reenviar código",
+    "differentEmail": "Usar outro e-mail",
+    "protectCheck": "Conclua esta verificação rápida.",
+    "openingApple": "Abrindo Apple…",
+    "continueApple": "Continuar com Apple",
+    "or": "ou",
+    "connectX": "Conecte sua conta do <strong>X</strong> e complete missões para concorrer a benefícios exclusivos.",
+    "joinWithXAria": "Participar da campanha com X",
+    "openingX": "Abrindo X…",
+    "joinCampaign": "Participar da campanha",
+    "terms": "Ao entrar na campanha, você concorda com os <terms>Termos e Condições</terms> da campanha."
+  },
+  "finish": {
+    "loadingTitle": "Preparando suas missões…",
+    "loadingBody": "Falta pouco para a Campanha da Lista de Espera do {{app}}."
+  },
+  "validation": {
+    "emailRequired": "Digite seu e-mail.",
+    "emailInvalid": "Digite um e-mail válido."
+  },
+  "submit": {
+    "notConfigured": "O cadastro na lista de espera não está disponível agora. Tente novamente mais tarde.",
+    "invalid": "Esse e-mail não foi aceito. Confira e tente novamente.",
+    "rateLimited": "Muitas tentativas. Aguarde um instante e tente novamente.",
+    "unavailable": "Não conseguimos acessar a lista de espera agora. Tente novamente em instantes."
+  }
+}

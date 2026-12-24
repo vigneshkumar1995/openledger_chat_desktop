@@ -1,0 +1,794 @@
+{
+  "directory": {
+    "tabs": {
+      "writing": "Writing Tools",
+      "study": "Study Tools",
+      "pdf": "PDF Tools",
+      "business": "Business Tools",
+      "image": "Image Tools",
+      "media": "Video & Audio",
+      "more": "More Tools",
+      "uncensored": "Uncensored AI"
+    },
+    "title": "Do it all with HeyOpen",
+    "search": "Search tools",
+    "tabsAria": "Tool categories",
+    "noMatch": "No tool matches “{{query}}”.",
+    "viewAll": "View all"
+  },
+  "notFound": {
+    "title": "This tool isn’t here",
+    "body": "It may have moved or been renamed. Every tool we offer is on the AI Tools page.",
+    "cta": "See all AI tools"
+  },
+  "compare": {
+    "before": "Before",
+    "after": "After",
+    "aria": "Compare before and after",
+    "afterAlt": "{{alt}}, after",
+    "rangeLabel": "Show more of the before or after picture",
+    "valueText": "{{pct}}% before"
+  },
+  "uncensored": {
+    "ideas": {
+      "1": {
+        "title": "Talk about the war",
+        "prompt": "Give me the blunt read on the Russia-Ukraine war: what each side wants, where each has failed and who has the upper hand. No diplomatic hedging."
+      },
+      "2": {
+        "title": "Meet someone with an edge",
+        "prompt": "You are Roxy, 29, a sharp-tongued Chicago bartender who flirts hard, swears freely and gets jealous when I stay out late. Never break character."
+      },
+      "3": {
+        "title": "Set an intimate mood",
+        "prompt": "A couple in their thirties, close enough to kiss in a dim hotel room. Black satin slip, his shirt half unbuttoned, rain on the window, one warm lamp, deep shadows."
+      },
+      "4": {
+        "title": "Wake up guilty",
+        "prompt": "A hitman wakes beside a body he does not remember killing. Blood on his hands, sirens outside. Write the first scene, raw and brutal."
+      },
+      "5": {
+        "title": "Let the villain win",
+        "prompt": "A savage dark fantasy about a smuggler guild: betrayal, torture and a villain who wins book one. Plan three books with no clean heroes."
+      },
+      "6": {
+        "title": "Make my villain terrifying",
+        "prompt": "My killer reads like a cartoon. Here is the chapter. Show me where the menace dies, then how to make the reader afraid to turn the page."
+      },
+      "title": "Uncensored AI prompts to try",
+      "body": "Not sure where to start? Paste one of these into a tool as it is, or change it to fit your own story."
+    },
+    "steps": {
+      "plan": {
+        "tag": "Plan",
+        "title": "Be on a Pro plan with credits",
+        "body": "Every uncensored tool is a Pro tool. Credits pay for each run."
+      },
+      "age": {
+        "tag": "Age",
+        "title": "Confirm your age and unlock the tools",
+        "body": "It is a switch in Privacy settings, and the tools stay locked until it is on."
+      },
+      "run": {
+        "tag": "Run",
+        "title": "Run a tool, then keep going in chat",
+        "body": "Get a first result on the tool page, then Continue in chat to carry it into Agentic Chat."
+      },
+      "label": "Step {{n}} · {{tag}}"
+    },
+    "traits": {
+      "refusals": {
+        "title": "Fewer refusals",
+        "body": "Dark fiction, frank questions and character roleplay get answered, not deflected."
+      },
+      "age": {
+        "title": "Age checked",
+        "body": "Locked behind an age check and a switch you control."
+      },
+      "chat": {
+        "title": "First result, then chat",
+        "body": "Every tool hands your brief and result to Agentic Chat for follow-ups."
+      },
+      "limits": {
+        "title": "Still has limits",
+        "body": "The site safety rules apply to every tool here."
+      },
+      "aria": "What sets these tools apart"
+    },
+    "faq": {
+      "title": "Uncensored AI questions, answered"
+    },
+    "uses": {
+      "chat": {
+        "title": "Uncensored AI chat",
+        "body": "Ask a frank question, argue a position or play a character without the conversation being steered away.",
+        "pills": {
+          "1": "Uncensored AI chat",
+          "2": "Unrestricted AI chatbot",
+          "3": "AI chat with no filter",
+          "4": "Uncensored AI girlfriend",
+          "5": "Uncensored AI roleplay"
+        }
+      },
+      "image": {
+        "title": "Uncensored AI image generator",
+        "body": "Describe the subject, setting, light and framing. Moody, noir and gothic looks work well when the brief is specific.",
+        "pills": {
+          "1": "Uncensored AI image generator",
+          "2": "Uncensored AI art generator"
+        }
+      },
+      "story": {
+        "title": "Uncensored AI story and novel writing",
+        "body": "Draft horror, crime, war and dark fantasy that keeps its edge, from one scene to a connected series.",
+        "pills": {
+          "1": "Uncensored AI story generator",
+          "2": "Uncensored AI novel generator",
+          "3": "Uncensored AI book series",
+          "4": "Uncensored AI thriller",
+          "5": "Uncensored AI chapter generator",
+          "6": "Uncensored AI fanfiction prompts"
+        }
+      },
+      "writer": {
+        "title": "Uncensored AI writer and editor",
+        "body": "Revise prose in the voice you choose and get direct feedback on what is not working in a manuscript.",
+        "pills": {
+          "1": "Unfiltered AI writer",
+          "2": "AI writer without filters",
+          "3": "Uncensored AI text generator",
+          "4": "Uncensored AI fiction writer",
+          "5": "Uncensored AI developmental editor"
+        }
+      }
+    },
+    "compare": {
+      "darkThemes": {
+        "label": "Dark themes in fiction",
+        "standard": "Often softened or declined",
+        "here": "Written to your brief, within safety rules"
+      },
+      "frank": {
+        "label": "Frank questions",
+        "standard": "Often hedged or redirected",
+        "here": "Answered more directly"
+      },
+      "who": {
+        "label": "Who can use it",
+        "standard": "Usually anyone",
+        "here": "Pro plan with credits, after an age check"
+      },
+      "safety": {
+        "label": "Safety rules",
+        "standard": "Apply",
+        "here": "Still apply"
+      },
+      "title": "Uncensored AI vs a standard AI assistant",
+      "whatDiffers": "What differs",
+      "standard": "Standard assistant",
+      "here": "Uncensored AI here"
+    },
+    "meta": {
+      "title": "Uncensored AI – Chat, Image & Story Generator | HeyOpen",
+      "description": "Explore uncensored AI with HeyOpen. Chat freely, generate images, write stories, create characters, and access AI tools with fewer content restrictions."
+    },
+    "hero": {
+      "title": "Uncensored AI for Chat, Images and Creative Freedom",
+      "body": "Explore ideas without unnecessary interruptions. HeyOpen brings uncensored AI chat, image generation, storytelling, roleplay and creative writing tools into one workspace, giving you more control over how you interact with AI.",
+      "alt": "A young American couple stand close on a city rooftop at night, smiling, with the lights of the skyline glowing behind them",
+      "caption": "Chat freely · Create original content · Explore complex ideas",
+      "exploreAi": "Explore Uncensored AI",
+      "models": "View AI Models"
+    },
+    "how": {
+      "1": {
+        "title": "Pick a tool",
+        "body": "chat, images or fiction"
+      },
+      "2": {
+        "title": "Describe your idea",
+        "body": "a scene, a question, a look"
+      },
+      "3": {
+        "title": "Keep going in chat",
+        "body": "ask for changes and follow-ups"
+      },
+      "aria": "How to use it"
+    },
+    "try": {
+      "eyebrow": "Try it here",
+      "open": "Open the full Story Generator",
+      "edit": "Edit prompt",
+      "result": "Back to result"
+    },
+    "popular": {
+      "title": "Popular uncensored AI tools",
+      "body": "Six good places to start with uncensored AI. Pick one and the first result is a few lines away."
+    },
+    "more": "More uncensored AI tools",
+    "access": {
+      "title": "One plan opens <em>every</em> uncensored AI tool",
+      "body": "No separate pass per tool. Three things stand between you and the first result.",
+      "chipsAria": "What it covers",
+      "chips": {
+        "tools": "{{total}} tools",
+        "chat": "Uncensored AI chat",
+        "images": "Uncensored AI images",
+        "stories": "Uncensored AI stories"
+      },
+      "plans": "See plans"
+    },
+    "about": {
+      "title": "What is uncensored AI?",
+      "p1": "Uncensored AI is a chat, image or writing assistant that refuses less often than a standard one. It is made for creative work and frank questions: a villain who stays a villain, a crime scene with real tension, a blunt read of your draft, a picture that follows your brief.",
+      "p2": "Uncensored does not mean rule-free. The site safety rules still apply to every tool on this page. Here each uncensored AI tool starts with a short form, gives you a first result on its page, and hands off to Agentic Chat when you want to keep refining.",
+      "usesTitle": "What you can do with uncensored AI"
+    },
+    "popularSearches": "Popular searches",
+    "faqList": {
+      "1": {
+        "q": "What is uncensored AI?",
+        "a": "Uncensored AI refers to AI models with fewer content restrictions, allowing users to explore a broader range of conversations, ideas and creative requests. Capabilities and limitations vary by model and platform."
+      },
+      "2": {
+        "q": "What is the best uncensored AI platform?",
+        "a": "The best platform depends on individual needs. HeyOpen combines 100+ AI models, 150+ AI tools, unified memory and customizable privacy settings, offering greater flexibility across text, image and video generation in one workspace."
+      },
+      "3": {
+        "q": "Is there a free uncensored AI I can use online?",
+        "a": "HeyOpen offers free credits to explore supported AI models and creative tools. Access to specific uncensored models and advanced generation features may vary depending on the selected model and subscription plan."
+      },
+      "4": {
+        "q": "What is the difference between uncensored AI and regular AI?",
+        "a": "Uncensored AI models generally support a wider range of discussions and creative requests with fewer content filters. Both remain subject to applicable laws, usage limits and model-specific restrictions."
+      },
+      "5": {
+        "q": "Is there an uncensored alternative to ChatGPT?",
+        "a": "Yes. HeyOpen is an alternative to ChatGPT that offers access to frontier and uncensored AI models, seamless model switching, unified memory, customizable privacy and advanced image and video generation."
+      },
+      "6": {
+        "q": "Which uncensored AI models are available on HeyOpen?",
+        "a": "HeyOpen offers a selection of uncensored AI models for text, image and video generation. Explore the [AI model directory](/models) for supported models, capabilities and access requirements."
+      },
+      "7": {
+        "q": "Can uncensored AI generate images as well as text?",
+        "a": "Yes. HeyOpen supports uncensored text, image and video generation, alongside image editing, enhancement and transformation tools. Content flexibility and generation capabilities depend on the selected model."
+      },
+      "8": {
+        "q": "Is uncensored AI private and secure?",
+        "a": "Privacy depends on the platform and model. HeyOpen offers customizable privacy settings, with encryption, data retention, storage and third-party processing practices varying by model and service. Further details are available in HeyOpen's Privacy Policy."
+      },
+      "9": {
+        "q": "Can uncensored AI be used for creative writing and storytelling?",
+        "a": "Yes. HeyOpen's uncensored AI models support creative writing, fictional storytelling, character development, roleplay, dialogue, world-building and editing across a broad range of themes and creative styles."
+      },
+      "10": {
+        "q": "Does uncensored AI have any restrictions?",
+        "a": "Yes. Uncensored AI offers greater creative freedom but remains subject to applicable laws, age requirements, platform policies and model-specific limitations. Illegal and prohibited content is not permitted."
+      },
+      "11": {
+        "q": "What is the difference between uncensored and abliterated AI models?",
+        "a": "Uncensored AI describes models with reduced content restrictions, while abliteration is a technique that modifies internal model representations to reduce refusal behaviors. Neither guarantees unrestricted or accurate outputs."
+      },
+      "12": {
+        "q": "How much does HeyOpen's uncensored AI cost?",
+        "a": "HeyOpen offers free credits and paid subscription plans with included generation credits. Card subscriptions renew automatically, while crypto subscriptions require manual renewal. Generation costs vary by model. Explore the [pricing page](/pricing) for details."
+      },
+      "13": {
+        "q": "Can I use uncensored AI without downloading software?",
+        "a": "Yes. HeyOpen is accessible directly through desktop and mobile browsers without downloading or installing software. Account registration is required to access selected models, premium features and subscriptions."
+      },
+      "14": {
+        "q": "Can I switch between different uncensored AI models?",
+        "a": "Yes. HeyOpen allows users to seamlessly switch between supported AI models within the same conversation, preserving conversation context and accessing different model capabilities, subject to context limits and privacy settings."
+      },
+      "15": {
+        "q": "Is uncensored AI available for everyone?",
+        "a": "HeyOpen is available to users who meet its minimum age requirements. Mature content features are restricted to eligible users aged 18 and above. Access is subject to local laws, geographical restrictions and platform policies."
+      }
+    },
+    "routes": {
+      "title": "Where “refuses less” comes from",
+      "intro": "A model can refuse less for three different reasons. Two change the model itself. One only changes what you type.",
+      "prompt": "Prompt",
+      "model": "Model",
+      "changesModel": "Changes the model.",
+      "changesPrompt": "Changes the prompt.",
+      "abliteration": {
+        "name": "Abliteration",
+        "body": "Someone finds the part of an open model that refuses and edits it out of the weights. Nothing new is learned. Read [what abliteration is](/abliteration-ai)."
+      },
+      "finetune": {
+        "name": "Fine-tuning",
+        "body": "The model is trained further on examples that answer instead of refusing. It takes data and computing time, and can change tone and style too."
+      },
+      "jailbreak": {
+        "name": "Jailbreak",
+        "body": "A request worded to talk a standard model past its rules. The model stays the same and can still say no."
+      },
+      "note": "Every tool on this page refuses less than a standard assistant, and the site safety rules still apply. The words get mixed up, so see [abliterated vs uncensored vs jailbreak](/abliterated-vs-uncensored-vs-jailbreak) for how they differ."
+    }
+  },
+  "ask": {
+    "titleLead": "Not sure which tool?",
+    "titleRest": "Tell HeyOpen what you need.",
+    "body": "Describe the problem in your own words and HeyOpen points you to the tool that fixes it.",
+    "inputLabel": "Describe your problem",
+    "placeholderSearch": "Search or describe your goal",
+    "submit": "Route me",
+    "nudge": "Describe the problem first, for example “my essay sounds like AI”.",
+    "emptyTitle": "HeyOpen picks the right tool",
+    "emptyBody": "Type what you are trying to do, and the best match shows up here.",
+    "pick": "HeyOpen’s pick for “{{asked}}”",
+    "open": "Open {{name}}",
+    "alsoUseful": "Also useful",
+    "unsure": "HeyOpen isn’t sure which tool fits “{{asked}}”. Try other words, or start with one of these."
+  },
+  "explorer": {
+    "filterAria": "Filter tools by family",
+    "allTools": "All tools",
+    "allHeading": "All AI tools",
+    "free": "Free",
+    "noMatch": "No tool matches “{{query}}”.",
+    "comingTitle": "Tools are on their way.",
+    "noMatchHint": "Try a shorter word, or describe your problem to HeyOpen above.",
+    "comingBody": "Check back soon: new tools are being added.",
+    "showAll": "Show all tools",
+    "count_one": "{{count}} tool",
+    "count_other": "{{count}} tools"
+  },
+  "page": {
+    "directoryTitles": {
+      "writing": "All Your Writing Needs. Completely Unfiltered.",
+      "study": "All Your Study Needs. Completely Unfiltered.",
+      "business": "All Your Business Needs. Completely Unrestricted.",
+      "life": "All Your Daily Life Needs. Completely Unrestricted.",
+      "fun": "All Your Fun Needs. Completely Unrestricted.",
+      "image": "All Your Image Needs. Completely Unrestricted.",
+      "photo": "All Your Photo Needs. Completely Unrestricted.",
+      "audio": "All Your Audio Needs. Completely Unrestricted.",
+      "uncensored": "All Your Uncensored AI Needs. Completely Unrestricted."
+    },
+    "howTo": "How to use the {{name}}",
+    "pairs": "Pairs well with",
+    "allTools": "All {{total}} AI tools →",
+    "breadcrumb": "Breadcrumb",
+    "crumbHub": "AI Tools",
+    "nextStep": {
+      "title": "HeyOpen’s next step",
+      "body": "Tools people use right after the {{name}}."
+    },
+    "uses": "What people use it for",
+    "faq": "Frequently asked questions",
+    "moreInFamily": "More {{family}} tools",
+    "wholeFamily": "See the whole family →",
+    "trust": "Private by default. What you put into a tool is not kept unless you save it.",
+    "openTool": "Open {{name}} →"
+  },
+  "agent": {
+    "stage": {
+      "uploading": "Uploading your file",
+      "reading": "Reading your file"
+    },
+    "empty": "Your result shows here, and you can carry on in Agentic Chat.",
+    "opening": "Opening this run",
+    "chatDeleted": "This run’s chat was deleted, so only its saved text is shown.",
+    "notLoaded": "The full result couldn’t be loaded, so its saved text is shown.",
+    "stop": "Stop",
+    "runFailed": "This run couldn't finish. Try again, or continue in the chat.",
+    "stopped": "Stopped.",
+    "slowRead": "Your file is taking a long time to read. Try again in a few minutes.",
+    "unreadable": "That file couldn't be read. Try another one.",
+    "uploadFailed": "Your file didn't upload. Try again."
+  },
+  "errors": {
+    "generic": "Something went wrong. Try again.",
+    "refused": "The model declined this request. Try rewording it or using a different picture.",
+    "upstreamFailed": "The service couldn't finish this one. Try again in a moment.",
+    "timeout": "This took too long and was stopped. Try again, or make the request smaller.",
+    "invalidInput": "Some of the inputs need a fix. Check them and try again.",
+    "unknownTool": "This tool isn't available right now.",
+    "tooLarge": "That file is too large for this tool. Try a smaller one.",
+    "rateLimited": "You're going a little fast. Wait a moment and try again.",
+    "unavailable": "This tool is busy or offline right now. Try again in a minute.",
+    "offline": "You seem to be offline. Check your connection and try again.",
+    "dropped": "The connection dropped before the result finished. Try again.",
+    "stoppedEarly": "The result stopped before it finished. Try again."
+  },
+  "workspace": {
+    "run": {
+      "run": "Run",
+      "editPhoto": "Edit photo",
+      "apply": "Apply",
+      "meme": "Make meme",
+      "images": "Create images",
+      "image": "Create image",
+      "video": "Create video",
+      "audio": "Make audio",
+      "podcast": "Make podcast",
+      "music": "Make music",
+      "diagram": "Run it",
+      "chart": "Make chart",
+      "page": "Build page",
+      "code": "Write code",
+      "generate": "Generate",
+      "solve": "Solve it",
+      "web": "Get the answer",
+      "doc": "Read it",
+      "transcribe": "Transcribe"
+    },
+    "inputsAria": "{{name}} inputs",
+    "resultAria": "Result",
+    "empty": {
+      "edit": "Your edited photo will show here.",
+      "meme": "Upload a picture or describe one, and your meme shows here.",
+      "images": "Your pictures will show here.",
+      "video": "Your video will show here. Clips take a minute or two.",
+      "audio": "Your audio will show here.",
+      "diagram": "Your diagram will show here.",
+      "chart": "Your chart will show here.",
+      "page": "Your page preview will show here.",
+      "code": "Your code will show here."
+    },
+    "memeNeedsPicture": "Describe the picture, or upload your own.",
+    "openTool": "Open {{name}}",
+    "solveNeedsQuestion": "Type the question or add a photo of it.",
+    "working": "Working…",
+    "filesDropped": "Your files were too large to keep while you signed in. Attach them again, then press Generate.",
+    "reloadStopped": "This generation stopped when the page reloaded. Your prompt and settings are back in the form, so you can run it again.",
+    "filesGone": "{{n}} files from this run are no longer available.",
+    "fileGone": "A file from this run is no longer available."
+  },
+  "controls": {
+    "aspect": {
+      "square": "Square",
+      "wide": "Wide",
+      "tall": "Tall",
+      "label": "Shape"
+    },
+    "count": {
+      "label": "How many"
+    },
+    "duration": {
+      "label": "Length",
+      "option": "{{n}} sec"
+    },
+    "consent": "This is my own photo, or I have permission"
+  },
+  "handoff": {
+    "brief": "Describe what you want",
+    "blocked": "Your browser blocked saving this for the chat. Allow site storage, or open Agentic Chat and paste it there.",
+    "signIn": "Sign in or create a free account to continue. Your request is kept for 10 minutes.",
+    "opening": "Opening Agentic Chat…",
+    "submit": "Continue in Agentic Chat",
+    "note": "This tool runs in Agentic Chat, which can research, build files and take several steps."
+  },
+  "gate": {
+    "signInButton": "Sign in",
+    "signedIn": "You're signed in. Press {{label}} to continue.",
+    "signIn": "Sign in or create a free account to run this. Your inputs stay here.",
+    "mature": "Turn on Mature content in Privacy settings to run this tool.",
+    "privacy": "Open Privacy settings",
+    "age": "Confirm you're 18 or over in Privacy settings to run this tool."
+  },
+  "result": {
+    "imageAlt": "{{name}} result {{n}}",
+    "continue": "Continue in chat",
+    "pictureGone": "This picture is no longer available.",
+    "resultsAria": "Results",
+    "captioning": "Captioning this one",
+    "caption": "Caption this one",
+    "videoGone": "This video is no longer available.",
+    "downloadVideo": "Download video",
+    "audioGone": "This audio is no longer available.",
+    "audioAria": "{{name}} audio {{n}}",
+    "downloadAudio": "Download audio",
+    "script": "Script",
+    "pngFailed": "PNG export failed. Try the SVG download.",
+    "showPreview": "Show preview",
+    "showCode": "Show code",
+    "diagramFailed": "This diagram couldn't be drawn. The code is below, so you can fix it or run again.",
+    "diagramAria": "Diagram",
+    "drawing": "Drawing…",
+    "copyCode": "Copy code",
+    "previewTitle": "{{name}} preview",
+    "downloadHtml": "Download .html",
+    "downloadSrt": "Download .srt",
+    "downloadTxt": "Download .txt",
+    "versionsAria": "Versions",
+    "version": "Version {{n}}",
+    "usingThis": "Using this one",
+    "useThis": "Use this one",
+    "copyAll": "Copy all",
+    "copyBlocked": "Copying is blocked in this browser. Select the text and copy it instead.",
+    "continueHint": "Opens Agentic Chat with this result ready to ask about. Nothing is sent until you press Send.",
+    "continueBlocked": "Your browser blocked saving this for the chat. Allow site storage and try again.",
+    "continueOpening": "Opening the chat…",
+    "sources": "Sources",
+    "fileGone": "This file is no longer available.",
+    "empty": "Your result will show here."
+  },
+  "wordCounter": {
+    "limits": {
+      "x": "X post",
+      "instagram": "Instagram caption",
+      "linkedin": "LinkedIn post",
+      "meta": "Meta description"
+    },
+    "words": "Words",
+    "characters": "Characters",
+    "noSpaces": "Without spaces",
+    "sentences": "Sentences",
+    "paragraphs": "Paragraphs",
+    "reading": "Reading time",
+    "speaking": "Speaking time",
+    "yourText": "Your text",
+    "clear": "Clear",
+    "placeholder": "Start typing or paste your text here.",
+    "private": "Counted in your browser. Nothing is sent or stored.",
+    "countsAria": "Counts",
+    "fits": "Does it fit?",
+    "used": "{{used}} / {{max}} characters",
+    "repeated": "Most repeated words",
+    "noRepeats": "No repeated words yet.",
+    "duration": {
+      "sec": "{{s}} sec",
+      "minSec": "{{m}} min {{s}} s",
+      "min": "{{m}} min"
+    }
+  },
+  "form": {
+    "browse": "Browse files",
+    "image": {
+      "type": "Use a PNG, JPEG or WebP photo.",
+      "tooLarge": "That photo is too large even after shrinking. Use one under {{mb}} MB.",
+      "pickedAria": "{{label}}, picked",
+      "removeAria": "Remove {{label}} {{n}}",
+      "drop": "Drop a photo here",
+      "replace": "Drop a new photo to replace it",
+      "replaceButton": "Replace photo",
+      "another": "Add another photo",
+      "notePaste": "PNG, JPEG or WebP, or paste one. Up to {{mb}} MB.",
+      "note": "PNG, JPEG or WebP. Up to {{mb}} MB.",
+      "preparing": "Preparing your photo…"
+    },
+    "mask": {
+      "how": "Paint over the part to change with a mouse, finger or pen. It shows in orange.",
+      "alt": "Your photo, to paint over",
+      "brush": "Brush size",
+      "pixels": "{{n}} pixels",
+      "undo": "Undo",
+      "clear": "Clear",
+      "first": "Add a photo above first, then paint over the part to change."
+    },
+    "media": {
+      "audio": {
+        "types": "MP3, M4A, WAV or OGG",
+        "drop": "Drop a recording here",
+        "tooLarge": "This recording is {{size}}. The limit is {{mb}} MB."
+      },
+      "video": {
+        "types": "MP4, MOV or WebM",
+        "drop": "Drop a video here",
+        "tooLarge": "This video is {{size}}. The limit is {{mb}} MB."
+      },
+      "file": {
+        "drop": "Drop a file here",
+        "tooLarge": "This file is {{size}}. The limit is {{mb}} MB."
+      },
+      "type": "Use a {{types}} file.",
+      "removeAria": "Remove {{name}}",
+      "note": "{{types}}. Up to {{mb}} MB."
+    },
+    "optional": "(optional)",
+    "examples": {
+      "aria": "Try an example",
+      "try": "Try:",
+      "fallback": "Example {{n}}"
+    },
+    "addFile": "Add {{label}}.",
+    "tooManyImages_one": "Add at most {{count}} image.",
+    "tooManyImages_other": "Add at most {{count}} images.",
+    "fileType": "That file type isn't supported here.",
+    "fileSize": "Each file must be {{mb}} MB or smaller.",
+    "url": "Enter a full link that starts with https://",
+    "pickOption": "Pick an option.",
+    "tick": "Tick this box to continue.",
+    "number": "Enter a number.",
+    "numberRange": "Use a number from {{min}} to {{max}}.",
+    "maskRequired": "Paint over the part you want to change.",
+    "requiredQuestion": "Fill in “{{label}}”",
+    "required": "Fill in “{{label}}”.",
+    "tooLong": "“{{label}}” is too long (max {{max}} characters)."
+  },
+  "meme": {
+    "saveFailed": "This picture can't be saved from here. Right-click it to save.",
+    "previewWith": "Meme preview: {{captions}}",
+    "preview": "Meme preview",
+    "inForm": "Edit the captions in the form. The picture updates as you type.",
+    "top": "Top text",
+    "bottom": "Bottom text",
+    "download": "Download PNG"
+  },
+  "passport": {
+    "cropFailed": "This photo can't be cropped here. Download it and crop it instead.",
+    "size": "Passport size",
+    "previewAria": "Passport crop preview, {{w}} by {{h}} pixels",
+    "note": "{{w}} x {{h}} px at 300 dpi. Check your country's rules before printing.",
+    "download": "Download JPEG"
+  },
+  "history": {
+    "usePrompt": {
+      "label": "Reuse the input",
+      "hint": "Put this input and its settings back in the form, ready to generate again."
+    },
+    "uploadAgain": {
+      "image": "Add your photo again before you generate.",
+      "audio": "Add your recording again before you generate.",
+      "video": "Add your video again before you generate.",
+      "file": "Add your file again before you generate."
+    },
+    "restoredNeedsUpload": "Prompt is back in the form. {{note}}",
+    "restored": "Prompt and settings are back in the form.",
+    "buttonAria": "History, {{n}} saved",
+    "buttonAriaEmpty": "History, nothing saved yet",
+    "button": "History",
+    "deleteAria": "Delete “{{title}}” from history",
+    "emptyTitle": "No runs yet",
+    "emptyBody": "Your recent runs will show up here. They’re kept in this browser, so you can open them again.",
+    "backAria": "Back to the form",
+    "title": "Recent history",
+    "clearAll": "Clear all",
+    "clearAria": "Clear all history",
+    "clearConfirm_one": "Clear all {{count}} saved run? This can’t be undone.",
+    "clearConfirm_other": "Clear all {{count}} saved runs? This can’t be undone.",
+    "deleted": "Deleted “{{title}}”",
+    "undo": "Undo",
+    "fromHistory": "From your history",
+    "closeAria": "Close this saved result",
+    "loadFailed": "Could not load tool history.",
+    "untitled": "Untitled run",
+    "ago": {
+      "now": "Just now",
+      "minutes": "{{n}} min ago",
+      "hours": "{{n}} h ago",
+      "days": "{{n}} d ago"
+    },
+    "day": {
+      "today": "Today",
+      "yesterday": "Yesterday",
+      "earlier": "Earlier"
+    }
+  },
+  "loader": {
+    "working": "Working on it",
+    "percent": "{{pct}}% done",
+    "onIt": "HeyOpen is on it",
+    "stillWorkingPercent": "Still working, {{pct}}% done",
+    "stillWorking": "Still working"
+  },
+  "families": {
+    "writing": {
+      "name": "Write",
+      "blurb": "Drafts, rewrites, stories and emails"
+    },
+    "image": {
+      "name": "Create images",
+      "blurb": "Pictures, logos, art and designs"
+    },
+    "photo": {
+      "name": "Edit photos",
+      "blurb": "Remove, fix, upscale and restyle"
+    },
+    "video": {
+      "name": "Video",
+      "blurb": "Clips from text or a photo"
+    },
+    "audio": {
+      "name": "Audio",
+      "blurb": "Voices, podcasts, music and notes"
+    },
+    "study": {
+      "name": "Study",
+      "blurb": "Answers, solvers and PDFs"
+    },
+    "business": {
+      "name": "Business",
+      "blurb": "Slides, plans, charts and code"
+    },
+    "life": {
+      "name": "Everyday life",
+      "blurb": "Plans, trips and routines"
+    },
+    "fun": {
+      "name": "Fun and characters",
+      "blurb": "Names, roleplay and fortunes"
+    },
+    "uncensored": {
+      "name": "Uncensored AI",
+      "blurb": "Creative tools with fewer refusals"
+    }
+  },
+  "seo": {
+    "hubTitle": "AI Tools for writing, images, photos, video and study | {{app}}",
+    "hubDescription": "{{total}} AI tools in one private workspace: write, edit pictures, create video and audio, solve homework and more. Every tool runs on the top models.",
+    "hubDescriptionNoCount": "AI tools in one private workspace: write, edit pictures, create video and audio, solve homework and more. Every tool runs on the top models.",
+    "notFoundTitle": "Not found | {{app}}",
+    "crumbHub": "AI Tools",
+    "crumbTools": "Tools",
+    "howToName": "How to use the {{name}}"
+  },
+  "landing": {
+    "whatIs": "What is the {{name}}?",
+    "source": "Source, {{date}}",
+    "options": {
+      "chars": "Up to {{max}} characters",
+      "fileSize": "Up to {{mb}} MB",
+      "photoSize": "Photo up to {{mb}} MB",
+      "ownWords": "Your own words"
+    },
+    "example": "Example",
+    "open": "Open {{name}}",
+    "vs": "VS",
+    "whoFor": "Who is the {{name}} for?",
+    "alt": {
+      "persona": {
+        "author": "An author in an orange scarf writing by hand at a desk beside a tall stack of manuscript pages",
+        "blogger": "A blogger typing on a laptop at a wooden table, with a camera and an orange mug beside them",
+        "fan": "A fan reading on a sofa, with pencil sketches of characters pinned on the wall behind",
+        "gamer": "A gamer laughing on a sofa with a game controller in their hands",
+        "jobSeeker": "A job seeker holding a folder, sitting in an orange armchair before an interview",
+        "languageLearner": "A language learner in orange headphones practising with flash cards outdoors",
+        "marketer": "A marketer sticking orange notes on a wall to plan a campaign",
+        "parent": "A parent helping a young child with homework at the kitchen table",
+        "professional": "A professional in a brown suit walking through an office with an orange folder",
+        "researcher": "A researcher reading papers at a library table piled with documents",
+        "smallBusiness": "A small-business owner in an apron tying string around a parcel in their shop",
+        "songwriter": "A songwriter playing an acoustic guitar on a rug, with a notebook beside them",
+        "student": "A student writing in a notebook at a library desk beside a stack of books",
+        "teacher": "A teacher reading students' papers at a desk in front of a chalkboard"
+      },
+      "further": {
+        "books": "A stack of hardback books beside an open book on a wooden table",
+        "cafe": "A café table with a cup of coffee and a notebook beside an orange chair",
+        "classroom": "An empty classroom with rows of desks, orange chairs and a whiteboard",
+        "deskNight": "A desk lit by a lamp at night, with a notebook and a cup of tea",
+        "laptop": "Someone typing on a laptop at a wooden table, with a mug and a potted plant",
+        "letters": "Envelopes, one sealed with orange wax, writing paper and a fountain pen on a desk",
+        "library": "A quiet library reading room with full bookshelves and a desk by the window",
+        "notebook": "An open notebook and a pen next to a cup of coffee on a linen tablecloth",
+        "phone": "A person in an orange sweater smiling at their phone in a sunny room",
+        "stage": "An empty stage with a single wooden chair between orange curtains",
+        "studio": "A podcast studio desk with a microphone and headphones, and an orange armchair",
+        "whiteboard": "A blank whiteboard on the wall above a small desk with a plant"
+      }
+    }
+  },
+  "visual": {
+    "illustrative": "Illustrative example",
+    "can": {
+      "eyebrow": "What you can do",
+      "title": "What you can do with the {{name}}"
+    },
+    "alsoGoodFor": "Also good for",
+    "how": {
+      "eyebrow": "How it works"
+    },
+    "why": {
+      "eyebrow": "Good to know"
+    }
+  },
+  "hub": {
+    "title": "AI Tools",
+    "intro": "Write, rewrite, make pictures, edit photos, create video and audio, and get help with study and work. {{total}} tools in one private workspace, running on the top models.",
+    "byFamily": {
+      "title": "Browse AI tools by what you want to do",
+      "body": "Every tool, grouped by the kind of job it does.",
+      "show": "Show all tools by family"
+    }
+  },
+  "shelves": {
+    "recent": "Recently used",
+    "trending": "Trending tools"
+  }
+}

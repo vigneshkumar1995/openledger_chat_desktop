@@ -1,0 +1,524 @@
+{
+  "meta": {
+    "title": "{{app}} | Private, Uncensored Multi-Model AI by heyOpen",
+    "description": "Access leading AI models, agents, image generation, and realtime voice with {{app}}. Private, uncensored AI built with TEE-secured inference and encryption.",
+    "pages": {
+      "agenticChat": {
+        "title": "Agentic AI: Research, Reason & Execute | HeyOpen",
+        "description": "Use agentic AI to automate complex tasks, conduct research, analyze data, and execute multi-step workflows with frontier AI models."
+      },
+      "soul": {
+        "title": "AI Souls: AI Girlfriends, Companions & Mentors | HeyOpen",
+        "description": "Discover AI girlfriends, companions, and mentors. Explore unique AI personalities, uncensored roleplay, and unfiltered conversations."
+      },
+      "compare": {
+        "title": "Compare Frontier AI Models Side by Side | HeyOpen",
+        "description": "Compare GPT, Claude, Gemini, and Grok side by side. Get multiple perspectives and a unified AI response from a single prompt."
+      },
+      "chat": {
+        "title": "Unfiltered AI Chat | HeyOpen",
+        "description": "Experience unfiltered AI chat with free AI models, uncensored conversations, unrestricted creativity, and enhanced privacy."
+      }
+    }
+  },
+  "mobileEmail": {
+    "errors": {
+      "accountNotReady": "Wallet connected but account was not ready. Try again.",
+      "inProgress": "Sign-in is already in progress. Approve the signature sheet, or try again.",
+      "noAccount": "Sign-in could not read the wallet account.",
+      "timedOut": "Sign-in timed out after approving. Close the sheet and try again, or use Apple / Google / password.",
+      "invalidCode": "Invalid code. Try again.",
+      "emailUnavailable": "Email sign-in is unavailable right now. Confirm Reown is configured and try again.",
+      "noCode": "We couldn’t email a sign-in code. Close this sheet and try again."
+    },
+    "backToApp": "Back to app",
+    "clearing": "Starting fresh session…",
+    "using": "Using <email>{{email}}</email>",
+    "preparing": "Preparing email sign-in…",
+    "returnToApp": "Return to {{app}}"
+  },
+  "auth": {
+    "siweStartFailed": "We couldn’t start sign in. Please try again.",
+    "connectLabel": "Sign in / Sign up",
+    "signIn": "Sign in",
+    "signUp": "Sign up",
+    "loginFailed": "Login failed",
+    "emailUnavailable": "Email sign-in is unavailable right now.",
+    "deviceUnavailable": "Device verification is unavailable right now.",
+    "deviceTimeout": "Device approval timed out. Open the link from your email on this device, or try again.",
+    "signingOut": "Signing you out of {{app}}…"
+  },
+  "login": {
+    "title": "Sign in to your {{app}} account",
+    "email": {
+      "label": "Email address",
+      "placeholder": "Enter your email address",
+      "sending": "Sending code…"
+    },
+    "otp": {
+      "title": "Enter your code",
+      "sentTo": "Sent to <email>{{email}}</email>",
+      "verifying": "Verifying…",
+      "resend": "Send a new code"
+    },
+    "device": {
+      "title": "Approve this device",
+      "detail": "We sent a link to <email>{{email}}</email>. Open it to continue — this page will carry on by itself."
+    },
+    "errors": {
+      "missingCredentials": "Enter your username and password."
+    },
+    "username": {
+      "label": "Username",
+      "placeholder": "Your username"
+    },
+    "password": {
+      "label": "Password",
+      "placeholder": "Your password",
+      "hide": "Hide password",
+      "show": "Show password"
+    },
+    "signingIn": "Signing in…",
+    "signIn": "Sign in",
+    "withPassword": "Sign in with Password",
+    "continueWith": "Continue with {{provider}}"
+  },
+  "settings": {
+    "credits": {
+      "tryAgain": "Try again",
+      "total": "Total credits",
+      "totalHint": "Available to spend",
+      "used": "Used credits",
+      "usedHint": "Consumed so far",
+      "loading": "Loading your credit history…",
+      "empty": {
+        "title": "No credit activity yet",
+        "detail": "Transactions appear here once you earn or spend credits."
+      }
+    },
+    "billing": {
+      "unknownBalance": "This balance isn’t published by your account yet.",
+      "currentPlan": "Current Plan",
+      "loadingSubscription": "Loading your subscription…",
+      "freePlan": "You’re on the Free plan.",
+      "cancelsOn": "Cancels on {{date}} · access until then",
+      "cancels": "Cancels · access until then",
+      "manageSubscription": "Manage Subscription",
+      "extraCredits": "Extra Credits",
+      "extraCreditsTitle": "{{credits}} · already counted in your remaining balance",
+      "creditsAmount": "{{amount}} credits",
+      "ofPurchased": "of {{amount}} purchased",
+      "buyCredits": "Buy Credits",
+      "invoices": "Invoices",
+      "loadingInvoices": "Loading invoices…",
+      "noInvoicesToShow": "No invoices to show",
+      "noInvoicesYet": "No invoices yet",
+      "invoicesEmpty": "Your invoices will appear here after your first payment.",
+      "cancelSubscription": "Cancel Subscription",
+      "cancelRetainUntil": "If you cancel, you’ll retain access to your plan until {{date}}.",
+      "cancelRetainPeriod": "If you cancel, you’ll retain access to your plan until the end of the billing period.",
+      "canceling": "Canceling…",
+      "statusOnFor": "{{status}} on {{date}} for US${{price}}",
+      "statusOn": "{{status}} on {{date}}",
+      "statusFor": "{{status}} for US${{price}}",
+      "renewsOnFor": "Renews on {{date}} for US${{price}}",
+      "renewsOn": "Renews on {{date}}",
+      "renewsFor": "Renews for US${{price}}",
+      "renews": "Renews",
+      "cancelDialog": {
+        "title": "Cancel your subscription?",
+        "until": "Answer a few quick questions to finish cancelling. You keep access to {{plan}} until {{date}}.",
+        "untilPeriodEnd": "Answer a few quick questions to finish cancelling. You keep access to {{plan}} until the end of your current billing period.",
+        "keep": "Keep subscription",
+        "confirm": "Continue to cancel"
+      }
+    },
+    "nav": {
+      "billing": "Billing",
+      "credits": "Credits History",
+      "general": "General",
+      "profile": "Profile",
+      "appearance": "Appearance",
+      "memory": "Memory",
+      "behavior": "Behavior",
+      "customize": "Customize",
+      "billingGroup": "Billing",
+      "usage": "Usage",
+      "dataPrivacy": "Data & Privacy",
+      "storage": "Storage",
+      "privacy": "Privacy & data",
+      "dataControls": "Data Controls"
+    },
+    "usage": {
+      "upgradePlan": "Upgrade Plan",
+      "byModel": {
+        "colCredits": "Credits"
+      },
+      "title": "Usage",
+      "loading": "Loading usage…",
+      "history": {
+        "product": {
+          "agentic": "Agentic Chat",
+          "quick": "Quick Chat",
+          "compare": "Compare",
+          "other": "Other",
+          "tool": "AI Tool"
+        },
+        "kind": {
+          "image": "Image",
+          "video": "Video",
+          "audio": "Audio",
+          "research": "Research report",
+          "document": "Document"
+        },
+        "title": "Usage history",
+        "export": "Export CSV",
+        "exportFailed": "Couldn't export your usage. Try again.",
+        "error": "Couldn't load your usage history.",
+        "empty": "No usage yet.",
+        "moreFailed": "Couldn't load more. Try again.",
+        "loadMore": "Load more"
+      },
+      "balance": {
+        "planUsed": "{{used}} / {{limit}} used this month",
+        "planAria": "Plan credits used",
+        "planUsedResets": "{{used}} · resets {{date}}",
+        "title": "Balance",
+        "none": "No credit balance on this account yet.",
+        "left": "Credits left",
+        "plan": "Plan credits",
+        "topup": "Top-up credits"
+      },
+      "spending": {
+        "title": "Spending settings"
+      }
+    },
+    "loading": "Loading…",
+    "pager": {
+      "showingRange": "Showing {{from}}–{{to}} of {{total}}",
+      "showingOnPage_one": "Showing {{count}} on page {{page}}",
+      "showingOnPage_other": "Showing {{count}} on page {{page}}",
+      "previous": "Previous page",
+      "previousShort": "Previous",
+      "pageOf": "Page {{page}} of {{total}}",
+      "next": "Next page"
+    },
+    "table": {
+      "date": "Date",
+      "type": "Type",
+      "invoice": "Invoice",
+      "amount": "Amount",
+      "status": "Status"
+    },
+    "close": "Close settings",
+    "upsell": {
+      "text": "Unlock more features"
+    },
+    "comingSoon": "{{tab}} settings coming soon.",
+    "chatType": {
+      "label": "Chat type"
+    },
+    "privacy": {
+      "description": "For your Agentic Chat conversations, memory and files."
+    },
+    "appearance": {
+      "system": "System",
+      "theme": "Theme",
+      "light": "Light",
+      "dark": "Dark",
+      "language": "Language",
+      "themeAria": "{{name}} theme"
+    },
+    "docs": {
+      "hub": "Developer Hub",
+      "title": "Developer Documentation",
+      "description": "API references, SDK guides, code samples and node deployment tutorials.",
+      "open": "Open Documentation"
+    },
+    "storage": {
+      "subtitle": "Your chat history is saved only in this browser.",
+      "spaceUsed": "Space used",
+      "usedOfQuota": "{{used}} of {{quota}}",
+      "chatCount_one": "{{count}} chat stored on this device.",
+      "chatCount_other": "{{count}} chats stored on this device.",
+      "nearFull": "You're almost out of storage. Images from your oldest chats will be removed to free up space. Their text will be kept.",
+      "whenFull": "When storage is full, the oldest images are removed first. Your chat text is always kept.",
+      "others": {
+        "title": "Chats from other accounts on this device",
+        "bodyOneAccount_one": "{{count}} chat saved in this browser belongs to another account. They are private to that account and can't be opened from here. You can remove them to free up space.",
+        "bodyOneAccount_other": "{{count}} chats saved in this browser belong to another account. They are private to that account and can't be opened from here. You can remove them to free up space.",
+        "bodyManyAccounts_one": "{{count}} chat saved in this browser belongs to other accounts. They are private to those accounts and can't be opened from here. You can remove them to free up space.",
+        "bodyManyAccounts_other": "{{count}} chats saved in this browser belong to other accounts. They are private to those accounts and can't be opened from here. You can remove them to free up space.",
+        "removing": "Removing…",
+        "remove": "Remove Them",
+        "confirmTitle": "Remove other accounts' chats?",
+        "confirmMessage_one": "{{count}} chat from other accounts will be permanently deleted from this browser. This cannot be undone.",
+        "confirmMessage_other": "{{count}} chats from other accounts will be permanently deleted from this browser. This cannot be undone.",
+        "confirmButton": "Remove Chats"
+      },
+      "deleteAll": {
+        "title": "Delete all history on this device",
+        "description": "Permanently delete every chat stored in this browser. This cannot be undone, and no backup copy exists.",
+        "deleting": "Deleting…",
+        "button": "Delete All History",
+        "confirmTitle": "Delete all history on this device?",
+        "confirmMessage": "Every chat stored in this browser will be permanently deleted. This cannot be undone."
+      }
+    },
+    "tryAgain": "Try Again",
+    "memory": {
+      "chatType": {
+        "agentic": "Agentic Chat memory",
+        "agenticHint": "Saved to your account",
+        "quick": "Quick Chat memory",
+        "quickHint": "Only in this browser"
+      }
+    },
+    "title": "Settings"
+  },
+  "landingAuth": {
+    "signingIn": "Signing you in…"
+  },
+  "ssoCallback": {
+    "signingIn": "Signing you in to {{app}}…",
+    "moment": "This only takes a moment."
+  },
+  "header": {
+    "openMenu": "Open menu",
+    "home": "{{app}} home",
+    "share": {
+      "label": "Share chat",
+      "copied": "Public link copied",
+      "anyone": "Anyone with the link can view this chat.",
+      "omitted_one": "{{count}} image or video was too large to include",
+      "omitted_other": "{{count}} images or videos were too large to include"
+    }
+  },
+  "apiKeyModal": {
+    "env": {
+      "production": "Production",
+      "staging": "Staging",
+      "local": "Local",
+      "development": "Development"
+    },
+    "keys": {
+      "created": "Created {{date}} · {{requests}} requests",
+      "title": "Active Secret Keys",
+      "subtitle": "Rotate your keys regularly to keep your account secure.",
+      "rotate": "Rotate every 90 days",
+      "show": "Show secret key",
+      "hide": "Hide key",
+      "copy": "Copy key",
+      "revoke": "Revoke"
+    },
+    "iconAlt": "API Key",
+    "title": "API Keys and Developer Access",
+    "subtitle": "Manage your API keys and developer settings.",
+    "createKey": "Create New Key",
+    "quickStart": {
+      "title": "Quick Start",
+      "label": "SDK Quickstart ({{language}})"
+    },
+    "create": {
+      "title": "Generate a New Secret Key",
+      "nameLabel": "Key name",
+      "namePlaceholder": "e.g. Production Backend Agent",
+      "environment": "Environment"
+    }
+  },
+  "memory": {
+    "status": {
+      "saved": "Last checked {{when}} — {{detail}}.",
+      "savedDefault": "saved something new",
+      "skipped": "Last checked {{when}} — nothing new.",
+      "error": "Last attempt failed {{when}}.",
+      "none": "Nothing checked yet."
+    },
+    "errors": {
+      "save": "Could not save that memory.",
+      "file": "Could not add that file."
+    },
+    "files": {
+      "savedTruncated": "Saved \"{{name}}\". This document exceeds the size limit, so only the first part was added to your memory.",
+      "saved_one": "Saved \"{{name}}\" ({{count}} chunks).",
+      "saved_other": "Saved \"{{name}}\" ({{count}} chunks).",
+      "title": "Files",
+      "description": "Upload a PDF or text file (up to {{size}}). Its content is searched alongside your memories.",
+      "adding": "Adding…",
+      "upload": "Upload",
+      "empty": "No files yet. Upload a PDF or text file to add it to your memory.",
+      "meta_one": "{{size}} · {{count}} chunks",
+      "meta_other": "{{size}} · {{count}} chunks",
+      "useThis": "Use this file"
+    },
+    "intro": "Your memory is stored in this browser. It does not sync across devices. Clearing your browser data may delete it.",
+    "settings": {
+      "extract": {
+        "title": "Save memories from chats",
+        "description": "Automatically save useful details about you as you chat.",
+        "needsMemory": "Turn on “Use memory” below to save memories.",
+        "facts": "Facts: {{status}}",
+        "recaps": "Conversation recaps: {{status}}"
+      },
+      "use": {
+        "title": "Use memory",
+        "description": "Allow the assistant to use your saved memories in new chats."
+      },
+      "share": {
+        "title": "Share memory with external models",
+        "description": "On by default. While off, your memory is only used with models we host ourselves and private (TEE) models, never with models hosted by outside providers."
+      }
+    },
+    "add": {
+      "title": "Add a memory",
+      "placeholder": "For example: I prefer short, direct answers",
+      "aria": "New memory",
+      "button": "Add"
+    },
+    "saved": {
+      "title": "Saved memories",
+      "deleteAll": "Delete all",
+      "empty": "No memories yet. They will appear here as you chat.",
+      "manual": "Added by you",
+      "fromChats": "From your chats",
+      "importance": "Importance {{value}}",
+      "useThis": "Use this memory"
+    },
+    "clearAll": {
+      "title": "Delete all memories on this device?",
+      "message": "Every memory stored in this browser will be permanently deleted. This cannot be undone.",
+      "confirm": "Delete All"
+    },
+    "title": "Memory"
+  },
+  "networkModal": {
+    "title": "Network",
+    "tabs": {
+      "explorer": "Explorer",
+      "wallet": "Wallet",
+      "stake": "Stake",
+      "bridge": "Bridge"
+    },
+    "badge": {
+      "testnet": "Testnet",
+      "mainnet": "Mainnet"
+    },
+    "wallet": {
+      "unavailable": {
+        "title": "Wallet unavailable",
+        "detail": "Wallet connection isn’t configured for this deployment."
+      },
+      "loading": "Loading wallet…",
+      "none": {
+        "title": "No wallet connected",
+        "detail": "Connect a wallet to see your address, network and balance."
+      },
+      "connect": "Connect Wallet",
+      "networkBalance": "{{network}} balance",
+      "balance": "Balance",
+      "connected": "Connected",
+      "showAccount": "Show account details",
+      "assets": "Assets",
+      "nativeToken": "Native token",
+      "account": "Account",
+      "accountType": "Account type",
+      "smartAccount": "Smart Account",
+      "signedInWith": "Signed in with",
+      "email": "Email",
+      "viewOnExplorer": "View on Explorer",
+      "copyAddress": "Copy address"
+    },
+    "explorer": {
+      "success": "SUCCESS",
+      "title": "Live on OpenLedger",
+      "subtitle": "Live inference calls, model registrations and validator activity across the network.",
+      "stats": {
+        "inferences": "INFERENCES / SEC",
+        "liveModels": "LIVE MODELS",
+        "activeNodes": "ACTIVE NODES",
+        "avgLatency": "AVG LATENCY"
+      },
+      "recent": "Recent Inferences",
+      "liveUpdates": "Live Updates"
+    },
+    "stake": {
+      "title": "Stake Tokens",
+      "subtitle": "Lock your tokens to support validators, earn rewards and become eligible for ecosystem airdrops.",
+      "yourStake": "Your Stake",
+      "rewardsEarned": "Rewards Earned",
+      "networkStaked": "Network Staked",
+      "globalApy": "Global APY",
+      "locked": "Locked",
+      "flexible": "Flexible",
+      "amount": "Stake Amount",
+      "available": "Available: {{amount}}",
+      "lockPeriod": "Lock Period",
+      "days_one": "{{count}} day",
+      "days_other": "{{count}} days",
+      "totalStaked": "Total Staked",
+      "lockUpPeriod": "Lock up Period",
+      "apyCompounding": "APY (Compounding)",
+      "estYearly": "Est. yearly rewards",
+      "airdropMultiplier": "Airdrop Multiplier",
+      "airdropHint": "Lock for 180 days or more to earn a 2x multiplier in the next season snapshot."
+    },
+    "bridge": {
+      "title": "Bridge Assets",
+      "subtitle": "Move assets between networks",
+      "from": "From Network",
+      "balance": "Balance: {{amount}}",
+      "to": "To Network",
+      "estimatedTime": "Estimated Time",
+      "twoMinutes": "~2 minutes",
+      "networkFee": "Network Fee",
+      "review": "Review Transfer"
+    }
+  },
+  "credits": {
+    "buy": {
+      "title": "Buy extra credits",
+      "intro": "Extra credits expire after 3 years. They work with <strong>any active subscription</strong>, and are used after your regular credits run out.",
+      "loadError": "We couldn’t load the credit packs. Please try again.",
+      "empty": "No credit packs are available right now.",
+      "customAmount": "Custom amount",
+      "extraCredits": "{{amount}} extra credits",
+      "confirm": "Confirm Purchase",
+      "packCredits": "{{amount}} <muted>extra credits</muted>",
+      "perPack": "{{price}} / pack"
+    },
+    "custom": {
+      "title": "Enter a custom amount",
+      "description": "Enter the number of credits you’d like to purchase.",
+      "placeholder": "For example, {{amount}}",
+      "clamped": "Adjusted to the maximum of {{max}} credits.",
+      "range": "Minimum {{min}}, maximum {{max}} credits.",
+      "belowMin": "Enter at least {{min}} credits."
+    }
+  },
+  "handoff": {
+    "currentAccount": "your current account",
+    "verifyFailed": "This sign-in link could not be verified. You are still signed in as before.",
+    "title": "Switch account?",
+    "body": "A link tried to sign you in as a different account. You are signed in as {{current}}.",
+    "continueAs": "Continue as {{label}}?",
+    "anotherAccount": "another account",
+    "stay": "Stay signed in as {{current}}"
+  },
+  "referral": {
+    "self": {
+      "title": "Oops! You can’t use your own referral code.",
+      "body": "Share your link with friends to earn rewards!"
+    }
+  },
+  "dock": {
+    "aria": "Application dock"
+  },
+  "toast": {
+    "dismiss": "Dismiss"
+  },
+  "accountDelete": {
+    "signedOut": "You need to be signed in to delete your account.",
+    "network": "Could not reach the server. Check your connection and try again.",
+    "requestFailed": "Request failed ({{status}})."
+  }
+}

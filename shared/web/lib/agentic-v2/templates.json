@@ -1,0 +1,383 @@
+{
+  "version": 1,
+  "groups": [
+    "Invitations & cards",
+    "Posters & flyers",
+    "Social posts",
+    "Portraits & styles",
+    "Business",
+    "Study"
+  ],
+  "templates": [
+    {
+      "id": "birthday_invite",
+      "title": "Birthday invitation",
+      "group": "Invitations & cards",
+      "thumbnail": "🎂",
+      "prompt": "Design a birthday party invitation for [name] turning [age]. Party on [date] at [place]. Style: [fun, elegant or kids]. Leave clear space for the details.",
+      "aspect": "4:5",
+      "tool": "generate_image"
+    },
+    {
+      "id": "wedding_invite",
+      "title": "Wedding invitation",
+      "group": "Invitations & cards",
+      "thumbnail": "💍",
+      "prompt": "Design an elegant wedding invitation for [couple names], [date] at [venue]. Style: [classic, floral or modern minimal].",
+      "aspect": "4:5",
+      "tool": "generate_image"
+    },
+    {
+      "id": "thank_you_card",
+      "title": "Thank-you card",
+      "group": "Invitations & cards",
+      "thumbnail": "💌",
+      "prompt": "Design a warm thank-you card for [who it's for] to say thanks for [reason]. Style: [hand-drawn, watercolor or minimal].",
+      "aspect": "4:5",
+      "tool": "generate_image"
+    },
+    {
+      "id": "baby_shower_invite",
+      "title": "Baby shower invitation",
+      "group": "Invitations & cards",
+      "thumbnail": "🍼",
+      "prompt": "Design a baby shower invitation for [parent names], [date] at [place]. Soft colours, [theme] theme.",
+      "aspect": "4:5",
+      "tool": "generate_image"
+    },
+    {
+      "id": "holiday_card",
+      "title": "Holiday greeting card",
+      "group": "Invitations & cards",
+      "thumbnail": "🎄",
+      "prompt": "Design a holiday greeting card for [holiday] from [family or company name]. Mood: [cosy, festive or elegant].",
+      "aspect": "4:5",
+      "tool": "generate_image"
+    },
+    {
+      "id": "graduation_announcement",
+      "title": "Graduation announcement",
+      "group": "Invitations & cards",
+      "thumbnail": "🎓",
+      "prompt": "Design a graduation announcement for [name], class of [year], [school]. Use the school colours [colours].",
+      "aspect": "4:5",
+      "tool": "generate_image"
+    },
+    {
+      "id": "save_the_date",
+      "title": "Save the date",
+      "group": "Invitations & cards",
+      "thumbnail": "📅",
+      "prompt": "Design a save-the-date card for [event] on [date] in [city]. Style: [romantic, playful or modern].",
+      "aspect": "4:5",
+      "tool": "generate_image"
+    },
+    {
+      "id": "event_poster",
+      "title": "Event poster",
+      "group": "Posters & flyers",
+      "thumbnail": "🎤",
+      "prompt": "Design a bold poster for [event name] on [date] at [venue]. Main line: [headline]. Style: [retro, neon, minimal or illustrated].",
+      "aspect": "3:4",
+      "tool": "generate_image"
+    },
+    {
+      "id": "sale_flyer",
+      "title": "Sale flyer",
+      "group": "Posters & flyers",
+      "thumbnail": "🏷️",
+      "prompt": "Design a sale flyer for [shop name]: [discount] off [what's on sale], [dates]. Make the offer the biggest thing on the page.",
+      "aspect": "3:4",
+      "tool": "generate_image"
+    },
+    {
+      "id": "concert_poster",
+      "title": "Concert poster",
+      "group": "Posters & flyers",
+      "thumbnail": "🎸",
+      "prompt": "Design a concert poster for [band or artist] at [venue] on [date]. Genre: [genre]. Style: [screen-print, psychedelic or clean].",
+      "aspect": "2:3",
+      "tool": "generate_image"
+    },
+    {
+      "id": "workshop_flyer",
+      "title": "Workshop flyer",
+      "group": "Posters & flyers",
+      "thumbnail": "🛠️",
+      "prompt": "Design a flyer for a [topic] workshop on [date] at [place], led by [host]. Include a clear sign-up line: [how to sign up].",
+      "aspect": "3:4",
+      "tool": "generate_image"
+    },
+    {
+      "id": "grand_opening_poster",
+      "title": "Grand opening poster",
+      "group": "Posters & flyers",
+      "thumbnail": "🎉",
+      "prompt": "Design a grand opening poster for [business name] on [date] at [address]. Mention [special offer].",
+      "aspect": "3:4",
+      "tool": "generate_image"
+    },
+    {
+      "id": "lost_pet_flyer",
+      "title": "Lost pet flyer",
+      "group": "Posters & flyers",
+      "thumbnail": "🐾",
+      "prompt": "Design a clear lost-pet flyer for [pet name], a [description], last seen [where and when]. Contact: [phone].",
+      "aspect": "3:4",
+      "tool": "generate_image",
+      "needs_image": true
+    },
+    {
+      "id": "movie_poster",
+      "title": "Movie-style poster",
+      "group": "Posters & flyers",
+      "thumbnail": "🎬",
+      "prompt": "Turn this photo into a cinematic movie poster titled [title], tagline [tagline], genre [genre].",
+      "aspect": "2:3",
+      "tool": "photo_edit",
+      "needs_image": true
+    },
+    {
+      "id": "instagram_post",
+      "title": "Instagram post",
+      "group": "Social posts",
+      "thumbnail": "📸",
+      "prompt": "Write an Instagram post about [topic] for [brand or me]. Tone: [friendly, bold or inspiring]. Add hashtags and a matching image.",
+      "aspect": "1:1",
+      "tool": "make_post"
+    },
+    {
+      "id": "linkedin_post",
+      "title": "LinkedIn post",
+      "group": "Social posts",
+      "thumbnail": "💼",
+      "prompt": "Write a LinkedIn post about [topic or achievement]. Tone: professional but human, with a clear takeaway.",
+      "aspect": "1:1",
+      "tool": "make_post"
+    },
+    {
+      "id": "x_post",
+      "title": "X post",
+      "group": "Social posts",
+      "thumbnail": "✖️",
+      "prompt": "Write a short X post about [topic], under 280 characters, with one or two hashtags.",
+      "aspect": "16:9",
+      "tool": "make_post"
+    },
+    {
+      "id": "product_launch_post",
+      "title": "Product launch post",
+      "group": "Social posts",
+      "thumbnail": "🚀",
+      "prompt": "Write launch posts for Instagram, LinkedIn and X announcing [product] from [brand]: what it does, who it's for, and [call to action].",
+      "aspect": "1:1",
+      "tool": "make_post"
+    },
+    {
+      "id": "story_post",
+      "title": "Instagram story",
+      "group": "Social posts",
+      "thumbnail": "📱",
+      "prompt": "Design a vertical Instagram story announcing [news] for [brand], with space for a sticker or link.",
+      "aspect": "9:16",
+      "tool": "generate_image"
+    },
+    {
+      "id": "quote_post",
+      "title": "Quote card",
+      "group": "Social posts",
+      "thumbnail": "💬",
+      "prompt": "Design a shareable quote card with the quote \"[quote]\" by [author]. Style: [minimal, bold or textured].",
+      "aspect": "1:1",
+      "tool": "generate_image"
+    },
+    {
+      "id": "event_recap_post",
+      "title": "Event recap post",
+      "group": "Social posts",
+      "thumbnail": "📣",
+      "prompt": "Write posts for Instagram and LinkedIn recapping [event]: highlights [highlights], thanks to [people].",
+      "aspect": "1:1",
+      "tool": "make_post"
+    },
+    {
+      "id": "pro_headshot",
+      "title": "Professional headshot",
+      "group": "Portraits & styles",
+      "thumbnail": "👔",
+      "prompt": "Turn this photo into a professional headshot: [office, studio grey or outdoor] background, soft light, sharp focus, natural skin.",
+      "aspect": "1:1",
+      "tool": "photo_edit",
+      "needs_image": true
+    },
+    {
+      "id": "cartoon_portrait",
+      "title": "Cartoon portrait",
+      "group": "Portraits & styles",
+      "thumbnail": "🧑‍🎨",
+      "prompt": "Turn this photo into a [3D animated, comic or anime] style cartoon portrait. Keep the face recognisable.",
+      "aspect": "1:1",
+      "tool": "photo_edit",
+      "needs_image": true
+    },
+    {
+      "id": "watercolor_portrait",
+      "title": "Watercolor portrait",
+      "group": "Portraits & styles",
+      "thumbnail": "🎨",
+      "prompt": "Turn this photo into a soft watercolor painting on textured paper. Keep the likeness.",
+      "aspect": "4:5",
+      "tool": "photo_edit",
+      "needs_image": true
+    },
+    {
+      "id": "old_photo_restore",
+      "title": "Restore an old photo",
+      "group": "Portraits & styles",
+      "thumbnail": "🖼️",
+      "prompt": "Restore this old photo: fix scratches, tears and fading, and keep it true to the original.",
+      "aspect": null,
+      "tool": "photo_edit",
+      "needs_image": true
+    },
+    {
+      "id": "oil_painting_portrait",
+      "title": "Oil painting portrait",
+      "group": "Portraits & styles",
+      "thumbnail": "🖌️",
+      "prompt": "Turn this photo into a classical oil painting portrait with rich colour and visible brush strokes.",
+      "aspect": "4:5",
+      "tool": "photo_edit",
+      "needs_image": true
+    },
+    {
+      "id": "pixel_art_avatar",
+      "title": "Pixel art avatar",
+      "group": "Portraits & styles",
+      "thumbnail": "👾",
+      "prompt": "Turn this photo into a retro pixel art avatar, [16-bit or 8-bit] style.",
+      "aspect": "1:1",
+      "tool": "photo_edit",
+      "needs_image": true
+    },
+    {
+      "id": "pet_portrait",
+      "title": "Royal pet portrait",
+      "group": "Portraits & styles",
+      "thumbnail": "🐶",
+      "prompt": "Turn this pet photo into a regal Renaissance-style portrait, in [costume] with a painted background.",
+      "aspect": "4:5",
+      "tool": "photo_edit",
+      "needs_image": true
+    },
+    {
+      "id": "logo_idea",
+      "title": "Logo ideas",
+      "group": "Business",
+      "thumbnail": "✳️",
+      "prompt": "Create logo ideas for [business name], a [what the business does]. Style: [modern, playful or classic]. Colours: [colours]. Plain background.",
+      "aspect": "1:1",
+      "tool": "generate_image"
+    },
+    {
+      "id": "product_shot",
+      "title": "Product shot",
+      "group": "Business",
+      "thumbnail": "📦",
+      "prompt": "Turn this photo into a clean studio product shot: [white, gradient or lifestyle] background, soft shadows, sharp detail.",
+      "aspect": "1:1",
+      "tool": "photo_edit",
+      "needs_image": true
+    },
+    {
+      "id": "business_card",
+      "title": "Business card",
+      "group": "Business",
+      "thumbnail": "📇",
+      "prompt": "Design a business card for [name], [job title] at [company]. Contact: [email and phone]. Style: [minimal, bold or elegant].",
+      "aspect": "16:9",
+      "tool": "generate_image"
+    },
+    {
+      "id": "pitch_deck",
+      "title": "Pitch deck",
+      "group": "Business",
+      "thumbnail": "📊",
+      "prompt": "Make a [8]-slide pitch deck for [company]: problem, solution, market, product, business model, traction, team and the ask of [amount].",
+      "aspect": "16:9",
+      "tool": "create_slides"
+    },
+    {
+      "id": "one_page_report",
+      "title": "One-page report",
+      "group": "Business",
+      "thumbnail": "📄",
+      "prompt": "Write a one-page report on [topic] for [audience], with a summary, key findings and next steps.",
+      "aspect": null,
+      "tool": "create_document"
+    },
+    {
+      "id": "menu_design",
+      "title": "Restaurant menu",
+      "group": "Business",
+      "thumbnail": "🍽️",
+      "prompt": "Design a menu for [restaurant name] with these dishes and prices: [dishes]. Style: [rustic, modern or elegant].",
+      "aspect": "3:4",
+      "tool": "generate_image"
+    },
+    {
+      "id": "resume_refresh",
+      "title": "Resume refresh",
+      "group": "Business",
+      "thumbnail": "🧾",
+      "prompt": "Rewrite my resume for this job: [paste the job post]. Keep it one page, ATS-friendly, with standard headings.",
+      "aspect": null,
+      "tool": "create_document"
+    },
+    {
+      "id": "flashcards",
+      "title": "Flashcards",
+      "group": "Study",
+      "thumbnail": "🗂️",
+      "prompt": "Make [10] flashcards on [topic] at [beginner, intermediate or advanced] level: a term or question on the front, a short answer on the back.",
+      "aspect": null,
+      "tool": "create_document"
+    },
+    {
+      "id": "quiz_practice",
+      "title": "Practice quiz",
+      "group": "Study",
+      "thumbnail": "❓",
+      "prompt": "Give me a [5]-question practice quiz on [topic] at [beginner, intermediate or advanced] level, with multiple-choice and true/false questions.",
+      "aspect": null,
+      "tool": "make_quiz"
+    },
+    {
+      "id": "summary_notes",
+      "title": "Summary notes",
+      "group": "Study",
+      "thumbnail": "📝",
+      "prompt": "Write clear summary notes on [topic or the attached file]: key ideas, definitions and a short recap at the end.",
+      "aspect": null,
+      "tool": "create_document"
+    },
+    {
+      "id": "study_plan",
+      "title": "Study plan",
+      "group": "Study",
+      "thumbnail": "🗓️",
+      "prompt": "Make a [2]-week study plan for [exam or subject], [hours] hours a day, with topics per day and review sessions.",
+      "aspect": null,
+      "tool": "create_document"
+    },
+    {
+      "id": "lesson_slides",
+      "title": "Lesson slides",
+      "group": "Study",
+      "thumbnail": "🧑‍🏫",
+      "prompt": "Make a [6]-slide lesson on [topic] for [age or level] students, with speaker notes.",
+      "aspect": "16:9",
+      "tool": "create_slides"
+    }
+  ]
+}

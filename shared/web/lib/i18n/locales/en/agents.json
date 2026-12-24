@@ -1,0 +1,3464 @@
+{
+  "marketplace": {
+    "eyebrow": "Marketplace",
+    "title": "Every agent, in one place.",
+    "subtitle": "Discover specialized AI agents. Explore their capabilities and launch the right agent for your task.",
+    "loading": "Loading agents…",
+    "error": {
+      "title": "Couldn’t load agents",
+      "detail": "Something went wrong fetching the marketplace. Try again shortly."
+    },
+    "empty": {
+      "title": "No agents yet",
+      "detail": "Published agents will appear here."
+    },
+    "card": {
+      "by": "By {{author}}"
+    }
+  },
+  "screen": {
+    "video": {
+      "sourceGone": "The picture for this video isn't available any more. Attach it again and ask for the video."
+    },
+    "off": {
+      "title": "Agentic Chat is taking a break",
+      "body": "The new Agentic Chat is switched off right now.",
+      "openChat": "Open chat",
+      "classic": "Use the classic Agentic Chat"
+    },
+    "signIn": {
+      "title": "Sign in to use Agentic Chat",
+      "openApp": "Open heyOpen to sign in",
+      "button": "Sign in",
+      "body": "Sign in or create a free account to use Agentic Chat."
+    },
+    "pro": {
+      "title": "Agentic Chat is a Pro feature",
+      "body": "Agentic Chat is available to members on the Pro plan and above.",
+      "viewPlans": "View Plans"
+    },
+    "header": {
+      "openTab": "Open in a tab"
+    },
+    "home": {
+      "projectTitle": "New chat in {{project}}",
+      "temporary": "Temporary chat: nothing is saved.",
+      "subtitle": "Ask once. Agents research, create and get things done for you."
+    },
+    "soul": {
+      "placeholder": "Message {{name}}…",
+      "allSouls": "All Souls",
+      "about": "About {{name}}"
+    },
+    "loading": "Loading…",
+    "error": {
+      "driverNotAllowed": "That model can't answer in this conversation. Pick another one.",
+      "matureOn": "Turn on Mature content",
+      "viewPlans": "View plans",
+      "dismiss": "Dismiss"
+    },
+    "laneNoticeText": "This chat was Unfiltered. Turn on Mature content in Privacy to continue it unfiltered.",
+    "laneNoticeOpen": "Open Privacy",
+    "page": {
+      "askSelection": "Ask about the selected text…",
+      "askPage": "Ask about this page…",
+      "remove": "Remove the page"
+    },
+    "footnote": {
+      "hostedModels": "Agentic Chat uses hosted models, so your privacy level setting doesn't apply here.",
+      "souls": "Souls are AI characters, not real people."
+    },
+    "soulSoon": {
+      "title": "Coming soon",
+      "bodyNamed": "{{name}} isn't available to chat yet.",
+      "body": "This Soul isn't available to chat yet.",
+      "browse": "Browse Souls"
+    }
+  },
+  "allowanceNotice": {
+    "viewPlans": "View plans"
+  },
+  "answerFooter": {
+    "readAloudFailed": "Could not read this aloud.",
+    "unfiltered": "Unfiltered",
+    "stopReadAloud": "Stop reading aloud",
+    "readAloud": "Read aloud",
+    "retryUnfiltered": "Retry with Unfiltered",
+    "retryingUnfiltered": "Retrying with Unfiltered…",
+    "refusal": {
+      "policy": "This request isn't allowed under our content policy, so it can't be answered.",
+      "childSafety": "This was blocked under our child-safety policy."
+    },
+    "followups": {
+      "aria": "Suggested follow-ups",
+      "heading": "Ask next"
+    },
+    "translate": {
+      "aria": "Translate to",
+      "option": "Translate"
+    },
+    "rewrite": "Rewrite",
+    "create": {
+      "menu": "Create",
+      "image": "Image from this answer",
+      "video": "Video from this answer"
+    },
+    "tryAnother": "Try another answer",
+    "matureOff": {
+      "signIn": "Sign in",
+      "turnOn": "Turn on Mature content",
+      "bodyGuest": "Sign in to turn on Mature content and retry with Unfiltered.",
+      "body": "Turn it on to retry with Unfiltered.",
+      "bodyPlain": "Turn on Mature content in Privacy to retry with Unfiltered.",
+      "title": "Mature content is off for this request",
+      "upgrade": "Upgrade",
+      "bodyPro": "Mature content is part of the Pro plan. Upgrade to turn it on and retry with Unfiltered."
+    }
+  },
+  "assistantPicker": {
+    "button": {
+      "title": "Pick an assistant",
+      "label": "Assistant"
+    },
+    "list": {
+      "aria": "Assistants"
+    },
+    "none": "No assistant",
+    "loading": "Loading…",
+    "yours": "Yours",
+    "starters": "Starters",
+    "manage": "Manage assistants…"
+  },
+  "assistantsScreen": {
+    "error": {
+      "load": "Could not load your assistants.",
+      "delete": "Could not delete the assistant."
+    },
+    "title": "Assistants",
+    "subtitle": "Ready-made helpers with their own instructions and abilities.",
+    "new": "New assistant",
+    "yours": "Yours",
+    "use": "Use",
+    "deleteAria": "Delete {{name}}",
+    "empty": "None yet. Start from a starter below, or make your own.",
+    "starters": "Starters",
+    "customise": "Customise"
+  },
+  "assistantEditor": {
+    "error": {
+      "save": "Could not save the assistant. Try again."
+    },
+    "title": {
+      "edit": "Edit assistant"
+    },
+    "emoji": "Emoji",
+    "name": "Name",
+    "description": {
+      "aria": "Description",
+      "placeholder": "What it helps with"
+    },
+    "instructions": {
+      "label": "Instructions",
+      "hint": "How it should behave. It still follows its safety rules."
+    },
+    "starters": {
+      "legend": "Starter prompts",
+      "item": "Starter {{n}}"
+    },
+    "abilities": {
+      "legend": "What it can do"
+    },
+    "deep": "Start with Deep on",
+    "memory": "Use memory"
+  },
+  "cards": {
+    "approval": {
+      "status": {
+        "approved": "Approved",
+        "rejected": "Rejected",
+        "expired": "Expired"
+      },
+      "editField": "Edit {{field}}",
+      "showLess": "Show less",
+      "showMore": "Show more",
+      "limitSaveFailed": "Couldn't save that setting; approving this one anyway.",
+      "title": "Approve this step?",
+      "newPrice": "New price",
+      "estimatedCost": "Estimated cost",
+      "priceChanged": "Your changes changed the price to {{price}}. Approve again?",
+      "newAmount": "a new amount",
+      "prompt": "Prompt",
+      "editPrompt": "Edit prompt",
+      "length": "Length (s)",
+      "editLength": "Edit length",
+      "aspect": "Aspect",
+      "editAspect": "Edit aspect",
+      "expired": "This request expired. Ask again.",
+      "approving": "Approving…",
+      "approveWithChanges": "Approve with changes",
+      "approveNewPrice": "Approve new price",
+      "approve": "Approve",
+      "rejecting": "Rejecting…",
+      "reject": "Reject",
+      "dontAskUnder": "Don't ask again under {{amount}}",
+      "invalidInputs": "The app can't use those inputs. Check them and try again.",
+      "invalidEdits": "Some of those changes can't be used. Check the email addresses and times, then try again.",
+      "task": {
+        "started": "Started",
+        "notNow": "Not now",
+        "title_one": "This will take about {{count}} minute",
+        "title_other": "This will take about {{count}} minutes",
+        "starting": "Starting…",
+        "start": "Start"
+      },
+      "gone": "This request is no longer available. Ask again to get a fresh one."
+    },
+    "send": {
+      "wait": "Wait for the current answer to finish, then send.",
+      "notSent": "That didn't send. Try again."
+    },
+    "document": {
+      "unavailable": "This file isn't available right now. Try again in a moment.",
+      "download": "Download {{format}}",
+      "title": "Document",
+      "pages_one": "{{count}} page",
+      "pages_other": "{{count}} pages",
+      "outline": "Outline",
+      "spreadsheetTitle": "Spreadsheet"
+    },
+    "error": {
+      "overloaded": "The agent is busy right now.",
+      "threadBusy": "This conversation is still answering something else.",
+      "userBusy": "You already have the maximum number of runs going.",
+      "noAccess": "Your plan doesn't include this.",
+      "agentUnavailable": "The agent service isn't reachable.",
+      "timeout": "This took too long and was stopped.",
+      "interrupted": "This run was interrupted.",
+      "fatal": "This run failed.",
+      "internal": "Something went wrong on our side.",
+      "noCredits": "You've run out of credits."
+    },
+    "image": {
+      "photoActions": "Photo actions",
+      "photo": "Photo",
+      "newBackground": "New background",
+      "newBackgroundPlaceholder": "e.g. a sunny beach at golden hour",
+      "replaceBackground": "Replace background",
+      "style": "Style…",
+      "animate": "Animate…",
+      "backToActions": "Back to photo actions",
+      "pickStyle": "Pick a style",
+      "pickMotion": "Pick a motion · you approve the video first",
+      "good": "Good image",
+      "bad": "Not what I wanted",
+      "unsaved": "This picture was made with an end-to-end encrypted model, so it wasn't saved. It was only shown while the chat was open.",
+      "altWithPrompt": "Generated image: {{prompt}}",
+      "alt": "Generated image",
+      "notSavedTitle": "Made with an end-to-end encrypted model: shown in this open chat only and not saved to your history.",
+      "notSaved": "Not saved",
+      "editTitle": "Edit @{{label}}",
+      "useTitle": "Tag @{{label}} in your message",
+      "use": "Use",
+      "onDevice": "On this device",
+      "onDeviceTitle": "Saved only in this browser, not to your account.",
+      "temporaryTitle": "Temporary chat: this picture goes away when you leave.",
+      "versions": "Versions",
+      "original": "Original",
+      "version": "Version {{number}}",
+      "openInStudio": "Open in studio",
+      "missing": "This picture couldn't be saved.",
+      "soulMissing": "That pic didn't come through. Ask again if you still want it.",
+      "deviceMissing": "This picture didn't reach this device before the chat was closed, so it wasn't kept.",
+      "temporaryMissing": "Temporary chat: pictures aren't kept once you leave.",
+      "unavailable": "This image is no longer available",
+      "unavailableHint": "It may have been deleted from your library."
+    },
+    "itinerary": {
+      "title": "Your trip",
+      "dayCount_one": "{{count}} day",
+      "dayCount_other": "{{count}} days",
+      "days": "Days",
+      "day": "Day {{n}}",
+      "openStop": "Open {{name}}",
+      "placesIn": "Places in {{destination}}",
+      "places": "Places",
+      "budget": "Budget",
+      "total": "Total",
+      "packing": "Packing",
+      "downloadAs": "Download as {{format}}"
+    },
+    "mealPlan": {
+      "title": "Meal plan",
+      "dayCount_one": "{{count}} day",
+      "dayCount_other": "{{count}} days",
+      "servings": "{{n}} servings",
+      "days": "Days",
+      "day": "Day {{n}}",
+      "minutes": "{{n}} min",
+      "calories": "{{n}} kcal",
+      "groceryList": "Grocery list",
+      "copyList": "Copy list"
+    },
+    "memory": {
+      "failed": "That didn't work. Try again.",
+      "unavailable": "Memory isn't available here.",
+      "removed": "Removed from memory.",
+      "notSaved": "Not saved.",
+      "saved": "Saved to memory",
+      "kind": "Memory",
+      "undo": "Undo",
+      "propose": "Save this to memory?",
+      "dismiss": "Dismiss",
+      "replaces": "Replaces: {{text}}",
+      "updated": "Memory updated"
+    },
+    "plan": {
+      "title": "Plan"
+    },
+    "post": {
+      "imageAlt": "Image for the post",
+      "platforms": "Platforms",
+      "option": "Option {{n}}",
+      "characters": "{{n}} characters",
+      "tooLong": " · too long"
+    },
+    "quiz": {
+      "title": "Practice quiz",
+      "savedScore": "You scored {{correct}} of {{total}}.",
+      "taken": "You took this quiz.",
+      "takeAgain": "Take it again",
+      "score": "You got {{correct}} of {{total}} right.",
+      "allDone": "All done.",
+      "shortPending_one": "{{count}} written answer still to check.",
+      "shortPending_other": "{{count}} written answers still to check.",
+      "toPractise": "To practise:",
+      "practiseWeak": "Practise my weak areas",
+      "checkWritten": "Check my written answers",
+      "tryAgain": "Try again",
+      "progress": "Question {{n}} of {{total}}",
+      "choices": "Choices",
+      "true": "True",
+      "false": "False",
+      "yourAnswer": "Your answer",
+      "writeAnswer": "Write your answer",
+      "correct": "Correct.",
+      "notQuite": "Not quite. The answer is {{answer}}.",
+      "finish": "Finish",
+      "seeScore": "See my score"
+    },
+    "report": {
+      "downloadMarkdown": "Download as Markdown",
+      "downloadHtml": "Download as a web page",
+      "printTitle": "Print or save as PDF",
+      "print": "Print / PDF",
+      "sources_one": "Sources ({{count}})",
+      "sources_other": "Sources ({{count}})"
+    },
+    "schedule": {
+      "whenWithNext": "{{when}} · Next: {{next}}",
+      "failed": "That didn't work. Try again.",
+      "deleteFailed": "Could not delete it. Try again.",
+      "noLonger": "No longer scheduled.",
+      "deleted": "Deleted “{{title}}”.",
+      "undo": "Undo",
+      "resume": "Resume",
+      "pause": "Pause",
+      "editTime": "Edit time"
+    },
+    "scheduleList": {
+      "title": "Your reminders and tasks",
+      "empty": "Nothing scheduled yet",
+      "manage": "Manage",
+      "task": "Task",
+      "reminder": "Reminder"
+    },
+    "slides": {
+      "title": "Presentation",
+      "count_one": "{{count}} slide",
+      "count_other": "{{count}} slides",
+      "aria": "Slides",
+      "more": "+{{n}} more"
+    },
+    "sources": {
+      "title": "Sources"
+    },
+    "videoProposal": {
+      "expired": "The video took too long and expired. Try again.",
+      "cancelled": "The video was cancelled.",
+      "failed": "The video failed.",
+      "chips": {
+        "audio": "Audio",
+        "aria": "Video settings",
+        "edited": "Edited · {{value}}",
+        "editedOnly": "Edited"
+      },
+      "editAria": "Edit the video",
+      "edit": {
+        "title": "Edit video",
+        "prompt": "Prompt",
+        "duration": "Duration",
+        "seconds": "{{n}} seconds",
+        "aspect": "Aspect ratio",
+        "resolution": "Resolution",
+        "price": "Price: <b>{{price}}</b>",
+        "secondsShort": "{{n}} s",
+        "switched": "Switched to {{model}} for {{value}}",
+        "topsOut": "{{model}} tops out at {{value}}",
+        "notOffered": "{{model}} doesn't offer {{wanted}}, so it's set to {{value}}"
+      },
+      "gone": "This video is no longer available.",
+      "notStarted": "The video could not be started.",
+      "refused": "This video can't be made from that description. Try changing it.",
+      "ready": "Ready",
+      "skipped": "Skipped",
+      "alreadyStarting": "Already starting…",
+      "started": "Video started. It appears in your asset library when it is ready.",
+      "tryAnotherModel": "Try another model",
+      "tryAgain": "Try again",
+      "tryingAnother": "Trying another model…",
+      "fallback": {
+        "making": "{{wanted}} was unavailable, so {{model}} is making this",
+        "made": "{{wanted}} was unavailable, so {{model}} made this"
+      },
+      "loadFailed": "The video couldn't be loaded.",
+      "loadRetry": "Retry",
+      "loadRetrying": "Getting the video ready…",
+      "generateVideo": "Generate Video",
+      "lapsed": {
+        "expired": "This video suggestion has expired. Ask again to get a fresh one. You haven't been charged.",
+        "missing": "This video card can't be started any more. Ask again to get a fresh one. You haven't been charged."
+      }
+    },
+    "credits": {
+      "notEnough": "Not enough credits",
+      "topUp": "Top up",
+      "upgrade": "Upgrade",
+      "upgradeHint": "Upgrade your plan to continue.",
+      "topUpHint": "Top up your credits to continue.",
+      "renewHint": "Your monthly credits renew with your plan. Upgrade now to keep going."
+    },
+    "askAgain": "Ask again",
+    "audio": {
+      "op": {
+        "speech": "Speech",
+        "music": "Music",
+        "podcast": "Podcast"
+      },
+      "title": "Audio",
+      "download": "Download",
+      "voiceOver": "Use as voice-over",
+      "openInStudio": "Open in studio"
+    },
+    "mediaJob": {
+      "startFailed": "It could not be started. Try again.",
+      "quoteFailed": "Could not work out the price. Try again.",
+      "stopFailed": "Could not stop it. Try again.",
+      "ready": "Ready",
+      "skipped": "Skipped",
+      "stopped": "Stopped",
+      "thisCosts": "This costs",
+      "smallAmount": "a small amount",
+      "atMost": "(at most {{price}})",
+      "notCharged": "Nothing is charged until you start it.",
+      "requote": "The price changed since this was suggested. Start again to go ahead at the new price.",
+      "starting": "Starting…",
+      "started": "Started. It appears in your library when it is ready.",
+      "skip": "Skip",
+      "start": "Start",
+      "stop": "Stop",
+      "openInStudio": "Open in studio"
+    },
+    "panel": {
+      "sent": "Sent",
+      "fillIn": "Fill in {{fields}}.",
+      "send": "Send"
+    },
+    "diagram": {
+      "kind": {
+        "flowchart": "Flowchart",
+        "orgChart": "Org chart",
+        "mindMap": "Mind map",
+        "sankey": "Flow diagram"
+      },
+      "showDiagram": "Show diagram",
+      "showAsText": "Show as text"
+    },
+    "verdict": {
+      "claim": "Claim:",
+      "sources": "Sources"
+    },
+    "sheet": {
+      "unavailable": "This file isn't available right now. Try again in a moment.",
+      "untitled": "Spreadsheet",
+      "tabs_one": "{{count}} tab: {{names}}",
+      "tabs_other": "{{count}} tabs: {{names}}",
+      "errorCells_one": "{{count}} cell shows an error: {{cells}}",
+      "errorCells_other": "{{count}} cells show an error: {{cells}}",
+      "droppedCharts_one": "A chart couldn't be drawn from its cells and was left out: {{charts}}",
+      "droppedCharts_other": "{{count}} charts couldn't be drawn from their cells and were left out: {{charts}}",
+      "openInSheets": "Open in Sheets",
+      "download": "Download {{format}}"
+    }
+  },
+  "composer": {
+    "mode": {
+      "synced": {
+        "label": "Synced",
+        "hint": "Saved to your account, on all your devices."
+      },
+      "device": {
+        "label": "This device",
+        "hint": "Saved only in this browser. Replies still use our servers."
+      },
+      "temporary": {
+        "label": "Temporary",
+        "hint": "Nothing is saved. Gone when you leave."
+      }
+    },
+    "notice": {
+      "maxImages": "Up to {{max}} new images per message.",
+      "syncedOnly": "Files can be added in synced chats only. Nothing in this chat is uploaded.",
+      "duplicates_one": "That file is already attached.",
+      "duplicates_other": "{{count}} of those files are already attached.",
+      "imagesLeftOut_one": "Up to {{max}} new images per message. One was left out.",
+      "imagesLeftOut_other": "Up to {{max}} new images per message. {{count}} were left out.",
+      "filesLeftOut_one": "Up to {{max}} files per message. One was left out.",
+      "filesLeftOut_other": "Up to {{max}} files per message. {{count}} were left out.",
+      "templateNeedsPhoto": "This template needs a photo. Attach one to continue.",
+      "tooLong": "This message is too long to send. Keep it under {{max}} characters (it has {{length}}).",
+      "templateNeedsPhotoOrTag": "This template needs a photo. Attach one, or tag one with @.",
+      "improveTooLong": "This prompt is too long to improve. Keep it under {{max}} characters.",
+      "alreadyGood": "Your prompt already reads well.",
+      "improveFailed": "Could not improve this prompt.",
+      "more": "And {{extra}} more.",
+      "textTooLong": "{{name}} is too long to attach. Keep a file under {{max}} characters.",
+      "textEmpty": "{{name}} is empty.",
+      "textUnreadable": "{{name}} couldn't be read.",
+      "textLimit": "Up to {{files}} text files per message, {{chars}} characters in all. Some were left out."
+    },
+    "libraryImage": "Library image",
+    "removeTemplate": {
+      "aria": "Remove template {{title}}"
+    },
+    "preparing": "Preparing…",
+    "remove": {
+      "aria": "Remove {{name}}"
+    },
+    "untag": {
+      "aria": "Untag @{{label}}"
+    },
+    "message": {
+      "aria": "Message"
+    },
+    "placeholder": {
+      "withTags": "Ask anything… (/ for prompts, @ to tag an image)",
+      "default": "Ask anything… (/ for prompts)",
+      "soul": "Say something…"
+    },
+    "attach": {
+      "imagesOrFiles": "Attach images or files",
+      "image": "Attach an image"
+    },
+    "tagImage": "Tag an image",
+    "templates": "Templates",
+    "deep": {
+      "title": "Deep: plan, research in parallel, then write",
+      "label": "Deep"
+    },
+    "chatMode": {
+      "aria": "Chat mode"
+    },
+    "undo": "Undo",
+    "improve": "Improve prompt",
+    "dictation": {
+      "stop": "Stop dictation",
+      "start": "Dictate",
+      "error": {
+        "notAllowed": "The microphone is blocked. Allow it in your browser's site settings to dictate.",
+        "noMic": "No microphone was found.",
+        "noSpeech": "No speech was heard. Try again and speak after you press the mic.",
+        "unsupported": "Dictation isn't supported in this browser.",
+        "generic": "Dictation stopped. Try again."
+      }
+    },
+    "stop": "Stop",
+    "send": "Send",
+    "checkingPlan": "Checking your plan…",
+    "threadFiles": {
+      "count_one": "{{count}} file in this chat",
+      "count_other": "{{count}} files in this chat"
+    }
+  },
+  "connectorBrowse": {
+    "errors": {
+      "more": "Couldn't load more. Try again.",
+      "add": "Couldn't add {{title}}. Try again.",
+      "load": "Couldn't load connectors. Try again."
+    },
+    "unavailable": "Browse isn't available yet. You can still add a server you trust under Custom connector.",
+    "search": "Search connectors",
+    "categories": "Categories",
+    "all": "All",
+    "loading": "Loading…",
+    "empty": "No connectors match that. Try another search.",
+    "featured": "Featured",
+    "community": "Community",
+    "loadMore": "Load more",
+    "card": {
+      "keyInvalid": "That access key doesn't look right.",
+      "keyMissing": "Paste the access key to add it.",
+      "verified": "Verified",
+      "unverified": "Not verified",
+      "accessKey": "Access key",
+      "added": "Added",
+      "adding": "Adding…",
+      "add": "Add"
+    }
+  },
+  "connectorSuggestion": {
+    "connect": "Connect {{title}} to use it here",
+    "dismiss": {
+      "aria": "Don't suggest {{title}}",
+      "title": "Don't suggest this"
+    }
+  },
+  "connectorsScreen": {
+    "tabs": {
+      "connected": "Connected",
+      "browse": "Browse",
+      "aria": "Connectors view"
+    },
+    "state": {
+      "on": "Connected",
+      "expired": "Needs reconnecting",
+      "off": "Not connected",
+      "soon": "Coming soon"
+    },
+    "errors": {
+      "load": "Could not load your connectors. Try again.",
+      "connectGoogle": "Couldn't connect Google. Try again.",
+      "disconnectGoogle": "Couldn't disconnect Google. Try again.",
+      "toggle": "Couldn't change that setting. Try again.",
+      "saveWallet": "Couldn't save that address. Try again.",
+      "removeWallet": "Couldn't remove that address. Try again.",
+      "connectApp": "Couldn't connect {{name}}. Try again.",
+      "disconnectApp": "Couldn't disconnect {{name}}. Try again.",
+      "addCustom": "Couldn't add that server. Try again.",
+      "removeCustom": "Couldn't remove that server. Try again."
+    },
+    "loading": "Loading…",
+    "unavailable": "Not available right now.",
+    "confirm": {
+      "google": {
+        "title": "Disconnect Google?",
+        "body": "The assistant will stop using your email, Drive and calendar. Drafts and events it already saved stay in your Google account."
+      },
+      "app": {
+        "title": "Disconnect {{name}}?",
+        "body": "The assistant will stop using {{name}}. Nothing in your {{name}} account changes."
+      }
+    },
+    "title": "Connectors",
+    "subtitle": "Accounts the assistant can use for you.",
+    "browseAdded": "{{title}} is connected. Ask about it in any saved chat.",
+    "list": {
+      "aria": "Connectors"
+    },
+    "beta": "Beta",
+    "details": {
+      "aria": "{{name}} details"
+    },
+    "disconnect": "Disconnect",
+    "google": {
+      "connectedAs": "Connected as <b>{{account}}</b>",
+      "yourAccount": "your Google account",
+      "expired": "Your Google connection has expired. Connect it again to keep using it.",
+      "opening": "Opening Google…",
+      "reconnect": "Reconnect Google",
+      "connect": "Connect Google"
+    },
+    "disconnecting": "Disconnecting…",
+    "app": {
+      "connectedAs": "Connected as <b>{{account}}</b>",
+      "expired": "Your {{name}} connection has expired. Connect it again to keep using it.",
+      "opening": "Opening {{name}}…",
+      "reconnect": "Reconnect {{name}}",
+      "connect": "Connect {{name}}"
+    },
+    "wallet": {
+      "watching": "Watching <addr>{{address}}</addr>",
+      "label": "Public wallet address"
+    },
+    "removing": "Removing…",
+    "remove": "Remove",
+    "saving": "Saving…",
+    "custom": {
+      "listAria": "Your servers",
+      "verified": "Verified",
+      "allowActions": "Allow actions",
+      "allowActionsFor": "Allow actions for {{name}}",
+      "name": "Name",
+      "namePlaceholder": "My tools",
+      "url": "Server address",
+      "token": "Access token (optional)",
+      "adding": "Adding…",
+      "add": "Add server"
+    },
+    "notSetUp": "Connectors aren't set up yet. They show as Coming soon until they're ready.",
+    "browseNotSetUp": "Connectors aren't set up yet, so there's nothing to add from here for now."
+  },
+  "imagePicker": {
+    "aria": "Tag an image",
+    "tab": {
+      "thread": "This chat",
+      "library": "Library"
+    },
+    "threadImages": "Images in this chat",
+    "onlySaved": "Only saved images can be tagged",
+    "noMatch": "No image matches.",
+    "noneInChat": "No images in this chat yet.",
+    "loading": "Loading your images…",
+    "loadFailed": "Could not load your library.",
+    "yourImages": "Your images",
+    "image": "Image",
+    "libraryImage": "Library image",
+    "libraryEmpty": "Your library has no images yet.",
+    "close": "Close"
+  },
+  "libraryScreen": {
+    "error": {
+      "load": "Could not load your library. Try again.",
+      "loadMore": "Could not load more. Try again.",
+      "delete": "Could not delete it. Try again."
+    },
+    "title": "Library",
+    "subtitle": "Everything you made or added in Agentic Chat.",
+    "filter": {
+      "kind": "Kind",
+      "source": "Source",
+      "chat": "Chat",
+      "anyChat": "Any chat",
+      "project": "Project",
+      "anyProject": "Any project"
+    },
+    "untitled": "Untitled",
+    "search": {
+      "placeholder": "Search by prompt or title",
+      "aria": "Search library"
+    },
+    "loading": "Loading…",
+    "empty": "Nothing here yet.",
+    "item": {
+      "open": "Open {{title}}"
+    },
+    "useInChat": "Use in chat",
+    "loadMore": "Load more",
+    "viewer": {
+      "uploaded": "Uploaded",
+      "madeHere": "Made here",
+      "deleteForGood": "Delete for good",
+      "versions": "Versions",
+      "original": "Original",
+      "version": "Version {{number}}",
+      "openInStudio": "Open in studio"
+    },
+    "unfiltered": "Unfiltered",
+    "confirmDelete": {
+      "title": "Delete this item?",
+      "body": "“{{title}}” will be removed from your Library for good. This can’t be undone."
+    }
+  },
+  "memoryPanel": {
+    "errors": {
+      "load": "Could not load your memory. Try again.",
+      "mode": "Could not change the memory setting.",
+      "add": "Could not save the note.",
+      "edit": "Could not save the change.",
+      "pin": "Could not pin the note.",
+      "delete": "Could not delete the note.",
+      "deleteAll": "Could not delete your memory."
+    },
+    "intro": "Notes the assistant keeps about you so it doesn’t have to ask again. You decide what stays.",
+    "mode": {
+      "title": "Memory mode",
+      "label": "Memory setting"
+    },
+    "loading": "Loading…",
+    "add": {
+      "title": "Add a note",
+      "placeholder": "Add a note, e.g. I'm vegetarian",
+      "aria": "New note",
+      "kind": "Kind",
+      "button": "Add"
+    },
+    "saved": {
+      "title": "Saved notes"
+    },
+    "deleteAll": "Delete all",
+    "confirmAll_one": "Delete all {{count}} notes? This can’t be undone.",
+    "confirmAll_other": "Delete all {{count}} notes? This can’t be undone.",
+    "empty": "Nothing saved yet.",
+    "edit": {
+      "aria": "Edit note"
+    },
+    "autoSaved": {
+      "title": "Saved automatically from your chats",
+      "label": "auto-saved"
+    },
+    "unpin": "Unpin",
+    "pin": "Pin",
+    "provenance": {
+      "private": "From a private chat",
+      "chat": "From a chat",
+      "user": "Added by you"
+    }
+  },
+  "notificationBell": {
+    "loadFailed": "Could not load your notifications.",
+    "updateFailed": "Could not update your notifications.",
+    "unreadAria": "Notifications, {{unread}} unread",
+    "title": "Notifications",
+    "markAllRead": "Mark all read",
+    "loading": "Loading…",
+    "unread": "Unread",
+    "empty": "Nothing yet. Reminders and scheduled answers show up here.",
+    "allowAlerts": "Also show alerts from this browser"
+  },
+  "privacyPanel": {
+    "export": {
+      "failed": "The export failed. Try again.",
+      "title": "Export all my data",
+      "help": "A ZIP with your synced chats, memory, assistants, projects, files and generated media. Chats kept only on this device are not included.",
+      "download": "Download ZIP",
+      "preparing": "Preparing your export…",
+      "start": "Export",
+      "linkExpiry": "The link works for an hour."
+    },
+    "paths": {
+      "title": "Where your chats are kept",
+      "media": "Pictures and videos in synced chats are saved to your account, except ones made with end-to-end encrypted models. In chats kept on this device they stay in this browser, and Temporary chats aren't saved to your history."
+    },
+    "mature": {
+      "title": "Mature content",
+      "help": "Allow unfiltered answers, images and videos. Pro plan. Off by default."
+    },
+    "saved": "Saved",
+    "saveFailed": "Could not save. Try again.",
+    "retention": {
+      "title": "Keep synced chats for",
+      "help": "Older chats, with their files and generated pictures and videos, are deleted every night. Pinned chats and project files are kept."
+    },
+    "delete": {
+      "title": "Delete all my data",
+      "help": "Deletes every synced chat, memory note, assistant, project, file and generated picture or video. This can’t be undone. Type <b>{{phrase}}</b> to confirm.",
+      "done": "All your data was deleted.",
+      "inputAria": "Type the confirmation",
+      "button": "Delete everything",
+      "failed": "Could not delete. Try again."
+    }
+  },
+  "projectsScreen": {
+    "error": {
+      "load": "Could not load your projects."
+    },
+    "title": "Projects",
+    "subtitle": "Group chats with shared instructions and files.",
+    "new": "New project",
+    "empty": "No projects yet.",
+    "pick": "Pick a project, or make a new one."
+  },
+  "projectEditor": {
+    "error": {
+      "save": "Could not save the project. Try again.",
+      "delete": "Could not delete the project."
+    },
+    "files": {
+      "tooMany_one": "Add up to {{max}} files at a time. {{count}} were left out.",
+      "tooMany_other": "Add up to {{max}} files at a time. {{count}} were left out.",
+      "title": "Files",
+      "add": "Add files",
+      "empty": "No files. The assistant reads ready files in every chat of this project.",
+      "processing": "processing…",
+      "removeFailed": "Could not remove {{name}}. Try again.",
+      "removeConfirm": "Remove this file?",
+      "remove": "Remove",
+      "removeAria": "Remove {{name}}"
+    },
+    "emoji": "Emoji",
+    "name": "Project name",
+    "instructions": {
+      "label": "Instructions",
+      "hint": "What the assistant should know or do in every chat of this project. It still follows its safety rules.",
+      "over_one": "{{count}} characters over the limit",
+      "over_other": "{{count}} characters over the limit",
+      "left_one": "{{count}} characters left",
+      "left_other": "{{count}} characters left"
+    },
+    "create": "Create project",
+    "newChat": "New chat in this project",
+    "saved": "Saved",
+    "chats": {
+      "title": "Chats",
+      "empty": "No chats yet.",
+      "untitled": "Untitled"
+    },
+    "delete": {
+      "confirm": "Delete this project? Its chats move out of it and are kept.",
+      "button": "Delete project"
+    }
+  },
+  "promptLibrary": {
+    "aria": "Prompt library",
+    "categories": "Categories",
+    "all": "All",
+    "prompts": "Prompts",
+    "noMatch": "No prompt matches “{{query}}”.",
+    "close": "Close"
+  },
+  "publicShareView": {
+    "try": "Try {{appName}}",
+    "notFound": {
+      "title": "Link not found",
+      "body": "This shared chat doesn’t exist or the link was turned off."
+    },
+    "sharedOn": "Shared {{date}}",
+    "madeWith": "Made with {{appName}}"
+  },
+  "scheduleEditor": {
+    "notify": {
+      "inApp": "Notification here",
+      "email": "Email too",
+      "legend": "Tell me by"
+    },
+    "errors": {
+      "save": "Could not save it. Try again."
+    },
+    "kind": {
+      "aria": "What to schedule"
+    },
+    "title": {
+      "label": "Title",
+      "placeholderRun": "Morning AI news",
+      "placeholderReminder": "Call mum"
+    },
+    "prompt": {
+      "label": "What should it do?",
+      "placeholder": "Give me the top AI news in five bullet points."
+    },
+    "repeat": "Repeat",
+    "date": "Date",
+    "dayOfMonth": "Day of the month",
+    "everyHours": "Every (hours)",
+    "time": "Time",
+    "days": "Days",
+    "timezone": "Time zone",
+    "saveChanges": "Save changes",
+    "modal": {
+      "changeTime": "Change the time",
+      "editTask": "Edit task",
+      "editReminder": "Edit reminder",
+      "new": "New reminder or task"
+    }
+  },
+  "scheduledScreen": {
+    "last": {
+      "failed": "The last run didn't finish.",
+      "skipped": "The last run was skipped.",
+      "ran": "Last ran {{when}}"
+    },
+    "errors": {
+      "load": "Could not load your reminders and tasks. Try again.",
+      "action": "That didn't work. Try again."
+    },
+    "title": "Scheduled",
+    "subtitle": "Your reminders and the tasks that run on their own.",
+    "new": "New",
+    "filters": {
+      "aria": "Show"
+    },
+    "loading": "Loading…",
+    "empty": {
+      "filtered": "Nothing here.",
+      "none": "Nothing scheduled yet. Ask in a chat — “remind me at 6 pm to call mum” — or press New."
+    },
+    "next": "Next: {{when}}",
+    "seeAnswer": "See the answer",
+    "resume": "Resume",
+    "pause": "Pause",
+    "runStarted": "Started. The answer will show up in your notifications.",
+    "runNow": "Run now",
+    "confirm": {
+      "title": "Delete “{{title}}”?",
+      "run": "It won't run again.",
+      "reminder": "You won't be reminded."
+    }
+  },
+  "shareDialog": {
+    "privateNotShareable": "Private chats can't be shared.",
+    "createFailed": "Could not create the link. Try again.",
+    "revokeFailed": "Could not turn off the link. Try again.",
+    "copyFallback": "Copy the link from the box.",
+    "exportFailed": "Could not export the chat. Try again.",
+    "title": "Share and export",
+    "shareLink": "Share link",
+    "explainer": "Anyone with the link can read this chat as it is now, without signing in. Your memory, files and account details are not included.",
+    "copyLink": "Copy link",
+    "revoke": "Turn off link",
+    "createNew": "Create a new link",
+    "create": "Create link",
+    "export": {
+      "title": "Export this chat",
+      "syncedOnly": "Only synced chats can be exported.",
+      "download": "Download {{format}}"
+    }
+  },
+  "soulInfo": {
+    "close": "Close",
+    "personality": "Personality",
+    "goodFor": "Good for",
+    "note": "Souls are AI characters, not real people.",
+    "newChat": "New chat with {{name}}"
+  },
+  "sidebarThreads": {
+    "error": {
+      "rename": "Could not rename the chat.",
+      "delete": "Could not delete the chat.",
+      "restore": "Could not bring the chat back.",
+      "move": "Could not move the chat.",
+      "pin": "Could not pin the chat.",
+      "archive": "Could not archive the chat.",
+      "deleteFolder_one": "Could not delete {{count}} chat in the folder.",
+      "deleteFolder_other": "Could not delete {{count}} chats in the folder.",
+      "renameFolder": "Some chats could not be moved to the renamed folder.",
+      "moveProject": "Could not move the chat to that project."
+    },
+    "view": {
+      "chats": "Chats",
+      "archived": "Archived"
+    },
+    "archivedEmpty": "Nothing archived.",
+    "section": {
+      "pinned": "Pinned Messages",
+      "folders": "Folders",
+      "recent": "Recent"
+    },
+    "toast": {
+      "deleted": "Chat deleted",
+      "undo": "Undo"
+    },
+    "row": {
+      "titleInput": "Chat title",
+      "folderInput": "Folder name",
+      "onDevice": "{{title}} — on this device",
+      "options": "Options for {{title}}"
+    },
+    "menu": {
+      "rename": "Rename",
+      "unpin": "Unpin",
+      "pin": "Pin",
+      "move": "Move to folder",
+      "unarchive": "Unarchive",
+      "archive": "Archive",
+      "removeFromFolder": "Remove from folder",
+      "newFolder": "New folder…",
+      "moveProject": "Move to project…"
+    },
+    "folder": {
+      "deleteTitle": "Delete folder \"{{name}}\"?",
+      "deleteBody_one": "This also permanently deletes the {{count}} chat in this folder and all its messages. This action cannot be undone.",
+      "deleteBody_other": "This also permanently deletes the {{count}} chats in this folder and all their messages. This action cannot be undone.",
+      "deleteConfirm": "Delete folder",
+      "options": "Options for folder {{name}}",
+      "delete": "Delete folder",
+      "exists": "A folder with this name already exists.",
+      "newName": "New folder name",
+      "deleteBodyEmpty": "This folder is empty. Only the folder is removed.",
+      "renameLabel": "Folder name",
+      "rename": "Rename folder",
+      "empty": "Empty. Move chats here from their … menu."
+    },
+    "loadingMore": "Loading…",
+    "showMore": "Show older chats",
+    "projects": {
+      "loading": "Loading projects…",
+      "loadFailed": "Could not load your projects.",
+      "none": "You have no projects yet.",
+      "untitled": "Project",
+      "noProject": "No project"
+    }
+  },
+  "stepTimeline": {
+    "status": {
+      "failed": "Failed",
+      "refused": "Not allowed",
+      "limit": "Skipped",
+      "stopped": "Stopped",
+      "awaitingApproval": "Waiting for your approval"
+    },
+    "working": "Working…",
+    "switchedApproach": "Switched approach",
+    "mediaAgent": "Media agent",
+    "researchAgent": "Research agent",
+    "header": {
+      "worked_one": "Worked for {{duration}} · {{count}} step",
+      "worked_other": "Worked for {{duration}} · {{count}} steps",
+      "steps_one": "{{count}} step",
+      "steps_other": "{{count}} steps"
+    }
+  },
+  "stylesScreen": {
+    "video": {
+      "title": "Photo to video",
+      "subtitle": "Bring a photo to life. You see the price and approve before the video is made.",
+      "note": "Videos are 5 seconds and follow your photo's shape. The chat shows the price first; nothing is made until you approve."
+    },
+    "styles": {
+      "title": "Photo styles",
+      "subtitle": "Turn a photo into a new look. Same people, same pose, a new style.",
+      "note": "Faces stay recognisable and no text or watermark is added. Each style makes one new picture in a new chat."
+    },
+    "gallery": {
+      "aria": "Gallery"
+    }
+  },
+  "photoChooser": {
+    "error": {
+      "notImage": "Pick a photo (JPEG, PNG, WebP or GIF).",
+      "unavailable": "Uploading isn't available right now.",
+      "unreadable": "That photo couldn't be opened. Try another one."
+    },
+    "title": "{{style}}: pick a photo",
+    "intro": {
+      "video": "We'll open a new chat and show you the price. The video is made only after you approve.",
+      "style": "We'll open a new chat and restyle your photo straight away."
+    },
+    "uploading": "Uploading…",
+    "upload": "Upload a photo",
+    "recent": {
+      "title": "Or pick a recent picture",
+      "loading": "Loading your pictures…",
+      "error": "Could not load your pictures. You can still upload one.",
+      "aria": "Your recent pictures",
+      "picture": "Picture",
+      "alt": "Picture: {{prompt}}",
+      "altEmpty": "Your picture",
+      "empty": "No pictures yet. Upload one to start."
+    }
+  },
+  "templateGallery": {
+    "aria": "Templates",
+    "search": "Search templates",
+    "close": "Close templates",
+    "groups": "Template groups",
+    "all": "All",
+    "list": "Template list",
+    "photo": "photo",
+    "noMatch": "No template matches “{{query}}”."
+  },
+  "threadView": {
+    "attachedImage": "Attached image",
+    "editImage": "Edit @{{label}}",
+    "useImage": "Use @{{label}}"
+  },
+  "toolsScreen": {
+    "all": "All",
+    "title": "All tools",
+    "subtitle": "Pick one to start, or just ask. The agent chooses the right tool on its own.",
+    "search": "Search tools",
+    "groups": {
+      "aria": "Tool groups"
+    },
+    "noMatch": "No tool matches “{{query}}”. Try asking in the chat instead.",
+    "alwaysOn": "Always on: it asks before anything that costs credits, picks a suitable image model for each picture, and never saves pictures from end-to-end encrypted models or temporary chats.",
+    "pages": {
+      "title": "Ready-made tools",
+      "subtitle": "Each starts a chat set up for one job."
+    }
+  },
+  "turnBody": {
+    "reconnecting": "Reconnecting…",
+    "thinking": "Thinking…",
+    "stopped": "Stopped",
+    "fileSources": {
+      "aria": "File sources"
+    },
+    "budget": {
+      "paused": "I paused here so this answer doesn't run too long.",
+      "stillToDo": "Still to do:"
+    },
+    "soulWait": "{{name}} is writing back…",
+    "soulWaitFallback": "Writing back…",
+    "soulWaitPic": "{{name}} is sending a pic…",
+    "soulWaitPicFallback": "Sending a pic…",
+    "soulWaitLook": "{{name}} is looking at it…",
+    "soulWaitLookFallback": "Looking at it…"
+  },
+  "usagePanel": {
+    "approval": {
+      "aria": "Approval threshold in dollars",
+      "saving": "Saving…",
+      "saved": "Saved",
+      "invalid": "Pick an amount from $0 to $5.",
+      "failed": "Couldn't save. Try again.",
+      "invalidCredits": "Enter a whole number of credits from 0 to {{max}}.",
+      "invalidDecimals": "Use at most 2 decimal places, like 0.55.",
+      "ariaCredits": "Approval threshold in credits",
+      "unitCredits": "credits",
+      "helpCoverage": "Code tasks, connector actions and Google actions estimated under this run without asking. 0 asks before each one. Pictures never ask, and a video always shows its price for you to confirm.",
+      "helpCoverageUsd": "Code tasks, connector actions and Google actions estimated under this run without asking. $0 asks before each one. Pictures never ask, and a video always shows its price for you to confirm.",
+      "product": "Agentic Chat",
+      "askCredits": "Ask before a step costs more than",
+      "askUsd": "Ask before a step costs more than $"
+    }
+  },
+  "v2Page": {
+    "gate": {
+      "signInTitle": "Sign in to continue",
+      "signIn": "Sign in",
+      "proTitle": "Agentic Chat is a Pro feature",
+      "viewPlans": "View Plans"
+    },
+    "checkingPlan": "Checking your plan…",
+    "back": "Agentic Chat"
+  },
+  "voiceMode": {
+    "phase": {
+      "connecting": "Starting the microphone…",
+      "listening": "Listening…",
+      "transcribing": "Transcribing…",
+      "thinking": "Thinking…",
+      "speaking": "Speaking…"
+    },
+    "turnFailed": "Sorry, that didn't work. Please try again.",
+    "end": {
+      "aria": "End voice mode"
+    },
+    "label": "Voice mode",
+    "start": {
+      "title": "Voice mode: talk with the agent"
+    },
+    "stopped": "Voice mode stopped.",
+    "dismiss": "Dismiss",
+    "endShort": "End"
+  },
+  "comingSoon": {
+    "badge": "Coming Soon"
+  },
+  "launch": {
+    "signInAll": "Sign in to launch agents",
+    "signInOne": "Sign in to launch this agent",
+    "button": "Launch"
+  },
+  "lib": {
+    "allowance": {
+      "left": {
+        "chats_one": "{{count}} chat left today",
+        "chats_other": "{{count}} chats left today",
+        "images_one": "{{count}} image left today",
+        "images_other": "{{count}} images left today",
+        "videos_one": "{{count}} video left today",
+        "videos_other": "{{count}} videos left today"
+      },
+      "usedUp": {
+        "chatsReset": "You've reached today's chat limit. It resets {{reset}}.",
+        "chats": "You've reached today's chat limit.",
+        "imagesReset": "You've used all of today's images. More {{reset}}.",
+        "images": "You've used all of today's images.",
+        "videosReset": "You've used all of today's videos. More {{reset}}.",
+        "videos": "You've used all of today's videos."
+      },
+      "kind": {
+        "chats": "chats",
+        "images": "images",
+        "videos": "videos"
+      },
+      "resetAt": "at {{time}}",
+      "resetOn": "{{day}} at {{time}}",
+      "noneLeftReset": "No {{list}} left today. More {{reset}}.",
+      "noneLeft": "No {{list}} left today."
+    },
+    "answerMeta": {
+      "otherModel": "Other",
+      "quick": {
+        "shorter": "Shorter",
+        "longer": "Longer",
+        "simpler": "Simpler",
+        "formal": "More formal",
+        "grammar": "Fix grammar"
+      },
+      "reportTitle": "Research report",
+      "sourcesHeading": "Sources"
+    },
+    "approvalParams": {
+      "field": {
+        "model": "Model",
+        "prompt": "Prompt",
+        "query": "Topic",
+        "seconds": "Length",
+        "aspect": "Aspect",
+        "resolution": "Resolution",
+        "size": "Size",
+        "n": "Images",
+        "count": "Count",
+        "audio": "Audio"
+      },
+      "typed": {
+        "to": "To",
+        "cc": "Cc",
+        "subject": "Subject",
+        "body": "Message",
+        "title": "Title",
+        "start": "Starts",
+        "end": "Ends",
+        "timezone": "Time zone",
+        "location": "Where",
+        "attendees": "Guests",
+        "description": "Details",
+        "arguments": "Inputs"
+      },
+      "app": "App",
+      "action": "Action",
+      "on": "On",
+      "problem": {
+        "badEmail": "“{{address}}” isn't an email address.",
+        "tooMany": "Add up to {{max}} addresses in {{field}}.",
+        "inputsLong": "Those inputs are too long.",
+        "inputsJson": "Write the inputs as a JSON object, like {\"name\": \"value\"}.",
+        "pickTime": "Pick a date and time for {{field}}.",
+        "tooLong": "{{field}} is too long.",
+        "title": "Give the event a title.",
+        "endBeforeStart": "The end must be after the start.",
+        "prompt": "Write a prompt.",
+        "lengthOneOf": "Length must be one of {{list}}s.",
+        "lengthRange": "Length must be {{min}}–{{max}}s.",
+        "aspect": "Pick an aspect."
+      }
+    },
+    "assistants": {
+      "errors": {
+        "name": "Give your assistant a name.",
+        "nameLong": "Names can be up to {{max}} characters.",
+        "instructionsLong": "Instructions can be up to {{max}} characters.",
+        "descriptionLong": "Descriptions can be up to {{max}} characters.",
+        "startersMany": "Up to {{max}} starter prompts."
+      },
+      "defaultName": "Assistant"
+    },
+    "souls": {
+      "defaultName": "Soul"
+    },
+    "connectorCatalog": {
+      "authHint": {
+        "oauth": "Sign in",
+        "token": "Needs an access key",
+        "none": "No sign-in"
+      },
+      "category": {
+        "productivity": "Productivity",
+        "developerTools": "Developer tools",
+        "data": "Data & analytics",
+        "finance": "Finance & crypto",
+        "marketing": "Marketing & sales",
+        "communication": "Communication",
+        "design": "Design & media",
+        "search": "Search & web",
+        "other": "Other"
+      },
+      "communityWarning": "Community connectors aren't checked by us. Only add ones you trust."
+    },
+    "connectors": {
+      "google": {
+        "blurb": "Gmail, Drive and Calendar",
+        "what": "Lets the assistant search and read your email, Drive files and calendar, and save a Gmail draft or add an event when you approve it.",
+        "steps": {
+          "1": "Sign in with Google and allow access.",
+          "2": "We add your email, Drive and calendar tools to Agentic Chat.",
+          "3": "Ask in chat, for example “Find emails about my flight”."
+        },
+        "note": "Read-only unless you approve a draft or event. Temporary chats never use it."
+      },
+      "github": {
+        "blurb": "Repositories, issues and pull requests",
+        "what": "Read your repositories, issues and pull requests.",
+        "steps": {
+          "1": "Sign in with GitHub and allow access.",
+          "2": "We add read-only GitHub tools to Agentic Chat.",
+          "3": "Ask in chat, for example “Summarise open pull requests in my repo”."
+        },
+        "note": "Read-only. Temporary chats never use it."
+      },
+      "base": {
+        "blurb": "Wallet balances and history",
+        "what": "See your Coinbase Wallet balances, portfolio and history.",
+        "steps": {
+          "1": "Sign in with your Coinbase Wallet and allow access.",
+          "2": "We add read-only wallet tools to Agentic Chat.",
+          "3": "Ask in chat, for example “What's in my wallet?”."
+        },
+        "note": "Read-only. Sending, swapping and signing stay off. Temporary chats never use it."
+      },
+      "hyperliquid": {
+        "blurb": "Prices, positions and orders",
+        "what": "See prices, your positions, open orders and recent fills.",
+        "note": "Read-only. No trades or transfers."
+      },
+      "robinhoodChain": {
+        "blurb": "Balances and transactions",
+        "what": "See your balances, tokens and recent transactions.",
+        "note": "Read-only. No trades or transfers."
+      },
+      "custom": {
+        "name": "Custom connector",
+        "blurb": "Add a server you trust",
+        "what": "Add a remote tool server by its address.",
+        "note": "Only add servers you trust. Read-only unless you turn on actions; every action asks you first."
+      },
+      "wallet": {
+        "secretRefusal": "Never share a private key or recovery phrase. Paste your wallet's public address (0x…) instead.",
+        "badAddress": "That isn't a wallet address. Paste a public address that starts with 0x and has 40 letters and numbers after it."
+      },
+      "customProblem": {
+        "name": "Give the server a name.",
+        "nameLong": "Keep the name under {{max}} characters.",
+        "url": "Add the server's address, starting with https://.",
+        "token": "That access token doesn't look right."
+      },
+      "connected": {
+        "google": "Google is connected. Ask about your email, Drive or calendar in any saved chat.",
+        "github": "GitHub is connected. Ask about your repositories, issues or pull requests in any saved chat.",
+        "base": "Base is connected. Ask about your wallet in any saved chat.",
+        "custom": "Your server is connected. Ask about it in any saved chat."
+      },
+      "connectFailed": "Couldn't connect. Try again."
+    },
+    "documents": {
+      "slide": "Slide {{number}}",
+      "csvSheet": "CSV · {{sheet}}",
+      "sheets_one": "{{count}} sheet",
+      "sheets_other": "{{count}} sheets",
+      "rows_one": "{{n}} row",
+      "rows_other": "{{n}} rows"
+    },
+    "embed": {
+      "selectionFrom": "Selection from {{title}}"
+    },
+    "files": {
+      "kind": {
+        "document": "Document",
+        "spreadsheet": "Spreadsheet",
+        "video": "Video",
+        "audio": "Audio"
+      },
+      "thatFile": "That file",
+      "tooLarge": {
+        "document": "{{name}} is larger than {{max}} MB, the limit for documents (this one is {{size}} MB).",
+        "spreadsheet": "{{name}} is larger than {{max}} MB, the limit for spreadsheets (this one is {{size}} MB).",
+        "audio": "{{name}} is larger than {{max}} MB, the limit for audio files (this one is {{size}} MB).",
+        "video": "{{name}} is larger than {{max}} MB, the limit for videos (this one is {{size}} MB).",
+        "picture": "{{name}} is larger than {{max}} MB, the limit for pictures (this one is {{size}} MB)."
+      },
+      "thisFile": "This file",
+      "empty": "{{name}} is empty.",
+      "about": "{{name}}: {{sentence}}",
+      "heic": "HEIC photos (the iPhone format) can't be attached yet. Save it as JPEG or PNG, or set the camera to Most Compatible, and try again.",
+      "unsupportedTip": {
+        "doc": "Old Word files (.doc) can't be read. Save it as .docx or PDF and upload that.",
+        "xls": "Old Excel files (.xls) can't be read. Save it as .xlsx or CSV and upload that.",
+        "ppt": "Old PowerPoint files (.ppt) can't be read. Save it as .pptx or PDF and upload that.",
+        "key": "Keynote files can't be read. Export it as PDF and upload that.",
+        "pages": "Pages files can't be read. Export it as PDF or .docx and upload that.",
+        "numbers": "Numbers files can't be read. Export it as .xlsx or CSV and upload that.",
+        "rtf": "RTF files can't be read. Save it as .docx, PDF or TXT and upload that.",
+        "zip": "Zip archives can't be read. Upload the files inside it one by one."
+      },
+      "unknownKindNamed": "We couldn't tell what kind of file {{name}} is. Supported files: {{supported}}.",
+      "unknownKind": "We couldn't tell what kind of file this is. Supported files: {{supported}}.",
+      "unsupportedType": "{{name}} isn't a supported type. Supported files: {{supported}}.",
+      "svg": "SVG pictures can't be attached. Use a PNG or JPEG.",
+      "notPicture": "{{name}} isn't a picture we can use. Attach a JPEG, PNG, WebP or GIF.",
+      "detected": {
+        "pdf": "a PDF",
+        "zip": "a zip archive",
+        "cfb": "an old-style or password-protected Office file",
+        "png": "a PNG picture",
+        "jpeg": "a JPEG picture",
+        "gif": "a GIF picture",
+        "webp": "a WebP picture",
+        "heic": "a HEIC photo",
+        "avif": "an AVIF picture",
+        "bmp": "a BMP picture",
+        "wav": "a WAV file",
+        "ogg": "an OGG file",
+        "flac": "a FLAC file",
+        "ebml": "a WebM file",
+        "isobmff": "an MP4, MOV or M4A file",
+        "mp3": "an MP3 file",
+        "exe": "a program",
+        "archive": "a compressed archive"
+      },
+      "notTextLooksLike": "{{name}} doesn't look like a text file: it looks like {{what}}. It may be damaged or saved in another format.",
+      "notText": "{{name}} doesn't look like a text file. It may be damaged or saved in another format.",
+      "oldPowerPoint": "{{name}} is password-protected or saved in the old PowerPoint format (.ppt). Remove the password, or save it as .pptx, and upload it again.",
+      "oldOffice": "{{name}} is password-protected or saved in an old Office format (.doc / .xls). Remove the password, or save it as .docx / .xlsx, and upload it again.",
+      "mismatchLooksLike": "{{name}} doesn't match its type: it looks like {{what}}. Save it in a supported format and try again.",
+      "mismatch": "{{name}} doesn't look like the file type its name says. It may be damaged or saved in another format.",
+      "notPictureLooksLike": "{{name}} isn't a picture we can use: it looks like {{what}}. Attach a JPEG, PNG, WebP or GIF.",
+      "notPictureDamaged": "{{name}} doesn't look like a picture. It may be damaged. Attach a JPEG, PNG, WebP or GIF.",
+      "thisPicture": "This picture",
+      "upload": {
+        "timeout": "{{name}} took too long to upload and was stopped. Check your connection and try again.",
+        "cancelledNamed": "The upload of {{name}} was cancelled.",
+        "cancelled": "The upload was cancelled.",
+        "offline": "{{name}} didn't finish uploading. Check your connection and try again.",
+        "largerThan": "{{name}} is larger than {{max}} MB.",
+        "tooLarge": "{{name}} is too large to upload.",
+        "unsupportedImage": "This kind of picture isn't supported. Use a JPEG or PNG.",
+        "unsupportedVideo": "This isn't a video we can use. Upload an MP4, MOV or WebM video.",
+        "typeMismatch": "The contents don't match the file type. It may be damaged or saved in another format.",
+        "passwordProtected": "This file is password-protected. Remove the password and upload it again.",
+        "incomplete": "{{name}} didn't upload completely. Try again.",
+        "unreadable": "This file couldn't be read.",
+        "unsupportedFile": "This type of file isn't supported. Supported files: {{supported}}.",
+        "dailyLimit": "You've reached today's upload limit. Try again tomorrow.",
+        "pending": "Wait for your other uploads to finish, then try again.",
+        "busy": "You're uploading a lot right now. Wait a moment and try again.",
+        "signedOut": "Sign in again to upload files.",
+        "linkExpired": "{{name}} couldn't be uploaded because the upload link expired. Try again.",
+        "notPicture": "This isn't a picture we can use. Attach a JPEG, PNG, WebP or GIF.",
+        "serverError": "{{name}} couldn't be uploaded because of a problem on our side. Try again in a moment.",
+        "failedNamed": "Could not upload {{name}}. Try again.",
+        "failed": "Could not upload this file. Try again."
+      },
+      "status": {
+        "uploading": "Uploading…",
+        "transcribing": "Transcribing…",
+        "watching": "Watching…",
+        "reading": "Reading…",
+        "failed": "Could not read this file.",
+        "minutes_one": "{{count}} min",
+        "minutes_other": "{{count}} min",
+        "pages_one": "{{count}} page",
+        "pages_other": "{{count}} pages",
+        "ready": "Ready"
+      },
+      "slow": "This file is taking too long to read. Remove it and upload it again.",
+      "gone": "This file is gone.",
+      "source": {
+        "page": "p.{{page}}",
+        "rows": "{{sheet}} rows {{from}}–{{to}}",
+        "file": "File"
+      },
+      "warning": {
+        "ocr": "Some pages or pictures couldn't be read.",
+        "truncated": "Only the first part was read."
+      }
+    },
+    "friendlyError": {
+      "limit": "You've reached your limit for now. Check your plan or try again later.",
+      "generic": "Something went wrong. Try again.",
+      "offline": "You seem to be offline. Check your connection and try again.",
+      "busy": "This is busy right now. Wait a moment and try again.",
+      "notFound": "That couldn't be found. It may have been deleted.",
+      "signedOut": "Sign in again to continue.",
+      "code": {
+        "tooLarge": "That's too large to send. Try fewer or smaller pictures or files.",
+        "invalidJson": "That request couldn't be read. Refresh the page and try again.",
+        "fileTooLarge": "That file is too large to upload.",
+        "emptyFile": "That file is empty.",
+        "unsupportedFile": "That type of file isn't supported.",
+        "unsupportedImage": "This kind of picture isn't supported. Use a JPEG or PNG.",
+        "unsupportedVideo": "This isn't a video we can use. Upload an MP4, MOV or WebM video.",
+        "fileTypeMismatch": "That file's contents don't match its type. It may be damaged or saved in another format.",
+        "passwordProtected": "That file is password-protected. Remove the password and upload it again.",
+        "fileUnreadable": "That file couldn't be read.",
+        "uploadQuota": "You've reached the upload limit for now. Try again later.",
+        "videoRefused": "This video can't be made from that description. Try changing it.",
+        "videoNotFound": "This video is no longer available.",
+        "videoInProgress": "This video is already starting. It will appear in a moment.",
+        "uncensoredNotShareable": "Private chats can't be shared.",
+        "driverNotAllowed": "That model can't answer in this conversation.",
+        "priceChanged": "The price changed. Check it and approve again.",
+        "expired": "This request expired. Ask again.",
+        "approvalNotFound": "This request is no longer available.",
+        "threadNotFound": "That conversation no longer exists.",
+        "runNotFound": "That answer is no longer available.",
+        "connectorUnavailable": "This connector isn't available yet.",
+        "sensitive": "That looks like private information, so it won't be saved.",
+        "timeout": "This took too long and was stopped. Try again.",
+        "exportCooldown": "You can export your data once a day. Try again tomorrow."
+      }
+    },
+    "imagePrepare": {
+      "tooLargeSource": "{{name}}: This picture is too large (over 50 MB).",
+      "svg": "{{name}}: SVG pictures can't be attached. Use a PNG or JPEG.",
+      "cantOpen": "{{name}} couldn't be opened. Save it as JPEG or PNG and try again.",
+      "cantShrink": "{{name}} couldn't be made small enough to send. Try a smaller picture."
+    },
+    "itinerary": {
+      "markerName": "Day {{day}}: {{name}}",
+      "actions": {
+        "addDay": "Add a day",
+        "cheaper": "Make it cheaper"
+      }
+    },
+    "library": {
+      "kinds": {
+        "all": "All",
+        "image": "Images",
+        "video": "Videos",
+        "document": "Documents",
+        "file": "Files"
+      },
+      "sources": {
+        "any": "Any source",
+        "generated": "Made here",
+        "upload": "Uploaded"
+      },
+      "kind": {
+        "image": "Image",
+        "video": "Video",
+        "document": "Document",
+        "file": "File",
+        "item": "Item"
+      }
+    },
+    "mealPlan": {
+      "slot": {
+        "breakfast": "Breakfast",
+        "lunch": "Lunch",
+        "dinner": "Dinner",
+        "snack": "Snack",
+        "meal": "Meal"
+      },
+      "otherSection": "Other",
+      "actions": {
+        "document": "Save as PDF",
+        "reminder": "Remind me to shop",
+        "swap": "Swap a meal"
+      }
+    },
+    "mediaFormat": {
+      "aspect": {
+        "square": "Square",
+        "portrait": "Portrait",
+        "landscape": "Landscape"
+      },
+      "video": "Video"
+    },
+    "memory": {
+      "mode": {
+        "auto": {
+          "label": "Save automatically",
+          "hint": "The assistant remembers useful things and tells you each time. You can undo."
+        },
+        "ask": {
+          "label": "Ask me first",
+          "hint": "The assistant suggests things to remember. Nothing is saved until you say yes."
+        },
+        "off": {
+          "label": "Off",
+          "hint": "Nothing is saved and saved notes are not used."
+        }
+      },
+      "kind": {
+        "fact": "About you",
+        "preference": "Preference",
+        "project": "Project"
+      },
+      "errors": {
+        "empty": "Write something to remember.",
+        "tooLong": "Notes can be up to {{max}} characters.",
+        "sensitive": "That looks like private information (a password, number or key), so it won't be saved."
+      }
+    },
+    "notifications": {
+      "justNow": "Just now",
+      "minAgo_one": "{{count}} min ago",
+      "minAgo_other": "{{count}} min ago",
+      "hAgo_one": "{{count}} h ago",
+      "hAgo_other": "{{count}} h ago",
+      "dAgo_one": "{{count}} d ago",
+      "dAgo_other": "{{count}} d ago"
+    },
+    "photoActions": {
+      "removeBackground": "Remove background",
+      "replaceBackground": "Replace background…",
+      "restore": "Restore",
+      "enhance": "Enhance",
+      "colorize": "Colorize",
+      "upscale": "Upscale",
+      "operation": {
+        "removeBackground": "Background removed",
+        "replaceBackground": "New background",
+        "restore": "Restored",
+        "enhance": "Enhanced",
+        "colorize": "Colorized",
+        "upscale": "Upscaled",
+        "restyle": "Restyled"
+      },
+      "restyledAs": "Restyled: {{style}}"
+    },
+    "photoStyles": {
+      "styles": {
+        "anime": {
+          "title": "Anime",
+          "blurb": "Bold lines, bright cel shading"
+        },
+        "cartoon3d": {
+          "title": "3D cartoon",
+          "blurb": "Soft, rounded animated-film look"
+        },
+        "plushToy": {
+          "title": "Plush toy",
+          "blurb": "The subject as a soft stuffed toy"
+        },
+        "caricature": {
+          "title": "Caricature",
+          "blurb": "Playful exaggerated features, kind not mocking"
+        },
+        "watercolor": {
+          "title": "Watercolour",
+          "blurb": "Loose washes on textured paper"
+        },
+        "oilPainting": {
+          "title": "Oil painting",
+          "blurb": "Rich brush strokes, classic portrait light"
+        },
+        "pencilSketch": {
+          "title": "Pencil sketch",
+          "blurb": "Graphite lines and shading"
+        },
+        "comicBook": {
+          "title": "Comic book",
+          "blurb": "Inked lines, halftone dots, bold colour"
+        },
+        "pixelArt": {
+          "title": "Pixel art",
+          "blurb": "Retro 16-bit game sprite"
+        },
+        "claymation": {
+          "title": "Claymation",
+          "blurb": "Hand-made clay figure, studio light"
+        },
+        "storybook": {
+          "title": "Storybook",
+          "blurb": "Gentle hand-painted children's book illustration"
+        },
+        "vintageFilm": {
+          "title": "Vintage film",
+          "blurb": "Warm 1970s film grain and fade"
+        },
+        "neonCyberpunk": {
+          "title": "Neon city",
+          "blurb": "Glowing neon night colours"
+        },
+        "studioHeadshot": {
+          "title": "Studio headshot",
+          "blurb": "Clean professional portrait, soft backdrop"
+        },
+        "sticker": {
+          "title": "Sticker",
+          "blurb": "Die-cut sticker with a white outline"
+        }
+      },
+      "motions": {
+        "gentleMotion": {
+          "title": "Gentle motion",
+          "blurb": "Subtle natural movement, camera almost still"
+        },
+        "slowZoom": {
+          "title": "Slow zoom",
+          "blurb": "A slow push-in toward the subject"
+        },
+        "waveHello": {
+          "title": "Wave hello",
+          "blurb": "The person waves at the camera and smiles"
+        },
+        "smileBlink": {
+          "title": "Smile and blink",
+          "blurb": "A natural smile and blink"
+        },
+        "hairWind": {
+          "title": "Breeze",
+          "blurb": "Hair and clothes move in a light wind"
+        },
+        "cinematicPan": {
+          "title": "Cinematic pan",
+          "blurb": "A slow sideways camera move with depth"
+        },
+        "parallax3d": {
+          "title": "3D photo",
+          "blurb": "Depth effect: the foreground lifts off the background"
+        },
+        "fallingSnow": {
+          "title": "Falling snow",
+          "blurb": "Soft snow falls through the scene"
+        },
+        "livingPortrait": {
+          "title": "Living portrait",
+          "blurb": "Subtle breathing, eye movement, a gentle head turn"
+        }
+      },
+      "presetRestyle": "Restyle @{{label}} · {{title}}",
+      "presetAnimate": "Animate @{{label}} · {{title}}",
+      "tabs": {
+        "styles": "Photo styles",
+        "video": "Photo to video"
+      }
+    },
+    "posts": {
+      "post": "Post"
+    },
+    "privacy": {
+      "retention": {
+        "days30": "30 days",
+        "days90": "90 days",
+        "year": "1 year",
+        "forever": "Forever"
+      },
+      "paths": {
+        "synced": {
+          "title": "Synced chats",
+          "body": "Saved to your account so you can open them on any device. Messages, pictures, videos and files you add are kept until you delete them or your retention setting removes them."
+        },
+        "device": {
+          "title": "On this device",
+          "body": "Kept only in this browser. They are never uploaded to your account, so they disappear if you clear this browser's data. Answers are still written by our service while you chat."
+        },
+        "temporary": {
+          "title": "Temporary chats",
+          "body": "Not saved anywhere. When you leave the page the chat is gone. Memory is not used or updated."
+        },
+        "memory": {
+          "title": "Memory",
+          "body": "Short notes the assistant keeps about you, like your name or preferences. You can see, edit and delete every note in Memory."
+        }
+      },
+      "exportNotStarted": "The export could not be started.",
+      "exportSlow": "The export is taking longer than expected. Try again later."
+    },
+    "projects": {
+      "errors": {
+        "name": "Give your project a name.",
+        "nameLong": "Names can be up to {{max}} characters.",
+        "instructionsLong": "Instructions can be up to {{max}} characters."
+      }
+    },
+    "quiz": {
+      "true": "True",
+      "false": "False"
+    },
+    "readAloud": {
+      "failed": "Could not read this aloud.",
+      "playFailed": "Could not play the audio."
+    },
+    "reportHtml": {
+      "sources": "Sources",
+      "sourceCount_one": "{{count}} source",
+      "sourceCount_other": "{{count}} sources",
+      "footer": "Generated with Agentic Chat."
+    },
+    "scheduled": {
+      "days": {
+        "mon": "Mon",
+        "tue": "Tue",
+        "wed": "Wed",
+        "thu": "Thu",
+        "fri": "Fri",
+        "sat": "Sat",
+        "sun": "Sun"
+      },
+      "repeat": {
+        "once": "Once",
+        "daily": "Every day",
+        "weekdays": "Weekdays",
+        "weekly": "Every week",
+        "monthly": "Every month",
+        "interval": "Every few hours"
+      },
+      "kind": {
+        "reminder": "Reminder",
+        "run": "Task"
+      },
+      "when": {
+        "today": "Today {{time}}",
+        "tomorrow": "Tomorrow {{time}}",
+        "date": "{{date}}, {{time}}"
+      },
+      "words": {
+        "onceAt": "Once · {{when}}",
+        "daily": "Every day at {{time}}",
+        "weekdays": "Weekdays at {{time}}",
+        "weekly": "Every {{days}} at {{time}}",
+        "monthly_ordinal_few": "Monthly on the {{count}}rd at {{time}}",
+        "monthly_ordinal_one": "Monthly on the {{count}}st at {{time}}",
+        "monthly_ordinal_other": "Monthly on the {{count}}th at {{time}}",
+        "monthly_ordinal_two": "Monthly on the {{count}}nd at {{time}}",
+        "interval_one": "Every hour",
+        "interval_other": "Every {{count}} hours"
+      },
+      "status": {
+        "paused": "Paused",
+        "done": "Done",
+        "failed": "Stopped",
+        "on": "On"
+      },
+      "filters": {
+        "all": "All",
+        "reminder": "Reminders",
+        "run": "Tasks",
+        "paused": "Paused"
+      },
+      "errors": {
+        "title": "Give it a title.",
+        "titleLong": "Keep the title under {{max}} characters.",
+        "prompt": "Say what the task should do.",
+        "promptLong": "Keep it under {{max}} characters.",
+        "timezone": "Choose a time zone.",
+        "repeat": "Choose how often it repeats.",
+        "reminderInterval": "Reminders can't repeat every few hours.",
+        "hours": "Pick every 1 to 24 hours.",
+        "time": "Choose a time.",
+        "date": "Choose a date.",
+        "tooSoon": "Pick a time at least a minute from now.",
+        "tooFar": "Pick a date within a year.",
+        "days": "Pick at least one day.",
+        "day": "Pick a day from 1 to 28."
+      },
+      "untitled": "Untitled",
+      "card": {
+        "runCancelled": "Task cancelled",
+        "reminderCancelled": "Reminder cancelled",
+        "runUpdated": "Task updated",
+        "reminderUpdated": "Reminder updated",
+        "runCreated": "Task scheduled",
+        "reminderCreated": "Reminder set"
+      }
+    },
+    "share": {
+      "format": {
+        "word": "Word"
+      },
+      "deviceOnly": "This chat is only on this device, so it can't be shared.",
+      "temporary": "Temporary chats can't be shared.",
+      "empty": "Send a message first, then share the chat."
+    },
+    "sidebar": {
+      "untitled": "Untitled"
+    },
+    "stepDetails": {
+      "tool": {
+        "webSearch": "Searching the web",
+        "newsSearch": "Searching the news",
+        "searchNews": "Searching the news",
+        "deepResearch": "Researching in depth",
+        "readUrl": "Reading a page",
+        "fetchUrl": "Reading a page",
+        "readPage": "Reading a page",
+        "calculate": "Calculating",
+        "generateImage": "Creating an image",
+        "editImage": "Editing an image",
+        "lookAtImage": "Looking at an image",
+        "proposeVideo": "Planning a video",
+        "searchFiles": "Searching your files",
+        "readFile": "Reading a file",
+        "videoTranscript": "Reading the video's captions",
+        "marketData": "Checking market data",
+        "remember": "Saving to memory",
+        "createDocument": "Writing a document",
+        "createSlides": "Making slides",
+        "getDocument": "Opening the document",
+        "photoEdit": "Editing the photo",
+        "makeQuiz": "Writing a quiz",
+        "makeItinerary": "Planning the trip",
+        "makePost": "Writing the posts",
+        "hyperliquidPrices": "Checking Hyperliquid prices",
+        "hyperliquidAccount": "Checking your Hyperliquid account",
+        "hyperliquidFills": "Checking your recent trades",
+        "chainBalances": "Checking your wallet balances",
+        "chainTransactions": "Checking your wallet history",
+        "createSpreadsheet": "Making the spreadsheet"
+      },
+      "appTool": "Using a connected app",
+      "working": "Working on it",
+      "withPreview": "{{label}}: {{preview}}",
+      "showWorking": "Show working",
+      "showPage": "Show page",
+      "results_one": "{{count}} result",
+      "results_other": "{{count}} results"
+    },
+    "threadController": {
+      "lostConnection": "Lost the connection to this run.",
+      "runGone": "This run is no longer available.",
+      "threadGone": "This conversation doesn't exist any more.",
+      "loadFailed": "Could not load this conversation.",
+      "sendFailed": "Could not start the run.",
+      "continueFailed": "Could not continue.",
+      "cancelFailed": "Could not stop the run.",
+      "approvalFailed": "Could not record your decision.",
+      "loadEarlierFailed": "Could not load earlier messages."
+    },
+    "threadRepository": {
+      "interrupted": "This answer was interrupted.",
+      "failed": "This answer failed."
+    },
+    "toolCatalog": {
+      "groups": {
+        "ask": {
+          "name": "Ask and research",
+          "blurb": "Answers with sources"
+        },
+        "create": {
+          "name": "Create",
+          "blurb": "Pictures, video and writing"
+        },
+        "life": {
+          "name": "Study and everyday",
+          "blurb": "Help with real life"
+        },
+        "files": {
+          "name": "Your files",
+          "blurb": "Bring your own material"
+        },
+        "auto": {
+          "name": "Automate",
+          "blurb": "Runs while you're away"
+        },
+        "you": {
+          "name": "Yours",
+          "blurb": "Personal and private"
+        }
+      },
+      "tools": {
+        "webSearch": {
+          "title": "Web search",
+          "blurb": "Fresh answers with links",
+          "prompt": "Search the web for [what you want to know]"
+        },
+        "deepResearch": {
+          "title": "Deep research",
+          "blurb": "A full report from many sources",
+          "prompt": "Research [topic] in depth and write a report with sources."
+        },
+        "readLink": {
+          "title": "Read a link",
+          "blurb": "Summarise or ask about a page",
+          "prompt": "Summarise this page: [paste a link]"
+        },
+        "youtube": {
+          "title": "YouTube summary",
+          "blurb": "Key points from a video link",
+          "prompt": "Summarise this YouTube video: [paste a link]"
+        },
+        "compare": {
+          "title": "Compare options",
+          "blurb": "Side by side, with a pick",
+          "prompt": "Compare [option A] and [option B] for [what you need] in a table, then recommend one."
+        },
+        "maths": {
+          "title": "Maths and numbers",
+          "blurb": "Exact sums, units and money",
+          "prompt": "Work out [your calculation]"
+        },
+        "chart": {
+          "title": "Charts",
+          "blurb": "Turn numbers into a chart",
+          "prompt": "Make a chart of [your numbers]"
+        },
+        "markets": {
+          "title": "Prices and news",
+          "blurb": "Stocks and crypto, today",
+          "prompt": "What's the price and latest news for [coin or stock]?"
+        },
+        "lookPhoto": {
+          "title": "Look at a photo",
+          "blurb": "Read text, describe, explain",
+          "prompt": "What's in this photo?"
+        },
+        "image": {
+          "title": "Make an image",
+          "blurb": "Photos, art, text in pictures",
+          "prompt": "Make an image of [what you want to see]"
+        },
+        "logo": {
+          "title": "Logo or design",
+          "blurb": "Clean brand marks and posters",
+          "prompt": "Design a simple logo for [name], a [kind of business]."
+        },
+        "editPhoto": {
+          "title": "Edit a photo",
+          "blurb": "Background, light, size, style",
+          "prompt": "Remove the background from this photo."
+        },
+        "video": {
+          "title": "Make a video",
+          "blurb": "From words; you approve first",
+          "prompt": "Make a short video of [what happens]"
+        },
+        "animate": {
+          "title": "Animate a picture",
+          "blurb": "Bring a photo to life",
+          "prompt": "Animate this picture: [what should move]"
+        },
+        "photoStyles": {
+          "title": "Photo styles",
+          "blurb": "Anime, watercolour, clay and more"
+        },
+        "photoToVideo": {
+          "title": "Photo to video",
+          "blurb": "Wave, zoom, snow; you approve first"
+        },
+        "document": {
+          "title": "Document",
+          "blurb": "Word or PDF, ready to download",
+          "prompt": "Write a [kind of document] about [topic] that I can download."
+        },
+        "slides": {
+          "title": "Slides",
+          "blurb": "A deck from a topic or notes",
+          "prompt": "Make a slide deck about [topic] for [audience]."
+        },
+        "social": {
+          "title": "Social posts",
+          "blurb": "Captions sized for each app",
+          "prompt": "Write posts for [Instagram, LinkedIn or X] about [topic]."
+        },
+        "story": {
+          "title": "Story or script",
+          "blurb": "Short fiction, scripts, outlines",
+          "prompt": "Write a short story about [premise]."
+        },
+        "homework": {
+          "title": "Homework help",
+          "blurb": "Snap a question, learn step by step",
+          "prompt": "Help me solve this step by step."
+        },
+        "quiz": {
+          "title": "Quiz me",
+          "blurb": "Practice questions with a score",
+          "prompt": "Quiz me on [topic] with 5 questions."
+        },
+        "explain": {
+          "title": "Explain simply",
+          "blurb": "Hard ideas in plain words",
+          "prompt": "Explain [idea] in simple words."
+        },
+        "mealPlan": {
+          "title": "Meal plan",
+          "blurb": "Meals for the week and a grocery list",
+          "prompt": "Plan [number] days of meals for [who], [diet], with a grocery list."
+        },
+        "fridge": {
+          "title": "Cook from my fridge",
+          "blurb": "A photo of ingredients to a plan",
+          "prompt": "Here's what I have. Plan meals around it."
+        },
+        "trip": {
+          "title": "Trip planner",
+          "blurb": "A day-by-day itinerary",
+          "prompt": "Plan a [number]-day trip to [place] for [who]."
+        },
+        "email": {
+          "title": "Write an email",
+          "blurb": "Clear, friendly, the right length",
+          "prompt": "Write a short, friendly email to [who] about [what]."
+        },
+        "polish": {
+          "title": "Polish my writing",
+          "blurb": "Fix tone, grammar and flow",
+          "prompt": "Improve the clarity and flow of this text without changing its meaning: [paste your text]"
+        },
+        "askDoc": {
+          "title": "Ask a document",
+          "blurb": "PDF, Word, slides, sheets",
+          "prompt": "Summarise this file and list the key points."
+        },
+        "videoFile": {
+          "title": "Understand a video",
+          "blurb": "What is said and shown, by time",
+          "prompt": "What happens in this video?"
+        },
+        "transcribe": {
+          "title": "Transcribe audio",
+          "blurb": "Text with timestamps",
+          "prompt": "Transcribe this recording."
+        },
+        "meetingNotes": {
+          "title": "Meeting notes",
+          "blurb": "Decisions and to-dos from a recording",
+          "prompt": "Turn this recording into meeting notes: a short summary, decisions, and action items with owners."
+        },
+        "searchEmail": {
+          "title": "Search my email",
+          "blurb": "Gmail, once Google is connected",
+          "prompt": "Find emails about [topic] from the last month."
+        },
+        "checkCalendar": {
+          "title": "Check my calendar",
+          "blurb": "Your Google Calendar events",
+          "prompt": "What's on my calendar [this week]?"
+        },
+        "myGithub": {
+          "title": "My GitHub",
+          "blurb": "Once GitHub is connected",
+          "prompt": "Summarise open pull requests in [repo]."
+        },
+        "myPortfolio": {
+          "title": "My portfolio",
+          "blurb": "Once a wallet address is added",
+          "prompt": "Show my Hyperliquid positions and today's prices."
+        },
+        "voice": {
+          "title": "Talk by voice",
+          "blurb": "Speak and hear the answer"
+        },
+        "dailyBrief": {
+          "title": "Daily brief",
+          "blurb": "News on your topics each morning",
+          "prompt": "Every morning at [time], send me the top news about [topic]."
+        },
+        "reminder": {
+          "title": "Reminders",
+          "blurb": "Once or on repeat",
+          "prompt": "Remind me [when] to [what]."
+        },
+        "scheduled": {
+          "title": "Scheduled tasks",
+          "blurb": "See and change what runs when"
+        },
+        "assistants": {
+          "title": "Assistants",
+          "blurb": "Tutor, meal planner, or your own"
+        },
+        "projects": {
+          "title": "Projects",
+          "blurb": "Group chats and files together"
+        },
+        "library": {
+          "title": "Library",
+          "blurb": "Every picture, video and document"
+        },
+        "connectors": {
+          "title": "Connectors",
+          "blurb": "Google, GitHub, wallets and more"
+        },
+        "memory": {
+          "title": "Memory",
+          "blurb": "What it remembers about you"
+        },
+        "temporary": {
+          "title": "Temporary chat",
+          "blurb": "Nothing is saved"
+        },
+        "yourData": {
+          "title": "Your data",
+          "blurb": "Export or delete everything"
+        }
+      }
+    },
+    "voice": {
+      "micBlocked": "Microphone access is blocked. Allow microphone access in your browser settings to use voice chat.",
+      "noMic": "No microphone detected. Connect a microphone and try again.",
+      "micBusy": "Your microphone is being used by another app. Close that app and try again.",
+      "startFailed": "We couldn’t start voice chat. Please try again.",
+      "transcribeFailed": "Could not transcribe that. Try again.",
+      "network": "Network problem during voice chat.",
+      "unsupported": "Voice chat isn't supported in this browser."
+    },
+    "adapt": {
+      "untitled": "Untitled Agent"
+    },
+    "videoEdit": {
+      "videoModel": "Video model",
+      "promptTooShort": "Describe the video in a few words."
+    },
+    "sandbox": {
+      "minutesUsed_one": "{{shown}} minute used today",
+      "minutesUsed_other": "{{shown}} minutes used today",
+      "minutesUsedOf_one": "{{shown}} of {{count}} minute used today",
+      "minutesUsedOf_other": "{{shown}} of {{count}} minutes used today",
+      "running": "{{active}} of {{limit}} running now",
+      "starting": "Starting",
+      "stepOf": "Step {{step}} of {{total}}",
+      "step": "Step {{step}}",
+      "stop": {
+        "stopped": "Stopped",
+        "finished": "Finished",
+        "outOfTime": "Stopped: it ran out of time",
+        "limit": "Stopped: you've reached today's limit",
+        "problem": "Stopped after a problem"
+      },
+      "openInLibrary": "Open in library",
+      "kind": {
+        "document": "Document",
+        "slides": "Slides",
+        "sheet": "Spreadsheet",
+        "image": "Picture",
+        "chart": "Chart",
+        "audio": "Audio",
+        "video": "Video",
+        "file": "File"
+      }
+    },
+    "money": {
+      "underCredits": "under 0.01 credits",
+      "credits_one": "{{amount}} credit",
+      "credits_other": "{{amount}} credits"
+    },
+    "mediaRunner": {
+      "quoteUnavailable": "Could not work out the price. Try again.",
+      "jobFailed": "It could not be started. Try again."
+    },
+    "media": {
+      "aspect": {
+        "square": "Square",
+        "landscape43": "Landscape 4:3",
+        "wide": "Wide",
+        "portrait34": "Portrait 3:4",
+        "tall": "Tall",
+        "landscape": "Landscape",
+        "portrait": "Portrait"
+      },
+      "quality": {
+        "draft": "Draft",
+        "draftHint": "Fast, a few cents a picture",
+        "best": "Best quality",
+        "bestHint": "Slower, sharper"
+      },
+      "op": {
+        "imageGenerate": "Picture",
+        "edit": "Edit",
+        "removeBackground": "Background removed",
+        "replaceBackground": "New background",
+        "upscale": "Upscaled",
+        "restore": "Face restored",
+        "colorize": "Colorized",
+        "restyle": "Restyled",
+        "videoGenerate": "Video",
+        "trim": "Trimmed",
+        "captions": "Captions",
+        "addAudio": "Sound added",
+        "speech": "Speech",
+        "music": "Music",
+        "podcast": "Podcast",
+        "media": "Media"
+      },
+      "error": {
+        "providerFailed": "The service couldn't make it this time. Try again.",
+        "timeout": "It took too long and was stopped. Try again.",
+        "refused": "This can't be made from that description. Try changing it.",
+        "notAvailable": "This isn't available for this picture yet. No charge was made.",
+        "inputTooLarge": "That file is too large for this.",
+        "cancelled": "Cancelled."
+      },
+      "status": {
+        "quoted": "Waiting for your approval",
+        "queued": "Waiting to start",
+        "runningProgress": "Working… {{progress}}%",
+        "running": "Working…",
+        "done": "Ready",
+        "cancelled": "Cancelled",
+        "failed": "It didn't work this time. Try again."
+      },
+      "free": "Free"
+    },
+    "panel": {
+      "verdict": {
+        "true": "True",
+        "false": "False",
+        "partlyTrue": "Partly true",
+        "unclear": "Not clear"
+      },
+      "diagramDropped": "This diagram couldn't be drawn. Ask again to get it as a list of steps.",
+      "verdictDropped": "This fact check couldn't be shown. Ask again for the verdict and its sources.",
+      "yes": "Yes",
+      "no": "No"
+    },
+    "rooms": {
+      "everyone": "Everyone in the room",
+      "sendFailed": "That didn't send."
+    },
+    "sheetsApi": {
+      "meetingNotes": "Meeting notes",
+      "uploadFailed": "The recording didn't upload. Try again.",
+      "stopped": "Stopped.",
+      "fileSlow": "The recording is taking a long time to read. Try again in a few minutes.",
+      "fileFailed": "This recording couldn't be read. Try another file.",
+      "runFailed": "The notes couldn't be started. Try again."
+    },
+    "sheets": {
+      "format": {
+        "general": "Automatic",
+        "number": "Number (1,234.56)",
+        "integer": "Whole number",
+        "percent": "Percent",
+        "date": "Date",
+        "datetime": "Date and time",
+        "text": "Plain text",
+        "currency": "Currency ({{code}})"
+      },
+      "chartType": {
+        "bar": "Bars",
+        "column": "Columns",
+        "line": "Line",
+        "area": "Area",
+        "pie": "Pie",
+        "doughnut": "Doughnut",
+        "scatter": "Scatter",
+        "stackedColumn": "Stacked columns",
+        "stackedBar": "Stacked bars"
+      },
+      "seriesN": "Series {{number}}",
+      "rowN": "Row {{number}}"
+    }
+  },
+  "projectFiles": {
+    "count_one": "{{count}} project file",
+    "count_other": "{{count}} project files",
+    "hint": "Every chat in this project reads these files."
+  },
+  "matureToggle": {
+    "label": "Mature",
+    "proOnly": "Part of the Pro plan"
+  },
+  "office": {
+    "sheet": {
+      "title": "Sheets",
+      "loadFailed": "Could not load this sheet. Try again.",
+      "fileUnavailable": "This file isn't available right now. Try again in a moment.",
+      "opening": "Opening the sheet…",
+      "cellContents": "Cell contents",
+      "tabs": "Tabs"
+    },
+    "askAgent": {
+      "title": "Ask the agent to address comments",
+      "intro": "This message goes to the agent in a new chat. It will read the comments, make the changes and give you a new version to look at. Nothing changes here until you open and save it.",
+      "messageLabel": "Message to the agent",
+      "open": "Open in Agentic Chat",
+      "copy": "Copy message",
+      "copied": "Copied.",
+      "opened": "A new chat opened with this in its message box. Check it and send.",
+      "openedCopied": "A new chat opened. Paste the copied message there and send.",
+      "copyFailed": "Couldn’t copy. Select the text and copy it yourself."
+    },
+    "commentsPanel": {
+      "block": {
+        "thisOne": "this block",
+        "pick": "Pick a block to comment on it.",
+        "onlyThis": "Only this block",
+        "noneHere": "No comments on this block yet.",
+        "removed": "A block that was removed"
+      },
+      "slide": {
+        "thisOne": "this slide",
+        "pick": "Pick a slide to comment on it.",
+        "onlyThis": "Only this slide",
+        "noneHere": "No comments on this slide yet.",
+        "removed": "A slide that was removed"
+      },
+      "error": {
+        "load": "Could not load the comments.",
+        "notYours": "Only the person who wrote that comment can do that.",
+        "add": "Could not add the comment. Try again.",
+        "resolve": "Could not resolve it. Try again.",
+        "reopen": "Could not reopen it. Try again.",
+        "delete": "Could not delete it. Try again."
+      },
+      "someone": "Someone",
+      "you": "You",
+      "deleteComment": "Delete comment",
+      "send": "Send",
+      "on": "On:",
+      "addComment": "Add a comment",
+      "showResolved": "Show resolved ({{n}})",
+      "loading": "Loading…",
+      "none": "No comments yet.",
+      "reply": "Reply",
+      "resolve": "Resolve",
+      "reopen": "Reopen",
+      "askAgent": "Ask the agent to address comments"
+    },
+    "docBlock": {
+      "type": {
+        "paragraph": "Text",
+        "heading": "Heading",
+        "bullets": "Bulleted list",
+        "numbers": "Numbered list",
+        "quote": "Quote",
+        "table": "Table",
+        "image": "Picture",
+        "pageBreak": "Page break"
+      },
+      "chartSource": "Source: {{source}}",
+      "bold": "Bold",
+      "italic": "Italic",
+      "link": "Link",
+      "linkAddress": "Link address",
+      "addLink": "Add",
+      "selectBlock": "Select {{block}} {{n}}",
+      "blockFallback": "block",
+      "changeTo": "Change to",
+      "changeToOption": "Change to…",
+      "headingSize": "Heading size",
+      "headingLarge": "Large",
+      "headingMedium": "Medium",
+      "headingSmall": "Small",
+      "commentsCount": "Comments ({{n}})",
+      "comment": "Comment",
+      "moveUp": "Move up",
+      "moveDown": "Move down",
+      "addBelow": "Add below",
+      "addBelowOption": "Add below…",
+      "deleteBlock": "Delete block",
+      "openComments_one": "{{count}} open comment",
+      "openComments_other": "{{count}} open comments",
+      "headingText": "Heading text",
+      "writeSomething": "Write something",
+      "noPicture": "No picture yet",
+      "changePicture": "Change picture",
+      "pickPicture": "Pick a picture",
+      "captionOptional": "Caption (optional)",
+      "caption": "Caption",
+      "listItem": "List item",
+      "itemN": "Item {{n}}",
+      "removeColumn": "Remove column {{n}}",
+      "headerN": "Header {{n}}",
+      "cellN": "Row {{row}}, column {{col}}",
+      "removeRow": "Remove row {{n}}",
+      "addRow": "Row",
+      "addColumn": "Column",
+      "headerRow": "Header row"
+    },
+    "docs": {
+      "rewriteNeedsSave": "New or empty blocks can't be rewritten until they are saved.",
+      "rewriteChangedSinceSave": "You changed some of these since your last save. The rewrite starts from the saved words; keeping it replaces your edits to them.",
+      "rewriteFailed": "The rewrite didn't work this time. Try again.",
+      "titleLabel": "Document title",
+      "rewriteCount_one": "Rewrite ({{count}})",
+      "rewriteCount_other": "Rewrite ({{count}})",
+      "rewrite": "Rewrite",
+      "subtitle": "Subtitle",
+      "emptyEditable": "This document is empty. Add a block to start.",
+      "addLabel": "Add:",
+      "downloadsLastSaved": "Downloads are of the last saved version.",
+      "comments": "Comments",
+      "saveFirstToComment": "Save first to comment on a new block.",
+      "rewriteWithAi": "Rewrite with AI",
+      "title": "Docs",
+      "empty": "This document is empty."
+    },
+    "common": {
+      "openInSheets": "Open in Sheets",
+      "openInSlides": "Open in Slides",
+      "olderVersion": "You’re looking at version {{version}}. There is a newer one (version {{newer}}).",
+      "openNewest": "Open the newest",
+      "loading": "Loading…",
+      "cancel": "Cancel",
+      "tryAgain": "Try again",
+      "openInDocs": "Open in Docs"
+    },
+    "viewer": {
+      "versions": "Versions",
+      "untitled": "Untitled",
+      "viewOnly": "View only",
+      "askForChanges": "Ask for changes"
+    },
+    "editorChrome": {
+      "saving": "Saving…",
+      "unsaved": "Unsaved changes (kept on this device)",
+      "allSaved": "All changes saved",
+      "untitled": "Untitled",
+      "commentsCount": "Comments ({{n}})",
+      "comments": "Comments",
+      "versions": "Versions",
+      "saveTitle": "Save a new version (Ctrl+S)",
+      "save": "Save",
+      "conflict": {
+        "presentationVersion": "This presentation was changed since you opened it (it is now version {{version}}). Your changes are still here.",
+        "presentation": "This presentation was changed since you opened it. Your changes are still here.",
+        "documentVersion": "This document was changed since you opened it (it is now version {{version}}). Your changes are still here.",
+        "document": "This document was changed since you opened it. Your changes are still here."
+      },
+      "reloadLatest": "Reload the latest",
+      "saveAsCopy": "Save mine as a new copy",
+      "draftRestored": "We brought back the changes you hadn’t saved.",
+      "discardDraft": "Discard them",
+      "newerVersion": "You’re looking at version {{current}}. There is a newer one (version {{newer}}).",
+      "openNewest": "Open the newest",
+      "close": "Close",
+      "opening": "Opening…",
+      "tryAgain": "Try again",
+      "wrongKind": "This file opens in another editor."
+    },
+    "notes": {
+      "cantRecord": "This browser can't record. Record on your phone or computer and upload the file instead.",
+      "micUnavailable": "The microphone isn't available. Allow microphone access for this site and try again.",
+      "sizeLimit": "The recording reached the size limit, so it stopped.",
+      "nothingRecorded": "Nothing was recorded. Check the microphone and try again.",
+      "timeLimit": "The recording reached two hours, so it stopped.",
+      "reminder": "Tell everyone in the meeting that you're recording before you start.",
+      "recording": "Recording",
+      "stop": "Stop recording",
+      "waitingForMic": "Waiting for the microphone…",
+      "start": "Start recording"
+    },
+    "notesScreen": {
+      "stage": {
+        "uploading": "Uploading the recording…",
+        "reading": "Reading the recording…",
+        "starting": "Starting your notes…"
+      },
+      "pickRecording": "Pick an audio or video recording (MP3, M4A, WAV, OGG, WebM, MP4 or MOV).",
+      "startFailed": "The notes couldn't be started. Try again.",
+      "title": "Meeting notes",
+      "subtitle": "Record a meeting or upload a recording. You get a summary, decisions, action items with owners and dates, and open questions.",
+      "newNotes": "New meeting notes",
+      "recordHere": "Record here",
+      "orUpload": "Or upload a recording",
+      "chooseFile": "Choose a file",
+      "sizeLimits": "Audio up to 25 MB, video up to 100 MB.",
+      "fileSizeMb": "{{size}} MB",
+      "removeRecording": "Remove this recording",
+      "titleOptional": "Title (optional)",
+      "titlePlaceholder": "Weekly team meeting",
+      "attendeesOptional": "Who was there (optional)",
+      "attendeesPlaceholder": "Asha, Ben, Carlos",
+      "longRecordingPrice": "Recordings longer than 20 minutes show a price before anything is charged.",
+      "make": "Make meeting notes",
+      "earlierNotesLabel": "Earlier meeting notes",
+      "earlierNotes": "Earlier notes",
+      "loading": "Loading…",
+      "loadFailed": "Your earlier notes couldn't be loaded. Reload the page to try again.",
+      "empty": "No meeting notes yet."
+    },
+    "openAsSheet": {
+      "failed": "This file couldn't be opened as a sheet. Try again.",
+      "label": "Open {{name}} in Sheets"
+    },
+    "picturePicker": {
+      "loadFailed": "Could not load your pictures. Try again.",
+      "loadMoreFailed": "Could not load more. Try again.",
+      "title": "Pick a picture",
+      "empty": "No pictures in your library yet. Make or upload one in Agentic Chat first.",
+      "use": "Use {{name}}",
+      "loadMore": "Load more"
+    },
+    "present": {
+      "presenting": "Presenting",
+      "previous": "Previous slide",
+      "next": "Next slide",
+      "stop": "Stop presenting"
+    },
+    "slides": {
+      "slideOf": "Slide {{number}} of {{total}}",
+      "speakerNotes": "Speaker notes",
+      "slideN": "Slide {{number}}",
+      "present": "Present",
+      "title": "Slides",
+      "slideNTitled": "Slide {{number}}: {{title}}",
+      "slidePreview": "Slide {{number}} preview"
+    },
+    "rewritePanel": {
+      "preset": {
+        "shorter": "Shorter",
+        "longer": "Longer",
+        "simpler": "Simpler",
+        "formal": "More formal",
+        "grammar": "Fix grammar"
+      },
+      "noChange": "The rewrite didn’t change anything that could be used.",
+      "before": "Before",
+      "after": "After",
+      "keep": "Keep",
+      "discard": "Discard",
+      "keepHint": "Keep puts it in your draft. Save to make it a new version.",
+      "intro": {
+        "slide_one": "Rewrite the selected slide:",
+        "slide_other": "Rewrite {{count}} selected slides:",
+        "slideNone": "Select slides to rewrite them.",
+        "block_one": "Rewrite the selected block:",
+        "block_other": "Rewrite {{count}} selected blocks:",
+        "blockNone": "Select blocks to rewrite them."
+      },
+      "translate": "Translate",
+      "intoLanguage": "Into which language?",
+      "language": "Language",
+      "ownPlaceholder": "Or say how, e.g. “make it friendlier”",
+      "ownInstruction": "Your own instruction",
+      "rewrite": "Rewrite",
+      "rewriting": "Rewriting…",
+      "creditsHint": "Rewriting uses your plan’s AI credits."
+    },
+    "charts": {
+      "badRange": "Type a range like A1:C10.",
+      "scatterNeedsX": "A scatter chart needs numbers in the first column too. Try a bar or line chart.",
+      "noNumbersInRange": "That range has no numbers to draw yet.",
+      "title": "Charts",
+      "limit_one": "Up to {{count}} chart",
+      "limit_other": "Up to {{count}} charts",
+      "addChart": "Add chart",
+      "type": "Type",
+      "cells": "Cells",
+      "titleOptional": "Title (optional)",
+      "add": "Add",
+      "empty": "Select some cells with numbers, then add a chart.",
+      "chart": "Chart",
+      "remove": "Remove chart {{name}}",
+      "noNumbersIn": "No numbers in {{range}} yet."
+    },
+    "sheetEditor": {
+      "format": {
+        "general": "Automatic",
+        "number": "Number (1,234.56)",
+        "integer": "Whole number",
+        "percent": "Percent",
+        "date": "Date",
+        "datetime": "Date and time",
+        "text": "Plain text",
+        "currency": "Currency ({{code}})"
+      },
+      "loadFailed": "Could not load this sheet. Try again.",
+      "draftNotKept": "Your changes are on screen but couldn't be kept on this browser. Save soon.",
+      "cellTooLong": "A cell can hold up to {{max}} characters.",
+      "tooManyCells": "A sheet can hold up to {{max}} filled cells.",
+      "savedAsVersion": "Saved as version {{version}}.",
+      "savedDot": "Saved.",
+      "saveFailed": "The sheet didn't save. Try again.",
+      "fileUnavailable": "This file isn't available right now. Try again in a moment.",
+      "tryAgain": "Try again",
+      "opening": "Opening the sheet…",
+      "saving": "Saving…",
+      "updatingResults": "Updating results…",
+      "unsaved": "Unsaved changes",
+      "saved": "Saved",
+      "save": "Save",
+      "downloadsSaved": "Downloads the last saved version",
+      "draftRestored": "Your unsaved changes from before are back.",
+      "discardDraft": "Discard them",
+      "conflictVersion": "This sheet was changed since you opened it (it is now at version {{version}}).",
+      "conflict": "This sheet was changed since you opened it.",
+      "openNewest": "Open the newest version",
+      "saveAnyway": "Save mine as the newest version",
+      "computeBusy": "Results will update in a moment.",
+      "computeFailed": "Results couldn't be updated. They will update when you save.",
+      "tools": "Sheet tools",
+      "formatLabel": "Format",
+      "tooManyToFormat": "Pick fewer cells to format at once.",
+      "sortAscTitle": "Sort by column {{col}}, smallest first",
+      "sortAsc": "Sort A–Z",
+      "sortDescTitle": "Largest first",
+      "sortDesc": "Sort Z–A",
+      "unfreeze": "Unfreeze first row",
+      "freeze": "Freeze first row",
+      "cellContents": "Cell contents",
+      "cellPlaceholder": "Type a value, or = for a formula",
+      "tabs": "Tabs",
+      "addATab": "Add a tab",
+      "addTab": "Add tab"
+    },
+    "slidesEditor": {
+      "layout": {
+        "title": "Title",
+        "section": "Section",
+        "bullets": "Bullets",
+        "twoColumn": "Two columns",
+        "image": "Picture",
+        "quote": "Quote"
+      },
+      "aspect": {
+        "wide": "Wide (16:9)",
+        "square": "Square (1:1)",
+        "portrait": "Portrait (4:5)"
+      },
+      "theme": {
+        "light": "Light theme",
+        "dark": "Dark theme",
+        "brand": "Brand theme"
+      },
+      "onePointPerLine": "One point per line",
+      "slideN": "Slide {{n}}",
+      "slideNamed": "Slide {{n}}: {{name}}",
+      "rewriteSaveFirst": "Save first to rewrite a new slide.",
+      "rewriteNoNotes": "This slide has no saved speaker notes yet.",
+      "rewriteChanged": "You changed this slide since your last save. The rewrite starts from the saved version; keeping it replaces your edits.",
+      "rewriteFailed": "The rewrite didn't work this time. Try again.",
+      "slides": "Slides",
+      "openComments_one": "{{count}} open comment",
+      "openComments_other": "{{count}} open comments",
+      "openInSheets": "Open in Sheets",
+      "openInDocs": "Open in Docs",
+      "presentationTitle": "Presentation title",
+      "slideShape": "Slide shape",
+      "themeLabel": "Theme",
+      "customColours": "Custom colours",
+      "themeNamed": "{{name}} theme",
+      "rewrite": "Rewrite",
+      "present": "Present",
+      "addSlide": "Add slide",
+      "slideOf": "Slide {{n}} of {{total}}",
+      "layoutLabel": "Layout",
+      "moveUp": "Move slide up",
+      "moveDown": "Move slide down",
+      "addAfter": "Add slide after this one",
+      "duplicate": "Duplicate slide",
+      "commentsOnSlide": "Comments on this slide",
+      "delete": "Delete slide",
+      "slidePreview": "Slide {{n}} preview",
+      "quoteWho": "Who said it (or the quote, if there are no lines below)",
+      "titleOptional": "Title (optional)",
+      "title": "Title",
+      "slideTitle": "Slide title",
+      "points": "Points",
+      "subtitleLines": "Subtitle lines (optional)",
+      "leftColumn": "Left column",
+      "rightColumn": "Right column",
+      "pictureBeside": "Picture beside the points (optional)",
+      "changePicture": "Change picture",
+      "pickPicture": "Pick a picture",
+      "removePicture": "Remove picture",
+      "speakerNotes": "Speaker notes",
+      "notesPlaceholder": "What to say on this slide (only you see these)",
+      "downloadsSaved": "Downloads are of the last saved version.",
+      "comments": "Comments",
+      "commentSaveFirst": "Save first to comment on a new slide.",
+      "versions": "Versions",
+      "rewriteWithAi": "Rewrite with AI",
+      "whatToRewrite": "What to rewrite",
+      "partSlide": "The slide",
+      "partNotes": "Its speaker notes"
+    },
+    "versions": {
+      "cantShow": "This version can't be shown.",
+      "loadFailed": "Could not load this version.",
+      "loading": "Loading versions…",
+      "versionN": "Version {{version}}",
+      "open": "Open",
+      "edited": "Edited",
+      "byAgent": "By the agent",
+      "restoreConfirmDirty": "Your unsaved changes will be dropped. This makes a new version copied from version {{version}}.",
+      "restoreConfirm": "This makes a new version copied from version {{version}}.",
+      "restore": "Restore",
+      "restoreThis": "Restore this version",
+      "openIt": "Open it"
+    },
+    "askChanges": {
+      "introSlides": "Say what to change in this presentation.",
+      "introSheet": "Say what to change in this spreadsheet.",
+      "introDocument": "Say what to change in this document.",
+      "opensNewChat": "It opens a new chat with your request ready to send.",
+      "opensMadeInChat": "It opens the chat it was made in with your request ready to send.",
+      "outcome": "The agent makes the change and saves a new version, and this one stays in Versions.",
+      "placeholderSlides": "For example: make slide 3's title shorter and add a chart of revenue by region",
+      "placeholderSheet": "For example: add a column with the growth from last month",
+      "placeholderDocument": "For example: make the summary shorter and add a section on risks",
+      "inputLabel": "What should change",
+      "openInChat": "Open in chat",
+      "opened": "The chat opened with your request in its message box. Check it and send.",
+      "copied": "The chat opened. Paste your request there (it is copied) and send.",
+      "failed": "Couldn’t hand the request over. Copy it from the box and paste it in the chat."
+    },
+    "docModel": {
+      "problem": {
+        "noTitle": "Give the document a title.",
+        "titleTooLong": "The title is too long.",
+        "tooManyBlocks": "A document can have at most {{n}} blocks.",
+        "blockTooLong": "This block is too long.",
+        "tooManyRows": "A table can have at most {{n}} rows."
+      },
+      "rewrite": {
+        "pickBlocks": "Pick what to rewrite.",
+        "tooMany": "Pick at most {{n}} parts at a time.",
+        "pickPreset": "Pick one way to rewrite it.",
+        "whichLanguage": "Which language?",
+        "languageTooLong": "Name just the language.",
+        "noInstruction": "Say how to rewrite it.",
+        "instructionTooLong": "Keep the instruction under {{n}} characters."
+      }
+    },
+    "document": {
+      "notEditable": "This file can't be opened in the editor.",
+      "unavailable": "This document isn't available. It may have been deleted.",
+      "loadFailed": "Could not load this document. Try again.",
+      "saveFailed": "Could not save. Try again.",
+      "savedDropped_one": "Saved. One empty part was left out.",
+      "savedDropped_other": "Saved. {{count}} empty parts were left out.",
+      "saved": "Saved.",
+      "invalidPart": "Part of this can't be saved. Check the highlighted part and try again.",
+      "saveFailedKept": "Could not save. Your changes are kept here; try again.",
+      "noNewest": "Could not find the newest version. Reload the page.",
+      "restored": "Version {{version}} restored as a new version.",
+      "restoreFailed": "Could not restore that version. Try again."
+    }
+  },
+  "media": {
+    "jobs": {
+      "progress": "Progress",
+      "empty": "Nothing running.",
+      "label": "Your jobs",
+      "stop": "Stop",
+      "open": "Open"
+    },
+    "library": {
+      "recent": "Recent",
+      "loading": "Loading…",
+      "empty": "Nothing here yet."
+    },
+    "price": {
+      "title": "Check the price",
+      "thisCosts": "This costs",
+      "smallAmount": "a small amount",
+      "atMost": "(at most {{price}})",
+      "note": "Nothing is charged until you confirm. It is added to your usage.",
+      "confirm": "Confirm",
+      "cancel": "Cancel"
+    },
+    "nav": {
+      "image": "Pictures",
+      "video": "Video",
+      "audio": "Audio",
+      "label": "Studios",
+      "classic": "Classic studio"
+    }
+  },
+  "plan": {
+    "check": {
+      "title": "Couldn't check your plan",
+      "body": "This is usually a short connection problem. We'll keep trying.",
+      "retry": "Try again"
+    },
+    "upgrade": {
+      "guest": {
+        "body": "Sign in to keep going. It's free.",
+        "creditsUsed": "You've used today's free credits",
+        "needsAccount": "This needs an account"
+      },
+      "allowance": {
+        "includes_one": "The Free plan includes {{count}} run a day.",
+        "includes_other": "The Free plan includes {{count}} runs a day.",
+        "includesSome": "The Free plan includes a number of runs a day.",
+        "used": "You've used {{used}} of {{limit}} today.",
+        "moreAt": "More {{reset}}.",
+        "moreTomorrow": "More tomorrow.",
+        "proNoLimit": "Pro has no daily run limit.",
+        "title": "You've used today's free runs"
+      },
+      "pro": {
+        "toolTitle": "{{tool}} needs the Pro plan",
+        "title": "This needs the Pro plan",
+        "body": "Upgrade to Pro to use it, along with every other tool and model here."
+      },
+      "soon": {
+        "title": "Coming soon",
+        "body": "This Soul isn't available to chat yet. Browse the ones that are live, or check back later."
+      },
+      "locked": {
+        "titleUpgrade": "This Soul needs an upgrade",
+        "titleAccount": "This Soul needs an account",
+        "bodyUpgrade": "Sam, Atlas and Zoe have a 3-chat free preview. Upgrade to talk to the others, and to send pictures.",
+        "bodyAccount": "Sign in to talk. If you already have credits, this Soul opens for you."
+      },
+      "trial": {
+        "picturesUpgrade": "Pictures need an upgrade",
+        "picturesAccount": "Pictures need an account",
+        "usedTitle": "You've used your 3 free Soul chats",
+        "picturesBodyUpgrade": "The free preview is text only. Upgrade to send and receive pictures, and to talk to every Soul.",
+        "picturesBodyAccount": "Sign in to send pictures. If you already have credits, they work here.",
+        "usedBodyUpgrade": "Upgrade to keep talking to every Soul, with pictures.",
+        "usedBodyAccount": "Sign in to keep talking. If you already have credits, you continue from here."
+      },
+      "noCredits": {
+        "title": "You're out of credits",
+        "body": "Top up or upgrade to keep going."
+      }
+    },
+    "actions": {
+      "notNow": "Not now",
+      "browseSouls": "Browse Souls",
+      "seePlansAndPrices": "See plans and prices",
+      "signIn": "Sign in",
+      "seePlans": "See plans"
+    }
+  },
+  "rooms": {
+    "board": {
+      "status": {
+        "open": "Open",
+        "claimed": "Claimed",
+        "inProgress": "In progress",
+        "blocked": "Blocked",
+        "done": "Done",
+        "cancelled": "Cancelled"
+      },
+      "errors": {
+        "save": "Could not save the change.",
+        "delete": "Could not delete the task.",
+        "add": "Could not add the task."
+      },
+      "title": "Board",
+      "addPlaceholder": "Add a task",
+      "newTask": "New task",
+      "add": "Add",
+      "loading": "Loading the board…",
+      "empty": "No tasks yet. Ask HeyOpen for something bigger and it will plan it here, or add one yourself.",
+      "assigneeLabel": "Assignee for task {{number}}",
+      "unassigned": "Unassigned",
+      "statusLabel": "Status of task {{number}}",
+      "openThreadLabel": "Open the thread of task {{number}}",
+      "openThread": "Open its thread",
+      "deleteLabel": "Delete task {{number}}"
+    },
+    "members": {
+      "replyMode": {
+        "mentions": "When mentioned",
+        "all": "Every message",
+        "owner": "Only my messages"
+      },
+      "errors": {
+        "generic": "That didn't work. Try again."
+      },
+      "title": "Members",
+      "lead": "Lead",
+      "remove": "Remove {{name}}",
+      "replies": "Replies",
+      "repliesLabel": "When {{name}} replies",
+      "model": "Model",
+      "modelLabel": "{{name}}'s model",
+      "automatic": "Automatic",
+      "currentModel": "Current model",
+      "added": "Added",
+      "noAssistants": "You haven't made any assistants yet.",
+      "full": "Up to {{max}} agents besides HeyOpen",
+      "add": "Add an agent"
+    },
+    "roles": "Roles",
+    "loading": "Loading…",
+    "yourAssistants": "Your assistants",
+    "messages": {
+      "attachedImage": "Attached image",
+      "file": "File",
+      "notice": "Notice",
+      "you": "You",
+      "agent": "Agent",
+      "sharedRequest": "Asked to anyone in the team",
+      "takenBy": "taken by @{{handle}}",
+      "pinned": "Pinned",
+      "edited": "(edited)",
+      "discard": "Discard",
+      "replyInThread": "Reply in thread",
+      "unpin": "Unpin",
+      "pin": "Pin",
+      "working": "Agents at work",
+      "queued": "Waiting for its turn",
+      "thinking": "Thinking",
+      "showEarlier": "Show earlier messages",
+      "listLabel": "Messages",
+      "jumpNew_one": "{{count}} new — jump to latest",
+      "jumpNew_other": "{{count}} new — jump to latest",
+      "jumpLatest": "Jump to latest",
+      "sendingImage": "Image being sent"
+    },
+    "anyone": "Anyone",
+    "thread": {
+      "replyCount_one": "{{count}} reply",
+      "replyCount_other": "{{count}} replies",
+      "title": "Thread",
+      "repliesLabel": "Replies",
+      "placeholder": "Reply in the thread…"
+    },
+    "newRoomDialog": {
+      "errors": {
+        "noTitle": "Give the team chat a title.",
+        "create": "Could not create the team chat."
+      },
+      "titleLabel": "Title",
+      "titlePlaceholder": "Coffee brand launch",
+      "lead": "<name>HeyOpen</name><note>leads every team chat: plans bigger jobs and shares them out</note>",
+      "picked": "{{picked}} of {{max}} agents picked. You can add or remove agents later.",
+      "create": "Create"
+    },
+    "newRoom": "New team chat",
+    "composer": {
+      "tooLong": "Keep a message under {{max}} characters.",
+      "tooManyFiles": "Attach up to {{max}} at a time.",
+      "attachFailed": "{{name}} couldn't be attached.",
+      "mentionList": "Mention someone",
+      "removeFile": "Remove {{name}}",
+      "placeholder": "Message the team — type @ to mention an agent",
+      "inputLabel": "Message",
+      "attach": "Attach images or files",
+      "anyoneHint": "Ask the whole team: the first agent to take it answers, the others stay quiet",
+      "stopping": "Stopping the team",
+      "stop": "Stop the team",
+      "stopHint": "Stop every agent working on this",
+      "send": "Send"
+    },
+    "gate": {
+      "signInTitle": "Sign in to continue",
+      "signIn": "Sign in",
+      "checking": "Checking your plan…",
+      "proTitle": "Team chats are a Pro feature",
+      "viewPlans": "View Plans"
+    },
+    "errors": {
+      "decision": "Could not record your decision.",
+      "loadMessages": "Could not load the messages.",
+      "openRoom": "Could not open this team chat.",
+      "send": "That didn't send.",
+      "stop": "Could not stop the team.",
+      "loadOlder": "Could not load earlier messages.",
+      "openThread": "Could not open the thread.",
+      "pin": "Could not change the pin.",
+      "deleteMessage": "Could not delete the message.",
+      "saveChange": "Could not save the change."
+    },
+    "live": {
+      "anAgent": "An agent",
+      "announce": "{{who}}: {{text}}"
+    },
+    "gone": {
+      "title": "This team chat no longer exists",
+      "back": "Back to Agentic Chat"
+    },
+    "header": {
+      "fallbackTitle": "Team chat",
+      "agentCount_one": "{{count}} agent",
+      "agentCount_other": "{{count}} agents",
+      "signInAgain": "Sign in again to see new messages",
+      "reconnecting": "Reconnecting…",
+      "pinnedMessages": "Pinned messages",
+      "pinnedMessage": "Pinned message"
+    },
+    "dismiss": "Dismiss",
+    "empty": {
+      "title": "Your team is here",
+      "write": "<b>Just write</b> and HeyOpen, the lead, answers — or plans a bigger job and shares it out on the board.",
+      "mentionExample": "<b>Type @</b> to ask one agent (like @{{handle}}), or <b>@all</b> to ask everyone.",
+      "mention": "<b>Type @</b> to ask one agent, or <b>@all</b> to ask everyone.",
+      "anyone": "Turn on <b>Anyone</b> to let the first free agent take a question.",
+      "threads": "Replies to a message open a thread on the side. Pin decisions so every agent keeps them in mind.",
+      "stop": "<b>Stop</b> halts every agent at once."
+    },
+    "index": {
+      "title": "Team chats",
+      "subtitle": "Several agents in one conversation, led by HeyOpen."
+    },
+    "sidebar": {
+      "title": "Team chats",
+      "empty": "Start a team chat: several agents, one conversation.",
+      "errors": {
+        "rename": "Could not rename it.",
+        "archive": "Could not archive it.",
+        "delete": "Could not delete it."
+      },
+      "titleLabel": "Team chat title",
+      "options": "Options for {{title}}",
+      "rename": "Rename",
+      "archive": "Archive",
+      "deleteTitle": "Delete this team chat?",
+      "deleteBody": "Delete this team chat with its messages, board and pins? This can't be undone."
+    }
+  },
+  "studio": {
+    "audio": {
+      "tabs": {
+        "speech": "Speech",
+        "music": "Music",
+        "podcast": "Podcast"
+      },
+      "errors": {
+        "noWords": "Write the words to speak first.",
+        "noMusic": "Describe the music first.",
+        "noDocument": "Pick a document first.",
+        "noTopic": "Give the podcast a topic.",
+        "noText": "Paste the text first."
+      },
+      "what": {
+        "speech": "Speech",
+        "music_one": "A {{count}}-second track",
+        "music_other": "A {{count}}-second track",
+        "podcast_one": "A {{count}}-minute podcast",
+        "podcast_other": "A {{count}}-minute podcast"
+      },
+      "title": "Audio Studio",
+      "subtitle": "Speech, music and two-voice podcasts. Everything is saved to your library.",
+      "form": "Make audio",
+      "whatToMake": "What to make",
+      "speech": {
+        "label": "Words to speak",
+        "paid": "longer speech has a small price",
+        "free": "free up to {{n}}"
+      },
+      "voice": "Voice",
+      "music": {
+        "label": "Describe the music",
+        "placeholder": "e.g. an upbeat ukulele jingle, happy and bright",
+        "length": "Length: {{n}} s",
+        "instrumental": "Instrumental (no singing)"
+      },
+      "podcast": {
+        "source": {
+          "topic": "A topic",
+          "text": "My text",
+          "document": "A document"
+        },
+        "topic": "Topic",
+        "topicPlaceholder": "e.g. why the sky is blue",
+        "text": "Text",
+        "document": "Document",
+        "pickDocument": "Pick a document",
+        "noDocuments": "No documents in your library yet",
+        "length": "Length: {{n}} min",
+        "voice1": "First voice",
+        "voice2": "Second voice"
+      },
+      "makeSpeech": "Make speech",
+      "seePrice": "See the price",
+      "library": "Your audio",
+      "loading": "Loading…",
+      "empty": "Your speech, music and podcasts will appear here.",
+      "download": "Download",
+      "voiceOver": "Use as voice-over"
+    },
+    "image": {
+      "ops": {
+        "removeBackground": "Remove background",
+        "replaceBackground": "Replace background",
+        "upscale2": "Upscale 2×",
+        "upscale4": "Upscale 4×",
+        "restore": "Restore face",
+        "colorize": "Colorize",
+        "restyle": "Restyle",
+        "edit": "Edit by instruction"
+      },
+      "errors": {
+        "load": "Could not load your pictures. Try again.",
+        "noPrompt": "Describe the picture first.",
+        "noStyle": "Pick a style.",
+        "noBackground": "Describe the new background.",
+        "noInstruction": "Say what to change."
+      },
+      "what": {
+        "pictures_one": "{{count}} picture",
+        "pictures_other": "{{count}} pictures",
+        "variations_one": "{{count}} variation",
+        "variations_other": "{{count}} variations"
+      },
+      "title": "Image Studio",
+      "subtitle": "Make pictures, then finish them. Everything is saved to your library.",
+      "form": "Make pictures",
+      "prompt": "Describe the picture",
+      "placeholder": "e.g. a lighthouse on a cliff at dawn, soft mist",
+      "quality": "Quality",
+      "shape": "Shape",
+      "howMany": "How many",
+      "style": "Style",
+      "styles": "Styles",
+      "styleNone": "None",
+      "make_one": "Make picture",
+      "make_other": "Make {{count}} pictures",
+      "canvas": "Canvas",
+      "canvasEmpty": "Make a picture, or pick one from your library.",
+      "tools": "Picture tools",
+      "variationsHint": "Four new takes on the same description",
+      "variationsOnlyPrompt": "Only for pictures made from a description",
+      "variations": "Variations",
+      "pickStyle": "Pick a style",
+      "newBackground": "New background",
+      "whatToChange": "What to change",
+      "backgroundPlaceholder": "e.g. a sunny beach at golden hour",
+      "instructionPlaceholder": "e.g. make the sky stormy",
+      "download": "Download",
+      "useInChat": "Use in chat",
+      "animate": "Animate",
+      "versions": "Versions",
+      "original": "Original",
+      "versionN": "Version {{n}}",
+      "jobs": "Jobs",
+      "library": "Your pictures",
+      "libraryEmpty": "Your pictures will appear here.",
+      "version": {
+        "removeBackground": "Background removed",
+        "replaceBackground": "New background",
+        "upscale": "Upscaled",
+        "restore": "Face restored",
+        "colorize": "Colorized",
+        "restyle": "Restyled",
+        "edit": "Edited",
+        "generate": "Variation",
+        "fallback": "Version"
+      }
+    },
+    "video": {
+      "errors": {
+        "describe": "Describe the video in a few words.",
+        "pickPhoto": "Pick a photo to animate.",
+        "trimShort": "The end must be at least half a second after the start.",
+        "noCaptions": "Write the captions first.",
+        "noSound": "Pick a sound from your library first."
+      },
+      "what": {
+        "video_one": "A {{count}}-second video",
+        "video_other": "A {{count}}-second video",
+        "trim": "Trimming",
+        "captions": "Captions",
+        "addSound": "Adding sound"
+      },
+      "title": "Video Studio",
+      "subtitle": "Make short videos and finish them. Videos keep going if you close this page.",
+      "form": "Make a video",
+      "startFrom": "Start from",
+      "mode": {
+        "text": "From a description",
+        "photo": "From a photo"
+      },
+      "photoAlt": "The photo to animate",
+      "changePhoto": "Change photo",
+      "pickPhoto": "Pick a photo",
+      "motion": "Motion",
+      "motions": "Motions",
+      "promptPhoto": "Anything to add (optional)",
+      "promptText": "Describe the video",
+      "placeholderPhoto": "e.g. keep the background still",
+      "placeholderText": "e.g. waves rolling onto a beach at sunset",
+      "length": "Length",
+      "seconds": "{{n}} s",
+      "quality": "Quality",
+      "shape": "Shape",
+      "seePrice": "See the price",
+      "clip": "Clip",
+      "clipEmpty": "Pick a finished clip to trim it, add captions or add sound.",
+      "jobs": "Jobs",
+      "jobsHeading": "Your videos in progress",
+      "jobsEmpty": "No videos in progress.",
+      "clips": "Your clips",
+      "clipsEmpty": "Finished videos appear here.",
+      "chooser": {
+        "title": "Photo to video",
+        "intro": "Pick the photo to bring to life. You see the price before anything is made."
+      },
+      "tools": {
+        "trim": "Trim",
+        "captions": "Captions",
+        "addSound": "Add sound"
+      },
+      "download": "Download",
+      "finishingTools": "Finishing tools",
+      "trim": {
+        "start": "Start (seconds)",
+        "end": "End (seconds)"
+      },
+      "captions": {
+        "type": "Type them",
+        "speech": "From the clip's speech",
+        "burn": "On the video",
+        "file": "Separate file",
+        "label": "Captions",
+        "placeholder": "One line per caption"
+      },
+      "sound": {
+        "label": "Sound from your library",
+        "pick": "Pick a sound",
+        "picked": "The sound you picked",
+        "mix": "Mix under the video's sound",
+        "replace": "Replace its sound"
+      },
+      "go": {
+        "trim": "Trim",
+        "captions": "Add captions",
+        "addSound": "Add sound"
+      }
+    }
+  },
+  "taskPanel": {
+    "code": {
+      "lang": "Code",
+      "run": "run {{n}}",
+      "label": "Code, run {{n}} (read only)",
+      "fold": "Code it ran"
+    },
+    "time": "Time {{time}}",
+    "cost": "Cost {{cost}}",
+    "steps": "Steps",
+    "output": {
+      "empty": "No output yet.",
+      "hidden": "Earlier output is hidden.",
+      "label": "Output (read only)",
+      "fold": "Output"
+    },
+    "files": {
+      "label": "Files made",
+      "downloadNamed": "Download {{name}}",
+      "download": "Download"
+    },
+    "title": {
+      "stopped": "Stopped",
+      "working": "Working on it",
+      "finished": "Finished"
+    },
+    "stopping": "Stopping…",
+    "label": "Code task",
+    "stopTask": "Stop this task",
+    "stop": "Stop",
+    "stopFailed": "Couldn't stop it. Try again.",
+    "long": {
+      "label": "Task running in this chat",
+      "queued": "A task is waiting to start",
+      "waiting": "A task is waiting for you",
+      "running": "A task is running",
+      "steps_one": "{{count}} step",
+      "steps_other": "{{count}} steps"
+    }
+  },
+  "souls": {
+    "comingSoon": "Coming soon",
+    "card": {
+      "soonLabel": "{{name}}, {{role}}. Coming soon",
+      "openLabel": "{{name}}, {{role}}. Open profile",
+      "viewProfile": "View profile",
+      "linkCopied": "Link copied",
+      "copyLink": "Copy link"
+    },
+    "continue": {
+      "title": "Continue",
+      "slider": "your recent Soul chats"
+    },
+    "continueWith": "Continue with {{name}}",
+    "slider": {
+      "previous": "Previous {{label}}",
+      "next": "Next {{label}}"
+    },
+    "featured": {
+      "title": "Featured",
+      "slider": "featured Souls"
+    },
+    "talkTo": "Talk to {{name}}",
+    "hero": {
+      "title": "Find your AI Soul.",
+      "subtitle": "Friends, tutors, coaches and storytellers, each with their own way of talking."
+    },
+    "errors": {
+      "load": "Could not load Souls."
+    },
+    "catalog": {
+      "title": "All Souls",
+      "search": "Search by name, role, or topic",
+      "all": "All",
+      "loadingMore": "Loading…",
+      "showMore": "Show more",
+      "noMatch": "No Souls match that search.",
+      "none": "No Souls are available yet.",
+      "loading": "Loading Souls…",
+      "disclaimer": "Souls are AI characters, not real people."
+    },
+    "profile": {
+      "close": "Close profile",
+      "personality": "Personality",
+      "goodFor": "Good for",
+      "startWith": "Start with",
+      "sampleChat": "Sample chat",
+      "wellnessNote": "A friendly AI character. Not medical, mental health or fitness advice.",
+      "comingSoonNote": "{{name}} is coming soon."
+    },
+    "newChatWith": "New chat with {{name}}"
+  }
+}

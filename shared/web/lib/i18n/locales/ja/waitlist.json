@@ -1,0 +1,107 @@
+{
+  "inline": {
+    "problem": {
+      "incomplete": "ログインはできましたが、アカウントの作成を完了できませんでした。しばらくしてからもう一度お試しください。",
+      "failed": "ログインはできましたが、登録を完了できませんでした。しばらくしてからもう一度お試しください。"
+    },
+    "done": {
+      "title": "<accent>あと少し</accent>です！",
+      "body": "<brand>X</brand>アカウントを連携してクエストを達成すると、HeyOpenの早期アクセスを得られる可能性が高まります。",
+      "exploreQuests": "クエストを見る"
+    },
+    "email": {
+      "title": "HeyOpenをいち早く体験",
+      "lead": "ウェイトリストに登録して、早期アクセスのチャンスをつかみましょう。",
+      "placeholder": "メールアドレスを入力",
+      "label": "メールアドレス",
+      "sending": "送信中…",
+      "signingIn": "ログイン中…",
+      "submit": "ウェイトリストに登録"
+    },
+    "code": {
+      "title": "メールアドレスの確認",
+      "lead": "メールに届いた{{length}}桁のコードを入力してください。",
+      "verifying": "確認中…",
+      "submit": "メールを確認",
+      "resendIn": "{{seconds}}秒後に再送信",
+      "resend": "コードを再送信",
+      "changeEmail": "別のメールアドレスを使う"
+    },
+    "protectCheck": "簡単な確認を完了してください。",
+    "or": "または",
+    "x": {
+      "lead": "<brand>X</brand>アカウントを連携してクエストを達成し、限定特典を手に入れるチャンスをつかみましょう。",
+      "join": "キャンペーンに参加",
+      "opening": "Xを開いています…"
+    },
+    "termsNotice": "キャンペーンに参加すると、キャンペーンの<terms>利用規約</terms>に同意したものとみなされます。",
+    "emailForm": {
+      "alreadyTitle": "すでに登録済みです！",
+      "doneTitle": "登録が完了しました！",
+      "doneBody": "ご利用の準備が整いしだい、メールでお知らせします。",
+      "title": "ウェイトリストに登録すると、順番が来たときにメールでお知らせします。",
+      "placeholder": "メールアドレスを入力",
+      "emailLabel": "メールアドレス",
+      "submitting": "登録中…",
+      "submit": "ウェイトリストに登録"
+    }
+  },
+  "terms": {
+    "close": "閉じる",
+    "eyebrow": "HeyOpen ウェイトリストキャンペーン",
+    "title": "利用規約",
+    "lastUpdated": "最終更新日：{{date}}"
+  },
+  "email": {
+    "newCodeSent": "新しいコードを送信しました。",
+    "invalidAddress": "有効なメールアドレスを入力してください。",
+    "useX": "このメールアドレスでは続行できませんでした。Xで続行してください。",
+    "newAccountBlocked": "メールアドレスでのアカウント作成を完了できませんでした。Xで続行してください。",
+    "notFinished": "サインインを完了できませんでした。もう一度お試しいただくか、Xで続行してください。",
+    "joinFailed": "サインインは完了しましたが、登録を完了できませんでした。しばらくしてからもう一度お試しください。"
+  },
+  "dialog": {
+    "titleProblem": "完了できませんでした",
+    "titleVerify": "メールアドレスの確認",
+    "title": "HeyOpenをいち早く体験しよう",
+    "bodyVerify": "メールに届いた6桁のコードを入力してください。",
+    "body": "ウェイトリストに登録して、早期アクセスのチャンスを手に入れましょう。",
+    "bodyIncomplete": "サインインは完了しましたが、アカウントの作成を完了できませんでした。しばらくしてからもう一度お試しください。",
+    "bodyFailed": "サインインは完了しましたが、登録を完了できませんでした。しばらくしてからもう一度お試しください。",
+    "close": "閉じる",
+    "emailLabel": "メールアドレス",
+    "emailPlaceholder": "メールアドレスを入力",
+    "signingIn": "サインイン中…",
+    "sending": "送信中…",
+    "join": "ウェイトリストに登録",
+    "signingYouIn": "サインインしています…",
+    "verifying": "確認中…",
+    "verify": "メールを確認",
+    "resendIn": "{{seconds}}秒後にコードを再送信",
+    "resend": "コードを再送信",
+    "differentEmail": "別のメールアドレスを使う",
+    "protectCheck": "簡単な確認を完了してください。",
+    "openingApple": "Appleを開いています…",
+    "continueApple": "Appleで続ける",
+    "or": "または",
+    "connectX": "<strong>X</strong>アカウントを連携してクエストをクリアすると、限定特典を獲得するチャンスがあります。",
+    "joinWithXAria": "Xでキャンペーンに参加",
+    "openingX": "Xを開いています…",
+    "joinCampaign": "キャンペーンに参加",
+    "terms": "キャンペーンに参加すると、キャンペーンの<terms>利用規約</terms>に同意したことになります。"
+  },
+  "finish": {
+    "loadingTitle": "クエストを準備しています…",
+    "loadingBody": "まもなく{{app}}ウェイトリストキャンペーンに移動します。"
+  },
+  "validation": {
+    "emailRequired": "メールアドレスを入力してください。",
+    "emailInvalid": "有効なメールアドレスを入力してください。"
+  },
+  "submit": {
+    "notConfigured": "現在ウェイトリストに登録できません。しばらくしてからもう一度お試しください。",
+    "invalid": "このメールアドレスは受け付けられませんでした。確認してもう一度お試しください。",
+    "rateLimited": "試行回数が多すぎます。しばらく待ってからもう一度お試しください。",
+    "unavailable": "ただいまウェイトリストに接続できません。しばらくしてからもう一度お試しください。"
+  }
+}

@@ -1,0 +1,511 @@
+{
+  "credits": {
+    "label": {
+      "extra": "추가 크레딧 {{credits}}",
+      "usd": "{{amount}} 크레딧"
+    },
+    "empty": {
+      "title": "추가 크레딧 구매",
+      "body": "{{appName}} 앱에서 추가 구매를 열어 팩을 선택하고 확인하세요. 이곳으로 이동해 결제를 마칠 수 있어요."
+    },
+    "backToChat": "채팅으로 돌아가기",
+    "homeAria": "{{appName}} 홈",
+    "finish": "크레딧 구매 완료하기",
+    "signIn": "로그인하고 계속하기",
+    "continueToPayment": "결제로 계속하기"
+  },
+  "deploy": {
+    "title": "배포",
+    "description": "에이전트를 프로덕션 환경에 배포하세요."
+  },
+  "comingSoon": "출시 예정",
+  "modelFactory": {
+    "title": "Model Factory",
+    "description": "나만의 AI 모델을 커스터마이징하고 학습시켜요."
+  },
+  "propose": {
+    "title": "모델 제안",
+    "description": "OpenLedger 네트워크에 등록할 새 모델을 제출하세요."
+  },
+  "activity": {
+    "aria": "최근 소각 활동",
+    "title": "모든 소각의 뒷이야기",
+    "live": "실시간",
+    "filterLabel": "소각 출처 필터",
+    "allSources": "모든 출처",
+    "export": "내보내기 ↓",
+    "columns": {
+      "activity": "활동",
+      "source": "출처",
+      "amount": "소각량",
+      "status": "상태",
+      "when": "시간",
+      "details": "상세 정보"
+    },
+    "row": {
+      "kind": "$OPEN 소각",
+      "usage": "사용량 ${{amount}}",
+      "detailsAria": "소각 트랜잭션 {{id}} 보기"
+    },
+    "footer": "온체인 소각 · {{total}}건 중 {{shown}}건 · 실시간 업데이트",
+    "showLess": "간략히 보기 ↑",
+    "viewAll": "전체 활동 보기 ↓"
+  },
+  "event": {
+    "settling": "정산 중…",
+    "confirmed": "확인됨",
+    "burning": "소각 중…",
+    "title": "이 소각의 뒷이야기",
+    "intro": "온체인에 기록된 $OPEN 소각이에요. 해시를 따라 블록 탐색기에서 직접 확인해 보세요.",
+    "amountBurned": "소각량",
+    "value": "가치",
+    "plan": "플랜",
+    "source": "출처",
+    "status": "상태",
+    "transaction": "트랜잭션",
+    "viewOnExplorer": "탐색기에서 보기 ↗",
+    "closeDetails": "상세 정보 닫기"
+  },
+  "analytics": {
+    "chart": {
+      "names": {
+        "bought": "구매",
+        "spending": "지출",
+        "wallets": "지갑",
+        "rewards": "보상"
+      },
+      "cumulativeUnit": "누적 {{unit}}",
+      "dailyUnit": "일별 {{unit}}",
+      "observations": "일별 관측치 {{n}}개",
+      "groupAriaCumulative": "{{name}}: 누적 {{unit}}, {{from}}부터 {{to}}까지",
+      "groupAriaDaily": "{{name}}: 일별 {{unit}}, {{from}}~{{to}}",
+      "pointAriaCumulative": "{{date}}: 누적 {{amount}} {{unit}}",
+      "pointAria": "{{date}}: {{amount}} {{unit}}",
+      "axisCaption": "날짜 · UTC",
+      "readout": {
+        "cumulativePinned": "누적 · 일별 수량: {{amount}}",
+        "cumulative": "현재까지 누적 · 마우스를 올리거나 탭해서 확인",
+        "dailyPinned": "일별 합계 · UTC",
+        "daily": "일별 합계 · 마우스를 올리거나 탭해서 확인"
+      }
+    },
+    "unit": {
+      "wallets": "지갑"
+    },
+    "sampleData": "샘플 데이터",
+    "periodAria": "{{name}} 차트 기간",
+    "daysShort": "{{n}}일",
+    "modeAria": "{{name}} 차트 유형",
+    "mode": {
+      "daily": "일별",
+      "cumulative": "누적"
+    },
+    "howCalculated": "계산 방식",
+    "columns": {
+      "bought": "매수한 OPEN",
+      "usd": "바이백 USD",
+      "staked": "스테이킹된 OPEN",
+      "wallets": "활성 지갑",
+      "rewards": "보상 OPEN",
+      "date": "날짜"
+    },
+    "table": {
+      "view": "일별 상세 데이터 보기",
+      "days": "{{n}}일 · UTC",
+      "captionStaking": "스테이킹 샘플 데이터. {{period}}.",
+      "captionBuyback": "바이백 샘플 데이터. {{period}}."
+    },
+    "footnote": "예시 데이터 · 모든 차트 포인트, 합계, 세부 내역은 동일한 날짜별 기록을 기준으로 계산돼요. 온체인 데이터와는 연결되어 있지 않아요.",
+    "snapshot": "스냅샷 · 2026년 11월 2일",
+    "periodLabel": "2026년 {{from}} – {{to}} · UTC"
+  },
+  "chart": {
+    "burnAria": "OPEN 소각량, {{period}}",
+    "pointAria": "{{label}}: OPEN {{amount}} 소각",
+    "pointFallback": "포인트 {{n}}",
+    "pointTitle": "{{amount}} OPEN · {{label}}",
+    "pointFallbackLower": "포인트 {{n}}"
+  },
+  "burn": {
+    "periods": {
+      "1W": "1주",
+      "1M": "1개월",
+      "3M": "3개월",
+      "1Y": "1년"
+    },
+    "sectionLabel": "<b>02</b> 방정식의 반대편",
+    "title": "공급량은 조금 줄고,<br/><em>투명성은 훨씬 커져요.</em>",
+    "subtitle": "내 토큰과 함께 $OPEN 바이백 & 소각 현황을 확인하세요.",
+    "trackerLive": "소각 트래커 · 실시간",
+    "totalBurned": "$OPEN 총 소각량",
+    "allTime": "OPEN · 전체 기간",
+    "supplyLabel": "고정 공급량 10억 개 중 · 인플레이션 0%",
+    "last24": "최근 24시간",
+    "followActivity": "활동 따라가기",
+    "volume": "소각량",
+    "periodAria": "소각 차트 기간",
+    "noQuarterTitle": "소각 서비스에서 제공하는 분기 범위가 아직 없어요.",
+    "openBurned": "소각된 OPEN",
+    "daysOfActivity": "활동 {{days}}일",
+    "noQuarter": "소각 서비스가 아직 분기 단위 조회를 지원하지 않아요. 1주, 1개월, 1년 중에서 선택해 주세요.",
+    "waiting": "소각 내역을 기다리는 중…",
+    "transactions": "<n>{{amount}}</n> <b>소각 트랜잭션</b>",
+    "readout": "{{label}}: {{amount}} OPEN",
+    "avgPerDay": "일 평균 <b><avg/></b>",
+    "explanation": "<strong>AI를 쓰면 생태계가 성장해요.</strong> 프로토콜 수수료로 공개 시장에서 $OPEN을 매수해요. 프로바이더에게 먼저 보상하고, 남은 물량은 영구 소각해요.",
+    "howItWorks": "작동 방식 ↗"
+  },
+  "buyback": {
+    "eyebrow": "바이백 현황",
+    "title": "모든 바이백을 <em>숫자로 확인하세요.</em>",
+    "bought": {
+      "title": "$OPEN 총 바이백량",
+      "subtitle": "선택한 {{n}}일 동안 매수한 수량",
+      "allTime": "전체 기간 바이백량",
+      "peak": "일일 최대 매수량",
+      "explainDaily": "각 막대는 이 샘플 데이터의 토큰 거래량을 나타내요.",
+      "explainCumulative": "누적 매수량은 선택한 기간이 시작될 때 초기화돼요.",
+      "explainAllTime": "전체 기간 합계에는 이 기간 이전의 매수량도 포함돼요."
+    },
+    "usd": {
+      "title": "바이백 금액",
+      "subtitle": "선택한 {{n}}일 동안 매수에 사용한 금액",
+      "average": "일 평균 지출",
+      "latest": "최근 일일 지출",
+      "explainCumulative": "선택한 기간의 첫날부터 일일 USD 지출을 누적한 합계예요.",
+      "explainDaily": "각 지점은 해당 날짜에 지출한 USD예요.",
+      "explainAggregate": "전체 지출 합계이며 토큰 가격은 표시되지 않아요."
+    }
+  },
+  "supply": {
+    "title": "남은 토큰 공급량",
+    "subtitle": "공급량 대조 · 2026년 11월 2일 기준 스냅샷",
+    "allTime": "전체 기간",
+    "remains": "초기 공급량의 {{pct}}%가 남아 있어요",
+    "trackAria": "{{remaining}}% 남음, {{burned}}% 소각됨",
+    "legend": {
+      "remaining": "남은 수량 · 987.51M",
+      "burned": "소각 · 12.49M"
+    },
+    "explain": "각 구간은 동일한 10억 토큰 기준으로 표시돼요. 남은 공급량에는 스테이킹 및 트레저리에 보관된 토큰이 포함돼요.",
+    "ledger": {
+      "initial": "초기 고정 공급량",
+      "burned": "− 영구 소각",
+      "remaining": "= 남은 공급량"
+    },
+    "reconcile": {
+      "label": "바이백 대조",
+      "value": "13.32M 매입 = 12.49M 소각 + 0.83M 소각 대기"
+    }
+  },
+  "claim": {
+    "empty": {
+      "title": "아직 받을 수 있는 항목이 없어요.",
+      "cooling": "아직 쿨다운 중인 포지션이 있어요. 쿨다운이 끝나면 바로 수령할 수 있어요.",
+      "withdrawFirst": "먼저 포지션을 출금하세요. 쿨다운이 끝나면 수령할 수 있어요."
+    },
+    "title": "$OPEN을 받을 준비가 됐어요.",
+    "intro": "이 포지션을 발생한 이자와 함께 지갑으로 받으세요.",
+    "principal": "원금",
+    "worthAtWithdrawal": "출금 시점 가치",
+    "position": "포지션",
+    "confirm": "지갑으로 받기"
+  },
+  "gotIt": "확인",
+  "stake": {
+    "confirming": "확인 중…",
+    "errors": {
+      "enterAmount": "수량을 입력하세요.",
+      "minimum": "최소 스테이킹 수량은 {{amount}} OPEN이에요.",
+      "overBalance": "사용 가능한 잔액을 초과했어요.",
+      "overMax": "지갑 하나당 스테이킹 가능한 최대 수량을 초과했어요."
+    },
+    "title": "$OPEN 스테이킹",
+    "intro": "$OPEN을 스테이킹하고 기본 연 {{rate}} 수익률을 받아 보세요. {{amount}}를 스테이킹하면 HeyOpen Pro가 열려요.",
+    "amount": {
+      "label": "수량",
+      "available": "사용 가능 <b>{{amount}}</b> OPEN",
+      "maxParen": "(최대)",
+      "sliderAria": "스테이킹 수량 슬라이더",
+      "max": "최대"
+    },
+    "facts": {
+      "stakedAfter": "스테이킹 후 수량",
+      "unlocked": "잠금 해제",
+      "toGo": "{{amount}} OPEN 남음"
+    },
+    "callout": "스테이킹하면 $OPEN이 일하기 시작해요. {{amount}} $OPEN을 스테이킹하면 HeyOpen Pro가 열려요. 기준 수량은 매달 조정돼요.",
+    "confirm": "스테이킹 확인",
+    "busyNote": "지갑에서 승인한 뒤 트랜잭션이 완료될 때까지 기다려 주세요. 처음에는 서명이 두 번 필요해요. 정확한 수량 승인 한 번, 스테이킹 한 번이에요."
+  },
+  "estimate": {
+    "title": "얼마나 받을 수 있을까요?",
+    "intro": "연 {{rate}}% 수익률로 예상 $OPEN 보상을 확인해 보세요.",
+    "amountLabel": "스테이킹 수량",
+    "result": "1년간 예상 보상",
+    "note": "현재 수익률 기준의 단순 연간 추정치예요. 복리, 수수료, 스테이킹 잔액 변동은 포함되지 않아요."
+  },
+  "help": {
+    "burn": {
+      "title": "소각 방식",
+      "usage": {
+        "title": "플랫폼 사용",
+        "body": "AI를 사용하면 플랫폼 수수료가 발생해요."
+      },
+      "buy": {
+        "title": "$OPEN 구매",
+        "body": "사용 수수료로 공개 시장에서 $OPEN을 매수해요."
+      },
+      "burn": {
+        "title": "$OPEN 소각",
+        "body": "구매한 토큰은 소각되어 공급량에서 영구적으로 제거돼요. 이 대시보드에서 소각 현황을 확인할 수 있어요."
+      }
+    },
+    "staking": {
+      "title": "스테이킹하고, 보상받고, 잠금 해제하세요.",
+      "stake": {
+        "title": "$OPEN 스테이킹",
+        "body": "$OPEN을 스테이킹하면 연 {{rate}}%의 기본 이율을 $OPEN으로 받아요."
+      },
+      "pro": {
+        "title": "HeyOpen Pro 잠금 해제",
+        "body": "{{amount}} $OPEN을 스테이킹하면 HeyOpen Pro를 무료로 이용할 수 있어요. 기준 수량은 고정된 달러 가치에 맞춰 매달 다시 계산돼요."
+      },
+      "withdraw": {
+        "title": "출금 및 수령",
+        "body": "포지션을 출금하면 {{days}}일의 대기 기간이 시작돼요. 기간이 끝나면 포지션과 이자를 지갑으로 수령할 수 있어요."
+      }
+    }
+  },
+  "overview": {
+    "eyebrow": "스테이킹 분석",
+    "title": "내 토큰, <em>한눈에 확인하세요.</em>",
+    "staked": {
+      "title": "총 $OPEN 스테이킹 수량",
+      "subtitle": "최근 스냅샷 기준 스테이킹 잔액",
+      "chartAria": "최초 OPEN 공급량 10억 개 중 {{pct}}%가 스테이킹되어 있어요",
+      "ofInitial": "최초 공급량 대비",
+      "staked": "스테이킹됨",
+      "outside": "스테이킹 외",
+      "initialSupply": "최초 공급량",
+      "baseYield": "기본 연 수익률",
+      "explain": "스테이킹 수량 ÷ 최초 공급량. “스테이킹 외”에는 소각된 토큰을 포함한 나머지 모든 공급 항목이 포함돼요."
+    },
+    "wallets": {
+      "title": "활성 스테이킹 지갑",
+      "unit": "개 지갑",
+      "subtitle": "{{date}} · 활성 스테이크를 보유한 주소",
+      "periodStart": "기간 시작",
+      "netChange": "순증감",
+      "explain": "활성 스테이킹 주소의 일별 스냅샷이며, 일별 수치를 합산하지 않아요."
+    },
+    "rewards": {
+      "title": "지급된 보상",
+      "subtitle": "선택한 기간 동안 스테이커에게 지급된 $OPEN",
+      "dailyAverage": "일평균",
+      "highest": "최고 지급액",
+      "peakDay": "최고 지급일",
+      "explainDaily": "막대는 하루 동안 지급된 토큰 수량을 보여줘요. 모두 합하면 위의 기간 총합과 같아요.",
+      "explainCumulative": "각 지점은 선택한 기간 시작부터의 지급액을 누적한 값이에요. 마지막 지점은 기간 총합과 같아요.",
+      "explainTokens": "보상은 토큰 수량이며, 토큰 가격이 아니에요."
+    }
+  },
+  "flow": {
+    "eyebrow": "OPEN 생태계",
+    "title": "내 스테이킹, <em>진짜 활용도.</em>",
+    "intro": "$OPEN을 스테이킹하고 수익을 받으며 Pro를 잠금 해제하세요. 플랫폼 이용 수수료로 시장에서 $OPEN을 매수해 소각해요.",
+    "baseRate": "기본 연 수익률",
+    "proFree": "$OPEN {{amount}}개를 스테이킹하면 HeyOpen Pro가 무료예요.",
+    "burnChip": "소각",
+    "burnTitle": "이용할수록 $OPEN을 매수해 소각해요",
+    "supplyBurned": "전체 공급량 {{n}}B 중 소각됨",
+    "burnBody": "이용 수수료로 시장에서 $OPEN을 매수해 공급량에서 영구적으로 제거해요.",
+    "trackBurn": "소각 현황 보기"
+  },
+  "card": {
+    "stakeOpen": "$OPEN 스테이킹",
+    "aria": "OPEN 스테이킹",
+    "pill": "수익을 만드는 토큰",
+    "availableBalance": "사용 가능 잔액",
+    "annualYieldCaps": "연 수익률",
+    "staked": "스테이킹됨",
+    "interestEarned": "받은 이자",
+    "stake": "스테이킹",
+    "withdraw": {
+      "disabled": "출금할 스테이킹된 $OPEN이 없어요.",
+      "label": "출금"
+    },
+    "claim": {
+      "cooling": "아직 쿨다운 중이에요. 쿨다운이 끝나면 수령할 수 있어요.",
+      "nothing": "수령할 금액이 없어요.",
+      "label": "수령"
+    },
+    "annualYield": "연 수익률",
+    "paidInOpen": "$OPEN으로 지급",
+    "noWallet": {
+      "body": "지갑을 연결하면 내 현황을 볼 수 있어요.<br/>잔액과 스테이킹은 계정이 아닌<br/>온체인에 있어요.",
+      "checking": "연결된 지갑을 확인하는 중…"
+    },
+    "connectWallet": "지갑 연결",
+    "estimateRewards": "보상 예상하기 ↗",
+    "signedOut": {
+      "body": "내 $OPEN에 쓸모를 더해보세요.<br/>스테이킹하고 보상을 받으세요.<br/>{{amount}}를 스테이킹하면 HeyOpen Pro가 무료예요."
+    },
+    "note": {
+      "ready": "{{amount}} OPEN의 쿨다운이 끝나 수령할 수 있어요.",
+      "unlocksIn": "{{amount}} OPEN이 {{time}} 후에 잠금 해제돼요.",
+      "cooldown": "출금에는 {{days}}일의 쿨다운 기간이 있어요."
+    },
+    "foot": {
+      "proGrace": "HeyOpen Pro 유예 기간",
+      "proUnlocked": "HeyOpen Pro 잠금 해제됨",
+      "shortfall": "HeyOpen Pro까지 {{amount}} 더 스테이킹하세요",
+      "keepWorking": "내 토큰이 계속 일하고 있어요."
+    },
+    "howStakingWorks": "스테이킹 방법 ↗",
+    "until": {
+      "moment": "잠시",
+      "daysHours": "{{days}}일 {{hours}}시간",
+      "hoursMinutes": "{{hours}}시간 {{minutes}}분",
+      "minutes": "{{minutes}}분"
+    },
+    "pro": {
+      "unlocked": "해제됨",
+      "grace": "유예 기간 중",
+      "locked": "아직 해제되지 않음"
+    }
+  },
+  "hero": {
+    "eyebrow": "조금 더 오픈하게.",
+    "title": "토큰이<br/><em>일하게</em> 하세요.",
+    "body": "$OPEN으로 수익을 만들고, 소각을 지켜보세요.<br/>오픈 생태계에 담긴 나의 지분.",
+    "note": "나의 $OPEN.<br/>하나의 오픈 생태계.",
+    "exploreBurn": "소각 살펴보기"
+  },
+  "modal": {
+    "closeAria": "대화상자 닫기"
+  },
+  "comingCard": {
+    "aria": "출시 예정 기능",
+    "tag": "출시 예정",
+    "title": "새로운 무언가가<br/>다가오고 있어요.",
+    "body": "약간의 미스터리, 곧 더 만나요."
+  },
+  "projection": {
+    "heading": "예상 수익",
+    "periodAria": "예상 기간",
+    "horizonShort": "{{n}}년",
+    "rewardsOver_one": "{{count}}년간 보상",
+    "rewardsOver_other": "{{count}}년간 보상",
+    "new": "신규",
+    "vsCurrent": "현재 스테이킹 대비",
+    "currentStake": "현재 스테이킹: {{amount}}",
+    "chartAria_one": "{{count}}년간 예상 보상",
+    "chartAria_other": "{{count}}년간 예상 보상",
+    "axis": {
+      "today": "오늘",
+      "months": "{{n}}개월",
+      "years": "{{n}}년"
+    },
+    "legend": {
+      "after": "변경 후",
+      "yours": "내 스테이킹",
+      "current": "현재 스테이킹"
+    },
+    "stats": {
+      "perDay": "일간",
+      "perMonth": "월간",
+      "rate": "수익률",
+      "rateValue": "기본 {{rate}}%"
+    },
+    "nudge": {
+      "empty": "금액을 입력하면 예상 보상이 어떻게 달라지는지 확인할 수 있어요.",
+      "added": {
+        "other": "{{years}}년간 예상 추가 보상: <b>{{amount}} OPEN</b>",
+        "one": "{{years}}년간 예상 추가 보상: <b>{{amount}} OPEN</b>"
+      },
+      "reduced": {
+        "other": "{{years}}년간 예상 보상 감소: <b>{{amount}} OPEN</b>",
+        "one": "{{years}}년간 예상 보상 감소: <b>{{amount}} OPEN</b>"
+      }
+    },
+    "note": "기본 수익률 {{rate}}%에 보상을 매월 재스테이킹한다고 가정한 추정치예요. 보장되지 않아요."
+  },
+  "withdraw": {
+    "title": "$OPEN 출금",
+    "intro": "출금하면 {{days}}일간의 쿨링 기간이 시작돼요. 이 기간에는 $OPEN에 이자가 붙지 않고, 기간이 끝나면 수령할 수 있어요.",
+    "whichPosition": "어떤 포지션인가요?",
+    "position": "포지션",
+    "optionDetail": "{{amount}} OPEN 상당 · {{date}} 시작",
+    "facts": {
+      "withdrawing": "출금 중",
+      "claimableIn": "수령 가능까지",
+      "days": "{{days}}일"
+    },
+    "callout": {
+      "pro": "금액이 아닌 포지션 전체가 출금돼요. 스테이킹이 {{amount}} 아래로 내려가면 HeyOpen Pro도 해제돼요.",
+      "whole": "포지션 전체가 출금돼요. 부분 출금은 불가능해요."
+    },
+    "confirm": "쿨링 기간 시작"
+  },
+  "toast": {
+    "walletUnavailable": "이 빌드에서는 지갑 연결을 사용할 수 없어요.",
+    "staked": "{{amount}} OPEN을 스테이킹했어요.",
+    "coolingStarted": "쿨링 기간이 시작됐어요. {{days}}일 후에 수령할 수 있어요.",
+    "claimed": "{{amount}} OPEN을 지갑으로 수령했어요.",
+    "exported": "소각 내역을 내보냈어요."
+  },
+  "position": {
+    "sectionLabel": "<b>01</b> 일하는 내 토큰",
+    "status": {
+      "connectWallet": "지갑을 연결해 내 포지션을 확인하세요",
+      "connect": "연결하고 내 포지션 보기"
+    },
+    "sectionAria": "내 OPEN 포지션 및 예정된 기능"
+  },
+  "bottomNote": {
+    "title": "활용성을 중심으로, 투명성을 바탕으로.",
+    "body": "스테이킹하고 소각 현황까지, 모두 내 지갑에서 확인하세요.",
+    "cta": "지금 만들어 보기"
+  },
+  "footer": {
+    "tagline": "나만의 방식으로 쓰는 인텔리전스.",
+    "dataNote": "잔액과 소각은 실시간 데이터예요. 바이백 분석은 샘플 데이터예요."
+  },
+  "breadcrumb": {
+    "studio": "AI 스튜디오",
+    "page": "토큰 대시보드"
+  },
+  "networkPill": "{{appName}} 생태계",
+  "ago": {
+    "seconds": "{{n}}초 전",
+    "minutes": "{{n}}분 전",
+    "hours": "{{n}}시간 전"
+  },
+  "feed": {
+    "labels": {
+      "credits": "크레딧",
+      "stake": "스테이킹",
+      "manual": "수동",
+      "plan": "플랜",
+      "burn": "소각"
+    }
+  },
+  "txErrors": {
+    "stakeAmountTooSmall": "최소 스테이킹 수량은 1 $OPEN이에요.",
+    "stakeAmountExceeded": "지갑 하나당 스테이킹할 수 있는 한도를 넘었어요.",
+    "cooldownNotPassed": "아직 수령할 수 없어요. 대기 기간이 진행 중이에요.",
+    "mismatchedRecipient": "다른 지갑의 스테이킹이에요.",
+    "alreadyWithdrawn": "이미 출금했어요. 포지션을 다시 불러오고 있어요.",
+    "zeroAmount": "수량을 입력하세요.",
+    "inactive": "지금은 스테이킹을 이용할 수 없어요.",
+    "generic": "문제가 발생했어요. 다시 시도해 주세요.",
+    "declined": "지갑에서 트랜잭션을 거부했어요.",
+    "insufficientGas": "이 지갑에 가스비로 쓸 tBNB가 부족해요.",
+    "stillConfirming": "아직 체인에서 확인 중이에요. 잠시 후 지갑이나 익스플로러를 확인해 주세요.",
+    "failed": "트랜잭션을 완료하지 못했어요. 다시 시도해 주세요."
+  },
+  "wallet": {
+    "yourAccount": "내 계정"
+  }
+}

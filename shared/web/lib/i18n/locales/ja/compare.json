@@ -1,0 +1,134 @@
+{
+  "picker": {
+    "needsMore": "続行するには、モデルを{{n}}つ以上選択してください。",
+    "kind": {
+      "aria": "比較する対象",
+      "text": "テキスト",
+      "image": "画像"
+    },
+    "countOfMax": "{{n}}/{{max}}件選択中",
+    "noJudgeForImage": "画像の比較ではジャッジを利用できません。",
+    "columns": {
+      "model": "モデル",
+      "judgeTip": "ジャッジが各回答を評価し、最も優れた回答を選び、総括をまとめます。",
+      "judge": "ジャッジ",
+      "compareTip": "最大{{max}}個のモデルを選んで、回答を並べて比較できます。",
+      "useInCompare": "比較に使用",
+      "compare": "比較"
+    },
+    "footer": {
+      "judgeModel": "ジャッジモデル",
+      "none": "なし",
+      "modelsInCompare": "比較するモデル",
+      "selected": "{{n}}件選択中",
+      "start": "比較を開始"
+    },
+    "removeJudge": "ジャッジを解除",
+    "row": {
+      "remove": "{{model}}を削除",
+      "add": "{{model}}を比較に追加",
+      "needsAge": "Proプランで成人向けコンテンツをオンにする必要があります",
+      "needsAgeAria": "{{model}}にはProプランで成人向けコンテンツをオンにする必要があります"
+    },
+    "judge": {
+      "blockedTip": "すでに比較に含まれています。別のジャッジを選んでください",
+      "setTip": "ジャッジに設定",
+      "isJudgeAria": "{{model}}はジャッジです",
+      "blockedAria": "{{model}}は比較に含まれているため、ジャッジにできません",
+      "setAria": "{{model}}をジャッジに設定"
+    },
+    "trigger": {
+      "title": "この比較に使うモデルを選択",
+      "count_one": "{{count}}個のモデル",
+      "count_other": "{{count}}個のモデル",
+      "empty": "モデルを選択"
+    }
+  },
+  "screen": {
+    "planNotice": "比較はPro以上のプランに含まれています。モデルを比較するにはアップグレードしてください。",
+    "signIn": {
+      "title": "比較を使うにはログインしてください",
+      "body": "比較はPro以上のプランの会員がご利用いただけます。",
+      "action": "ログイン"
+    },
+    "placeholder": {
+      "needsPro": "比較にはProプランが必要です",
+      "contextLimited": "新しい会話を開始して続行してください",
+      "expanded": "比較モードに長めの質問を入力…（Enterで改行、Ctrl+Enter（Macは⌘+Enter）で送信）",
+      "default": "比較モードに質問…"
+    },
+    "inputAria": "比較モードに質問",
+    "mode": "比較モード",
+    "backToChat": "通常のチャットに戻る",
+    "stopRecording": "録音を停止",
+    "voiceInput": "音声入力",
+    "stopAll": "すべて停止",
+    "send": "送信",
+    "checkingPlan": "プランを確認中…",
+    "loading": "読み込み中…",
+    "hero": {
+      "title": "複数のモデルで、ひとつの結論を。",
+      "body": "複数のモデルの回答を比較できます。審査モデルが結果を評価し、最も優れた知見をひとつにまとめます。"
+    },
+    "jumpToLatest": "最新へ移動",
+    "notEnoughCredits": "この比較では最大{{required}}が必要になる可能性があり、残りより{{shortfall}}不足しています。続けるには、モデルを減らすかクレジットを追加してください。",
+    "viewPlans": "プランを見る"
+  },
+  "turn": {
+    "member": {
+      "aria": "{{model}}の回答",
+      "judgesPick": "審査モデルのおすすめ",
+      "answering": "回答中",
+      "failed": "失敗しました",
+      "stop": "{{model}}を停止",
+      "regenerate": "{{model}}を再生成",
+      "copy": "{{model}}の回答をコピー",
+      "viewImage": "{{model}}の画像を原寸で表示",
+      "expand": "{{model}}の回答を展開",
+      "collapseImage": "{{model}}の画像の原寸表示を閉じる",
+      "collapse": "{{model}}の回答を折りたたむ",
+      "imageAlt": "{{model}}の結果"
+    },
+    "openImage": "画像を原寸で開く",
+    "judge": {
+      "judging": "審査中",
+      "stop": "審査を停止",
+      "rerun": "審査を再実行",
+      "combined": "統合回答",
+      "copyCombined": "統合回答をコピー",
+      "expandCombined": "統合回答を展開",
+      "collapseCombined": "統合回答を折りたたむ",
+      "incomplete": "審査モデルが審査を完了できませんでした。",
+      "winner": "勝者:",
+      "analysis": "審査モデルの分析",
+      "copyAnalysis": "審査モデルの分析をコピー",
+      "expandAnalysis": "審査モデルの分析を展開",
+      "collapseAnalysis": "審査モデルの分析を折りたたむ"
+    }
+  },
+  "run": {
+    "errors": {
+      "noImage": "このモデルから画像が返されませんでした。",
+      "noAnswer": "このモデルは回答を返しませんでした。",
+      "requestFailed": "リクエストに失敗しました。"
+    },
+    "stopped": "停止しました。",
+    "judge": {
+      "noAnswers": "回答したモデルがないため、審査できません。",
+      "oneAnswer": "回答したモデルが1つだけのため、比較できません。",
+      "empty": "審査モデルから結果が返されませんでした。",
+      "failed": "審査に失敗しました。"
+    }
+  },
+  "category": {
+    "wantUncensored": "無検閲モデルを選択してください。比較モードのモデルはすべて同じカテゴリーである必要があります。",
+    "wantNormal": "通常モデルを選択してください。比較モードのモデルはすべて同じカテゴリーである必要があります。"
+  },
+  "stream": {
+    "errors": {
+      "requestFailedStatus": "リクエストに失敗しました({{status}})。",
+      "empty": "応答が空です。",
+      "incomplete": "モデルが回答を完了できませんでした。"
+    }
+  }
+}

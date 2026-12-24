@@ -1,0 +1,246 @@
+{
+  "discover": {
+    "categories": {
+      "all": "All",
+      "development": "Development",
+      "research": "Research",
+      "finance": "Finance",
+      "trading": "Trading",
+      "crypto": "Crypto",
+      "education": "Education",
+      "healthcare": "Healthcare",
+      "marketing": "Marketing",
+      "legal": "Legal",
+      "productivity": "Productivity",
+      "design": "Design",
+      "automation": "Automation",
+      "productDesign": "Product Design",
+      "coding": "Coding",
+      "posts": "{{posts}} posts"
+    },
+    "popular": {
+      "deepseek": "DeepSeek V3 Performance Analysis",
+      "cryptoDashboard": "Auto-updating crypto dashboard",
+      "tailwindPrompts": "Best prompts for Tailwind CSS components",
+      "claudeVsGpt": "Claude 3.5 Sonnet vs GPT-4o in coding"
+    },
+    "trending": {
+      "contentResearch": "I automated my entire content research workflow with AI",
+      "financeAssistant": "Building a personal finance assistant with multi-agent system",
+      "saas": "How I built and scaled my SaaS with Next.js & Supabase",
+      "productivity": "AI productivity system that saved me 20+ hrs/week"
+    },
+    "agents": {
+      "codeArchitect": {
+        "name": "Code Architect",
+        "desc": "Reviews, refactors and improves code quality."
+      },
+      "researchAssistant": {
+        "name": "Research Assistant",
+        "desc": "Reads, analyzes and summarizes information."
+      },
+      "startupAdvisor": {
+        "name": "Startup Advisor",
+        "desc": "Guides startups on strategy and growth."
+      },
+      "uxReviewer": {
+        "name": "UX Reviewer",
+        "desc": "Reviews UI/UX and improves usability."
+      },
+      "launch": "Launch"
+    },
+    "workflows": {
+      "marketResearch": "Market Research Pipeline",
+      "prd": "Generate PRD from Idea",
+      "landingPage": "Landing Page Builder",
+      "competitor": "Competitor Analysis",
+      "byAuthor": "by @{{author}}",
+      "clone": "Clone"
+    },
+    "recent": {
+      "rag": "Advanced RAG system with multi-vector search",
+      "hoursAgo": "{{hours}}h ago",
+      "sql": "LLM-based SQL generator with explanation",
+      "scraper": "AI agent that scrapes and summarizes websites",
+      "notion": "Notion to Website in 5 minutes with AI"
+    },
+    "viewAll": "View all",
+    "title": "Discover",
+    "subtitle": "Explore conversations, agents, prompts and workflows shared by the {{appName}} community.",
+    "searchPlaceholder": "Search conversations, agents, prompts...",
+    "sections": {
+      "popular": "Popular right now",
+      "trendingConversations": "Trending conversations",
+      "featuredAgents": "Featured agents",
+      "promptCollections": "Prompt collections",
+      "communityWorkflows": "Community workflows",
+      "featuredCreators": "Featured creators",
+      "recentlyPublished": "Recently published",
+      "trendingCategories": "Trending categories"
+    },
+    "creators": {
+      "followers": "{{followers}} followers",
+      "follow": "Follow"
+    }
+  },
+  "feed": {
+    "page": {
+      "title": "Community Feed",
+      "subtitle": "Explore the best creations from the {{appName}} community."
+    },
+    "card": {
+      "video": "Video",
+      "image": "Image",
+      "imageUnavailable": "Image unavailable",
+      "videoUnavailable": "Video unavailable",
+      "imageAlt": "Generated image"
+    },
+    "loading": "Loading the feed…",
+    "error": {
+      "title": "Could not load feed",
+      "detail": "Something went wrong fetching published creations. Try again shortly."
+    },
+    "loadingMore": "Loading more…",
+    "loadMoreError": "We couldn’t load more creations. Please try again.",
+    "tryAgain": "Try Again",
+    "caughtUp": "You’re all caught up.",
+    "actions": {
+      "signInToDownload": "Sign in to download media.",
+      "downloadFailed": "Download failed",
+      "saved": "Saved",
+      "linkCopied": "Link copied",
+      "copyLink": "Copy link",
+      "viewFullSize": "View full size"
+    },
+    "video": {
+      "mute": "Mute video",
+      "unmute": "Unmute video",
+      "exitFullscreen": "Exit full screen",
+      "seek": "Seek"
+    }
+  },
+  "share": {
+    "chat": {
+      "tryApp": "Try {{appName}}",
+      "imageAlt": "Generated image",
+      "footer": "Shared from {{appName}} — a private, multi-model AI chat."
+    },
+    "notFound": {
+      "title": "Link not found",
+      "body": "This shared conversation doesn’t exist or is no longer available."
+    },
+    "video": {
+      "unavailable": "This video isn’t available in shared links.",
+      "loading": "Loading video"
+    },
+    "agentic": {
+      "metaTitle": "Shared chat · {{appName}}"
+    },
+    "errors": {
+      "readFailed": "We couldn’t read this file ({{status}}).",
+      "unsupportedType": "{{type}} can't be shared to the Community Feed.",
+      "unsupportedUnknown": "This file type can't be shared to the Community Feed.",
+      "signIn": "Sign in to share to the community.",
+      "tooLarge": "That file is too large to share.",
+      "generic": "Couldn’t share this to the community."
+    }
+  },
+  "home": {
+    "feed": {
+      "title": "Community Feed",
+      "viewAll": "View Full Feed"
+    },
+    "suggestions": {
+      "weather": {
+        "label": "Weather",
+        "prompt": "What's the weather like today?"
+      },
+      "code": {
+        "label": "Code",
+        "prompt": "Help me write a function that "
+      },
+      "write": {
+        "label": "Write",
+        "prompt": "Help me write "
+      },
+      "analyze": {
+        "label": "Analyze",
+        "prompt": "Analyze the following data: "
+      },
+      "brainstorm": {
+        "label": "Brainstorm",
+        "prompt": "Brainstorm ideas for "
+      }
+    },
+    "hero": {
+      "subtitle": "A private, multi-model AI experience with no account required to start.",
+      "tabs": {
+        "agents": "Agents",
+        "studio": "Studio"
+      },
+      "openInChat": "Open in chat",
+      "placeholder": "Send a message…",
+      "send": {
+        "aria": "Send message"
+      },
+      "voiceInput": "Use voice input"
+    },
+    "pinned": {
+      "title": "Pinned Agents",
+      "byAuthor": "By {{author}}",
+      "loading": "Loading pinned agents…"
+    },
+    "quickActions": {
+      "title": "Quick Actions",
+      "newChat": {
+        "title": "New Chat",
+        "desc": "Explore 100+ AI models in one place.",
+        "badge": "QUICK CHAT"
+      },
+      "launchAgent": {
+        "title": "Launch Agent",
+        "desc": "Discover agents or build your own.",
+        "badge": "AGENT MARKETPLACE"
+      },
+      "generateImage": {
+        "title": "Generate Image",
+        "desc": "Turn your ideas into visuals with AI.",
+        "badge": "IMAGE GENERATION"
+      },
+      "voiceChat": {
+        "title": "Voice Chat",
+        "desc": "Have natural, real-time conversations.",
+        "comingSoon": "COMING SOON",
+        "comingSoonTitle": "Voice Chat is coming soon.",
+        "realtime": "REALTIME VOICE",
+        "signIn": "Sign in to use Voice Chat"
+      }
+    },
+    "glance": {
+      "title": "Today at a glance",
+      "mostUsedModel": "Most Used Model",
+      "costSaved": "Cost Saved",
+      "avgLatency": "Avg Latency",
+      "tokens": "Tokens"
+    },
+    "tools": {
+      "categories": {
+        "popular": "Popular",
+        "image": "Image Studio",
+        "audio": "Audio Studio"
+      }
+    },
+    "trending": {
+      "title": "Trending Models"
+    }
+  },
+  "time": {
+    "justNow": "just now",
+    "minutesAgo_one": "{{count}}m ago",
+    "minutesAgo_other": "{{count}}m ago",
+    "hoursAgo_one": "{{count}}h ago",
+    "hoursAgo_other": "{{count}}h ago",
+    "daysAgo_one": "{{count}}d ago",
+    "daysAgo_other": "{{count}}d ago"
+  }
+}

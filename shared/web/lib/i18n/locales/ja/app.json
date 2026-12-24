@@ -1,0 +1,524 @@
+{
+  "meta": {
+    "title": "{{app}} | heyOpenのプライベートで無検閲のマルチモデルAI",
+    "description": "{{app}}で、主要AIモデル、エージェント、画像生成、リアルタイム音声をご利用いただけます。TEE保護された推論と暗号化を備えた、プライベートで無検閲のAIです。",
+    "pages": {
+      "agenticChat": {
+        "title": "エージェント型AI：調査・推論・実行 | HeyOpen",
+        "description": "エージェント型AIで、複雑なタスクの自動化、リサーチ、データ分析、複数ステップのワークフローの実行を最先端のAIモデルで行えます。"
+      },
+      "soul": {
+        "title": "AI Souls：AIの恋人、相棒、メンター | HeyOpen",
+        "description": "AIの恋人、相棒、メンターを見つけましょう。個性豊かなAIパーソナリティ、検閲なしのロールプレイ、フィルターなしの会話を楽しめます。"
+      },
+      "compare": {
+        "title": "最先端のAIモデルを並べて比較 | HeyOpen",
+        "description": "GPT、Claude、Gemini、Grokを並べて比較。1つのプロンプトから、複数の視点とひとつにまとめたAIの回答が得られます。"
+      },
+      "chat": {
+        "title": "フィルターなしのAIチャット | HeyOpen",
+        "description": "無料のAIモデル、検閲なしの会話、制限のない創造性、強化されたプライバシーで、フィルターなしのAIチャットを体験しましょう。"
+      }
+    }
+  },
+  "mobileEmail": {
+    "errors": {
+      "accountNotReady": "ウォレットは接続されましたが、アカウントの準備ができていませんでした。もう一度お試しください。",
+      "inProgress": "ログインはすでに進行中です。署名画面で承認するか、もう一度お試しください。",
+      "noAccount": "ログイン時にウォレットアカウントを読み取れませんでした。",
+      "timedOut": "承認後にログインがタイムアウトしました。画面を閉じてもう一度お試しいただくか、Apple / Google / パスワードをご利用ください。",
+      "invalidCode": "コードが正しくありません。もう一度お試しください。",
+      "emailUnavailable": "現在、メールでのログインはご利用いただけません。Reownが設定されているか確認して、もう一度お試しください。",
+      "noCode": "ログインコードをメールで送信できませんでした。この画面を閉じて、もう一度お試しください。"
+    },
+    "backToApp": "アプリに戻る",
+    "clearing": "新しいセッションを開始中…",
+    "using": "<email>{{email}}</email>を使用中",
+    "preparing": "メールログインを準備中…",
+    "returnToApp": "{{app}}に戻る"
+  },
+  "auth": {
+    "siweStartFailed": "ログインを開始できませんでした。もう一度お試しください。",
+    "connectLabel": "ログイン / 登録",
+    "signIn": "ログイン",
+    "signUp": "登録",
+    "loginFailed": "ログインに失敗しました",
+    "emailUnavailable": "現在、メールでのログインはご利用いただけません。",
+    "deviceUnavailable": "現在、デバイス認証はご利用いただけません。",
+    "deviceTimeout": "デバイスの承認がタイムアウトしました。メールのリンクをこのデバイスで開くか、もう一度お試しください。",
+    "signingOut": "{{app}}からログアウト中…"
+  },
+  "login": {
+    "title": "{{app}}アカウントにログイン",
+    "email": {
+      "label": "メールアドレス",
+      "placeholder": "メールアドレスを入力",
+      "sending": "コードを送信中…"
+    },
+    "otp": {
+      "title": "コードを入力",
+      "sentTo": "<email>{{email}}</email>に送信しました",
+      "verifying": "確認中…",
+      "resend": "新しいコードを送信"
+    },
+    "device": {
+      "title": "このデバイスを承認",
+      "detail": "<email>{{email}}</email>にリンクを送信しました。リンクを開くと、このページが自動的に進みます。"
+    },
+    "errors": {
+      "missingCredentials": "ユーザー名とパスワードを入力してください。"
+    },
+    "username": {
+      "label": "ユーザー名",
+      "placeholder": "ユーザー名"
+    },
+    "password": {
+      "label": "パスワード",
+      "placeholder": "パスワード",
+      "hide": "パスワードを非表示",
+      "show": "パスワードを表示"
+    },
+    "signingIn": "ログイン中…",
+    "signIn": "ログイン",
+    "withPassword": "パスワードでログイン",
+    "continueWith": "{{provider}}で続行"
+  },
+  "settings": {
+    "credits": {
+      "tryAgain": "再試行",
+      "total": "合計クレジット",
+      "totalHint": "利用可能な残高",
+      "used": "使用済みクレジット",
+      "usedHint": "これまでの使用分",
+      "loading": "クレジット履歴を読み込み中…",
+      "empty": {
+        "title": "クレジットの履歴はまだありません",
+        "detail": "クレジットを獲得または使用すると、取引がここに表示されます。"
+      }
+    },
+    "billing": {
+      "unknownBalance": "この残高は、お客様のアカウントではまだ公開されていません。",
+      "currentPlan": "現在のプラン",
+      "loadingSubscription": "サブスクリプションを読み込み中…",
+      "freePlan": "現在は無料プランをご利用中です。",
+      "cancelsOn": "{{date}}に解約 · それまで利用可能",
+      "cancels": "解約予定 · それまで利用可能",
+      "manageSubscription": "サブスクリプションを管理",
+      "extraCredits": "追加クレジット",
+      "extraCreditsTitle": "{{credits}} · 残高に反映済み",
+      "creditsAmount": "{{amount}}クレジット",
+      "ofPurchased": "購入済み{{amount}}のうち",
+      "buyCredits": "クレジットを購入",
+      "invoices": "請求書",
+      "loadingInvoices": "請求書を読み込み中…",
+      "noInvoicesToShow": "表示できる請求書はありません",
+      "noInvoicesYet": "請求書はまだありません",
+      "invoicesEmpty": "初回のお支払い後、請求書がここに表示されます。",
+      "cancelSubscription": "サブスクリプションを解約",
+      "cancelRetainUntil": "解約しても、{{date}}までプランをご利用いただけます。",
+      "cancelRetainPeriod": "解約しても、請求期間の終了までプランをご利用いただけます。",
+      "canceling": "解約中…",
+      "statusOnFor": "{{date}}に{{status}}（US${{price}}）",
+      "statusOn": "{{date}}に{{status}}",
+      "statusFor": "{{status}}（US${{price}}）",
+      "renewsOnFor": "{{date}}に更新（US${{price}}）",
+      "renewsOn": "{{date}}に更新",
+      "renewsFor": "更新（US${{price}}）",
+      "renews": "自動更新",
+      "cancelDialog": {
+        "title": "サブスクリプションを解約しますか？",
+        "until": "いくつかの簡単な質問に答えると解約が完了します。{{date}}まで{{plan}}をご利用いただけます。",
+        "untilPeriodEnd": "いくつかの簡単な質問に答えると解約が完了します。現在の請求期間の終了まで{{plan}}をご利用いただけます。",
+        "keep": "解約しない",
+        "confirm": "解約に進む"
+      }
+    },
+    "nav": {
+      "billing": "請求",
+      "credits": "クレジット履歴",
+      "general": "一般",
+      "profile": "プロフィール",
+      "appearance": "外観",
+      "memory": "メモリー",
+      "behavior": "動作",
+      "customize": "カスタマイズ",
+      "billingGroup": "お支払い",
+      "usage": "使用状況",
+      "dataPrivacy": "データとプライバシー",
+      "storage": "ストレージ",
+      "privacy": "プライバシーとデータ",
+      "dataControls": "データ管理"
+    },
+    "usage": {
+      "upgradePlan": "プランをアップグレード",
+      "byModel": {
+        "colCredits": "クレジット"
+      },
+      "title": "使用状況",
+      "loading": "使用状況を読み込み中…",
+      "history": {
+        "product": {
+          "agentic": "エージェントチャット",
+          "quick": "クイックチャット",
+          "compare": "比較",
+          "other": "その他",
+          "tool": "AIツール"
+        },
+        "kind": {
+          "image": "画像",
+          "video": "動画",
+          "audio": "音声",
+          "research": "リサーチレポート",
+          "document": "ドキュメント"
+        },
+        "title": "利用履歴",
+        "export": "CSVをエクスポート",
+        "exportFailed": "利用状況をエクスポートできませんでした。もう一度お試しください。",
+        "error": "利用履歴を読み込めませんでした。",
+        "empty": "利用履歴はまだありません。",
+        "moreFailed": "続きを読み込めませんでした。もう一度お試しください。",
+        "loadMore": "さらに読み込む"
+      },
+      "balance": {
+        "planUsed": "今月の使用量 {{used}} / {{limit}}",
+        "planAria": "使用済みのプランクレジット",
+        "planUsedResets": "{{used}} · {{date}}にリセット",
+        "title": "残高",
+        "none": "このアカウントにはまだクレジット残高がありません。",
+        "left": "残りクレジット",
+        "plan": "プランのクレジット",
+        "topup": "チャージクレジット"
+      },
+      "spending": {
+        "title": "利用上限の設定"
+      }
+    },
+    "loading": "読み込み中…",
+    "pager": {
+      "showingRange": "{{total}}件中 {{from}}–{{to}}件を表示",
+      "showingOnPage_one": "{{page}}ページ目に{{count}}件を表示",
+      "showingOnPage_other": "{{page}}ページ目に{{count}}件を表示",
+      "previous": "前のページ",
+      "previousShort": "前へ",
+      "pageOf": "{{page}} / {{total}}ページ",
+      "next": "次のページ"
+    },
+    "table": {
+      "date": "日付",
+      "type": "種類",
+      "invoice": "請求書",
+      "amount": "金額",
+      "status": "ステータス"
+    },
+    "close": "設定を閉じる",
+    "upsell": {
+      "text": "さらに多くの機能を解放"
+    },
+    "comingSoon": "{{tab}}の設定は近日公開予定です。",
+    "chatType": {
+      "label": "チャットの種類"
+    },
+    "privacy": {
+      "description": "エージェントチャットの会話、メモリー、ファイル向けの設定です。"
+    },
+    "appearance": {
+      "system": "システム",
+      "theme": "テーマ",
+      "light": "ライト",
+      "dark": "ダーク",
+      "language": "言語",
+      "themeAria": "{{name}}テーマ"
+    },
+    "docs": {
+      "hub": "開発者ハブ",
+      "title": "開発者向けドキュメント",
+      "description": "APIリファレンス、SDKガイド、サンプルコード、ノードのデプロイ手順を掲載しています。",
+      "open": "ドキュメントを開く"
+    },
+    "storage": {
+      "subtitle": "チャット履歴はこのブラウザにのみ保存されます。",
+      "spaceUsed": "使用容量",
+      "usedOfQuota": "{{used}} / {{quota}}",
+      "chatCount_one": "このデバイスに{{count}}件のチャットが保存されています。",
+      "chatCount_other": "このデバイスに{{count}}件のチャットが保存されています。",
+      "nearFull": "ストレージの空きがほとんどありません。空き容量を確保するため、古いチャットの画像から削除されます。テキストは保持されます。",
+      "whenFull": "ストレージがいっぱいになると、古い画像から順に削除されます。チャットのテキストは常に保持されます。",
+      "others": {
+        "title": "このデバイス上の他のアカウントのチャット",
+        "bodyOneAccount_one": "このブラウザに保存されている{{count}}件のチャットは、別のアカウントのものです。そのアカウント専用のため、ここからは開けません。削除して空き容量を確保できます。",
+        "bodyOneAccount_other": "このブラウザに保存されている{{count}}件のチャットは、別のアカウントのものです。そのアカウント専用のため、ここからは開けません。削除して空き容量を確保できます。",
+        "bodyManyAccounts_one": "このブラウザに保存されている{{count}}件のチャットは、他のアカウントのものです。それぞれのアカウント専用のため、ここからは開けません。削除して空き容量を確保できます。",
+        "bodyManyAccounts_other": "このブラウザに保存されている{{count}}件のチャットは、他のアカウントのものです。それぞれのアカウント専用のため、ここからは開けません。削除して空き容量を確保できます。",
+        "removing": "削除中…",
+        "remove": "削除する",
+        "confirmTitle": "他のアカウントのチャットを削除しますか？",
+        "confirmMessage_one": "他のアカウントのチャット{{count}}件が、このブラウザから完全に削除されます。この操作は元に戻せません。",
+        "confirmMessage_other": "他のアカウントのチャット{{count}}件が、このブラウザから完全に削除されます。この操作は元に戻せません。",
+        "confirmButton": "チャットを削除"
+      },
+      "deleteAll": {
+        "title": "このデバイスの履歴をすべて削除",
+        "description": "このブラウザに保存されているすべてのチャットを完全に削除します。この操作は元に戻せず、バックアップもありません。",
+        "deleting": "削除中…",
+        "button": "すべての履歴を削除",
+        "confirmTitle": "このデバイスの履歴をすべて削除しますか？",
+        "confirmMessage": "このブラウザに保存されているすべてのチャットが完全に削除されます。この操作は元に戻せません。"
+      }
+    },
+    "tryAgain": "再試行",
+    "memory": {
+      "chatType": {
+        "agentic": "エージェントチャットのメモリー",
+        "agenticHint": "アカウントに保存されます",
+        "quick": "クイックチャットのメモリー",
+        "quickHint": "このブラウザ内のみ"
+      }
+    },
+    "title": "設定"
+  },
+  "landingAuth": {
+    "signingIn": "ログイン中…"
+  },
+  "ssoCallback": {
+    "signingIn": "{{app}}にログイン中…",
+    "moment": "しばらくお待ちください。"
+  },
+  "header": {
+    "openMenu": "メニューを開く",
+    "home": "{{app}}ホーム",
+    "share": {
+      "label": "チャットを共有",
+      "copied": "公開リンクをコピーしました",
+      "anyone": "リンクを知っている人は誰でもこのチャットを閲覧できます。",
+      "omitted_one": "画像または動画{{count}}件は大きすぎるため含まれませんでした",
+      "omitted_other": "画像または動画{{count}}件は大きすぎるため含まれませんでした"
+    }
+  },
+  "apiKeyModal": {
+    "env": {
+      "production": "本番",
+      "staging": "ステージング",
+      "local": "ローカル",
+      "development": "開発"
+    },
+    "keys": {
+      "created": "作成日 {{date}} · リクエスト{{requests}}件",
+      "title": "有効なシークレットキー",
+      "subtitle": "アカウントを安全に保つため、キーを定期的にローテーションしてください。",
+      "rotate": "90日ごとにローテーション",
+      "show": "シークレットキーを表示",
+      "hide": "キーを非表示",
+      "copy": "キーをコピー",
+      "revoke": "無効化"
+    },
+    "iconAlt": "APIキー",
+    "title": "APIキーと開発者アクセス",
+    "subtitle": "APIキーと開発者設定を管理します。",
+    "createKey": "新しいキーを作成",
+    "quickStart": {
+      "title": "クイックスタート",
+      "label": "SDKクイックスタート（{{language}}）"
+    },
+    "create": {
+      "title": "新しいシークレットキーを生成",
+      "nameLabel": "キー名",
+      "namePlaceholder": "例：本番バックエンドエージェント",
+      "environment": "環境"
+    }
+  },
+  "memory": {
+    "status": {
+      "saved": "最終確認：{{when}} — {{detail}}。",
+      "savedDefault": "新しい内容を保存しました",
+      "skipped": "最終確認：{{when}} — 新しい内容はありません。",
+      "error": "{{when}}の前回の試行は失敗しました。",
+      "none": "まだ確認されていません。"
+    },
+    "errors": {
+      "save": "メモリーを保存できませんでした。",
+      "file": "ファイルを追加できませんでした。"
+    },
+    "files": {
+      "savedTruncated": "「{{name}}」を保存しました。このドキュメントはサイズ上限を超えているため、最初の部分のみがメモリーに追加されました。",
+      "saved_one": "「{{name}}」を保存しました（{{count}}チャンク）。",
+      "saved_other": "「{{name}}」を保存しました（{{count}}チャンク）。",
+      "title": "ファイル",
+      "description": "PDFまたはテキストファイルをアップロードできます（最大{{size}}）。内容はメモリーと一緒に検索されます。",
+      "adding": "追加中…",
+      "upload": "アップロード",
+      "empty": "ファイルはまだありません。PDFまたはテキストファイルをアップロードして、メモリーに追加しましょう。",
+      "meta_one": "{{size}} · {{count}}チャンク",
+      "meta_other": "{{size}} · {{count}}チャンク",
+      "useThis": "このファイルを使用"
+    },
+    "intro": "メモリーはこのブラウザに保存されます。デバイス間では同期されません。ブラウザのデータを消去すると、削除される場合があります。",
+    "settings": {
+      "extract": {
+        "title": "チャットからメモリーを保存",
+        "description": "チャット中に、あなたに関する役立つ情報を自動で保存します。",
+        "needsMemory": "メモリーを保存するには、下の「メモリーを使用」をオンにしてください。",
+        "facts": "事実：{{status}}",
+        "recaps": "会話の要約：{{status}}"
+      },
+      "use": {
+        "title": "メモリーを使用",
+        "description": "新しいチャットで、保存したメモリーをアシスタントが使えるようにします。"
+      },
+      "share": {
+        "title": "外部モデルとメモリーを共有",
+        "description": "デフォルトではオンです。オフの間は、メモリーは自社でホストするモデルとプライベート（TEE）モデルでのみ使用され、外部プロバイダーがホストするモデルには使用されません。"
+      }
+    },
+    "add": {
+      "title": "メモリーを追加",
+      "placeholder": "例：短く率直な回答が好みです",
+      "aria": "新しいメモリー",
+      "button": "追加"
+    },
+    "saved": {
+      "title": "保存したメモリー",
+      "deleteAll": "すべて削除",
+      "empty": "メモリーはまだありません。チャットを続けるとここに表示されます。",
+      "manual": "手動で追加",
+      "fromChats": "チャットから",
+      "importance": "重要度 {{value}}",
+      "useThis": "このメモリーを使う"
+    },
+    "clearAll": {
+      "title": "このデバイスのメモリーをすべて削除しますか？",
+      "message": "このブラウザーに保存されているすべてのメモリーが完全に削除されます。この操作は元に戻せません。",
+      "confirm": "すべて削除"
+    },
+    "title": "メモリー"
+  },
+  "networkModal": {
+    "title": "ネットワーク",
+    "tabs": {
+      "explorer": "エクスプローラー",
+      "wallet": "ウォレット",
+      "stake": "ステーク",
+      "bridge": "ブリッジ"
+    },
+    "badge": {
+      "testnet": "テストネット",
+      "mainnet": "メインネット"
+    },
+    "wallet": {
+      "unavailable": {
+        "title": "ウォレットを利用できません",
+        "detail": "このデプロイではウォレット接続が設定されていません。"
+      },
+      "loading": "ウォレットを読み込み中…",
+      "none": {
+        "title": "ウォレットが接続されていません",
+        "detail": "ウォレットを接続すると、アドレス、ネットワーク、残高を確認できます。"
+      },
+      "connect": "ウォレットを接続",
+      "networkBalance": "{{network}}の残高",
+      "balance": "残高",
+      "connected": "接続済み",
+      "showAccount": "アカウント詳細を表示",
+      "assets": "資産",
+      "nativeToken": "ネイティブトークン",
+      "account": "アカウント",
+      "accountType": "アカウントの種類",
+      "smartAccount": "スマートアカウント",
+      "signedInWith": "ログイン方法",
+      "email": "メール",
+      "viewOnExplorer": "エクスプローラーで表示",
+      "copyAddress": "アドレスをコピー"
+    },
+    "explorer": {
+      "success": "成功",
+      "title": "OpenLedgerでライブ稼働中",
+      "subtitle": "ネットワーク全体のライブ推論呼び出し、モデル登録、バリデーターの動きを確認できます。",
+      "stats": {
+        "inferences": "推論 / 秒",
+        "liveModels": "稼働中のモデル",
+        "activeNodes": "アクティブノード",
+        "avgLatency": "平均レイテンシ"
+      },
+      "recent": "最近の推論",
+      "liveUpdates": "ライブ更新"
+    },
+    "stake": {
+      "title": "トークンをステーク",
+      "subtitle": "トークンをロックしてバリデーターを支援し、報酬を獲得して、エコシステムのエアドロップ対象になりましょう。",
+      "yourStake": "あなたのステーク",
+      "rewardsEarned": "獲得した報酬",
+      "networkStaked": "ネットワーク総ステーク",
+      "globalApy": "グローバルAPY",
+      "locked": "ロック",
+      "flexible": "フレキシブル",
+      "amount": "ステーク額",
+      "available": "利用可能: {{amount}}",
+      "lockPeriod": "ロック期間",
+      "days_one": "{{count}}日",
+      "days_other": "{{count}}日",
+      "totalStaked": "総ステーク量",
+      "lockUpPeriod": "ロックアップ期間",
+      "apyCompounding": "APY(複利)",
+      "estYearly": "年間報酬の目安",
+      "airdropMultiplier": "エアドロップ倍率",
+      "airdropHint": "180日以上ロックすると、次のシーズンのスナップショットで2倍の倍率を獲得できます。"
+    },
+    "bridge": {
+      "title": "アセットをブリッジ",
+      "subtitle": "ネットワーク間でアセットを移動",
+      "from": "送信元ネットワーク",
+      "balance": "残高: {{amount}}",
+      "to": "送信先ネットワーク",
+      "estimatedTime": "所要時間の目安",
+      "twoMinutes": "約2分",
+      "networkFee": "ネットワーク手数料",
+      "review": "送金内容を確認"
+    }
+  },
+  "credits": {
+    "buy": {
+      "title": "追加クレジットを購入",
+      "intro": "追加クレジットの有効期限は3年です。<strong>有効なサブスクリプションならどれでも</strong>利用でき、通常のクレジットを使い切った後に消費されます。",
+      "loadError": "クレジットパックを読み込めませんでした。もう一度お試しください。",
+      "empty": "現在、利用できるクレジットパックはありません。",
+      "customAmount": "金額を指定",
+      "extraCredits": "追加クレジット {{amount}}",
+      "confirm": "購入を確定",
+      "packCredits": "{{amount}} <muted>追加クレジット</muted>",
+      "perPack": "{{price}} / パック"
+    },
+    "custom": {
+      "title": "金額を入力",
+      "description": "購入するクレジット数を入力してください。",
+      "placeholder": "例: {{amount}}",
+      "clamped": "上限の{{max}}クレジットに調整しました。",
+      "range": "最小{{min}}、最大{{max}}クレジットです。",
+      "belowMin": "{{min}}クレジット以上を入力してください。"
+    }
+  },
+  "handoff": {
+    "currentAccount": "現在のアカウント",
+    "verifyFailed": "このログインリンクを確認できませんでした。引き続き元のアカウントでログインしています。",
+    "title": "アカウントを切り替えますか?",
+    "body": "別のアカウントでログインしようとするリンクが開かれました。現在は{{current}}でログインしています。",
+    "continueAs": "{{label}}で続行しますか?",
+    "anotherAccount": "別のアカウント",
+    "stay": "{{current}}でのログインを維持"
+  },
+  "referral": {
+    "self": {
+      "title": "ご自身の紹介コードは使用できません。",
+      "body": "リンクを友だちに共有して、報酬を獲得しましょう!"
+    }
+  },
+  "dock": {
+    "aria": "アプリケーションドック"
+  },
+  "toast": {
+    "dismiss": "閉じる"
+  },
+  "accountDelete": {
+    "signedOut": "アカウントを削除するには、ログインが必要です。",
+    "network": "サーバーに接続できませんでした。接続を確認して、もう一度お試しください。",
+    "requestFailed": "リクエストに失敗しました({{status}})。"
+  }
+}

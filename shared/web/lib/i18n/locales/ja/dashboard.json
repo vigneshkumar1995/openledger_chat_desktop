@@ -1,0 +1,511 @@
+{
+  "credits": {
+    "label": {
+      "extra": "追加クレジット {{credits}}",
+      "usd": "{{amount}}クレジット"
+    },
+    "empty": {
+      "title": "追加クレジットを購入",
+      "body": "{{appName}}アプリで「さらに購入」を開いてパックを選び、確定してください。こちらの画面で支払いを完了できます。"
+    },
+    "backToChat": "チャットに戻る",
+    "homeAria": "{{appName}}ホーム",
+    "finish": "クレジットの購入を完了",
+    "signIn": "ログインして続行",
+    "continueToPayment": "支払いに進む"
+  },
+  "deploy": {
+    "title": "デプロイ",
+    "description": "エージェントを本番環境にデプロイします。"
+  },
+  "comingSoon": "近日公開",
+  "modelFactory": {
+    "title": "Model Factory",
+    "description": "独自のAIモデルをカスタマイズ・学習できます。"
+  },
+  "propose": {
+    "title": "モデルを提案",
+    "description": "OpenLedgerネットワークへの掲載を申請する新しいモデルを提出します。"
+  },
+  "activity": {
+    "aria": "最近のバーンアクティビティ",
+    "title": "すべてのバーンの裏側。",
+    "live": "ライブ",
+    "filterLabel": "バーン元で絞り込み",
+    "allSources": "すべてのソース",
+    "export": "エクスポート ↓",
+    "columns": {
+      "activity": "アクティビティ",
+      "source": "ソース",
+      "amount": "バーン量",
+      "status": "ステータス",
+      "when": "日時",
+      "details": "詳細"
+    },
+    "row": {
+      "kind": "$OPENバーン",
+      "usage": "${{amount}}分の利用",
+      "detailsAria": "バーントランザクション {{id}} を表示"
+    },
+    "footer": "オンチェーンバーン · {{total}}件中{{shown}}件 · リアルタイム更新中",
+    "showLess": "表示を減らす ↑",
+    "viewAll": "すべてのアクティビティを表示 ↓"
+  },
+  "event": {
+    "settling": "確定処理中…",
+    "confirmed": "確認済み",
+    "burning": "バーン中…",
+    "title": "このバーンの裏側。",
+    "intro": "オンチェーンに記録された $OPEN のバーンです。ハッシュからブロックエクスプローラーで直接確認できます。",
+    "amountBurned": "バーン量",
+    "value": "価値",
+    "plan": "プラン",
+    "source": "ソース",
+    "status": "ステータス",
+    "transaction": "トランザクション",
+    "viewOnExplorer": "エクスプローラーで表示 ↗",
+    "closeDetails": "詳細を閉じる"
+  },
+  "analytics": {
+    "chart": {
+      "names": {
+        "bought": "購入",
+        "spending": "支出",
+        "wallets": "ウォレット",
+        "rewards": "報酬"
+      },
+      "cumulativeUnit": "累計{{unit}}",
+      "dailyUnit": "日次{{unit}}",
+      "observations": "日次データ{{n}}件",
+      "groupAriaCumulative": "{{name}}:累計{{unit}}、{{from}}から{{to}}まで",
+      "groupAriaDaily": "{{name}}:日次{{unit}}、{{from}}から{{to}}まで",
+      "pointAriaCumulative": "{{date}}:累計{{unit}} {{amount}}",
+      "pointAria": "{{date}}:{{unit}} {{amount}}",
+      "axisCaption": "日付 · UTC",
+      "readout": {
+        "cumulativePinned": "累計 · 日次の量:{{amount}}",
+        "cumulative": "期間累計 · ホバーまたはタップで詳細表示",
+        "dailyPinned": "日次合計 · UTC",
+        "daily": "日次合計 · ホバーまたはタップで詳細表示"
+      }
+    },
+    "unit": {
+      "wallets": "ウォレット"
+    },
+    "sampleData": "サンプルデータ",
+    "periodAria": "{{name}}グラフの期間",
+    "daysShort": "{{n}}日",
+    "modeAria": "{{name}}グラフの種類",
+    "mode": {
+      "daily": "日次",
+      "cumulative": "累計"
+    },
+    "howCalculated": "計算方法",
+    "columns": {
+      "bought": "購入したOPEN",
+      "usd": "バイバック USD",
+      "staked": "ステーク済みOPEN",
+      "wallets": "アクティブウォレット",
+      "rewards": "報酬OPEN",
+      "date": "日付"
+    },
+    "table": {
+      "view": "日次の詳細データを表示",
+      "days": "{{n}}日間 · UTC",
+      "captionStaking": "ステーキングのサンプルデータ。{{period}}。",
+      "captionBuyback": "買い戻しのサンプルデータ。{{period}}。"
+    },
+    "footnote": "イメージ用データセット · すべてのグラフのポイント、合計、内訳は、同じ日付付きレコードから算出しています。オンチェーンデータには接続していません。",
+    "snapshot": "スナップショット · 2026年11月2日",
+    "periodLabel": "2026年{{from}}~{{to}} · UTC"
+  },
+  "chart": {
+    "burnAria": "OPENのバーン量、{{period}}",
+    "pointAria": "{{label}}:OPEN {{amount}}をバーン",
+    "pointFallback": "ポイント{{n}}",
+    "pointTitle": "{{amount}} OPEN · {{label}}",
+    "pointFallbackLower": "ポイント{{n}}"
+  },
+  "burn": {
+    "periods": {
+      "1W": "1週",
+      "1M": "1か月",
+      "3M": "3か月",
+      "1Y": "1年"
+    },
+    "sectionLabel": "<b>02</b> もうひとつの側面",
+    "title": "供給量は、ほんの少し減る。<br/><em>透明性は、大きく高まる。</em>",
+    "subtitle": "$OPENの買い戻しとバーンを、保有トークンと一緒に確認できます。",
+    "trackerLive": "バーントラッカー · ライブ",
+    "totalBurned": "$OPENの累計バーン量",
+    "allTime": "OPEN · 累計",
+    "supplyLabel": "固定供給量10億のうち · インフレ率0%",
+    "last24": "過去24時間",
+    "followActivity": "アクティビティを見る",
+    "volume": "バーン量",
+    "periodAria": "バーングラフの期間",
+    "noQuarterTitle": "バーンサービスから四半期の範囲はまだ提供されていません。",
+    "openBurned": "バーンされたOPEN",
+    "daysOfActivity": "{{days}}日間のアクティビティ",
+    "noQuarter": "バーンサービスは四半期の範囲にまだ対応していません。1週、1か月、1年のいずれかを選択してください。",
+    "waiting": "バーン履歴を待機中…",
+    "transactions": "<n>{{amount}}</n> <b>件のバーントランザクション</b>",
+    "readout": "{{label}}: {{amount}} OPEN",
+    "avgPerDay": "平均 <b><avg/></b> / 日",
+    "explanation": "<strong>AIを使って、エコシステムを支えよう。</strong>プロトコル手数料で$OPENを市場から買い戻します。まずプロバイダーに報酬を支払い、余剰分は完全にバーンされます。",
+    "howItWorks": "仕組みを見る ↗"
+  },
+  "buyback": {
+    "eyebrow": "買い戻しアクティビティ",
+    "title": "すべての買い戻しを、<em>数字で確認。</em>",
+    "bought": {
+      "title": "$OPENの買い戻し総量",
+      "subtitle": "選択した{{n}}日間の購入量",
+      "allTime": "累計買い戻し量",
+      "peak": "1日の最大購入量",
+      "explainDaily": "各バーは、このサンプルデータセットのトークン量を示します。",
+      "explainCumulative": "累積購入量は、選択期間の開始時にリセットされます。",
+      "explainAllTime": "累計には、この期間より前の購入分も含まれます。"
+    },
+    "usd": {
+      "title": "買い戻し額",
+      "subtitle": "選択した{{n}}日間の購入に使った金額",
+      "average": "1日あたりの平均支出",
+      "latest": "直近1日の支出",
+      "explainCumulative": "選択期間の初日からの、1日ごとのUSD支出の累計です。",
+      "explainDaily": "各ポイントは、その日に使ったUSDの金額を表します。",
+      "explainAggregate": "支出の合計値です。トークン価格は表示されません。"
+    }
+  },
+  "supply": {
+    "title": "トークン残存供給量",
+    "subtitle": "供給量の照合 · 2026年11月2日時点のスナップショット",
+    "allTime": "全期間",
+    "remains": "初期供給量の{{pct}}%が残っています",
+    "trackAria": "残り{{remaining}}%、バーン済み{{burned}}%",
+    "legend": {
+      "remaining": "残り · 987.51M",
+      "burned": "バーン済み · 12.49M"
+    },
+    "explain": "各セグメントは同じ10億トークンのスケールで表示しています。残存供給量には、ステーキングとトレジャリーで保有されているトークンが含まれます。",
+    "ledger": {
+      "initial": "初期固定供給量",
+      "burned": "− 完全にバーン済み",
+      "remaining": "= 残存供給量"
+    },
+    "reconcile": {
+      "label": "買い戻しの照合",
+      "value": "13.32M購入 = 12.49Mバーン済み + 0.83Mバーン待ち"
+    }
+  },
+  "claim": {
+    "empty": {
+      "title": "受け取れるものはまだありません。",
+      "cooling": "クールダウン中のポジションがあります。クールダウン期間が終了すると、すぐに受け取れるようになります。",
+      "withdrawFirst": "まずポジションを引き出してください。クールダウン期間が終了すると受け取れるようになります。"
+    },
+    "title": "$OPENを受け取れます。",
+    "intro": "このポジションを、獲得した利息とともにウォレットに受け取ります。",
+    "principal": "元本",
+    "worthAtWithdrawal": "引き出し時の価値",
+    "position": "ポジション",
+    "confirm": "ウォレットに受け取る"
+  },
+  "gotIt": "了解",
+  "stake": {
+    "confirming": "確認中…",
+    "errors": {
+      "enterAmount": "金額を入力してください。",
+      "minimum": "最低ステーク額は{{amount}} OPENです。",
+      "overBalance": "利用可能な残高を超えています。",
+      "overMax": "1つのウォレットでステークできる上限を超えています。"
+    },
+    "title": "$OPENをステーク",
+    "intro": "$OPENをステークして基本年利{{rate}}を獲得し、{{amount}}のステークでHeyOpen Proを利用可能にしましょう。",
+    "amount": {
+      "label": "金額",
+      "available": "利用可能 <b>{{amount}}</b> OPEN",
+      "maxParen": "(最大)",
+      "sliderAria": "ステーク額スライダー",
+      "max": "最大"
+    },
+    "facts": {
+      "stakedAfter": "ステーク後",
+      "unlocked": "利用可能",
+      "toGo": "あと{{amount}} OPEN"
+    },
+    "callout": "ステークすると$OPENが有効に活用されます。HeyOpen Proを利用するには{{amount}} $OPENをステークしたままにしてください。しきい値は毎月見直されます。",
+    "confirm": "ステークを確定",
+    "busyNote": "ウォレットで承認し、トランザクションの完了をお待ちください。初回は2回の署名が必要です。1回目は金額の承認、2回目はステークです。"
+  },
+  "estimate": {
+    "title": "どのくらい獲得できる?",
+    "intro": "年利{{rate}}%での$OPEN報酬の目安をご確認ください。",
+    "amountLabel": "ステークする金額",
+    "result": "1年間の報酬の目安",
+    "note": "現在のレートによる単純な年間試算です。複利、手数料、ステーク残高の変動は含まれません。"
+  },
+  "help": {
+    "burn": {
+      "title": "バーンの仕組み",
+      "usage": {
+        "title": "プラットフォームの利用",
+        "body": "AIの利用によりプラットフォーム手数料が発生します。"
+      },
+      "buy": {
+        "title": "$OPENを購入",
+        "body": "利用手数料で、公開市場から$OPENが購入されます。"
+      },
+      "burn": {
+        "title": "$OPENをバーン",
+        "body": "購入されたトークンはバーンされ、供給量から完全に除外されます。その状況はこのダッシュボードで確認できます。"
+      }
+    },
+    "staking": {
+      "title": "ステーク。獲得。アンロック。",
+      "stake": {
+        "title": "$OPENをステーク",
+        "body": "$OPENをステークすると、年率{{rate}}%の基本利率で$OPENを獲得できます。"
+      },
+      "pro": {
+        "title": "HeyOpen Proをアンロック",
+        "body": "{{amount}} $OPENをステークし続けると、HeyOpen Proが無料で含まれます。必要量は固定のドル価値に連動するため、毎月見直されます。"
+      },
+      "withdraw": {
+        "title": "引き出しと受け取り",
+        "body": "ポジションを引き出すと、{{days}}日間のクールダウン期間が始まります。終了後、ポジションと利息をウォレットに受け取れます。"
+      }
+    }
+  },
+  "overview": {
+    "eyebrow": "ステーキング分析",
+    "title": "あなたのトークン。<em>すべて明確に。</em>",
+    "staked": {
+      "title": "$OPENの総ステーク量",
+      "subtitle": "最新スナップショット時点のステーク残高",
+      "chartAria": "初期供給量10億OPENの{{pct}}%がステークされています",
+      "ofInitial": "初期供給量に対する割合",
+      "staked": "ステーク中",
+      "outside": "ステーク外",
+      "initialSupply": "初期供給量",
+      "baseYield": "基本年利",
+      "explain": "ステーク量÷初期供給量。「ステーク外」には、バーンされたトークンを含むその他すべての供給カテゴリーが含まれます。"
+    },
+    "wallets": {
+      "title": "アクティブなステーキングウォレット",
+      "unit": "ウォレット",
+      "subtitle": "{{date}} · アクティブなステークを保有するアドレス",
+      "periodStart": "期間開始時",
+      "netChange": "純増減",
+      "explain": "アクティブなステーキングアドレスの日次スナップショットです。件数は日をまたいで合算されません。"
+    },
+    "rewards": {
+      "title": "配布された報酬",
+      "subtitle": "選択期間中にステーカーへ支払われた$OPEN",
+      "dailyAverage": "1日あたりの平均",
+      "highest": "最高支払額",
+      "peakDay": "ピーク日",
+      "explainDaily": "棒グラフは1日ごとに支払われたトークン数を示します。合計は上の期間合計と一致します。",
+      "explainCumulative": "各ポイントは選択期間の開始からの支払額を累計した値です。最後のポイントは期間合計と一致します。",
+      "explainTokens": "報酬はトークン数であり、トークン価格ではありません。"
+    }
+  },
+  "flow": {
+    "eyebrow": "オープンなエコシステム",
+    "title": "あなたのステーク。<em>確かな実用性。</em>",
+    "intro": "$OPENをステークして利回りを獲得し、Proをアンロック。プラットフォームの利用手数料は市場で$OPENの購入に使われ、バーンされます。",
+    "baseRate": "基本年率",
+    "proFree": "{{amount}} $OPENをステークすると、HeyOpen Proが無料になります。",
+    "burnChip": "バーン",
+    "burnTitle": "利用で$OPENを購入しバーン",
+    "supplyBurned": "総供給量{{n}}Bのうちバーン済み",
+    "burnBody": "利用手数料で市場から$OPENを購入し、供給から完全に除外します。",
+    "trackBurn": "バーン状況を見る"
+  },
+  "card": {
+    "stakeOpen": "$OPENをステーク",
+    "aria": "OPENステーキング",
+    "pill": "稼げるトークン",
+    "availableBalance": "利用可能残高",
+    "annualYieldCaps": "年間利回り",
+    "staked": "ステーク中",
+    "interestEarned": "獲得した利息",
+    "stake": "ステーク",
+    "withdraw": {
+      "disabled": "引き出せるステーク済みの$OPENがありません。",
+      "label": "引き出す"
+    },
+    "claim": {
+      "cooling": "クーリング中です。クーリング期間が終わると請求できます。",
+      "nothing": "請求できるものはありません。",
+      "label": "請求"
+    },
+    "annualYield": "年間利回り",
+    "paidInOpen": "$OPENで支払われます",
+    "noWallet": {
+      "body": "ウォレットを接続すると、ポジションを確認できます。<br/>残高とステークはアカウントではなく、<br/>オンチェーンに保管されています。",
+      "checking": "接続済みのウォレットを確認中…"
+    },
+    "connectWallet": "ウォレットを接続",
+    "estimateRewards": "報酬を試算 ↗",
+    "signedOut": {
+      "body": "$OPENに役割を与えましょう。<br/>ステークして報酬を獲得。<br/>{{amount}}のステークでHeyOpen Proが無料になります。"
+    },
+    "note": {
+      "ready": "{{amount}} OPENのクーリングが完了し、請求できます。",
+      "unlocksIn": "{{amount}} OPENは{{time}}後にロック解除されます。",
+      "cooldown": "引き出しには{{days}}日間のクーリング期間があります。"
+    },
+    "foot": {
+      "proGrace": "HeyOpen Proは猶予期間中です",
+      "proUnlocked": "HeyOpen Proが利用可能です",
+      "shortfall": "HeyOpen Proまであと{{amount}}をステーク",
+      "keepWorking": "トークンは働き続けます。"
+    },
+    "howStakingWorks": "ステーキングの仕組み ↗",
+    "until": {
+      "moment": "まもなく",
+      "daysHours": "{{days}}日{{hours}}時間",
+      "hoursMinutes": "{{hours}}時間{{minutes}}分",
+      "minutes": "{{minutes}}分"
+    },
+    "pro": {
+      "unlocked": "解放済み",
+      "grace": "猶予期間中",
+      "locked": "未解放"
+    }
+  },
+  "hero": {
+    "eyebrow": "もう少し、オープンに。",
+    "title": "トークンを<br/><em>働かせよう。</em>",
+    "body": "$OPENで稼ぐ。バーンを追う。<br/>オープンなエコシステムへの参加を。",
+    "note": "あなたの$OPEN。<br/>ひとつのオープンなエコシステム。",
+    "exploreBurn": "バーンを見る"
+  },
+  "modal": {
+    "closeAria": "ダイアログを閉じる"
+  },
+  "comingCard": {
+    "aria": "近日公開の機能",
+    "tag": "近日公開",
+    "title": "新しい何かが<br/>まもなく登場。",
+    "body": "ちょっとした謎。続報をお楽しみに。"
+  },
+  "projection": {
+    "heading": "推定リターン",
+    "periodAria": "予測期間",
+    "horizonShort": "{{n}}年",
+    "rewardsOver_one": "{{count}}年間の報酬",
+    "rewardsOver_other": "{{count}}年間の報酬",
+    "new": "新規",
+    "vsCurrent": "現在のステークとの比較",
+    "currentStake": "現在のステーク:{{amount}}",
+    "chartAria_one": "{{count}}年間の予測報酬",
+    "chartAria_other": "{{count}}年間の予測報酬",
+    "axis": {
+      "today": "今日",
+      "months": "{{n}}か月",
+      "years": "{{n}}年"
+    },
+    "legend": {
+      "after": "変更後",
+      "yours": "あなたのステーク",
+      "current": "現在のステーク"
+    },
+    "stats": {
+      "perDay": "1日あたり",
+      "perMonth": "1か月あたり",
+      "rate": "利率",
+      "rateValue": "基本 {{rate}}%"
+    },
+    "nudge": {
+      "empty": "金額を入力すると、予測報酬の変化が表示されます。",
+      "added": {
+        "other": "{{years}}年間の追加報酬の推定:<b>{{amount}} OPEN</b>",
+        "one": "{{years}}年間の追加報酬の推定:<b>{{amount}} OPEN</b>"
+      },
+      "reduced": {
+        "other": "{{years}}年間の報酬減少の推定:<b>{{amount}} OPEN</b>",
+        "one": "{{years}}年間の報酬減少の推定:<b>{{amount}} OPEN</b>"
+      }
+    },
+    "note": "基本利率{{rate}}%で、報酬を毎月再ステークした場合の推定値です。保証されるものではありません。"
+  },
+  "withdraw": {
+    "title": "$OPENを引き出す",
+    "intro": "引き出すと{{days}}日間のクーリング期間が始まります。この間、$OPENには利息が付かず、期間終了後に受け取れるようになります。",
+    "whichPosition": "どのポジションですか?",
+    "position": "ポジション",
+    "optionDetail": "評価額 {{amount}} OPEN · 開始日 {{date}}",
+    "facts": {
+      "withdrawing": "引き出し額",
+      "claimableIn": "受け取り可能まで",
+      "days": "{{days}}日"
+    },
+    "callout": {
+      "pro": "金額ではなく、ポジション全体が対象です。ステーク額が{{amount}}を下回ると、HeyOpen Proもオフになります。",
+      "whole": "ポジション全体が引き出されます。一部のみの引き出しはできません。"
+    },
+    "confirm": "クーリング期間を開始"
+  },
+  "toast": {
+    "walletUnavailable": "このビルドではウォレット接続を利用できません。",
+    "staked": "{{amount}} OPENをステークしました。",
+    "coolingStarted": "クーリング期間が始まりました。{{days}}日後に受け取れます。",
+    "claimed": "{{amount}} OPENをウォレットに受け取りました。",
+    "exported": "バーンの履歴をエクスポートしました。"
+  },
+  "position": {
+    "sectionLabel": "<b>01</b> トークンの活用状況",
+    "status": {
+      "connectWallet": "ウォレットを接続してポジションを確認",
+      "connect": "接続してポジションを確認"
+    },
+    "sectionAria": "OPENのポジションと今後の機能"
+  },
+  "bottomNote": {
+    "title": "実用性を軸に、透明性で支える。",
+    "body": "ステークもバーンの確認も、すべてウォレットから。",
+    "cta": "さっそく作ってみる"
+  },
+  "footer": {
+    "tagline": "あなたのスタイルで使えるインテリジェンス。",
+    "dataNote": "残高とバーンはリアルタイムです。バイバック分析はサンプルデータです。"
+  },
+  "breadcrumb": {
+    "studio": "AIスタジオ",
+    "page": "トークンダッシュボード"
+  },
+  "networkPill": "{{appName}}エコシステム",
+  "ago": {
+    "seconds": "{{n}}秒前",
+    "minutes": "{{n}}分前",
+    "hours": "{{n}}時間前"
+  },
+  "feed": {
+    "labels": {
+      "credits": "クレジット",
+      "stake": "ステーク",
+      "manual": "手動",
+      "plan": "プラン",
+      "burn": "バーン"
+    }
+  },
+  "txErrors": {
+    "stakeAmountTooSmall": "最小ステーク額は1 $OPENです。",
+    "stakeAmountExceeded": "1つのウォレットでステークできる上限を超えています。",
+    "cooldownNotPassed": "まだ請求できません。クールダウン期間中です。",
+    "mismatchedRecipient": "このステークは別のウォレットのものです。",
+    "alreadyWithdrawn": "すでに引き出し済みです。ポジションを再読み込みします。",
+    "zeroAmount": "金額を入力してください。",
+    "inactive": "現在ステーキングはご利用いただけません。",
+    "generic": "問題が発生しました。もう一度お試しください。",
+    "declined": "ウォレットでトランザクションを拒否しました。",
+    "insufficientGas": "このウォレットにはガス代に必要なtBNBが足りません。",
+    "stillConfirming": "チェーン上で確認中です。しばらくしてからウォレットまたはエクスプローラーをご確認ください。",
+    "failed": "トランザクションを完了できませんでした。もう一度お試しください。"
+  },
+  "wallet": {
+    "yourAccount": "あなたのアカウント"
+  }
+}

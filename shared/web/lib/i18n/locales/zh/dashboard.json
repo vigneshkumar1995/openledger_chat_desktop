@@ -1,0 +1,511 @@
+{
+  "credits": {
+    "label": {
+      "extra": "{{credits}} 额外额度",
+      "usd": "{{amount}} 额度"
+    },
+    "empty": {
+      "title": "购买额外额度",
+      "body": "在 {{appName}} 应用中点击“购买更多”，选择额度包并确认后，即可前往此处完成支付。"
+    },
+    "backToChat": "返回聊天",
+    "homeAria": "{{appName}} 首页",
+    "finish": "完成额度购买",
+    "signIn": "登录后继续",
+    "continueToPayment": "继续支付"
+  },
+  "deploy": {
+    "title": "部署",
+    "description": "将你的智能体部署到生产环境。"
+  },
+  "comingSoon": "即将推出",
+  "modelFactory": {
+    "title": "模型工厂",
+    "description": "定制并训练你自己的 AI 模型。"
+  },
+  "propose": {
+    "title": "提议模型",
+    "description": "提交新模型，申请上架 OpenLedger 网络。"
+  },
+  "activity": {
+    "aria": "近期销毁动态",
+    "title": "每一次销毁背后。",
+    "live": "实时",
+    "filterLabel": "筛选销毁来源",
+    "allSources": "全部来源",
+    "export": "导出 ↓",
+    "columns": {
+      "activity": "动态",
+      "source": "来源",
+      "amount": "销毁数量",
+      "status": "状态",
+      "when": "时间",
+      "details": "详情"
+    },
+    "row": {
+      "kind": "$OPEN 销毁",
+      "usage": "${{amount}} 用量",
+      "detailsAria": "查看销毁交易 {{id}}"
+    },
+    "footer": "链上销毁 · {{shown}} / {{total}} · 实时更新",
+    "showLess": "收起 ↑",
+    "viewAll": "查看全部动态 ↓"
+  },
+  "event": {
+    "settling": "结算中…",
+    "confirmed": "已确认",
+    "burning": "销毁中…",
+    "title": "这次销毁背后。",
+    "intro": "一笔已记录在链上的 $OPEN 销毁。点击哈希前往区块浏览器，亲自查看。",
+    "amountBurned": "销毁数量",
+    "value": "价值",
+    "plan": "套餐",
+    "source": "来源",
+    "status": "状态",
+    "transaction": "交易",
+    "viewOnExplorer": "在浏览器中查看 ↗",
+    "closeDetails": "关闭详情"
+  },
+  "analytics": {
+    "chart": {
+      "names": {
+        "bought": "买入",
+        "spending": "支出",
+        "wallets": "钱包",
+        "rewards": "奖励"
+      },
+      "cumulativeUnit": "累计{{unit}}",
+      "dailyUnit": "每日{{unit}}",
+      "observations": "{{n}} 个每日观测值",
+      "groupAriaCumulative": "{{name}}：累计{{unit}}，{{from}} 至 {{to}}",
+      "groupAriaDaily": "{{name}}：每日{{unit}}，{{from}} 至 {{to}}",
+      "pointAriaCumulative": "{{date}}：累计 {{amount}} {{unit}}",
+      "pointAria": "{{date}}：{{amount}} {{unit}}",
+      "axisCaption": "日期 · UTC",
+      "readout": {
+        "cumulativePinned": "累计 · 当日金额：{{amount}}",
+        "cumulative": "本期至今 · 悬停或点按查看",
+        "dailyPinned": "每日合计 · UTC",
+        "daily": "每日合计 · 悬停或点按查看"
+      }
+    },
+    "unit": {
+      "wallets": "个钱包"
+    },
+    "sampleData": "示例数据",
+    "periodAria": "{{name}}图表周期",
+    "daysShort": "{{n}} 天",
+    "modeAria": "{{name}}图表类型",
+    "mode": {
+      "daily": "每日",
+      "cumulative": "累计"
+    },
+    "howCalculated": "计算方式",
+    "columns": {
+      "bought": "已购 OPEN",
+      "usd": "回购 USD",
+      "staked": "质押 OPEN",
+      "wallets": "活跃钱包",
+      "rewards": "奖励 OPEN",
+      "date": "日期"
+    },
+    "table": {
+      "view": "查看每日精确数据",
+      "days": "{{n}} 天 · UTC",
+      "captionStaking": "质押示例数据。{{period}}。",
+      "captionBuyback": "回购示例数据。{{period}}。"
+    },
+    "footnote": "示意数据集 · 所有图表数据点、总计和明细均基于同一组带日期的记录计算，未连接链上数据。",
+    "snapshot": "快照 · 2026 年 11 月 2 日",
+    "periodLabel": "2026 年 {{from}} – {{to}} · UTC"
+  },
+  "chart": {
+    "burnAria": "OPEN 销毁量，{{period}}",
+    "pointAria": "{{label}}：已销毁 {{amount}} OPEN",
+    "pointFallback": "数据点 {{n}}",
+    "pointTitle": "{{amount}} OPEN · {{label}}",
+    "pointFallbackLower": "数据点 {{n}}"
+  },
+  "burn": {
+    "periods": {
+      "1W": "1周",
+      "1M": "1个月",
+      "3M": "3个月",
+      "1Y": "1年"
+    },
+    "sectionLabel": "<b>02</b> 等式的另一面",
+    "title": "供应略减，<br/><em>透明度大增。</em>",
+    "subtitle": "随时关注 $OPEN 回购销毁，与你的代币一目了然。",
+    "trackerLive": "销毁追踪 · 实时",
+    "totalBurned": "$OPEN 累计销毁量",
+    "allTime": "OPEN · 累计",
+    "supplyLabel": "占 10 亿固定供应量 · 0% 通胀",
+    "last24": "过去 24 小时",
+    "followActivity": "关注动态",
+    "volume": "销毁量",
+    "periodAria": "销毁图表周期",
+    "noQuarterTitle": "销毁服务暂无季度数据。",
+    "openBurned": "已销毁 OPEN",
+    "daysOfActivity": "{{days}} 天活动",
+    "noQuarter": "销毁服务暂不提供季度数据，请选择 1周、1个月或 1年。",
+    "waiting": "正在等待销毁历史…",
+    "transactions": "<n>{{amount}}</n> <b>笔销毁交易</b>",
+    "readout": "{{label}}：{{amount}} OPEN",
+    "avgPerDay": "日均 <b><avg/></b>",
+    "explanation": "<strong>使用 AI，驱动生态。</strong>协议费用用于在公开市场回购 $OPEN。服务提供方优先获得奖励，剩余部分永久销毁。",
+    "howItWorks": "了解原理 ↗"
+  },
+  "buyback": {
+    "eyebrow": "回购动态",
+    "title": "每一笔回购，<em>数据说话。</em>",
+    "bought": {
+      "title": "$OPEN 累计回购量",
+      "subtitle": "所选 {{n}} 天内的购入量",
+      "allTime": "历史累计回购",
+      "peak": "单日购入峰值",
+      "explainDaily": "每根柱形代表此示例数据集中的代币数量。",
+      "explainCumulative": "累计购入量从所选周期开始时重新计算。",
+      "explainAllTime": "历史累计总量包含此时间段之前的购入。"
+    },
+    "usd": {
+      "title": "回购价值",
+      "subtitle": "所选 {{n}} 天内的购入支出",
+      "average": "日均支出",
+      "latest": "最新单日支出",
+      "explainCumulative": "每日 USD 支出的累计总额，从所选周期的第一天开始计算。",
+      "explainDaily": "每个点代表当天的 USD 支出。",
+      "explainAggregate": "此为汇总支出，不显示代币价格。"
+    }
+  },
+  "supply": {
+    "title": "代币剩余供应量",
+    "subtitle": "供应量核对 · 截至 2026 年 11 月 2 日的快照",
+    "allTime": "历史累计",
+    "remains": "剩余初始供应量的 {{pct}}%",
+    "trackAria": "剩余 {{remaining}}%，已销毁 {{burned}}%",
+    "legend": {
+      "remaining": "剩余 · 987.51M",
+      "burned": "已销毁 · 12.49M"
+    },
+    "explain": "各区段采用相同的 1B 代币刻度。剩余供应量包含质押和国库中持有的代币。",
+    "ledger": {
+      "initial": "初始固定供应量",
+      "burned": "− 永久销毁",
+      "remaining": "= 剩余供应量"
+    },
+    "reconcile": {
+      "label": "回购核对",
+      "value": "已购入 13.32M = 已销毁 12.49M + 待销毁 0.83M"
+    }
+  },
+  "claim": {
+    "empty": {
+      "title": "暂无可领取内容。",
+      "cooling": "有仓位仍在冷却中，冷却期结束后即可领取。",
+      "withdrawFirst": "请先提取仓位，冷却期结束后即可领取。"
+    },
+    "title": "你的 $OPEN 已可领取。",
+    "intro": "将此仓位连同所得利息一并领取到你的钱包。",
+    "principal": "本金",
+    "worthAtWithdrawal": "提取时价值",
+    "position": "仓位",
+    "confirm": "领取到钱包"
+  },
+  "gotIt": "知道了",
+  "stake": {
+    "confirming": "确认中…",
+    "errors": {
+      "enterAmount": "请输入数量。",
+      "minimum": "最低质押数量为 {{amount}} OPEN。",
+      "overBalance": "超出你的可用余额。",
+      "overMax": "超出单个钱包的质押上限。"
+    },
+    "title": "质押 $OPEN",
+    "intro": "质押 $OPEN 可获得 {{rate}} 的基础年化收益率，质押满 {{amount}} 即可解锁 HeyOpen Pro。",
+    "amount": {
+      "label": "数量",
+      "available": "可用 <b>{{amount}}</b> OPEN",
+      "maxParen": "（最大）",
+      "sliderAria": "质押数量滑块",
+      "max": "最大"
+    },
+    "facts": {
+      "stakedAfter": "质押后总额",
+      "unlocked": "已解锁",
+      "toGo": "还差 {{amount}} OPEN"
+    },
+    "callout": "质押让你的 $OPEN 持续增值。保持质押 {{amount}} $OPEN 即可解锁 HeyOpen Pro，门槛每月重新定价。",
+    "confirm": "确认质押",
+    "busyNote": "请在钱包中批准，然后等待交易完成。首次质押需要两次签名：一次批准确切数量，一次执行质押。"
+  },
+  "estimate": {
+    "title": "你能赚多少？",
+    "intro": "按 {{rate}}% 的年化收益率，预估你的 $OPEN 奖励。",
+    "amountLabel": "质押数量",
+    "result": "一年预估奖励",
+    "note": "按当前收益率简单估算全年收益，不含复利、手续费及质押余额变动。"
+  },
+  "help": {
+    "burn": {
+      "title": "销毁机制说明",
+      "usage": {
+        "title": "平台使用",
+        "body": "AI 使用会产生平台费用。"
+      },
+      "buy": {
+        "title": "购买 $OPEN",
+        "body": "使用费用将在公开市场回购 $OPEN。"
+      },
+      "burn": {
+        "title": "销毁 $OPEN",
+        "body": "回购的代币将被销毁，并从供应量中永久移除。你可以在此看板中追踪相关数据。"
+      }
+    },
+    "staking": {
+      "title": "质押、赚取、解锁",
+      "stake": {
+        "title": "质押你的 $OPEN",
+        "body": "质押 $OPEN，即可获得 {{rate}}% 的基础年化收益，以 $OPEN 发放。"
+      },
+      "pro": {
+        "title": "解锁 HeyOpen Pro",
+        "body": "质押 {{amount}} $OPEN，即可免费享用 HeyOpen Pro。门槛按固定美元价值计算，每月会重新定价。"
+      },
+      "withdraw": {
+        "title": "提取并领取",
+        "body": "提取仓位后将进入 {{days}} 天冷却期。冷却结束后，可将仓位及利息领取到你的钱包。"
+      }
+    }
+  },
+  "overview": {
+    "eyebrow": "质押分析",
+    "title": "你的代币，<em>一目了然。</em>",
+    "staked": {
+      "title": "$OPEN 质押总量",
+      "subtitle": "最新快照时的质押余额",
+      "chartAria": "初始 10 亿 OPEN 供应量中，{{pct}}% 已被质押",
+      "ofInitial": "占初始供应量",
+      "staked": "已质押",
+      "outside": "未质押",
+      "initialSupply": "初始供应量",
+      "baseYield": "基础年化收益",
+      "explain": "已质押量 ÷ 初始供应量。“未质押”包含所有其他供应类别，含已销毁的代币。"
+    },
+    "wallets": {
+      "title": "活跃质押钱包",
+      "unit": "个钱包",
+      "subtitle": "{{date}} · 持有有效质押的地址",
+      "periodStart": "期初",
+      "netChange": "净变化",
+      "explain": "活跃质押地址的每日快照，不跨天累加。"
+    },
+    "rewards": {
+      "title": "已发放奖励",
+      "subtitle": "所选时段内向质押者发放的 $OPEN",
+      "dailyAverage": "日均",
+      "highest": "最高发放额",
+      "peakDay": "峰值日",
+      "explainDaily": "柱状图显示每日发放的代币数量，总和等于上方时段总额。",
+      "explainCumulative": "每个点为从所选时段起点开始的累计发放量，最后一个点等于时段总额。",
+      "explainTokens": "奖励为代币数量，而非代币价格。"
+    }
+  },
+  "flow": {
+    "eyebrow": "OPEN 生态",
+    "title": "你的质押，<em>真实价值。</em>",
+    "intro": "质押 $OPEN 赚取收益并解锁 Pro。平台使用费将用于在市场上回购并销毁 $OPEN。",
+    "baseRate": "基础年化收益率",
+    "proFree": "质押 {{amount}} $OPEN，即可免费使用 HeyOpen Pro。",
+    "burnChip": "销毁",
+    "burnTitle": "使用费回购并销毁 $OPEN",
+    "supplyBurned": "已销毁，占 {{n}}B 总供应量",
+    "burnBody": "使用费将在市场上回购 $OPEN，并永久从供应量中销毁。",
+    "trackBurn": "查看销毁进度"
+  },
+  "card": {
+    "stakeOpen": "质押 $OPEN",
+    "aria": "OPEN 质押",
+    "pill": "收益型代币",
+    "availableBalance": "可用余额",
+    "annualYieldCaps": "年化收益率",
+    "staked": "已质押",
+    "interestEarned": "已赚收益",
+    "stake": "质押",
+    "withdraw": {
+      "disabled": "你没有可提取的已质押 $OPEN。",
+      "label": "提取"
+    },
+    "claim": {
+      "cooling": "仍在冷却中，冷却期结束后即可领取。",
+      "nothing": "暂无可领取的内容。",
+      "label": "领取"
+    },
+    "annualYield": "年化收益率",
+    "paidInOpen": "以 $OPEN 发放",
+    "noWallet": {
+      "body": "连接钱包即可查看你的持仓。<br/>你的余额和质押都在链上，<br/>而不在账户中。",
+      "checking": "正在检查已连接的钱包…"
+    },
+    "connectWallet": "连接钱包",
+    "estimateRewards": "估算奖励 ↗",
+    "signedOut": {
+      "body": "让你的 $OPEN 物尽其用。<br/>质押即可赚取奖励。<br/>质押 {{amount}}，免费使用 HeyOpen Pro。"
+    },
+    "note": {
+      "ready": "{{amount}} OPEN 已冷却完毕，可以领取。",
+      "unlocksIn": "{{amount}} OPEN 将在 {{time}}后解锁。",
+      "cooldown": "提取有 {{days}} 天冷却期。"
+    },
+    "foot": {
+      "proGrace": "HeyOpen Pro 宽限期中",
+      "proUnlocked": "HeyOpen Pro 已解锁",
+      "shortfall": "再质押 {{amount}} 即可解锁 HeyOpen Pro",
+      "keepWorking": "你的代币持续生效。"
+    },
+    "howStakingWorks": "质押如何运作 ↗",
+    "until": {
+      "moment": "片刻",
+      "daysHours": "{{days}}天 {{hours}}小时",
+      "hoursMinutes": "{{hours}}小时 {{minutes}}分钟",
+      "minutes": "{{minutes}}分钟"
+    },
+    "pro": {
+      "unlocked": "已解锁",
+      "grace": "宽限期中",
+      "locked": "尚未解锁"
+    }
+  },
+  "hero": {
+    "eyebrow": "更开放一点。",
+    "title": "让你的代币<br/><em>发挥作用。</em>",
+    "body": "用 $OPEN 赚取收益，关注销毁。<br/>你在开放生态中的一份权益。",
+    "note": "你的 $OPEN。<br/>一个开放生态。",
+    "exploreBurn": "探索销毁"
+  },
+  "modal": {
+    "closeAria": "关闭对话框"
+  },
+  "comingCard": {
+    "aria": "即将推出的功能",
+    "tag": "即将推出",
+    "title": "新东西<br/>即将到来。",
+    "body": "一点神秘感，敬请期待。"
+  },
+  "projection": {
+    "heading": "预估收益",
+    "periodAria": "预测周期",
+    "horizonShort": "{{n}}年",
+    "rewardsOver_one": "{{count}} 年奖励",
+    "rewardsOver_other": "{{count}} 年奖励",
+    "new": "新",
+    "vsCurrent": "对比当前质押",
+    "currentStake": "当前质押：{{amount}}",
+    "chartAria_one": "{{count}} 年预计奖励",
+    "chartAria_other": "{{count}} 年预计奖励",
+    "axis": {
+      "today": "今天",
+      "months": "{{n}} 个月",
+      "years": "{{n}} 年"
+    },
+    "legend": {
+      "after": "调整后",
+      "yours": "你的质押",
+      "current": "当前质押"
+    },
+    "stats": {
+      "perDay": "每日",
+      "perMonth": "每月",
+      "rate": "利率",
+      "rateValue": "基础 {{rate}}%"
+    },
+    "nudge": {
+      "empty": "输入金额，查看预计奖励的变化。",
+      "added": {
+        "other": "预计 {{years}} 年内增加奖励：<b>{{amount}} OPEN</b>。",
+        "one": "预计 {{years}} 年内增加奖励：<b>{{amount}} OPEN</b>。"
+      },
+      "reduced": {
+        "other": "预计 {{years}} 年内减少奖励：<b>{{amount}} OPEN</b>。",
+        "one": "预计 {{years}} 年内减少奖励：<b>{{amount}} OPEN</b>。"
+      }
+    },
+    "note": "按 {{rate}}% 基础利率、奖励每月复投估算，不作保证。"
+  },
+  "withdraw": {
+    "title": "提取 $OPEN",
+    "intro": "提取后将进入 {{days}} 天冷却期。冷却期内 $OPEN 不产生收益，期满后即可领取。",
+    "whichPosition": "选择哪个质押仓位？",
+    "position": "仓位",
+    "optionDetail": "价值 {{amount}} OPEN · 开始于 {{date}}",
+    "facts": {
+      "withdrawing": "提取中",
+      "claimableIn": "可领取时间",
+      "days": "{{days}} 天"
+    },
+    "callout": {
+      "pro": "此操作针对整个仓位，而非指定数量。质押量低于 {{amount}} 时，HeyOpen Pro 也将关闭。",
+      "whole": "此操作将提取整个仓位，不支持部分提取。"
+    },
+    "confirm": "开始冷却期"
+  },
+  "toast": {
+    "walletUnavailable": "当前版本不支持钱包连接。",
+    "staked": "已质押 {{amount}} OPEN。",
+    "coolingStarted": "冷却期已开始，{{days}} 天后可领取。",
+    "claimed": "{{amount}} OPEN 已领取至你的钱包。",
+    "exported": "销毁记录已导出。"
+  },
+  "position": {
+    "sectionLabel": "<b>01</b> 你的代币，正在发挥作用",
+    "status": {
+      "connectWallet": "连接钱包查看你的仓位",
+      "connect": "连接后查看你的仓位"
+    },
+    "sectionAria": "你的 OPEN 仓位与即将上线的功能"
+  },
+  "bottomNote": {
+    "title": "以实用为本，以透明为证。",
+    "body": "质押并追踪销毁，一切尽在你的钱包。",
+    "cta": "开始创作"
+  },
+  "footer": {
+    "tagline": "智能，由你做主。",
+    "dataNote": "余额与销毁数据为实时数据，回购分析为示例数据。"
+  },
+  "breadcrumb": {
+    "studio": "AI 工作室",
+    "page": "代币看板"
+  },
+  "networkPill": "{{appName}} 生态",
+  "ago": {
+    "seconds": "{{n}} 秒前",
+    "minutes": "{{n}} 分钟前",
+    "hours": "{{n}} 小时前"
+  },
+  "feed": {
+    "labels": {
+      "credits": "额度",
+      "stake": "质押",
+      "manual": "手动",
+      "plan": "套餐",
+      "burn": "销毁"
+    }
+  },
+  "txErrors": {
+    "stakeAmountTooSmall": "最低质押 1 $OPEN。",
+    "stakeAmountExceeded": "已超出单个钱包的质押上限。",
+    "cooldownNotPassed": "暂不可领取，冷却期尚未结束。",
+    "mismatchedRecipient": "该质押属于其他钱包。",
+    "alreadyWithdrawn": "已提取，正在重新加载你的持仓。",
+    "zeroAmount": "请输入金额。",
+    "inactive": "质押暂不可用。",
+    "generic": "出了点问题，请重试。",
+    "declined": "你已在钱包中拒绝该交易。",
+    "insufficientGas": "该钱包的 tBNB 不足以支付 Gas 费。",
+    "stillConfirming": "链上仍在确认中，请稍后查看钱包或区块浏览器。",
+    "failed": "交易未能完成，请重试。"
+  },
+  "wallet": {
+    "yourAccount": "你的账户"
+  }
+}

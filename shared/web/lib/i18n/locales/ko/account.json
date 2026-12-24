@@ -1,0 +1,583 @@
+{
+  "accountPage": {
+    "homeAria": "{{appName}} 홈",
+    "title": "계정",
+    "loading": "계정 불러오는 중…"
+  },
+  "affiliate": {
+    "steps": {
+      "apply": {
+        "title": "몇 분이면 신청 완료",
+        "description": "간단한 신청서를 작성하세요. 48시간 이내에 검토한 후 고유한 제휴 링크와 대시보드 이용 권한을 보내드립니다."
+      },
+      "share": {
+        "title": "링크 공유하기",
+        "description": "콘텐츠, 뉴스레터, SNS 프로필에 링크를 추가하거나 heyOpen을 직접 추천해 보세요. 배너, 문구, 크리에이티브 자료도 제공해 드려요."
+      },
+      "earn": {
+        "title": "반복 수익 받기",
+        "description": "추천한 사용자가 구독을 유지하는 동안 모든 결제 금액의 10%를 받습니다. 매월 크레딧으로 계정에 적립됩니다."
+      }
+    },
+    "features": {
+      "dashboard": {
+        "title": "실시간 대시보드",
+        "description": "클릭, 전환, 수익을 실시간으로 추적하세요. 어떤 콘텐츠가 가장 많은 제휴 가입을 이끄는지 정확히 확인할 수 있습니다."
+      },
+      "cookie": {
+        "title": "1년 쿠키 유효 기간",
+        "description": "누군가 내 링크를 클릭한 뒤 365일 이내에 언제든 구독하면 전환이 나에게 인정됩니다."
+      },
+      "product": {
+        "title": "추천할 만한 제품",
+        "description": "heyOpen은 프라이버시를 우선하면서도 정말 유용해요. 믿을 수 있는 제품을 추천하면 구독자들도 고마워할 거예요."
+      },
+      "assets": {
+        "title": "크리에이티브 자료",
+        "description": "배너, 문구, SNS 게시물, 이메일 템플릿을 모아 둔 라이브러리를 이용해 보세요. 바로 쓸 수 있고 브랜드 톤에도 딱 맞아요."
+      },
+      "support": {
+        "title": "전담 어필리에이트 지원",
+        "description": "문의, 맞춤 캠페인, 공동 마케팅 기회가 있다면 담당자에게 바로 연락하세요. 파트너는 진짜 파트너로 대해요."
+      }
+    },
+    "faq": {
+      "who": {
+        "question": "누가 신청할 수 있나요?",
+        "answer": "누구나 가능해요. 크리에이터, 블로거, 개발자, AI 애호가, 뉴스레터, 커뮤니티 모두 환영해요. heyOpen이 도움이 될 만한 독자나 팔로워가 있다면 함께하고 싶어요."
+      },
+      "payout": {
+        "question": "수익금은 언제, 어떻게 받나요?",
+        "answer": "커미션은 매월 1일에 전월 수익 전액이 크레딧으로 heyOpen 계정에 적립됩니다. 최소 지급 금액은 없습니다."
+      },
+      "duration": {
+        "question": "수수료는 얼마나 오래 받나요?",
+        "answer": "제휴 가입자가 구독을 유지하는 동안 계속됩니다. 추천한 사람이 Pro, Pro+ 또는 Max를 구독하면 매 결제 금액의 10%를 받습니다. 제휴 가입자 수에는 제한이 없습니다."
+      },
+      "referral": {
+        "question": "제휴 가입으로 인정되는 기준은 무엇인가요?",
+        "answer": "제휴 가입이란 내 고유 제휴 링크를 클릭하고 365일 이내에 heyOpen 유료 플랜을 구독한 사용자를 말합니다. 무료 플랜 가입은 커미션 대상이 아니며, 유료 구독만 해당됩니다."
+      },
+      "platforms": {
+        "question": "여러 플랫폼에서 heyOpen을 홍보해도 되나요?",
+        "answer": "네, 가능해요. 블로그, YouTube, 뉴스레터, SNS, 팟캐스트 등 내 독자가 있는 곳이라면 어디든 링크를 공유할 수 있어요. 링크 하나로 어디서나 사용할 수 있어요."
+      },
+      "limit": {
+        "question": "수익에 상한이 있나요?",
+        "answer": "아니요. 커미션에는 상한이 없습니다. 원하는 만큼 추천하세요. 유료 제휴 가입자가 늘어날 때마다 수익도 늘어납니다."
+      },
+      "upgrade": {
+        "question": "제휴 가입자가 플랜을 업그레이드하면 어떻게 되나요?",
+        "answer": "커미션은 새 플랜 가격의 10%로 자동 조정됩니다. Pro에서 Pro+ 또는 Max로 업그레이드하면 월 커미션도 그만큼 늘어납니다."
+      },
+      "title": "자주 묻는<br/> 질문"
+    },
+    "hero": {
+      "eyebrow": "제휴 프로그램",
+      "title": "제휴로 수익 만들기",
+      "accent": "평생 {{rate}}",
+      "subtitle": "heyOpen을 추천하고 유료 구독자를 데려올 때마다 10% 반복 커미션을 받으세요. 상한 없음. 복잡함 없음.",
+      "cta": "진행 방식 보기",
+      "noWaitlist": "승인 대기 없음",
+      "paidVia": "매월 크레딧으로 지급",
+      "cookieWindow": "1년 쿠키 유효 기간"
+    },
+    "stats": {
+      "commission": "반복 수수료",
+      "cookieUnit": "일",
+      "cookie": "쿠키 기간",
+      "cost": "참여 비용",
+      "potential": "수익 잠재력"
+    },
+    "product": {
+      "title": "내 구독자가 진짜<br/> 좋아할 제품",
+      "subtitle": "사람들이 실제로 쓰는 제품을 추천할수록 수익도 늘어나요.",
+      "payouts": {
+        "title": "월별 지급",
+        "body": "매월 1일 크레딧으로 계정에 적립됩니다. 지연도, 청구서 독촉도 없습니다."
+      },
+      "privacy": {
+        "title": "프라이버시 우선",
+        "body": "사용자 데이터를 존중하는 제품을 추천하세요. 자신 있게 권할 수 있는 제품이에요."
+      },
+      "free": {
+        "title": "가입비 $0",
+        "body": "수수료도, 재고도, 위험도 없어요. 가입하고 링크만 공유하세요."
+      },
+      "cookie": {
+        "title": "1년 쿠키",
+        "body": "긴 기여 기간. 오늘 클릭하고 365일 이내에 구독해도 인정됩니다."
+      }
+    },
+    "how": {
+      "title": "이용 방법",
+      "subtitle": "가입부터 첫 지급까지 단 세 단계예요.",
+      "step": "{{step}}단계"
+    },
+    "earn": {
+      "title": "받을 수 있는 수익",
+      "subtitle": "제휴 가입자가 구독을 유지하는 동안 매월 모든 결제 금액의 10%를 받습니다. 매월 크레딧으로 계정에 적립됩니다.",
+      "perMonth": "/월",
+      "paidMonthly": "매월 크레딧으로 지급",
+      "recurring": "구독 기간 내내 반복 지급",
+      "plan": {
+        "name": "<b>{{plan}}</b> 제휴",
+        "body": "제휴 가입자의 모든 {{plan}} 결제 금액의 {{rate}}.",
+        "share": "{{price}}/월의 {{rate}}"
+      }
+    },
+    "calc": {
+      "title": "예상 수익 계산하기",
+      "subtitle": "플랜별로 제휴 파트너로서 모든 결제 금액의 10%를 받을 때 얼마를 벌 수 있는지 확인해 보세요.",
+      "referrals": "제휴 가입자",
+      "rate": "내 수익률",
+      "min": "0명",
+      "max": "100명",
+      "monthly": "월 수익",
+      "cumulative": "누적 수익 (12개월)"
+    },
+    "partners": {
+      "title": "진짜 파트너를 위해 만들었어요",
+      "subtitle": "자신 있게 홍보하고 안정적으로 수익을 받는 데 필요한 모든 것을 갖췄어요."
+    }
+  },
+  "apiAccess": {
+    "comingSoon": "출시 예정"
+  },
+  "checkoutReturn": {
+    "metaTitle": "결제 · {{appName}}",
+    "paid": {
+      "title": "결제 완료",
+      "body": "플랜을 활성화하고 있어요. {{appName}} 앱으로 돌아가 바로 사용해 보세요."
+    },
+    "cancelled": {
+      "title": "결제 취소됨",
+      "body": "요금은 청구되지 않았어요. 준비되면 {{appName}} 앱으로 돌아가 플랜을 선택해 주세요."
+    },
+    "returnButton": "{{appName}}(으)로 돌아가기",
+    "fallbackHint": "앱이 열리지 않았다면 위 버튼을 눌러 주세요."
+  },
+  "account": {
+    "copy": {
+      "copiedAria": "주소를 복사했어요",
+      "aria": "지갑 주소 복사"
+    },
+    "profile": {
+      "heading": "계정",
+      "noAddress": "이 세션에 지갑 주소가 없어요",
+      "connectedWallet": "연결된 지갑",
+      "wallet": "지갑",
+      "primary": "기본",
+      "signInForAddress": "지갑으로 로그인하면 연결된 주소를 여기에서 볼 수 있어요.",
+      "fallbackName": "계정"
+    },
+    "delete": {
+      "failed": "계정을 삭제하지 못했어요.",
+      "scheduledTitle": "계정 삭제 예정",
+      "scheduled_one": "삭제가 예약되었어요. (유예 기간 {{count}}일)",
+      "scheduled_other": "삭제가 예약되었어요. (유예 기간 {{count}}일)",
+      "scheduledBody_one": "이 기간 안에 다시 로그인하면 삭제가 취소되고 계정을 그대로 유지할 수 있어요. {{count}}일 동안 로그인하지 않으면 계정이 영구적으로 삭제되며, 이후 같은 지갑으로 새 계정을 만들 수 있어요.",
+      "scheduledBody_other": "이 기간 안에 다시 로그인하면 삭제가 취소되고 계정을 그대로 유지할 수 있어요. {{count}}일 동안 로그인하지 않으면 계정이 영구적으로 삭제되며, 이후 같은 지갑으로 새 계정을 만들 수 있어요.",
+      "returnPrompt": "아래를 눌러 {{appName}}(으)로 돌아가 이 기기에서 로그아웃하세요.",
+      "returnNote": "이 링크를 열기 전에는 앱이 세션을 지울 수 없어요. 유예 기간 토큰이 유효한 동안에는 앱만 전환해서는 충분하지 않아요.",
+      "returnTo": "{{appName}}(으)로 돌아가기",
+      "heading": "계정 삭제",
+      "intro_one": "삭제를 요청하면 {{count}}일의 유예 기간이 시작돼요. 이 기간 안에 다시 로그인하면 삭제가 취소되고 계정이 복구돼요. {{count}}일이 지나면 계정이 영구적으로 삭제되며, 이후 같은 지갑으로 새 계정을 만들 수 있어요.",
+      "intro_other": "삭제를 요청하면 {{count}}일의 유예 기간이 시작돼요. 이 기간 안에 다시 로그인하면 삭제가 취소되고 계정이 복구돼요. {{count}}일이 지나면 계정이 영구적으로 삭제되며, 이후 같은 지갑으로 새 계정을 만들 수 있어요.",
+      "button": "계정 삭제",
+      "confirmPrompt_one": "삭제할까요? {{count}}일 이내에 로그인하면 복구할 수 있어요.",
+      "confirmPrompt_other": "삭제할까요? {{count}}일 이내에 로그인하면 복구할 수 있어요.",
+      "submitting": "제출 중…",
+      "confirm": "삭제 확인"
+    },
+    "title": "계정",
+    "signInPrompt": "로그인하고 {{appName}} 계정과 삭제 설정을 관리하세요.",
+    "signIn": "로그인",
+    "tabs": {
+      "profile": "프로필",
+      "security": "보안",
+      "aria": "계정 섹션"
+    }
+  },
+  "onboarding": {
+    "memory": {
+      "title": "대화 저장 켜기",
+      "later": "나중에 켜기",
+      "keep": "대화 유지",
+      "body": "대화 유지를 켜면 {{appName}}이(가) 대화에서 유용한 정보를 저장해 이후 대화에 활용해요. 퀵 채팅은 이 기기에, 에이전틱 채팅은 계정에 저장해요. 저장된 정보는 대화 중인 모델에 전송되며, 메모리 설정에서 제한할 수 있어요. 어느 쪽이든 채팅 기록은 유지돼요."
+    },
+    "privacy": {
+      "title": "우리는 프라이버시를 믿어요",
+      "body": "여러분의 프라이버시는 소중해요. 개인 정보는 외부 AI 모델 제공업체와 공유되지 않으며, 플랫폼을 이용하는 동안 신원도 안전하게 보호돼요.",
+      "zdrTitle": "프라이버시 모델:",
+      "zdrBody": "프라이버시 모델은 프롬프트나 답변을 보관하지 않는 제공업체에서 실행돼요. 요청은 여전히 저희 게이트웨이를 거치며, 게이트웨이가 무엇을 얼마나 오래 보관하는지는 개인정보 처리방침에서 확인할 수 있어요."
+    }
+  },
+  "referral": {
+    "banner": {
+      "aria": "친구 초대하고 보상 받기",
+      "body": "주면 {{give}} 크레딧, 받으면 {{get}} 크레딧. 친구를 추천하고 크레딧을 받으세요."
+    },
+    "title": "초대하고 보상 받기",
+    "button": {
+      "title": "초대하고 {{amount}} 크레딧 받기",
+      "aria": "초대하고 {{amount}} 크레딧 받기",
+      "dismissAria": "초대 배너 닫기",
+      "dismiss": "닫기"
+    },
+    "cards": {
+      "agents": {
+        "title": "에이전트 구동",
+        "body": "{{appName}}을(를) 내 워크플로에 바로 연동하세요. 크레딧으로 개발자 API를 통해 자율 에이전트, 애플리케이션, 도구를 구동할 수 있어요."
+      },
+      "media": {
+        "title": "미디어 제작",
+        "body": "고해상도 이미지와 영상을 생성하고 편집하세요. 구독 없이 크레딧만으로 최첨단 비주얼 모델을 이용할 수 있어요."
+      },
+      "models": {
+        "title": "모든 모델",
+        "body": "추론, 비전, 음성까지 카탈로그의 모든 모델에 크레딧을 사용하세요. 특정 제공업체에 얽매일 필요 없어요."
+      }
+    },
+    "carousel": {
+      "title": "크레딧을 마음껏 활용하세요",
+      "aria": "혜택",
+      "intro": "추천으로 받은 크레딧으로 {{appName}}의 모든 기능을 사용해 보세요. 제한 없이 만들고, 창작하고, 대화하세요."
+    },
+    "earnings": {
+      "title": "크레딧 내역",
+      "earned": "지금까지 받은 보상"
+    },
+    "share": {
+      "title": "내 링크 공유하기",
+      "unavailable": "지금은 추천 링크를 사용할 수 없어요. 나중에 다시 시도해 주세요.",
+      "loading": "불러오는 중…",
+      "linkAria": "내 추천 링크",
+      "copy": "추천 링크 복사",
+      "share": "추천 링크 공유",
+      "copied": "추천 링크를 복사했어요"
+    },
+    "signup": {
+      "title": "가입하고 보상 받기 시작하세요",
+      "body": "가입하면 나만의 추천 링크를 받을 수 있어요. 친구에게 공유하고, 추천한 구독자 한 명당 {{give}} 크레딧을 받으세요.",
+      "signUp": "가입",
+      "haveAccount": "이미 계정이 있나요?",
+      "signIn": "로그인"
+    },
+    "panel": {
+      "title": "주면 {{give}} 크레딧, <accent>받으면 {{get}} 크레딧.</accent>",
+      "intro": "친구에게 {{appName}}을(를) 추천하세요. 친구가 Pro에 가입하면 {{give}} 크레딧을 받고, 친구는 {{get}} 보너스 크레딧으로 제한 없는 AI를 마음껏 경험할 수 있어요."
+    }
+  },
+  "billing": {
+    "cycle": {
+      "renewsMonthly": "해지할 때까지 매월 갱신돼요",
+      "renewsYearly": "해지할 때까지 12개월마다 갱신돼요",
+      "perMo": "/월",
+      "perYr": "/년",
+      "title": "결제 주기",
+      "perMonthEquivalent": "{{price}}/월"
+    },
+    "period": {
+      "aria": "결제 주기"
+    },
+    "save": "{{percent}}% 절약",
+    "interval": {
+      "monthly": "월간",
+      "yearly": "연간",
+      "perMonth": "/월",
+      "perYear": "/년"
+    },
+    "credits": {
+      "errors": {
+        "signIn": "크레딧을 확인하려면 로그인해 주세요.",
+        "unavailable": "이 계정은 크레딧 내역을 볼 수 없어요.",
+        "empty": "이 계정에는 아직 크레딧 내역이 없어요.",
+        "load": "크레딧 내역을 불러오지 못했어요."
+      },
+      "exact": "{{value}} 크레딧"
+    },
+    "range": "{{from}} ~ {{to}}",
+    "invoices": {
+      "errors": {
+        "signIn": "청구서를 확인하려면 로그인해 주세요.",
+        "load": "청구서를 불러오지 못했어요."
+      }
+    },
+    "usage": {
+      "errors": {
+        "signIn": "사용량을 확인하려면 로그인해 주세요.",
+        "unavailable": "이 계정은 사용량 데이터를 볼 수 없어요.",
+        "load": "사용량을 불러오지 못했어요."
+      }
+    },
+    "modelUsage": {
+      "errors": {
+        "load": "모델별 사용량을 불러오지 못했어요."
+      }
+    },
+    "payment": {
+      "btcSoon": "온체인 BTC 결제는 곧 지원돼요.",
+      "optionSoon": "이 결제 방법은 곧 지원돼요."
+    },
+    "checkout": {
+      "errors": {
+        "signIn": "결제를 계속하려면 로그인해 주세요.",
+        "alreadySubscribed": "이미 이용 중인 구독이 있어요.",
+        "tooMany": "시도 횟수가 너무 많아요. 잠시 후 다시 시도해 주세요.",
+        "start": "결제를 시작하지 못했어요. 다시 시도해 주세요."
+      }
+    },
+    "subscription": {
+      "errors": {
+        "signIn": "구독 정보를 확인하려면 로그인해 주세요.",
+        "notFound": "이 계정에서 구독을 찾을 수 없어요.",
+        "load": "구독 정보를 불러오지 못했어요."
+      }
+    },
+    "topUp": {
+      "errors": {
+        "chooseAmount": "구매할 크레딧 수량을 선택해 주세요.",
+        "noLink": "결제 링크를 받지 못했어요."
+      }
+    }
+  },
+  "plans": {
+    "choose": "나에게 맞는 플랜을 선택하세요",
+    "title": "간단한 요금제. <em>모든 AI를 하나의 청구서로.</em>",
+    "popular": "인기",
+    "homeAria": "{{appName}} 홈",
+    "button": {
+      "current": "현재 플랜",
+      "currentInterval": "현재 플랜 ({{interval}})",
+      "switchTo": "{{interval}} 결제로 전환",
+      "planName": "{{plan}} 플랜",
+      "contactSales": "영업팀 문의",
+      "upgradeTo": "{{plan}}(으)로 업그레이드",
+      "signUp": "가입"
+    },
+    "active": "사용 중",
+    "contactSent": {
+      "title": "요청이 접수되었어요",
+      "body": "감사합니다. 영업팀에서 곧 이메일로 연락드릴게요."
+    },
+    "free": {
+      "subtitle": "필수 AI 기능으로 HeyOpen을 시작하세요."
+    },
+    "features": {
+      "limitedConversations": "일일 대화 수 제한",
+      "limitedToolsAccess": "AI 도구 제한적 이용",
+      "exploreSouls": "AI Souls 둘러보기",
+      "webSearch": "웹 검색",
+      "inclFree": "Free의 모든 기능, 그리고:",
+      "videoWithCredits": "크레딧으로 동영상 생성",
+      "imagesPerDay": "하루 1,000개 이미지",
+      "frontierModels": "크레딧으로 최첨단 이미지·텍스트 모델 사용",
+      "soulsConversations": "AI Souls 대화 이용",
+      "toolsCount": "텍스트·이미지용 150개 이상의 AI 도구 이용",
+      "inclPro": "Pro의 모든 기능, 그리고:",
+      "higherLimits": "더 높은 플랫폼 사용 한도",
+      "priorityTools": "AI 도구 우선 이용",
+      "prioritySouls": "새로운 AI Souls 우선 이용",
+      "rollover2": "크레딧 2개월 이월",
+      "inclProPlus": "Pro+의 모든 기능, 그리고:",
+      "highestLimits": "가장 높은 플랫폼 사용 한도",
+      "highestConcurrent": "가장 높은 동시 생성 한도",
+      "earlyModels": "실험적 AI 모델 미리 이용",
+      "rollover3": "크레딧 3개월 이월"
+    },
+    "pro": {
+      "subtitle": "더 많은 이용, 더 많은 도구, 더 큰 유연성."
+    },
+    "proPlus": {
+      "subtitle": "더 높은 한도, 더 강력한 성능, 우선 이용."
+    },
+    "enterprise": {
+      "subtitle": "가장 높은 한도와 미리 이용 혜택을 갖춘 최상위 플랜."
+    },
+    "usage": {
+      "limited": "일일 사용량 제한",
+      "credits": "월 {{credits}} 크레딧"
+    },
+    "firstMonth": {
+      "off": "첫 달 {{percent}}% 할인",
+      "short": "첫 달 {{percent}}% 할인",
+      "then": "이후 {{price}}/월",
+      "suffix": "첫 달",
+      "thenMonth": "이후 {{price}}/월"
+    }
+  },
+  "support": {
+    "errors": {
+      "emailRequired": "이메일 주소를 입력해 주세요.",
+      "emailInvalid": "올바른 이메일 주소를 입력해 주세요.",
+      "descriptionRequired": "도움이 필요한 내용을 알려 주세요.",
+      "descriptionShort_one": "조금만 더 자세히 적어 주세요. (최소 {{count}}자)",
+      "descriptionShort_other": "조금만 더 자세히 적어 주세요. (최소 {{count}}자)",
+      "sessionExpired": "세션이 만료되었어요. 다시 로그인한 후 시도해 주세요.",
+      "tooMany": "요청이 너무 많아요. 잠시 후 다시 시도해 주세요.",
+      "unreachable": "서버에 연결할 수 없어요. 네트워크 연결을 확인하고 다시 시도해 주세요.",
+      "sendFailed": "요청을 보내지 못했어요. 다시 시도해 주세요."
+    },
+    "title": "고객 지원 문의",
+    "intro": "어떤 문제가 있었는지 알려 주시면 이메일로 답변드릴게요.",
+    "close": "지원 닫기",
+    "received": "요청이 접수되었어요",
+    "sendAnother": "다른 요청 보내기",
+    "email": {
+      "label": "이메일",
+      "hint": "이 주소로 답변드릴게요."
+    },
+    "description": {
+      "label": "설명",
+      "placeholder": "문의 내용을 자세히 적어 주세요…"
+    },
+    "sending": "보내는 중…",
+    "submit": "제출",
+    "success": "문의가 접수되었어요. 팀에서 곧 연락드릴게요.",
+    "ask": {
+      "panelAria": "고객 지원 도우미",
+      "title": "고객 지원",
+      "intro": "계정, 크레딧 또는 HeyOpen 사용법에 대해 물어보세요.",
+      "tab": "질문",
+      "contact": "문의",
+      "errors": {
+        "generic": "문제가 발생했습니다. 다시 시도해 주세요.",
+        "summaryShort": "무슨 일이 있었는지 몇 마디 적어 주세요.",
+        "emailNeeded": "팀이 답장할 이메일 주소를 입력하세요.",
+        "sendFailed": "보내지 못했습니다. 다시 시도하세요."
+      },
+      "reference": "참조 번호 {{reference}}.",
+      "sent": "보냈습니다. 팀이 이메일로 답장드립니다.",
+      "introSignedIn": "크레딧, 요금, 플랜 또는 HeyOpen 사용법에 대해 물어보세요. 회원님의 계정을 확인할 수는 있지만 변경할 수는 없습니다.",
+      "introSignedOut": "HeyOpen 사용법을 물어보세요. 내 크레딧이나 요금에 대해 물어보려면 먼저 로그인하세요.",
+      "pending": "확인하는 중…",
+      "history": {
+        "hide": "결제 내역 숨기기",
+        "show": "결제 내역 보기",
+        "loadFailed": "불러오지 못했습니다.",
+        "loading": "최근 30일 내역을 불러오는 중…",
+        "account": "<b>{{plan}}</b> 플랜, {{status}}. 남은 크레딧 {{left}}.",
+        "accountWithTopUp": "<b>{{plan}}</b> 플랜, {{status}}. 남은 크레딧 {{left}}(충전분 {{topUp}}).",
+        "empty": "최근 30일 동안 내역이 없습니다."
+      },
+      "input": {
+        "placeholder": "질문을 입력하세요…",
+        "aria": "질문",
+        "send": "질문 보내기"
+      },
+      "disclaimer": "답변이 틀릴 수 있습니다. 최종 판단은 팀이 내립니다.",
+      "new": "새 대화",
+      "escalation": {
+        "title": "이 내용을 팀에 보낼까요?",
+        "body": "팀이 계정을 확인한 뒤 이메일로 답장드립니다. 먼저 요약을 수정할 수 있습니다.",
+        "summaryAria": "팀에 보낼 요약",
+        "emailAria": "답장 받을 이메일",
+        "send": "팀에 보내기",
+        "notNow": "나중에"
+      }
+    }
+  },
+  "usage": {
+    "range": {
+      "billing": "이번 결제 기간",
+      "week": "최근 7일",
+      "month": "최근 30일",
+      "today": "오늘"
+    },
+    "otherModels": "기타 모델"
+  },
+  "payment": {
+    "metaTitle": "결제 확인 · {{appName}}",
+    "success": {
+      "eyebrow": "결제가 완료되었습니다",
+      "title": "이제 <em>{{plan}}</em> 플랜입니다",
+      "lead": "업그레이드해 주셔서 감사합니다. 플랜이 활성화되었으며 크레딧을 바로 사용할 수 있습니다."
+    },
+    "actions": {
+      "explore": "지금 시작하기",
+      "manage": "플랜 관리",
+      "again": "다시 확인",
+      "backToPlans": "플랜으로 돌아가기",
+      "seePlans": "플랜 보기",
+      "login": "로그인",
+      "tryAgain": "다시 시도",
+      "home": "홈으로 돌아가기"
+    },
+    "details": {
+      "title": "결제 정보",
+      "plan": "플랜",
+      "planPeriod": "{{plan}} · {{period}}",
+      "amount": "결제 금액",
+      "status": "상태",
+      "active": "활성",
+      "paidOn": "결제일",
+      "endsOn": "종료일",
+      "renewsOn": "다음 결제일",
+      "reference": "참조 번호",
+      "receipt": "영수증 보기",
+      "method": "결제 수단"
+    },
+    "included": {
+      "title": "{{plan}}에 포함된 혜택"
+    },
+    "checking": {
+      "title": "결제를 확인하는 중…",
+      "body": "보통 몇 초면 완료됩니다. 이 페이지를 열어 두세요."
+    },
+    "pending": {
+      "title": "결제가 아직 처리 중입니다",
+      "body": "아직 결제 대행사로부터 확인을 받지 못했습니다. 특히 암호화폐나 UPI 결제는 몇 분 정도 걸릴 수 있습니다. 다시 결제하지 마세요. 결제가 확인되면 플랜이 자동으로 활성화됩니다."
+    },
+    "error": {
+      "title": "결제를 확인하지 못했습니다",
+      "body": "결제를 확인하는 중 문제가 발생했습니다. 결제를 완료하셨다면 다시 결제하지 마세요. 잠시 후 다시 확인해 주세요."
+    },
+    "cancelled": {
+      "metaTitle": "결제 취소됨 · {{appName}}",
+      "eyebrow": "결제 취소됨",
+      "title": "결제가 취소되었습니다",
+      "lead": "결제를 마치기 전에 결제 화면을 나가셨기 때문에 결제가 완료되지 않았습니다. 플랜은 변경되지 않았습니다.",
+      "summary": "결제 요약",
+      "status": "취소됨",
+      "included": "{{plan}} 플랜 혜택"
+    },
+    "none": {
+      "title": "최근 결제 내역이 없습니다",
+      "body": "이 계정에서 최근 30분 동안의 결제를 찾지 못했습니다. 현재 플랜은 플랜 페이지에서 확인할 수 있습니다."
+    },
+    "signin": {
+      "title": "로그인하고 결제 내역 확인하기",
+      "body": "결제 정보는 계정에 연결되어 있습니다. 로그인하여 확인하세요."
+    },
+    "help": "결제 관련 문의가 있으신가요? <a>도움말 센터</a>를 방문하세요."
+  },
+  "cancelSurvey": {
+    "metaTitle": "구독 취소 설문 · {{appName}}",
+    "heading": "해지를 완료하기 전 마지막 단계예요",
+    "intro": "떠나시는 이유를 알려 주세요. 답변을 보내면 구독이 해지돼요.",
+    "loading": "불러오는 중…",
+    "step": "{{total}}단계 중 {{index}}단계",
+    "back": "이전",
+    "next": "계속",
+    "finish": "구독 해지",
+    "sending": "해지하는 중…",
+    "chooseAll": "해당하는 항목을 모두 선택하세요.",
+    "chooseUpTo": "최대 {{max}}개까지 선택할 수 있어요.",
+    "otherPlaceholder": "자세히 알려 주세요",
+    "tooLong": "{{max}}자 이내로 입력해 주세요.",
+    "thanks": {
+      "title": "구독이 해지되었어요",
+      "body": "결제 기간이 끝날 때까지 이용할 수 있어요.",
+      "bodyDate": "{{date}}까지는 계속 이용할 수 있어요.",
+      "action": "{{appName}}으로 돌아가기",
+      "titlePlan": "{{plan}} 구독이 해지되었어요",
+      "note": "이유를 알려 주셔서 감사해요."
+    },
+    "cancelError": "구독을 해지하지 못했어요. 다시 시도해 주세요.",
+    "loadError": "질문을 불러오지 못했어요.",
+    "retry": "다시 시도",
+    "counter_one": "{{count}} / {{max}}",
+    "counter_other": "{{count}} / {{max}}"
+  }
+}

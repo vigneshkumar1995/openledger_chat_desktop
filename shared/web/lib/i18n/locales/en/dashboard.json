@@ -1,0 +1,511 @@
+{
+  "credits": {
+    "label": {
+      "extra": "{{credits}} extra credits",
+      "usd": "{{amount}} credits"
+    },
+    "empty": {
+      "title": "Buy extra credits",
+      "body": "Open Buy more in the {{appName}} app to choose a pack, then confirm — you will land here to finish payment."
+    },
+    "backToChat": "Back to chat",
+    "homeAria": "{{appName}} home",
+    "finish": "Finish your credit purchase",
+    "signIn": "Sign in to continue",
+    "continueToPayment": "Continue to payment"
+  },
+  "deploy": {
+    "title": "Deploy",
+    "description": "Deploy your agents to production environments."
+  },
+  "comingSoon": "Coming Soon",
+  "modelFactory": {
+    "title": "Model Factory",
+    "description": "Customize and train your own AI models."
+  },
+  "propose": {
+    "title": "Propose Model",
+    "description": "Submit a new model for listing on the OpenLedger network."
+  },
+  "activity": {
+    "aria": "Recent burn activity",
+    "title": "Behind every burn.",
+    "live": "Live",
+    "filterLabel": "Filter burn source",
+    "allSources": "All sources",
+    "export": "Export ↓",
+    "columns": {
+      "activity": "ACTIVITY",
+      "source": "SOURCE",
+      "amount": "AMOUNT BURNED",
+      "status": "STATUS",
+      "when": "WHEN",
+      "details": "Details"
+    },
+    "row": {
+      "kind": "$OPEN burn",
+      "usage": "${{amount}} of usage",
+      "detailsAria": "View burn transaction {{id}}"
+    },
+    "footer": "On-chain burns · {{shown}} of {{total}} · updating live",
+    "showLess": "Show less ↑",
+    "viewAll": "View all activity ↓"
+  },
+  "event": {
+    "settling": "Settling…",
+    "confirmed": "Confirmed",
+    "burning": "Burning…",
+    "title": "Behind this burn.",
+    "intro": "A $OPEN burn recorded on chain. Follow the hash to the block explorer to see it for yourself.",
+    "amountBurned": "Amount burned",
+    "value": "Value",
+    "plan": "Plan",
+    "source": "Source",
+    "status": "Status",
+    "transaction": "Transaction",
+    "viewOnExplorer": "View on explorer ↗",
+    "closeDetails": "Close details"
+  },
+  "analytics": {
+    "chart": {
+      "names": {
+        "bought": "bought",
+        "spending": "spending",
+        "wallets": "wallets",
+        "rewards": "rewards"
+      },
+      "cumulativeUnit": "Cumulative {{unit}}",
+      "dailyUnit": "Daily {{unit}}",
+      "observations": "{{n}} daily observations",
+      "groupAriaCumulative": "{{name}}: cumulative {{unit}}, {{from}} to {{to}}",
+      "groupAriaDaily": "{{name}}: daily {{unit}}, {{from}} to {{to}}",
+      "pointAriaCumulative": "{{date}}: {{amount}} {{unit}} cumulative",
+      "pointAria": "{{date}}: {{amount}} {{unit}}",
+      "axisCaption": "Date · UTC",
+      "readout": {
+        "cumulativePinned": "Cumulative · daily amount: {{amount}}",
+        "cumulative": "Period to date · Hover or tap to inspect",
+        "dailyPinned": "Daily total · UTC",
+        "daily": "Daily total · Hover or tap to inspect"
+      }
+    },
+    "unit": {
+      "wallets": "wallets"
+    },
+    "sampleData": "SAMPLE DATA",
+    "periodAria": "{{name}} chart period",
+    "daysShort": "{{n}}D",
+    "modeAria": "{{name}} chart type",
+    "mode": {
+      "daily": "Daily",
+      "cumulative": "Cumulative"
+    },
+    "howCalculated": "How this is calculated",
+    "columns": {
+      "bought": "Bought OPEN",
+      "usd": "Buyback USD",
+      "staked": "Staked OPEN",
+      "wallets": "Active wallets",
+      "rewards": "Rewards OPEN",
+      "date": "Date"
+    },
+    "table": {
+      "view": "View exact daily data",
+      "days": "{{n}} days · UTC",
+      "captionStaking": "Staking sample data. {{period}}.",
+      "captionBuyback": "Buyback sample data. {{period}}."
+    },
+    "footnote": "Illustrative dataset · All chart points, totals and breakdowns are calculated from the same dated records. Not connected to on-chain data.",
+    "snapshot": "Snapshot · Nov 2, 2026",
+    "periodLabel": "{{from}} – {{to}}, 2026 · UTC"
+  },
+  "chart": {
+    "burnAria": "OPEN burn volume, {{period}}",
+    "pointAria": "{{label}}: {{amount}} OPEN burned",
+    "pointFallback": "Point {{n}}",
+    "pointTitle": "{{amount}} OPEN · {{label}}",
+    "pointFallbackLower": "point {{n}}"
+  },
+  "burn": {
+    "periods": {
+      "1W": "1W",
+      "1M": "1M",
+      "3M": "3M",
+      "1Y": "1Y"
+    },
+    "sectionLabel": "<b>02</b> THE OTHER SIDE OF THE EQUATION",
+    "title": "A little less supply.<br/><em>A lot more transparency.</em>",
+    "subtitle": "Follow the $OPEN buy-and-burn, right alongside your tokens.",
+    "trackerLive": "Burn tracker · live",
+    "totalBurned": "Total $OPEN burned",
+    "allTime": "OPEN · ALL TIME",
+    "supplyLabel": "Of 1B fixed supply · 0% inflation",
+    "last24": "Last 24 hours",
+    "followActivity": "Follow the activity",
+    "volume": "Burn volume",
+    "periodAria": "Burn chart period",
+    "noQuarterTitle": "No quarterly range from the burn service yet.",
+    "openBurned": "OPEN burned",
+    "daysOfActivity": "{{days}} days of activity",
+    "noQuarter": "The burn service does not serve a quarterly range yet. Pick 1W, 1M or 1Y.",
+    "waiting": "Waiting for burn history…",
+    "transactions": "<n>{{amount}}</n> <b>burn transactions</b>",
+    "readout": "{{label}}: {{amount}} OPEN",
+    "avgPerDay": "Avg. <b><avg/></b> / day",
+    "explanation": "<strong>Use AI. Fuel the ecosystem.</strong> Protocol fees buy $OPEN on the open market. Providers are rewarded first, and the surplus is burned for good.",
+    "howItWorks": "How it works ↗"
+  },
+  "buyback": {
+    "eyebrow": "BUYBACK ACTIVITY",
+    "title": "Every buyback. <em>By the numbers.</em>",
+    "bought": {
+      "title": "Total $OPEN Bought Back",
+      "subtitle": "Purchased during the selected {{n}} days",
+      "allTime": "All-time bought back",
+      "peak": "Peak daily purchase",
+      "explainDaily": "Each bar measures token volume in this sample dataset.",
+      "explainCumulative": "Cumulative purchases reset at the beginning of the selected period.",
+      "explainAllTime": "All-time total includes purchases before this window."
+    },
+    "usd": {
+      "title": "Buyback Value",
+      "subtitle": "Spent on purchases during the selected {{n}} days",
+      "average": "Average spend / day",
+      "latest": "Latest daily spend",
+      "explainCumulative": "Running sum of daily USD spending, starting at the selected period’s first day.",
+      "explainDaily": "Each point represents the USD spent on that date.",
+      "explainAggregate": "Aggregate spending; no token price is shown."
+    }
+  },
+  "supply": {
+    "title": "Remaining Token Supply",
+    "subtitle": "Supply reconciliation · snapshot as of Nov 2, 2026",
+    "allTime": "ALL TIME",
+    "remains": "{{pct}}% of initial supply remains",
+    "trackAria": "{{remaining}}% remaining, {{burned}}% burned",
+    "legend": {
+      "remaining": "Remaining · 987.51M",
+      "burned": "Burned · 12.49M"
+    },
+    "explain": "The segments use the same 1B-token scale. Remaining supply includes tokens held in staking and treasury.",
+    "ledger": {
+      "initial": "Initial fixed supply",
+      "burned": "− Permanently burned",
+      "remaining": "= Remaining supply"
+    },
+    "reconcile": {
+      "label": "Buyback reconciliation",
+      "value": "13.32M bought = 12.49M burned + 0.83M awaiting burn"
+    }
+  },
+  "claim": {
+    "empty": {
+      "title": "Nothing to claim yet.",
+      "cooling": "A position is still cooling. Claim opens as soon as its cooling period ends.",
+      "withdrawFirst": "Withdraw a position first — it becomes claimable once its cooling period ends."
+    },
+    "title": "Your $OPEN is ready.",
+    "intro": "Claim this position back to your wallet, with the interest it earned.",
+    "principal": "Principal",
+    "worthAtWithdrawal": "Worth at withdrawal",
+    "position": "Position",
+    "confirm": "Claim to wallet"
+  },
+  "gotIt": "Got it",
+  "stake": {
+    "confirming": "Confirming…",
+    "errors": {
+      "enterAmount": "Enter an amount.",
+      "minimum": "The minimum stake is {{amount}} OPEN.",
+      "overBalance": "That is more than your available balance.",
+      "overMax": "That is over the most one wallet can stake."
+    },
+    "title": "Stake $OPEN",
+    "intro": "Stake $OPEN to earn the {{rate}} base annual rate and unlock HeyOpen Pro at {{amount}} staked.",
+    "amount": {
+      "label": "Amount",
+      "available": "Available <b>{{amount}}</b> OPEN",
+      "maxParen": "(Max)",
+      "sliderAria": "Stake amount slider",
+      "max": "Max"
+    },
+    "facts": {
+      "stakedAfter": "Staked after",
+      "unlocked": "Unlocked",
+      "toGo": "{{amount}} OPEN to go"
+    },
+    "callout": "Staking puts your $OPEN to work. Keep {{amount}} $OPEN staked to unlock HeyOpen Pro — the threshold is repriced monthly.",
+    "confirm": "Confirm stake",
+    "busyNote": "Approve in your wallet, then wait for the transaction to settle. Two signatures are needed the first time: one to approve the exact amount, one to stake it."
+  },
+  "estimate": {
+    "title": "What could you earn?",
+    "intro": "Explore your estimated $OPEN rewards at {{rate}}% annual yield.",
+    "amountLabel": "Amount to stake",
+    "result": "Estimated rewards over one year",
+    "note": "Simple annual estimate at the current rate. Excludes compounding, fees, and changes in the staked balance."
+  },
+  "help": {
+    "burn": {
+      "title": "How the burn works.",
+      "usage": {
+        "title": "Platform usage",
+        "body": "AI usage generates platform fees."
+      },
+      "buy": {
+        "title": "Buy $OPEN",
+        "body": "Usage fees buy $OPEN on the open market."
+      },
+      "burn": {
+        "title": "Burn $OPEN",
+        "body": "Purchased tokens are burned and permanently removed from supply. Track that activity on this dashboard."
+      }
+    },
+    "staking": {
+      "title": "Stake. Earn. Unlock.",
+      "stake": {
+        "title": "Stake your $OPEN",
+        "body": "Stake $OPEN to earn the {{rate}}% base annual rate, paid in $OPEN."
+      },
+      "pro": {
+        "title": "Unlock HeyOpen Pro",
+        "body": "Keep {{amount}} $OPEN staked and HeyOpen Pro is included at no cost. The threshold tracks a fixed dollar value, so it is repriced each month."
+      },
+      "withdraw": {
+        "title": "Withdraw and claim",
+        "body": "Withdrawing a position starts a {{days}}-day cooling period. When it ends, claim the position and its interest back to your wallet."
+      }
+    }
+  },
+  "overview": {
+    "eyebrow": "STAKING ANALYTICS",
+    "title": "Your tokens. <em>Accounted for.</em>",
+    "staked": {
+      "title": "Total $OPEN Staked",
+      "subtitle": "Staked balance at the latest snapshot",
+      "chartAria": "{{pct}}% of initial 1 billion OPEN supply is staked",
+      "ofInitial": "OF INITIAL SUPPLY",
+      "staked": "Staked",
+      "outside": "Outside staking",
+      "initialSupply": "Initial supply",
+      "baseYield": "Base annual yield",
+      "explain": "Staked ÷ initial supply. “Outside staking” includes all other supply categories, including burned tokens."
+    },
+    "wallets": {
+      "title": "Active Staking Wallets",
+      "unit": "WALLETS",
+      "subtitle": "{{date}} · addresses holding an active stake",
+      "periodStart": "Period start",
+      "netChange": "Net change",
+      "explain": "Daily snapshots of active staking addresses; counts are not summed across days."
+    },
+    "rewards": {
+      "title": "Rewards Distributed",
+      "subtitle": "$OPEN paid to stakers during the selected period",
+      "dailyAverage": "Daily average",
+      "highest": "Highest payout",
+      "peakDay": "Peak day",
+      "explainDaily": "Bars show tokens paid each day. Their sum equals the period total above.",
+      "explainCumulative": "Each point sums payouts from the start of the selected period. The last point equals the period total.",
+      "explainTokens": "Rewards are token amounts, not token prices."
+    }
+  },
+  "flow": {
+    "eyebrow": "THE OPEN ECOSYSTEM",
+    "title": "Your stake. <em>Real utility.</em>",
+    "intro": "Stake $OPEN to earn yield and unlock Pro. Platform usage fees buy $OPEN on the market and burn it.",
+    "baseRate": "base annual rate",
+    "proFree": "HeyOpen Pro is free at {{amount}} $OPEN staked.",
+    "burnChip": "BURN",
+    "burnTitle": "Usage buys and burns $OPEN",
+    "supplyBurned": "of the {{n}}B supply burned",
+    "burnBody": "Usage fees buy $OPEN on the market and permanently remove it from supply.",
+    "trackBurn": "Track the burn"
+  },
+  "card": {
+    "stakeOpen": "Stake $OPEN",
+    "aria": "OPEN staking",
+    "pill": "THE EARNING TOKEN",
+    "availableBalance": "Available balance",
+    "annualYieldCaps": "ANNUAL YIELD",
+    "staked": "Staked",
+    "interestEarned": "Interest earned",
+    "stake": "Stake",
+    "withdraw": {
+      "disabled": "You have no staked $OPEN to withdraw.",
+      "label": "Withdraw"
+    },
+    "claim": {
+      "cooling": "Still cooling. Claim opens when the cooling period ends.",
+      "nothing": "Nothing is waiting to be claimed.",
+      "label": "Claim"
+    },
+    "annualYield": "Annual yield",
+    "paidInOpen": "Paid in $OPEN",
+    "noWallet": {
+      "body": "Connect a wallet to see your position.<br/>Your balance and stake live on chain,<br/>not in your account.",
+      "checking": "Checking for a connected wallet…"
+    },
+    "connectWallet": "Connect wallet",
+    "estimateRewards": "Estimate rewards ↗",
+    "signedOut": {
+      "body": "Give your $OPEN a purpose.<br/>Stake to earn rewards.<br/>HeyOpen Pro is free at {{amount}} staked."
+    },
+    "note": {
+      "ready": "{{amount}} OPEN has finished cooling and is ready to claim.",
+      "unlocksIn": "{{amount}} OPEN unlocks in {{time}}.",
+      "cooldown": "Withdrawing has a {{days}}-day cooling period."
+    },
+    "foot": {
+      "proGrace": "HeyOpen Pro in grace period",
+      "proUnlocked": "HeyOpen Pro unlocked",
+      "shortfall": "Stake {{amount}} more for HeyOpen Pro",
+      "keepWorking": "Your tokens keep working."
+    },
+    "howStakingWorks": "How staking works ↗",
+    "until": {
+      "moment": "a moment",
+      "daysHours": "{{days}}d {{hours}}h",
+      "hoursMinutes": "{{hours}}h {{minutes}}m",
+      "minutes": "{{minutes}}m"
+    },
+    "pro": {
+      "unlocked": "Unlocked",
+      "grace": "In grace period",
+      "locked": "Not yet unlocked"
+    }
+  },
+  "hero": {
+    "eyebrow": "A LITTLE MORE OPEN.",
+    "title": "Put your tokens<br/>to <em>work.</em>",
+    "body": "Earn with $OPEN. Follow the burn.<br/>Your stake in an open ecosystem.",
+    "note": "Your $OPEN.<br/>One open ecosystem.",
+    "exploreBurn": "Explore the burn"
+  },
+  "modal": {
+    "closeAria": "Close dialog"
+  },
+  "comingCard": {
+    "aria": "Upcoming feature",
+    "tag": "COMING SOON",
+    "title": "Something new<br/>is on the horizon.",
+    "body": "A little mystery. More to come."
+  },
+  "projection": {
+    "heading": "ESTIMATED RETURNS",
+    "periodAria": "Projection period",
+    "horizonShort": "{{n}}Y",
+    "rewardsOver_one": "rewards over {{count}} year",
+    "rewardsOver_other": "rewards over {{count}} years",
+    "new": "new",
+    "vsCurrent": "vs. current stake",
+    "currentStake": "Current stake: {{amount}}",
+    "chartAria_one": "Projected rewards over {{count}} year",
+    "chartAria_other": "Projected rewards over {{count}} years",
+    "axis": {
+      "today": "Today",
+      "months": "{{n}} mo",
+      "years": "{{n}} yr"
+    },
+    "legend": {
+      "after": "After this change",
+      "yours": "Your stake",
+      "current": "Current stake"
+    },
+    "stats": {
+      "perDay": "Per day",
+      "perMonth": "Per month",
+      "rate": "Rate",
+      "rateValue": "{{rate}}% base"
+    },
+    "nudge": {
+      "empty": "Enter an amount to see how your projected rewards change.",
+      "added": {
+        "other": "Estimated added rewards: <b>{{amount}} OPEN</b> over {{years}} years.",
+        "one": "Estimated added rewards: <b>{{amount}} OPEN</b> over {{years}} year."
+      },
+      "reduced": {
+        "other": "Estimated reward reduction: <b>{{amount}} OPEN</b> over {{years}} years.",
+        "one": "Estimated reward reduction: <b>{{amount}} OPEN</b> over {{years}} year."
+      }
+    },
+    "note": "Estimate at the {{rate}}% base rate with rewards restaked monthly. Not guaranteed."
+  },
+  "withdraw": {
+    "title": "Withdraw $OPEN",
+    "intro": "Withdrawing starts a {{days}}-day cooling period. Your $OPEN earns no interest during it, and becomes claimable when it ends.",
+    "whichPosition": "Which position?",
+    "position": "Position",
+    "optionDetail": "Worth {{amount}} OPEN · started {{date}}",
+    "facts": {
+      "withdrawing": "Withdrawing",
+      "claimableIn": "Claimable in",
+      "days": "{{days}} days"
+    },
+    "callout": {
+      "pro": "This is a whole position, not an amount. Dropping below {{amount}} staked also switches HeyOpen Pro off.",
+      "whole": "This withdraws the whole position. There is no partial withdrawal."
+    },
+    "confirm": "Start cooling period"
+  },
+  "toast": {
+    "walletUnavailable": "Wallet connection is unavailable in this build.",
+    "staked": "{{amount}} OPEN staked.",
+    "coolingStarted": "Cooling period started. Claim in {{days}} days.",
+    "claimed": "{{amount}} OPEN claimed to your wallet.",
+    "exported": "Burn activity exported."
+  },
+  "position": {
+    "sectionLabel": "<b>01</b> YOUR TOKENS, AT WORK",
+    "status": {
+      "connectWallet": "Connect a wallet to see your position",
+      "connect": "Connect to see your position"
+    },
+    "sectionAria": "Your OPEN position and upcoming feature"
+  },
+  "bottomNote": {
+    "title": "Built around utility. Backed by transparency.",
+    "body": "Stake and follow the burn — all from your wallet.",
+    "cta": "Go create something"
+  },
+  "footer": {
+    "tagline": "Intelligence, on your terms.",
+    "dataNote": "Balances and burns are live. Buyback analytics is sample data."
+  },
+  "breadcrumb": {
+    "studio": "AI Studio",
+    "page": "Token Dashboard"
+  },
+  "networkPill": "{{appName}} ecosystem",
+  "ago": {
+    "seconds": "{{n}}s ago",
+    "minutes": "{{n}}m ago",
+    "hours": "{{n}}h ago"
+  },
+  "feed": {
+    "labels": {
+      "credits": "Credits",
+      "stake": "Stake",
+      "manual": "Manual",
+      "plan": "Plan",
+      "burn": "Burn"
+    }
+  },
+  "txErrors": {
+    "stakeAmountTooSmall": "The minimum stake is 1 $OPEN.",
+    "stakeAmountExceeded": "That is over the most one wallet can stake.",
+    "cooldownNotPassed": "Not claimable yet — the cooling period is still running.",
+    "mismatchedRecipient": "This stake belongs to another wallet.",
+    "alreadyWithdrawn": "Already withdrawn. Reloading your position.",
+    "zeroAmount": "Enter an amount.",
+    "inactive": "Staking is not available right now.",
+    "generic": "Something went wrong. Please try again.",
+    "declined": "You declined the transaction in your wallet.",
+    "insufficientGas": "Not enough tBNB in this wallet to pay for gas.",
+    "stillConfirming": "Still confirming on chain. Check your wallet or the explorer in a moment.",
+    "failed": "The transaction could not be completed. Please try again."
+  },
+  "wallet": {
+    "yourAccount": "Your account"
+  }
+}

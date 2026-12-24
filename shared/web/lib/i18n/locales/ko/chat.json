@@ -1,0 +1,1147 @@
+{
+  "agentic": {
+    "errors": {
+      "start": "에이전트를 시작하지 못했어요. 다시 시도해 주세요.",
+      "saveFailed": "이 답변을 기기에 저장하지 못했어요. 새로고침하면 사라져요.",
+      "generic": "문제가 발생했어요."
+    },
+    "composer": {
+      "placeholder": {
+        "signedOut": "로그인하고 에이전트 채팅에 질문하세요",
+        "notAllowed": "에이전트 채팅은 Pro 플랜이 필요해요",
+        "followUpExpanded": "추가 질문을 입력하세요…  (Enter는 줄바꿈, Ctrl+Enter 또는 Mac에서 ⌘+Enter는 전송이에요.)",
+        "followUp": "추가 질문을 입력하세요…",
+        "firstExpanded": "깊이 있는 조사가 필요한 질문을 입력하세요…  (Enter는 줄바꿈, Ctrl+Enter 또는 Mac에서 ⌘+Enter는 전송이에요.)",
+        "first": "깊이 있는 조사가 필요한 질문을 입력하세요…"
+      },
+      "aria": "에이전트 채팅에 질문하기"
+    },
+    "chip": "에이전트 채팅",
+    "backToChat": "일반 채팅으로 돌아가기",
+    "dictate": {
+      "stop": "녹음 중지"
+    },
+    "stop": "중지",
+    "send": "전송",
+    "gate": {
+      "signIn": {
+        "title": "로그인하고 에이전트 채팅을 사용하세요",
+        "body": "에이전트 채팅은 Pro 이상 요금제를 쓰는 로그인한 {{appName}} 회원을 위한 기능이에요.",
+        "action": "로그인"
+      },
+      "checkingPlan": "요금제를 확인하고 있어요…",
+      "pro": {
+        "title": "에이전트 채팅은 Pro 기능이에요",
+        "body": "에이전트 채팅은 Pro 이상 요금제 회원이 이용할 수 있어요.",
+        "action": "요금제 보기"
+      }
+    },
+    "hero": {
+      "title": "질문해 보세요. 에이전트들이 함께 일하는 모습을 지켜보세요.",
+      "body": "라우터가 질문에 필요한 전문 에이전트를 골라요. 에이전트들이 동시에 조사하고, 그 결과를 하나의 답변으로 합쳐요."
+    },
+    "graph": {
+      "status": {
+        "running": "실행 중",
+        "done": "완료",
+        "failed": "실패"
+      },
+      "skipped_one": "에이전트 {{count}}개 불필요",
+      "skipped_other": "에이전트 {{count}}개 불필요",
+      "routedTo_one": "에이전트 {{count}}개로 연결됨",
+      "routedTo_other": "에이전트 {{count}}개로 연결됨",
+      "aria": "이 답변이 만들어진 과정",
+      "hide": "숨기기"
+    },
+    "nodes": {
+      "router": "질문 라우팅 중",
+      "general": "일반 추론",
+      "webResearch": "웹 리서치",
+      "cryptoResearch": "암호화폐 시장 데이터",
+      "news": "최신 뉴스",
+      "marketSentiment": "시장 심리",
+      "synthesizer": "답변 작성 중"
+    }
+  },
+  "composer": {
+    "dictate": {
+      "start": "음성 입력",
+      "stop": "녹음 중지"
+    },
+    "collapse": "메시지 입력창 접기",
+    "expand": "메시지 입력창 펼치기",
+    "disclaimer": "{{appName}}도 실수할 수 있어요. 중요한 정보는 꼭 확인해 주세요.",
+    "reuse": {
+      "videoGone": "이 동영상은 더 이상 다시 사용할 수 없어요. 계속하려면 동영상을 업로드해 주세요.",
+      "imageGone": "이 이미지는 더 이상 다시 사용할 수 없어요. 계속하려면 이미지를 업로드해 주세요."
+    },
+    "credits_one": "무료 크레딧 {{allowance}} 중 {{count}} 남았어요",
+    "credits_other": "무료 크레딧 {{allowance}} 중 {{count}} 남았어요",
+    "placeholder": {
+      "contextLimited": "새 대화를 시작해서 이어가세요",
+      "guestLimited": "오늘 채팅을 모두 사용했어요",
+      "guestCredits": "무료 크레딧을 모두 사용했습니다",
+      "guestInsufficient": "이 요청에 필요한 무료 크레딧이 부족합니다",
+      "expanded": "더 긴 프롬프트를 입력하세요…  (Enter는 줄바꿈, Ctrl+Enter 또는 Mac에서 ⌘+Enter는 전송이에요.)",
+      "default": "메시지를 입력하세요…"
+    },
+    "attach": {
+      "video": {
+        "aria": "원본 동영상 첨부",
+        "title": "편집할 동영상을 첨부한 뒤 프롬프트를 보내세요"
+      },
+      "image": {
+        "aria": "참고 이미지 첨부",
+        "title": "애니메이션으로 만들 참고 이미지를 첨부하세요 (필수)"
+      },
+      "file": {
+        "aria": "파일 첨부",
+        "title": "파일 또는 이미지 첨부"
+      },
+      "failed": "파일을 첨부하지 못했어요."
+    },
+    "agentChip": {
+      "title": "{{name}}와(과) 채팅 중"
+    },
+    "attachment": {
+      "video": "첨부된 동영상",
+      "image": "첨부된 이미지",
+      "remove": "첨부 파일 삭제"
+    },
+    "stopGenerating": "생성 중지",
+    "voiceChat": {
+      "end": "음성 채팅 종료",
+      "start": "음성 채팅 시작",
+      "title": "음성 채팅"
+    },
+    "send": "메시지 보내기",
+    "sendBlocked": {
+      "contextLimit": "채팅 메모리 한도에 도달했어요.",
+      "guestLimit": "오늘 채팅을 모두 사용했어요.",
+      "noModel": "메시지를 보낼 모델이 없어요. 위의 “다시 시도”를 눌러 모델 목록을 새로 불러오세요.",
+      "audioMissing": "먼저 변환할 오디오를 첨부하거나 녹음하세요.",
+      "privacy": "{{model}} 모델은 {{filter}} 개인정보 보호 필터에서 허용되지 않아요. 다른 모델을 선택하거나 헤더에서 필터를 낮춰 주세요.",
+      "mode": "{{model}} 모델은 {{mode}}에서 사용할 수 없어요. 다른 모델을 선택하거나 속도 모드를 기본값으로 바꿔 주세요."
+    },
+    "mediaJobs": {
+      "atLimit": "이 채팅에서 생성 {{running}}/{{max}}개 실행 중이에요. 하나가 끝날 때까지 기다려 주세요",
+      "running": "이 채팅에서 생성 {{running}}/{{max}}개 실행 중"
+    }
+  },
+  "account": {
+    "guest": "게스트",
+    "logOut": "로그아웃",
+    "signingIn": "로그인 중…",
+    "authenticating": "인증 중",
+    "menu": "계정 메뉴",
+    "remainingCredits": "남은 크레딧",
+    "address": {
+      "copied": "주소를 복사했어요",
+      "copy": "지갑 주소 복사"
+    },
+    "plansAndPricing": "요금제 및 가격",
+    "settings": "설정",
+    "manageSubscription": "구독 관리",
+    "upgradePlan": "요금제 업그레이드",
+    "topUp": "크레딧 충전",
+    "referralLink": "추천 링크",
+    "reownMissing": "지갑 연결을 사용하려면 NEXT_PUBLIC_REOWN_PROJECT_ID를 설정하세요",
+    "learnMore": {
+      "home": "{{appName}} 홈",
+      "discord": "Discord 참여하기",
+      "x": "X에서 팔로우하기",
+      "telegram": "Telegram에서 함께하기",
+      "instagram": "Instagram에서 팔로우",
+      "comingSoon": "링크 준비 중",
+      "label": "더 알아보기"
+    },
+    "planBudget": "{{plan}} {{remaining}} 크레딧",
+    "language": "언어",
+    "email": {
+      "copy": "이메일 복사",
+      "copied": "이메일을 복사했어요"
+    },
+    "xHandle": {
+      "copy": "X 사용자 아이디 복사",
+      "copied": "X 사용자 아이디를 복사했어요"
+    }
+  },
+  "answer": {
+    "copy": "답변 복사",
+    "copyWhat": "{{what}} 복사"
+  },
+  "thread": {
+    "regenerate": "다시 생성",
+    "media": {
+      "viewFullSize": "원본 크기로 보기",
+      "imageFailed": "이미지를 불러오지 못했어요.",
+      "videoGone": "이 동영상은 더 이상 볼 수 없어요. 생성된 동영상은 제공업체에서 일정 기간만 보관해요.",
+      "generatedImage": "생성된 이미지",
+      "downloadFile": "{{name}} 다운로드",
+      "fileFallback": "파일"
+    },
+    "generateImage": "이미지 생성",
+    "generateVideo": "동영상 생성",
+    "regenerateWith": "{{model}}(으)로 다시 생성",
+    "deleteResponse": {
+      "title": "이 답변을 삭제할까요?",
+      "body": "대화에서 이 답변이 삭제돼요. 되돌릴 수 없어요."
+    }
+  },
+  "screen": {
+    "notFound": {
+      "title": "채팅을 찾을 수 없어요.",
+      "body": "비어 있거나 더 이상 이용할 수 없는 채팅이에요.",
+      "newChat": "새 채팅"
+    }
+  },
+  "checkout": {
+    "noLink": "결제 링크를 받지 못했어요.",
+    "signInToContinue": "로그인하고 계속하기",
+    "connectToContinue": "지갑을 연결하고 계속하기",
+    "redirecting": "Stripe로 이동하는 중…",
+    "dismiss": "닫기",
+    "dialogLabel": "결제 — {{plan}}",
+    "heading": "결제",
+    "paymentMethod": "결제 수단",
+    "methods": {
+      "card": "카드",
+      "crypto": "암호화폐"
+    },
+    "card": {
+      "title": "Stripe로 안전하게 결제",
+      "body": "결제를 완료하려면 Stripe로 이동해요.",
+      "pay": "{{price}} 결제하기"
+    },
+    "preparing": "결제 준비 중…",
+    "footer": "Stripe 기반의 안전한 결제",
+    "upi": {
+      "title": "Stripe로 UPI 결제",
+      "body": "Stripe로 이동해요. UPI 앱에서 결제를 승인해 주세요.",
+      "noteRecurring": "인도 루피(INR)로 결제되며, 정확한 금액은 Stripe에서 확인할 수 있어요. UPI 결제는 매월 자동으로 갱신돼요. QR 코드는 5분 후에 만료돼요.",
+      "noteOneTime": "인도 루피(INR)로 결제되며, 정확한 금액은 Stripe에서 확인할 수 있어요. 일회성 결제예요. QR 코드는 5분 후에 만료돼요.",
+      "pay": "UPI로 {{price}} 결제하기"
+    },
+    "crypto": {
+      "select": "암호화폐 결제 옵션 선택",
+      "viaStripe": "Stripe 이용",
+      "comingSoon": "출시 예정",
+      "redirect": "스테이블코인 결제를 안전하게 완료하려면 Stripe로 이동해요.",
+      "noRenew": "암호화폐 결제는 자동으로 갱신되지 않아요. 매월 직접 구독을 갱신해야 해요.",
+      "pay": "USDC / USDT로 {{price}} 결제하기",
+      "unavailable": "{{note}} 지금 업그레이드하려면 <b>카드</b>를 이용해 주세요."
+    }
+  },
+  "code": {
+    "lines_one": "{{count}}줄",
+    "lines_other": "{{count}}줄",
+    "copied": "코드를 복사했어요",
+    "copy": "코드 복사",
+    "showLess": "간단히 보기",
+    "showAll_one": "{{count}}줄 모두 보기",
+    "showAll_other": "{{count}}줄 모두 보기"
+  },
+  "audioPanel": {
+    "remove": "이 녹음 삭제",
+    "attachFailed": "파일을 첨부하지 못했어요.",
+    "notAudio": "오디오 파일이 아니에요.",
+    "skipped_one": "오디오가 아닌 파일 {{count}}개를 건너뛰었어요.",
+    "skipped_other": "오디오가 아닌 파일 {{count}}개를 건너뛰었어요.",
+    "recordingFailed": "녹음을 첨부하지 못했어요.",
+    "stop": {
+      "aria": "녹음 중지",
+      "title": "녹음을 중지하고 클립 첨부",
+      "label": "중지"
+    },
+    "drop": "오디오 파일을 여기에 놓으세요",
+    "attach": "오디오 첨부",
+    "chooseFile": "파일 선택",
+    "record": {
+      "aria": "오디오 녹음",
+      "label": "녹음"
+    }
+  },
+  "contactSales": {
+    "errors": {
+      "email": "올바른 이메일 주소를 입력하세요.",
+      "descriptionMissing": "필요한 내용을 알려 주세요.",
+      "descriptionShort": "조금만 더 자세히 적어 주세요 (최소 {{min}}자)."
+    },
+    "title": "영업팀 문의",
+    "eyebrow": "엔터프라이즈",
+    "subtitle": "조직에 대해 알려 주시면 담당 팀이 연락드릴게요.",
+    "email": {
+      "label": "업무용 이메일",
+      "hint": "이 주소로 답변드릴게요."
+    },
+    "description": {
+      "label": "조직에 어떤 도움이 필요하세요?",
+      "placeholder": "팀 규모, 필요한 모델이나 에이전트, 보안·규정 준수 요건을 알려 주세요…"
+    },
+    "sending": "보내는 중…",
+    "submit": "문의 보내기"
+  },
+  "contextLimit": {
+    "newChat": "새 채팅"
+  },
+  "credits": {
+    "topUp": "충전하기",
+    "outVideo": "크레딧이 모두 소진됐어요. 충전하고 더 많은 동영상을 만들어 보세요",
+    "outImage": "크레딧이 모두 소진됐어요. 충전하고 더 많은 이미지를 만들어 보세요.",
+    "outText": "크레딧이 모두 소진됐어요. 잔액을 충전하고 대화를 이어가세요.",
+    "needHave": "{{need}} 크레딧이 필요한데 보유 크레딧은 {{have}}예요.",
+    "upgrade": "업그레이드",
+    "outVideoFree": "크레딧이 모두 소진됐어요. 플랜을 업그레이드하고 더 많은 동영상을 만들어 보세요.",
+    "outImageFree": "크레딧이 모두 소진됐어요. 플랜을 업그레이드하고 더 많은 이미지를 만들어 보세요.",
+    "outTextFree": "크레딧이 모두 소진됐어요. 플랜을 업그레이드하고 대화를 이어가세요."
+  },
+  "creditBlock": {
+    "needHave": "전송하려면 크레딧이 더 필요해요. {{need}} 크레딧이 필요한데 보유 크레딧은 {{have}}예요.",
+    "generic": "이 메시지를 보내려면 크레딧이 더 필요해요."
+  },
+  "loader": {
+    "loadingImage": "이미지 불러오는 중",
+    "loadingVideo": "동영상 불러오는 중",
+    "octa": {
+      "image": {
+        "notice": "이 창을 닫지 마세요. 닫으면 생성이 중단될 수 있어요.",
+        "aria": "HeyOpen은 만들고, 당신은 플레이하세요! 이 창을 닫지 마세요. 요청을 생성하는 중입니다. 이 창을 닫으면 생성이 중단될 수 있으며, 사용한 크레딧은 환불되지 않습니다. 선택 게임: 플레이를 누른 뒤 Space를 길게 눌러 잠수하고, X를 눌러 방패를 켜세요.",
+        "subtitle": "HeyOpen이 작품을 완성하는 동안 간단한 게임을 즐겨 보세요.",
+        "noticeTitle": "이 창을 닫지 마세요",
+        "noticeBody": "요청을 생성하는 중입니다. 이 창을 닫으면 생성이 중단될 수 있으며, 사용한 크레딧은 환불되지 않습니다."
+      },
+      "video": {
+        "notice": "이 창을 닫지 마세요. 닫으면 생성이 중단될 수 있어요.",
+        "aria": "HeyOpen은 만들고, 당신은 플레이하세요! 이 창을 닫지 마세요. 요청을 생성하는 중입니다. 이 창을 닫으면 생성이 중단될 수 있으며, 사용한 크레딧은 환불되지 않습니다. 선택 게임: 플레이를 누른 뒤 Space를 길게 눌러 잠수하고, X를 눌러 방패를 켜세요.",
+        "subtitle": "HeyOpen이 작품을 완성하는 동안 간단한 게임을 즐겨 보세요.",
+        "noticeTitle": "이 창을 닫지 마세요",
+        "noticeBody": "요청을 생성하는 중입니다. 이 창을 닫으면 생성이 중단될 수 있으며, 사용한 크레딧은 환불되지 않습니다."
+      },
+      "play": "플레이",
+      "metres": "{{metres}} m",
+      "title": "HeyOpen은 만들고, 당신은 플레이하세요!",
+      "playAgain": "다시 플레이",
+      "spottedTitle": "들켰어요!",
+      "newBest": "최고 기록!",
+      "inkFull": "잉크 가득! 두 번 탭해서 방패 켜기",
+      "hint": "길게 눌러 잠수 · 떼면 상승",
+      "recordDive": "{{metres}} m 잠수했어요. 아무도 못 봤어요.",
+      "scoreDive": "{{metres}} m 잠수 · 최고 {{best}} m"
+    },
+    "image": {
+      "finishing": "마무리하는 중",
+      "creating": "이미지 생성 중",
+      "notice": "요청을 생성하는 중입니다. 이 창을 닫으면 생성이 중단될 수 있으며, 사용한 크레딧은 환불되지 않습니다.",
+      "downloading": "이미지 불러오는 중",
+      "queued": "시작 대기 중"
+    },
+    "video": {
+      "creating": "동영상 생성 중"
+    }
+  },
+  "blockedCard": {
+    "refund": "걱정 마세요! 생성에 실패해 크레딧이 차감된 경우, 계정으로 자동 환불돼요.",
+    "flavour": {
+      "sensored": "검열 있는",
+      "unsensored": "검열 없는"
+    },
+    "tryFor": "{{flavour}} 콘텐츠는 다음을 사용해 보세요:",
+    "tryInstead": "대신 사용해 보세요",
+    "contentBlocked": {
+      "video": "{{model}}에서 이 콘텐츠를 차단했어요. 콘텐츠 제한으로 이 모델이 동영상을 생성하지 못했어요.",
+      "image": "콘텐츠 제한으로 {{model}}에서 이 이미지를 생성하지 못했어요.",
+      "text": "콘텐츠 제한으로 {{model}}에서 이 요청에 답변하지 못했어요."
+    },
+    "failed": {
+      "video": "{{model}}에서 동영상을 생성하지 못했어요. 모델이 요청을 완료하지 못했어요.",
+      "image": "{{model}}에서 이 이미지를 생성하지 못했어요. 모델이 요청을 완료하지 못했어요."
+    },
+    "upstreamUnavailable": "지금은 {{model}}을(를) 사용할 수 없어요. 제공업체에서 게이트웨이 인증 정보를 거부했어요. 회원님의 계정, 플랜, 크레딧과는 관련이 없어요."
+  },
+  "notices": {
+    "dismiss": "닫기",
+    "catalogFailure": {
+      "retry": "다시 시도",
+      "body": "모델 목록을 불러오지 못해서 메시지를 보낼 모델이 없어요."
+    },
+    "privacyConflict": "{{model}} 모델은 {{filter}} 개인정보 보호 필터에서 허용되지 않아요. 다른 모델을 고르거나 상단에서 필터 수준을 낮춰 주세요.",
+    "modeConflict": "{{model}} 모델은 {{mode}}에서 사용할 수 없어요. 다른 모델을 고르거나 속도 모드를 기본으로 되돌려 주세요.",
+    "contextLimit": "채팅 메모리 한도에 도달했어요. 새 대화를 시작해 주세요.",
+    "e2eeRedaction": "이전의 암호화된 메시지는 이 모델과 공유되지 않아요.",
+    "slowResponse": "응답이 예상보다 오래 걸리고 있어요. 잠시만 기다려 주세요."
+  },
+  "progress": {
+    "failedAria": "생성에 실패했어요. 다시 시도해 주세요.",
+    "creatingAria": "콘텐츠 생성 중",
+    "failed": "문제가 발생했어요. 다시 시도해 주세요.",
+    "remainingSeconds": "약 {{seconds}}초 남음",
+    "remainingMinutes": "약 {{minutes}}분 남음"
+  },
+  "mediaJobs": {
+    "stopped": "생성이 중단되었어요.",
+    "stillWaiting": "제공업체의 응답을 기다리는 중이에요. 잠시 걸릴 수 있어요.",
+    "retry": "다시 시도",
+    "referenceImage": "참조 이미지",
+    "cancel": "생성 취소",
+    "failed": "생성을 완료하지 못했어요.",
+    "generatedImageN": "생성된 이미지 {{n}}",
+    "generatedImage": "생성된 이미지",
+    "viewFullSize": "원본 크기로 보기",
+    "imagesReady": "이미지 {{expected}}개 중 {{ready}}개 완료…",
+    "noImage": "생성은 끝났지만 이미지가 반환되지 않았어요. 다시 시도해 주세요."
+  },
+  "mediaActions": {
+    "downloadVideo": "동영상 다운로드",
+    "downloadImage": "이미지 다운로드",
+    "downloadFailed": "파일을 다운로드하지 못했어요. 다시 시도해 주세요.",
+    "imageCopied": "이미지를 복사했어요",
+    "copyImage": "이미지 복사",
+    "copyFailed": "이미지를 복사하지 못했어요. 다시 시도해 주세요.",
+    "copiedHint": "이미지를 복사했어요. 메시지 입력창에 붙여넣으세요.",
+    "copyHint": "이미지를 복사해 메시지에 사용하세요",
+    "shareExternal": "다른 앱으로 공유",
+    "shareUnavailable": "이 기기에서는 공유할 수 없어요."
+  },
+  "memoryToggle": {
+    "settings": "메모리 설정",
+    "label": "메모리",
+    "on": "메모리가 켜져 있어요. 어시스턴트가 저장된 메모리를 사용할 수 있어요.",
+    "off": "메모리가 꺼져 있어요. 저장된 메모리를 사용하지 않고 새로 저장하지도 않아요.",
+    "extraction": {
+      "title": "대화에서 메모리 저장",
+      "description": "대화하면서 유용한 내 정보를 자동으로 저장해요.",
+      "needsMemory": "메모리 사용이 필요해요"
+    },
+    "use": {
+      "title": "메모리 사용",
+      "description": "새 대화에서 어시스턴트가 저장된 메모리를 사용할 수 있게 해요."
+    }
+  },
+  "modePill": {
+    "label": "요청 모드",
+    "triggerAria": "요청 모드: {{mode}}"
+  },
+  "modelInfo": {
+    "size": "크기",
+    "upTo": "최대 {{max}}",
+    "sizes": "크기: {{sizes}}",
+    "duration": "길이",
+    "capabilities": "기능",
+    "plan": "플랜",
+    "about": "{{model}} 소개",
+    "costFrom": "{{price}}부터",
+    "costPerImage": "이미지당 비용",
+    "costPerSecondAt": "{{resolution}} 기준 초당 비용",
+    "costPerSecond": "초당 비용",
+    "inputCost": "입력 / 100만 토큰",
+    "outputCost": "출력 / 100만 토큰"
+  },
+  "picker": {
+    "lock": {
+      "signIn": "로그인",
+      "signInTitle": "로그인하고 이 모델을 사용해 보세요",
+      "planTitle": "{{plan}} 플랜에서 사용할 수 있어요"
+    },
+    "visibility": {
+      "aria": "공개 범위: {{filter}}",
+      "title": "공개 범위로 필터링"
+    },
+    "capability": {
+      "aria": "생성 유형: {{filter}}",
+      "title": "유형으로 필터링",
+      "notYet": "아직 사용할 수 없어요"
+    },
+    "sort": {
+      "nameAsc": {
+        "label": "이름 (가나다순)",
+        "short": "가나다순",
+        "aria": "이름순 정렬 (가나다순)"
+      },
+      "nameDesc": {
+        "label": "이름 (역순)",
+        "short": "역순",
+        "aria": "이름순 정렬 (역순)"
+      },
+      "cost": {
+        "label": "비용",
+        "aria": "비용순 정렬"
+      },
+      "time": {
+        "label": "시간",
+        "aria": "시간순 정렬"
+      },
+      "rating": {
+        "label": "평점",
+        "aria": "평점순 정렬"
+      },
+      "soon": "출시 예정"
+    },
+    "close": "모델 선택 닫기",
+    "search": {
+      "placeholder": "모델 검색…",
+      "clear": "검색어 지우기"
+    },
+    "favourites": {
+      "showingOnly": "즐겨찾기만 표시 중",
+      "showOnly": "즐겨찾기만 보기",
+      "unavailable": "이 모델은 사용할 수 없어서 즐겨찾기에 추가할 수 없어요.",
+      "remove": "즐겨찾기에서 삭제",
+      "add": "즐겨찾기에 추가"
+    },
+    "tabs": {
+      "favoriteAria": "즐겨찾기",
+      "favourite": "즐겨찾기",
+      "all": "전체",
+      "offers": "특가",
+      "text": "텍스트",
+      "textImage": "텍스트-이미지",
+      "imageImage": "이미지-이미지",
+      "textVideo": "텍스트-비디오",
+      "imageVideo": "이미지-비디오",
+      "videoVideo": "비디오-비디오",
+      "audio": "오디오",
+      "image": "이미지",
+      "video": "비디오"
+    },
+    "empty": {
+      "favourites": "아직 즐겨찾기가 없어요. 별을 눌러 추가해 보세요.",
+      "search": "검색과 일치하는 모델이 없어요.",
+      "loading": "모델 불러오는 중…",
+      "error": "모델 목록을 불러오지 못했어요. 연결 상태를 확인하고 다시 시도해 주세요.",
+      "none": "사용할 수 있는 모델이 없어요.",
+      "retry": "다시 시도"
+    },
+    "row": {
+      "unavailable": {
+        "label": "사용 불가",
+        "title": "이 모델은 일시적으로 사용할 수 없어요."
+      },
+      "modeBlocked": {
+        "label": "{{mode}} 미지원",
+        "title": "이 모델은 {{mode}} 속도 모드를 지원하지 않아요. 기본 모드로 바꾸거나 다른 모델을 선택해 주세요."
+      },
+      "privacyBlocked": {
+        "label": "{{filter}} 프라이버시 미지원",
+        "title": "이 모델은 {{filter}} 프라이버시 필터에 해당하지 않아요. 채팅 상단에서 필터를 낮추거나 다른 모델을 선택해 주세요."
+      }
+    },
+    "pill": {
+      "loading": "모델 불러오는 중",
+      "select": "모델 선택"
+    },
+    "filters": {
+      "allImages": "모든 이미지",
+      "allVideos": "모든 동영상",
+      "all": "전체",
+      "textToImage": "텍스트 → 이미지",
+      "imageToImage": "이미지 → 이미지",
+      "textToVideo": "텍스트 → 동영상",
+      "imageToVideo": "이미지 → 동영상",
+      "videoToVideo": "동영상 → 동영상"
+    },
+    "comingSoon": "이 모델들은 곧 만나볼 수 있어요.",
+    "price": {
+      "imageFrom": "이미지당 {{price}}부터",
+      "image": "이미지당 {{price}}",
+      "videoAt": "{{resolution}} 기준 초당 {{price}}",
+      "perMessage": "메시지당 약 {{price}}",
+      "perMessageUnder": "메시지당 {{price}} 미만"
+    },
+    "promo": {
+      "off": "{{percent}}% 할인",
+      "was": "기존 {{price}}"
+    },
+    "pricePerSecond": "초당 {{price}}",
+    "provider": {
+      "other": "기타",
+      "aria": "제공업체로 필터"
+    }
+  },
+  "planNotice": {
+    "upgrade": "플랜 업그레이드",
+    "amount_one": "{{shown}} 크레딧",
+    "amount_other": "{{shown}} 크레딧",
+    "low": "크레딧 잔액이 부족해요. <amount>{{amount}}</amount> 남았어요. 중단되지 않도록 충전해 주세요.",
+    "freePlan": "무료 플랜을 이용 중이에요. 업그레이드하고 더 많은 크레딧을 받아 보세요."
+  },
+  "privacy": {
+    "triggerAria": "프라이버시 필터: {{level}}",
+    "label": "프라이버시",
+    "filter": "프라이버시 필터",
+    "levels": {
+      "min": {
+        "label": "최소",
+        "description": "태그와 상관없이 모든 모델이에요."
+      },
+      "mid": {
+        "label": "중간",
+        "description": "프라이빗, TEE, E2EE 모델만 사용해요."
+      },
+      "max": {
+        "label": "최대",
+        "description": "TEE 및 E2EE 모델만 사용해요 — 하드웨어로 보호되는 프롬프트예요."
+      }
+    }
+  },
+  "promptImprove": {
+    "requestFailed": "요청에 실패했어요 ({{status}})",
+    "noSuggestions": "추천 결과가 없어요. 프롬프트를 다르게 표현해 보세요.",
+    "failed": "프롬프트를 개선하지 못했어요. 다시 시도해 주세요.",
+    "title": "추천 프롬프트",
+    "close": "추천 닫기",
+    "loading": "프롬프트를 개선하는 중…",
+    "retry": "다시 시도"
+  },
+  "login": {
+    "reownMissing": "로그인을 사용하려면 NEXT_PUBLIC_REOWN_PROJECT_ID를 설정하세요",
+    "configureAppKit": "{{label}} (AppKit 설정)",
+    "manage": "관리",
+    "methods": "지갑 · Google"
+  },
+  "request": {
+    "attachmentAlt": "첨부 파일",
+    "copyImage": "이미지 복사",
+    "copyRequest": "요청 복사",
+    "editRequest": "메시지 편집",
+    "editInput": "메시지를 편집하세요",
+    "editSend": "보내기"
+  },
+  "search": {
+    "groups": {
+      "today": "오늘",
+      "yesterday": "어제",
+      "previous7Days": "지난 7일",
+      "older": "이전"
+    },
+    "dialogLabel": "채팅 검색",
+    "placeholder": "채팅 검색...",
+    "close": "검색 닫기",
+    "searching": "검색 중…",
+    "noMatches": "일치하는 채팅이 없어요.",
+    "empty": "아직 채팅이 없어요. 새 채팅을 시작하면 여기에 표시돼요.",
+    "untitled": "새 채팅",
+    "newCompare": "새 비교 채팅",
+    "newAgentic": "새 에이전트 채팅",
+    "newQuick": "새 빠른 채팅"
+  },
+  "share": {
+    "shared": "커뮤니티 피드에 공유됨",
+    "aria": "커뮤니티 피드에 공유",
+    "title": "커뮤니티 피드에 게시하기",
+    "sharing": "공유 중…",
+    "label": "커뮤니티에 공유"
+  },
+  "sidebar": {
+    "nav": {
+      "compare": "비교 모드",
+      "agenticChat": "에이전트 채팅",
+      "soul": "Soul",
+      "home": "홈",
+      "agents": "에이전트",
+      "feed": "커뮤니티 피드",
+      "discover": "둘러보기",
+      "projects": "프로젝트",
+      "tokenDashboard": "토큰 대시보드",
+      "modelFactory": "모델 팩토리",
+      "quickChat": "빠른 채팅",
+      "library": "라이브러리"
+    },
+    "badge": {
+      "new": "NEW"
+    },
+    "studio": {
+      "image": {
+        "title": "이미지 스튜디오",
+        "description": "AI로 이미지를 만들고, 편집하고, 변환하세요"
+      },
+      "audio": {
+        "title": "오디오 스튜디오",
+        "description": "음성, 음악, 텍스트 변환을 생성해요"
+      },
+      "toolCount_one": "도구 {{count}}개",
+      "toolCount_other": "도구 {{count}}개",
+      "closeMenu": "메뉴 닫기"
+    },
+    "dock": {
+      "settings": "설정",
+      "network": "네트워크",
+      "apiKeys": "API 키",
+      "memory": "메모리"
+    },
+    "expand": "사이드바 펼치기",
+    "homeLink": "{{appName}} 홈",
+    "collapse": "사이드바 접기",
+    "search": {
+      "aria": "채팅 검색",
+      "placeholder": "채팅 검색…"
+    },
+    "sections": {
+      "workspace": "워크스페이스",
+      "aiStudio": "AI 스튜디오",
+      "aiTools": "AI 도구",
+      "history": "기록"
+    },
+    "section": {
+      "collapse": "섹션 접기",
+      "expand": "섹션 펼치기"
+    },
+    "more": "더보기",
+    "newChat": "새 채팅",
+    "empty": "아직 채팅이 없어요. 새 채팅을 시작하면 여기에 표시돼요.",
+    "history": {
+      "agentTitle": "{{title}} — {{agent}}",
+      "agentChat": "에이전트 채팅",
+      "compareTitle_one": "{{title}} · 비교 · 모델 {{count}}개",
+      "compareTitle_other": "{{title}} · 비교 · 모델 {{count}}개",
+      "agenticTitle": "{{title}} — 에이전트 채팅",
+      "untitled": "제목 없음",
+      "deleteTitle": "\"{{title}}\" 대화를 삭제할까요?",
+      "deleteBody": "이 채팅과 모든 메시지가 영구적으로 삭제돼요. 이 작업은 되돌릴 수 없어요.",
+      "kind": {
+        "compare": "비교",
+        "agentic": "에이전트 채팅",
+        "agent": "에이전트 채팅",
+        "quick": "빠른 채팅"
+      }
+    },
+    "storage": {
+      "evicted_one": "저장 공간이 가득 차서 오래된 채팅 {{count}}개를 삭제해 공간을 확보했어요.",
+      "evicted_other": "저장 공간이 가득 차서 오래된 채팅 {{count}}개를 삭제해 공간을 확보했어요.",
+      "unavailable": "이 브라우저에서는 기록이 저장되지 않아요. (시크릿 창이거나 저장소가 차단된 경우예요.)",
+      "full": "이 브라우저의 저장 공간이 부족해서 새 메시지가 저장되지 않아요."
+    },
+    "aiTools": {
+      "all": "AI 도구",
+      "uncensored": "무검열 AI"
+    },
+    "newFolder": "새 폴더"
+  },
+  "citations": {
+    "count_one": "출처 {{count}}개",
+    "count_other": "출처 {{count}}개",
+    "citedBy": "모델 {{total}}개 중 {{shared}}개가 인용"
+  },
+  "theme": {
+    "label": "테마",
+    "light": "라이트",
+    "dark": "다크",
+    "switchToLight": "라이트 모드로 전환",
+    "switchToDark": "다크 모드로 전환"
+  },
+  "suggestions": {
+    "weather": {
+      "label": "날씨",
+      "prompt": "오늘 날씨 어때요?"
+    },
+    "code": {
+      "label": "코드",
+      "prompt": "다음 기능을 하는 함수를 작성하도록 도와주세요:"
+    },
+    "write": {
+      "label": "글쓰기",
+      "prompt": "작성을 도와주세요:"
+    },
+    "analyze": {
+      "label": "분석",
+      "prompt": "다음 데이터를 분석해 주세요:"
+    },
+    "brainstorm": {
+      "label": "브레인스토밍",
+      "prompt": "아이디어를 브레인스토밍해 주세요:"
+    }
+  },
+  "welcome": {
+    "title": "HeyOpen.",
+    "subtitle": "계정 없이 바로 시작하는 프라이빗 멀티 모델 AI 경험이에요."
+  },
+  "errors": {
+    "creditsNeededGenerate": "생성하려면 크레딧이 더 필요해요."
+  },
+  "voiceChat": {
+    "status": {
+      "connecting": "연결 중…",
+      "listening": "듣는 중…",
+      "transcribing": "텍스트로 변환 중…",
+      "thinking": "생각 중…",
+      "speaking": "말하는 중…"
+    },
+    "label": "음성 채팅",
+    "stopped": "음성 채팅이 중지되었어요",
+    "retry": "다시 시도",
+    "hint": "언제든 말해서 끼어들 수 있어요. 종료하려면 ✕를 선택하세요."
+  },
+  "widgets": {
+    "alert": {
+      "info": "정보",
+      "success": "성공",
+      "warning": "경고",
+      "error": "오류"
+    },
+    "titles": {
+      "news": "뉴스",
+      "searchResults": "검색 결과",
+      "products": "상품",
+      "restaurants": "레스토랑",
+      "hotels": "호텔",
+      "vehicles": "차량",
+      "chart": "차트",
+      "weather": "날씨",
+      "markets": "시장",
+      "location": "위치",
+      "places": "장소",
+      "diagram": "다이어그램",
+      "checklist": "체크리스트",
+      "schedule": "일정",
+      "terminal": "터미널",
+      "toolResult": "도구 결과",
+      "audio": "오디오",
+      "calculation": "계산",
+      "form": "양식",
+      "list": "목록",
+      "timeline": "타임라인",
+      "table": "표",
+      "comparison": "비교",
+      "structure": "구조",
+      "dataPreview": "데이터 미리보기",
+      "time": "시간",
+      "confirm": "확인"
+    },
+    "chart": {
+      "droppedSeries_one": "표시되지 않은 계열 {{count}}개 더 있음",
+      "droppedSeries_other": "표시되지 않은 계열 {{count}}개 더 있음",
+      "downloaded": {
+        "aria": "차트를 다운로드했어요",
+        "title": "다운로드 완료"
+      },
+      "download": {
+        "aria": "차트를 PNG로 다운로드",
+        "title": "차트 다운로드"
+      },
+      "showChart": "차트 보기",
+      "showTable": "표로 보기",
+      "table": {
+        "item": "항목",
+        "value": "값"
+      },
+      "ariaWithTitle": "{{type}} 차트: {{title}}",
+      "aria": "{{type}} 차트",
+      "xAxis": "X축",
+      "yAxis": "Y축"
+    },
+    "weather": {
+      "fetching": "현재 날씨를 불러오는 중이에요…",
+      "feelsLike": "체감 온도",
+      "humidity": "습도",
+      "wind": "바람",
+      "precipitation": "강수량"
+    },
+    "map": {
+      "openInMaps": "지도에서 열기",
+      "openPlace": "Google 지도에서 {{name}} 열기",
+      "openArea": "지도 영역 열기"
+    },
+    "location": {
+      "hours": "영업시간",
+      "phone": "전화번호",
+      "category": "카테고리"
+    },
+    "document": {
+      "pages": "{{pages}}페이지"
+    },
+    "unsourced": "확인되지 않은 정보예요. 어시스턴트가 제공한 내용이라 최신이 아니거나 정확하지 않을 수 있어요.",
+    "checklist": {
+      "progress": "{{total}}개 중 {{completed}}개 완료"
+    },
+    "calendar": {
+      "eventCount_one": "일정 {{count}}개",
+      "eventCount_other": "일정 {{count}}개"
+    },
+    "terminal": {
+      "exited": "종료됨 {{code}}"
+    },
+    "audio": {
+      "unsupported": "브라우저가 이 오디오 형식을 지원하지 않아요."
+    },
+    "calculator": {
+      "total": "합계"
+    },
+    "form": {
+      "copied": "복사됨 — 붙여넣어 보내세요",
+      "copyAnswers": "답변 복사",
+      "hint": "답변이 클립보드에 복사돼요. 다음 메시지에 붙여넣어 보내세요."
+    },
+    "table": {
+      "sortBy": "{{column}} 기준 정렬"
+    },
+    "preview": {
+      "label": "미리보기",
+      "rowCount_one": "{{count}}행",
+      "rowCount_other": "{{count}}행",
+      "truncated": "전체 {{total}}행 중 처음 50행을 보여드려요."
+    },
+    "confirm": {
+      "yes": "예",
+      "no": "아니요",
+      "copied": "\"{{choice}}\" 복사됨 — 다음 메시지로 보내 답변하세요.",
+      "hint": "선택한 내용이 클립보드에 복사돼요. 다음 메시지로 보내 주세요."
+    },
+    "videoSuggestion": {
+      "generated": "동영상 생성됨",
+      "generating": "생성 중…",
+      "generate": "동영상 생성",
+      "signIn": "로그인"
+    },
+    "frame": {
+      "copyData": "데이터 복사"
+    },
+    "skeleton": {
+      "table": "표",
+      "comparison": "비교",
+      "list": "목록",
+      "timeline": "타임라인",
+      "tree": "트리",
+      "preview": "미리보기",
+      "chart": "차트",
+      "stats": "통계",
+      "markets": "시장",
+      "weather": "날씨",
+      "news": "뉴스",
+      "results": "결과",
+      "places": "장소",
+      "map": "지도",
+      "products": "상품",
+      "restaurants": "레스토랑",
+      "hotels": "호텔",
+      "vehicles": "차량",
+      "terminal": "터미널",
+      "toolResult": "도구 결과",
+      "diagram": "다이어그램",
+      "audio": "오디오",
+      "document": "문서",
+      "profile": "프로필",
+      "link": "링크",
+      "checklist": "체크리스트",
+      "schedule": "일정",
+      "calculation": "계산",
+      "form": "양식",
+      "confirm": "확인",
+      "time": "시간",
+      "alert": "알림",
+      "loading": "로딩 중",
+      "titleLoading": "{{title}} 로딩 중"
+    },
+    "cards": {
+      "resultCount_one": "결과 {{count}}개",
+      "resultCount_other": "결과 {{count}}개"
+    },
+    "tree": {
+      "items_one": "항목 {{count}}개",
+      "items_other": "항목 {{count}}개",
+      "keys_one": "키 {{count}}개",
+      "keys_other": "키 {{count}}개"
+    }
+  },
+  "workTrace": {
+    "summary_one": "{{duration}} 동안 작업 · {{count}}단계",
+    "summary_other": "{{duration}} 동안 작업 · {{count}}단계",
+    "thought": "생각함",
+    "calculated": "{{expression}} 계산함",
+    "checkedTime": "시간 확인함",
+    "used": "{{name}} 사용함"
+  },
+  "audio": {
+    "voicePickerPending": {
+      "label": "음성 선택 준비 중",
+      "title": "이 모델은 텍스트를 소리 내어 읽어주지만, 빠른 채팅에서는 아직 음성을 선택할 수 없어요. 대신 도구 캔버스의 텍스트 음성 변환을 이용해 주세요."
+    },
+    "transcription": {
+      "placeholder": "받아쓰기할 오디오를 첨부하거나 녹음하세요…",
+      "hintPlaceholder": "정확도를 높일 단어 — 이름, 전문 용어 (선택)",
+      "attachLabel": "오디오 첨부",
+      "attachTitle": "받아쓰기할 오디오 파일 첨부"
+    },
+    "speech": {
+      "placeholder": "소리 내어 읽을 텍스트를 입력하세요…",
+      "attachLabel": "파일 첨부",
+      "attachTitle": "파일 첨부"
+    }
+  },
+  "generationOptions": {
+    "imageCount": "이미지 {{count}}장"
+  },
+  "visibility": {
+    "incognito": {
+      "description": "모델 제공업체가 프롬프트 데이터를 보관할 수 있지만, 사용자의 신원과는 연결되지 않아요.",
+      "label": "시크릿"
+    },
+    "tee": {
+      "description": "프롬프트는 안전한 신뢰 실행 환경(TEE)에서 처리되므로 모델 제공업체가 데이터에 접근할 수 없어요."
+    },
+    "anonymous": {
+      "description": "계정이나 신원 정보 없이 요청이 제공업체로 전송돼요.",
+      "label": "익명"
+    },
+    "web": {
+      "description": "이 모델은 웹을 검색할 수 있어서 프롬프트 일부가 검색 제공업체와 공유될 수 있어요.",
+      "label": "웹"
+    },
+    "uncensored": {
+      "description": "이 모델은 콘텐츠 필터링을 거의 또는 전혀 적용하지 않아요. 응답이 선정적이거나 불쾌할 수 있어요.",
+      "label": "무검열"
+    },
+    "vision": {
+      "label": "비전"
+    },
+    "all": "전체 모델"
+  },
+  "modes": {
+    "lazy": {
+      "label": "절약",
+      "description": "가장 저렴한 제공업체 우선"
+    },
+    "mid": {
+      "label": "균형",
+      "description": "속도와 비용의 균형"
+    },
+    "boost": {
+      "label": "부스트",
+      "description": "가장 빠른 제공업체 우선"
+    }
+  },
+  "attachments": {
+    "readFailed": "파일을 읽지 못했어요.",
+    "imageNotAccepted": "이 모델은 이미지를 지원하지 않아요. 이미지를 지원하는 모델을 선택하거나 첨부를 삭제해 주세요.",
+    "notVideo": "{{name}}은(는) 동영상이 아니에요. 이 모델은 동영상을 편집해요. .mp4, .webm 또는 .mov 파일을 첨부해 주세요.",
+    "thatFile": "해당 파일",
+    "videoTooLarge": "동영상이 {{size}}예요. 제한은 {{limit}}MB예요. 동영상을 자르거나 더 낮은 해상도로 내보낸 뒤 다시 첨부해 주세요."
+  },
+  "guestLimit": {
+    "fallback": "오늘 사용할 수 있는 최대 요청 횟수에 도달했어요. 내일 다시 시도하거나, 계정을 만들어 더 높은 일일 요청 한도를 이용해 보세요.",
+    "scope": {
+      "guest": "게스트 이용 기준",
+      "plan": "{{plan}} 플랜 기준",
+      "currentPlan": "현재"
+    },
+    "reached": "{{scope}} 오늘 사용할 수 있는 최대 요청 횟수({{perDay}}/일)에 도달했어요. 내일 다시 시도하거나, 계정을 만들어 더 높은 일일 요청 한도를 이용해 보세요.",
+    "credits": "게스트 무료 크레딧을 모두 사용했어요. 계속 채팅하려면 로그인하거나 계정을 만드세요.",
+    "insufficient": "이 요청에 필요한 무료 게스트 크레딧이 부족합니다. 계속 채팅하려면 로그인하거나 계정을 만드세요."
+  },
+  "media": {
+    "shareTitle": "OpenLedger로 생성됨"
+  },
+  "modelLock": {
+    "freeModelFallback": "무료 모델",
+    "guest": "이 모델을 사용하려면 구독을 업그레이드하세요. 무료 채팅은 {{model}}을(를) 선택하세요.",
+    "upgrade": "이 모델을 사용하려면 구독을 업그레이드하세요. 무료 채팅은 Auto 모델을 선택하세요.",
+    "action": {
+      "signUp": "가입"
+    }
+  },
+  "requiredInput": {
+    "video": "이 비디오 투 비디오 모델은 동영상이 필요해요. 계속하려면 동영상을 업로드해 주세요.",
+    "imageForVideo": "이 모델은 입력 이미지가 필요해요. 동영상 생성을 시작하려면 이미지를 업로드해 주세요.",
+    "image": "이 모델은 입력 이미지가 필요해요. 시작하려면 이미지를 업로드해 주세요."
+  },
+  "stages": {
+    "routing": "요청을 연결하는 중",
+    "thinking": "생각하는 중",
+    "slow": "계속 생각하는 중",
+    "writing": "답변을 작성하는 중",
+    "searching": "웹을 검색하는 중",
+    "searched": "웹 검색 완료",
+    "waiting": "대기 중…",
+    "reasoning": "추론하는 중",
+    "image": "이미지를 만드는 중…",
+    "video": "영상을 만드는 중…",
+    "tool": {
+      "calculating": "계산하는 중",
+      "checkingTime": "시간을 확인하는 중",
+      "using": "{{name}} 사용 중"
+    },
+    "reading_one": "출처 {{count}}개 읽는 중",
+    "reading_other": "출처 {{count}}개 읽는 중",
+    "searchedFor": "\"{{query}}\" 검색 완료",
+    "calculatedExpr": "{{expression}} 계산 완료",
+    "calculated": "계산 완료",
+    "checkedTime": "시간 확인 완료",
+    "used": "{{name}} 사용 완료",
+    "sourceCount_one": "출처 {{count}}개",
+    "sourceCount_other": "출처 {{count}}개"
+  },
+  "voice": {
+    "errors": {
+      "micBlocked": "마이크 접근이 차단되어 있어요. 음성 채팅을 사용하려면 브라우저 설정에서 마이크 접근을 허용해 주세요.",
+      "noMic": "마이크를 찾을 수 없어요. 마이크를 연결한 후 다시 시도해 주세요.",
+      "micBusy": "다른 앱에서 마이크를 사용 중이에요. 해당 앱을 닫고 다시 시도해 주세요.",
+      "startFailed": "음성 채팅을 시작하지 못했어요. 다시 시도해 주세요.",
+      "transcribeFailed": "음성을 텍스트로 변환하지 못했어요.",
+      "network": "음성 채팅 중 네트워크 문제가 발생했어요.",
+      "unsupported": "이 브라우저에서는 음성 채팅을 지원하지 않아요."
+    }
+  },
+  "e2ee": {
+    "unverified": "E2EE 모델을 확인하지 못했어요.",
+    "hardwareUnverified": "E2EE 모델의 하드웨어를 확인하지 못해서 아무것도 전송하지 않았어요."
+  },
+  "memory": {
+    "errors": {
+      "signIn": "메모리를 사용하려면 로그인하세요.",
+      "unsupportedFile": "지원하지 않는 파일 형식이에요. PDF, .txt, .md 파일을 업로드해 주세요.",
+      "fileTooLarge": "파일이 너무 커요({{size}}MB). 최대 파일 크기는 {{max}}MB예요.",
+      "noText": "파일에서 읽을 수 있는 텍스트를 찾지 못했어요.",
+      "embedFailed": "파일 내용을 임베딩하지 못했어요."
+    }
+  },
+  "toolsHub": {
+    "ask": {
+      "kicker": "HeyOpen에게 물어보기"
+    }
+  },
+  "mediaCost": {
+    "cancel": "취소",
+    "unknown": "아직 가격 정보가 없어요. 그래도 생성할 수 있어요.",
+    "autoApprove": "{{amount}} 미만은 다시 묻지 않기",
+    "title": "생성 확인",
+    "leftAfter": "이후 {{amount}} 남아요",
+    "generateVideo": "동영상 생성",
+    "generateImage": "이미지 생성",
+    "checking": "가격 확인 중…",
+    "priceUnknown": "아직 가격 정보가 없어요",
+    "aboutUpTo": "약 {{price}} · 최대 {{max}}",
+    "about": "약 {{price}}",
+    "images_one": "이미지 {{count}}개",
+    "images_other": "이미지 {{count}}장",
+    "seconds_one": "{{count}}초",
+    "seconds_other": "{{count}}초",
+    "generateImages": "이미지 생성"
+  },
+  "backgroundAnswer": {
+    "pending": "답변을 아직 작성하고 있어요. 준비되면 여기에 표시됩니다."
+  },
+  "videoFailureNote": {
+    "refund": "동영상을 만들지 못했어요. 이 동영상으로 크레딧이 차감됐다면 환불이 진행돼요.",
+    "notCharged": "동영상을 만들지 못했어요. 이 동영상에 대한 요금은 청구되지 않았어요."
+  },
+  "matureConsent": {
+    "thisModel": "이 모델",
+    "pro": {
+      "title": "성인 콘텐츠는 Pro가 필요해요",
+      "body": "검열 없는 모델은 Pro 플랜에서 이용할 수 있어요.",
+      "viewPlans": "플랜 보기"
+    },
+    "notNow": "나중에",
+    "turnOn": {
+      "title": "성인 콘텐츠를 켤까요?",
+      "body": "{{model}}은(는) 필터링 없는 답변, 이미지, 영상을 제공할 수 있어요. 사용하려면 성인 콘텐츠를 켜 주세요. 설정의 개인정보 보호에서 언제든 끌 수 있어요.",
+      "confirm": "켜기"
+    },
+    "saveFailed": "저장하지 못했어요. 다시 시도해 주세요.",
+    "under18": "성인 콘텐츠는 만 18세 이상만 이용할 수 있습니다."
+  },
+  "generationCard": {
+    "video": "동영상",
+    "image": "이미지",
+    "chat": "채팅",
+    "notEnough": "크레딧이 부족해요"
+  }
+}

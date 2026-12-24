@@ -1,0 +1,255 @@
+{
+  "remembers": {
+    "preferences": {
+      "term": "Preferences",
+      "detail": "How you like things done, from tone and formatting to the way you work.",
+      "entries": {
+        "vegetarian": "Vegetarian",
+        "concise": "Concise answers",
+        "crowds": "Avoid crowded places"
+      }
+    },
+    "context": {
+      "term": "Ongoing Context",
+      "detail": "The projects, plans, and work you’re already in the middle of.",
+      "entries": {
+        "trip": "Japan trip",
+        "october": "October",
+        "days": "7 days"
+      }
+    },
+    "details": {
+      "term": "Important Details",
+      "detail": "The details that matter, so you don’t have to repeat them.",
+      "entries": {
+        "budget": "Budget: $2,000",
+        "solo": "Travelling solo"
+      }
+    },
+    "decisions": {
+      "term": "Decisions",
+      "detail": "The decisions you’ve already made, so you don’t have to make them twice.",
+      "entries": {
+        "kyoto": "Kyoto added",
+        "hotel": "Hotel selected"
+      }
+    },
+    "label": "What carries over"
+  },
+  "controls": {
+    "manual": {
+      "kind": "MANUAL ENTRY",
+      "term": "Add it yourself",
+      "detail": "Type a fact straight in. No waiting for it to come up in a conversation first."
+    },
+    "automatic": {
+      "kind": "AUTOMATIC",
+      "term": "Let it collect",
+      "detail": "Durable facts are saved as you chat. Switch that off and nothing new is written."
+    },
+    "thirdParties": {
+      "kind": "THIRD PARTIES",
+      "term": "Hold it back",
+      "detail": "Memory is not sent to models routed to outside providers unless you turn that on."
+    },
+    "deletion": {
+      "kind": "DELETION",
+      "term": "Remove anything",
+      "detail": "Delete any entry. It lives in this browser, so clearing site data clears all of it."
+    },
+    "eyebrow": "YOURS TO CHANGE",
+    "title": "You decide what it keeps.",
+    "lead": "Nothing is remembered behind your back. Every entry is yours to read, add to or delete, and memory never leaves your browser unless you allow it."
+  },
+  "mechanics": {
+    "remember": {
+      "term": "Remember",
+      "line": "Context worth keeping.",
+      "detail": "HeyOpen remembers useful preferences, projects, decisions, and details."
+    },
+    "unify": {
+      "term": "Unify",
+      "line": "One memory across models.",
+      "detail": "Your context isn’t stuck in one model or one conversation."
+    },
+    "retrieve": {
+      "term": "Retrieve",
+      "line": "The right context, when you need it.",
+      "detail": "HeyOpen brings back what matters for the conversation you’re having now."
+    },
+    "control": {
+      "term": "Control",
+      "line": "You decide what stays.",
+      "detail": "Keep control over what your AI remembers and what it can use."
+    }
+  },
+  "stack": {
+    "facts": {
+      "preferences": "Preferences",
+      "projects": "Projects",
+      "decisions": "Decisions",
+      "context": "Context"
+    },
+    "title": "Architecture",
+    "you": "You (Local Device)",
+    "layer": "Your Universal Memory Layer",
+    "encrypted": "Encrypted & Local",
+    "relevant": "Relevant Context (Only what prompt needs)",
+    "footer": "Models come and go. <strong>Your memory stays with you.</strong>"
+  },
+  "hero": {
+    "store": {
+      "preference": {
+        "label": "Preference",
+        "value": "Concise answers"
+      },
+      "project": {
+        "label": "Active project",
+        "value": "Payments API rewrite"
+      },
+      "constraint": {
+        "label": "Constraint",
+        "value": "Postgres, not Mongo"
+      },
+      "decision": {
+        "label": "Decision",
+        "value": "Stripe over Adyen"
+      },
+      "title": "Universal memory",
+      "badge": "Encrypted on device",
+      "footer": "Written once. Read by every model you switch to."
+    },
+    "eyebrow": "UNIVERSAL MEMORY",
+    "title": "Say it once. <accent>Pick up anywhere.</accent>",
+    "lead": "Your preferences, projects, and context stay with you, even when you switch models.",
+    "tryCta": "Try Memory ↓",
+    "chatCta": "Start a Chat →",
+    "spec": {
+      "private": "PRIVATE BY DEFAULT",
+      "crossModel": "CROSS-MODEL MEMORY",
+      "yours": "YOUR MEMORY, YOURS"
+    }
+  },
+  "meta": {
+    "title": "AI Memory That Works Across Every Model | HeyOpen",
+    "description": "Say it once, every model knows. Your preferences, active projects, and decisions live in one private memory layer, independent of which model you chat with."
+  },
+  "demo": {
+    "eyebrow": "SAME CONTEXT. DIFFERENT MODEL.",
+    "title": "Switch models. Keep the context.",
+    "lead": "Tell one model. Pick up with another. HeyOpen brings the right context with you, so you don’t have to explain everything again.",
+    "caption": "New model. Same context.",
+    "tags": {
+      "incognito": "Incognito",
+      "web": "web"
+    },
+    "memory": {
+      "veg": "Vegetarian",
+      "budget": "Budget: $2,000",
+      "quiet": "Prefers quieter places",
+      "trip": "Japan · 7 days · October"
+    },
+    "script": {
+      "user1": "I'm planning a 7-day trip to Japan in October. My budget is $2,000, I'm vegetarian, and I'd rather avoid crowds.",
+      "reply1": "Got it. I've saved four things: Japan for 7 days in October, a $2,000 budget, vegetarian, and quieter places. Any model you switch to reads the same notes, so you won't have to say this twice.",
+      "user2": "Where should I stay in Kyoto?",
+      "reply2": "Higashiyama and northern Kyoto both stay <chip>quiet</chip> once the day visitors leave. Small ryokan there are around ¥12,000 a night, so the week still fits <chip>inside $2,000</chip>, and both areas have <chip>vegetarian</chip> places within walking distance.",
+      "user3": "Continue where I left off. What should I do on day two?",
+      "reply3": "Start at Nanzen-ji when it opens, then walk the Philosopher’s Path north to Shisen-dō. It is a <chip>quieter</chip> route than Fushimi Inari, and all of it is on foot. Early <chip>October</chip> is the best window, before the maple crowds arrive."
+    },
+    "switchedTo": "Switched to {{model}}",
+    "picker": {
+      "all": "All",
+      "text": "Text",
+      "image": "Image",
+      "search": "Search models…"
+    },
+    "reading": "{{model}} is reading your memory",
+    "status": {
+      "reading": "Reading",
+      "used": "Used",
+      "saved": "Saved"
+    },
+    "composer": "Send a message…  (@ to mention, / for commands)",
+    "addPlaceholder": "e.g. I prefer concise answers"
+  },
+  "why": {
+    "eyebrow": "WHY UNIVERSAL MEMORY",
+    "title": "Most AI memory <accent>stops at the app.</accent>",
+    "lead": "Switch apps or models, and suddenly you’re explaining yourself all over again.",
+    "without": {
+      "label": "WITHOUT UNIVERSAL MEMORY",
+      "scratch": "Every model starts from scratch.",
+      "scattered": "Your context stays scattered.",
+      "repeat": "You repeat the same details.",
+      "startOver": "Switching models means starting over."
+    },
+    "with": {
+      "label": "WITH UNIVERSAL MEMORY",
+      "pickUp": "Pick up where you left off.",
+      "follows": "Context follows the conversation.",
+      "available": "Important details stay available.",
+      "switch": "Switch models without starting over."
+    }
+  },
+  "how": {
+    "eyebrow": "HOW UNIVERSAL MEMORY WORKS",
+    "title": "Your memory belongs to you.<br/><accent>Not the model.</accent>",
+    "lead": "Your context lives in one private memory that works across models. Switch models, and the right context comes with you."
+  },
+  "cta": {
+    "tags": {
+      "memory": "Universal Memory",
+      "private": "Private by default",
+      "crossModel": "Works across models"
+    },
+    "title": "Stop starting over with AI.",
+    "lead": "Keep your projects, preferences, and context with you, no matter which model you use next.",
+    "chat": "Start Chatting with Memory →",
+    "models": "See every model"
+  },
+  "settings": {
+    "title": "Memory",
+    "storageNote": "Memory is stored only in this browser. It never syncs and is removed if you clear site data.",
+    "toggles": {
+      "use": {
+        "label": "Use memory",
+        "detail": "Let the assistant use what it knows about you in new chats."
+      },
+      "generate": {
+        "label": "Generate memory from chats",
+        "detail": "Automatically save durable facts as you chat."
+      },
+      "share": {
+        "label": "Share memory with external models",
+        "detail": "Off by default. When off, memory is not sent to models routed to outside providers (OpenAI, Anthropic, Google, OpenRouter…)."
+      }
+    },
+    "savedCount": "Saved memories <muted>({{n}})</muted>",
+    "add": "Add",
+    "nav": {
+      "general": "General",
+      "appearance": "Appearance",
+      "memory": "Memory",
+      "payments": "Payments",
+      "billing": "Billing",
+      "usage": "Usage",
+      "data": "Data & Information",
+      "storage": "Storage"
+    },
+    "saved": {
+      "concise": "Prefers concise answers, no preamble",
+      "vegetarian": "Vegetarian",
+      "trip": "Planning a 7 day trip to Japan in October",
+      "budget": "Budget for the trip is $2,000",
+      "kyoto": "Kyoto added to the itinerary"
+    },
+    "openAria": "Open HeyOpen and manage what it remembers",
+    "unlock": "Unlock more capabilities",
+    "addTitle": "Add a memory",
+    "addPlaceholder": "e.g. I prefer concise answers and use pnpm",
+    "filesCount": "Files <muted>({{n}})</muted>",
+    "filesDetail": "Upload a PDF or text file. Its content is chunked and searched alongside your memories — up to 10.0 MB per file.",
+    "upload": "Upload"
+  }
+}

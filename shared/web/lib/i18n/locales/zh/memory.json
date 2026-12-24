@@ -1,0 +1,255 @@
+{
+  "remembers": {
+    "preferences": {
+      "term": "偏好",
+      "detail": "你习惯的做事方式，从语气、格式到工作方式。",
+      "entries": {
+        "vegetarian": "素食",
+        "concise": "回答简洁",
+        "crowds": "避开人多的地方"
+      }
+    },
+    "context": {
+      "term": "进行中的背景",
+      "detail": "你正在推进的项目、计划和工作。",
+      "entries": {
+        "trip": "日本之旅",
+        "october": "10 月",
+        "days": "7 天"
+      }
+    },
+    "details": {
+      "term": "重要细节",
+      "detail": "记住关键细节，你不必再重复。",
+      "entries": {
+        "budget": "预算：$2,000",
+        "solo": "独自出行"
+      }
+    },
+    "decisions": {
+      "term": "决定",
+      "detail": "已经做过的决定，不必再做第二次。",
+      "entries": {
+        "kyoto": "已加入京都",
+        "hotel": "已选定酒店"
+      }
+    },
+    "label": "会延续的内容"
+  },
+  "controls": {
+    "manual": {
+      "kind": "手动添加",
+      "term": "自己添加",
+      "detail": "直接输入一条信息，不必等它在对话中出现。"
+    },
+    "automatic": {
+      "kind": "自动记录",
+      "term": "自动收集",
+      "detail": "聊天时会保存长期有用的信息。关闭后，不再写入任何新内容。"
+    },
+    "thirdParties": {
+      "kind": "第三方",
+      "term": "不对外提供",
+      "detail": "除非你主动开启，否则记忆不会发送给由外部服务商提供的模型。"
+    },
+    "deletion": {
+      "kind": "删除",
+      "term": "随时删除",
+      "detail": "可删除任意条目。记忆保存在此浏览器中，清除网站数据即会全部清空。"
+    },
+    "eyebrow": "由你掌控",
+    "title": "记什么，你说了算。",
+    "lead": "不会有任何背着你的记录。每条记忆你都可以查看、补充或删除，未经你允许，记忆不会离开你的浏览器。"
+  },
+  "mechanics": {
+    "remember": {
+      "term": "记住",
+      "line": "值得留下的背景。",
+      "detail": "HeyOpen 会记住有用的偏好、项目、决定和细节。"
+    },
+    "unify": {
+      "term": "统一",
+      "line": "跨模型共用一份记忆。",
+      "detail": "你的背景信息不会困在某个模型或某次对话里。"
+    },
+    "retrieve": {
+      "term": "调用",
+      "line": "需要时，调出合适的背景。",
+      "detail": "HeyOpen 会为当前对话找回真正相关的内容。"
+    },
+    "control": {
+      "term": "掌控",
+      "line": "留什么，由你决定。",
+      "detail": "你可以自主掌控 AI 记住什么、能用什么。"
+    }
+  },
+  "stack": {
+    "facts": {
+      "preferences": "偏好",
+      "projects": "项目",
+      "decisions": "决定",
+      "context": "背景"
+    },
+    "title": "架构",
+    "you": "你（本地设备）",
+    "layer": "你的通用记忆层",
+    "encrypted": "加密 · 本地存储",
+    "relevant": "相关背景（仅提供提示所需内容）",
+    "footer": "模型来来去去，<strong>你的记忆始终属于你。</strong>"
+  },
+  "hero": {
+    "store": {
+      "preference": {
+        "label": "偏好",
+        "value": "回答简洁"
+      },
+      "project": {
+        "label": "进行中的项目",
+        "value": "重写支付 API"
+      },
+      "constraint": {
+        "label": "限制条件",
+        "value": "用 Postgres，不用 Mongo"
+      },
+      "decision": {
+        "label": "决定",
+        "value": "选 Stripe，不选 Adyen"
+      },
+      "title": "通用记忆",
+      "badge": "设备端加密",
+      "footer": "写入一次，切换到的每个模型都能读取。"
+    },
+    "eyebrow": "通用记忆",
+    "title": "说一次，<accent>随处接着聊。</accent>",
+    "lead": "你的偏好、项目和上下文始终跟着你，切换模型也不例外。",
+    "tryCta": "试用记忆 ↓",
+    "chatCta": "开始聊天 →",
+    "spec": {
+      "private": "默认私密",
+      "crossModel": "跨模型记忆",
+      "yours": "你的记忆，归你"
+    }
+  },
+  "meta": {
+    "title": "跨模型通用的 AI 记忆 | HeyOpen",
+    "description": "说一次，所有模型都记得。你的偏好、进行中的项目和决定，都存放在同一个私密记忆层，与你使用哪个模型聊天无关。"
+  },
+  "demo": {
+    "eyebrow": "同一上下文，不同模型。",
+    "title": "切换模型，上下文不丢。",
+    "lead": "先告诉一个模型，再换另一个继续聊。HeyOpen 会带上合适的上下文，无需重复说明。",
+    "caption": "新模型，同样的上下文。",
+    "tags": {
+      "incognito": "无痕",
+      "web": "联网"
+    },
+    "memory": {
+      "veg": "素食",
+      "budget": "预算：$2,000",
+      "quiet": "偏好安静的地方",
+      "trip": "日本 · 7 天 · 10 月"
+    },
+    "script": {
+      "user1": "我打算 10 月去日本玩 7 天，预算 $2,000，我吃素，也不想去人多的地方。",
+      "reply1": "好的，我记下了四点：10 月去日本 7 天、预算 $2,000、素食、偏好安静的地方。无论你切换到哪个模型，都能读到同样的记录，不用再说一遍。",
+      "user2": "在京都住哪里比较好？",
+      "reply2": "东山和京都北部在游客散去后都很<chip>安静</chip>。那里的小型日式旅馆每晚约 ¥12,000，整周花费仍在 <chip>$2,000 以内</chip>，两个区域步行范围内也都有<chip>素食</chip>餐厅。",
+      "user3": "接着刚才的，第二天该怎么安排？",
+      "reply3": "开门时先去南禅寺，再沿哲学之道向北走到诗仙堂。这条路线比伏见稻荷<chip>更安静</chip>，全程步行即可。<chip>10 月</chip>初是最佳时段，赶在红叶游客涌来之前。"
+    },
+    "switchedTo": "已切换到 {{model}}",
+    "picker": {
+      "all": "全部",
+      "text": "文本",
+      "image": "图像",
+      "search": "搜索模型…"
+    },
+    "reading": "{{model}} 正在读取你的记忆",
+    "status": {
+      "reading": "读取中",
+      "used": "已使用",
+      "saved": "已保存"
+    },
+    "composer": "发送消息…（@ 提及，/ 输入命令）",
+    "addPlaceholder": "例如：我喜欢简洁的回答"
+  },
+  "why": {
+    "eyebrow": "为什么需要通用记忆",
+    "title": "大多数 AI 记忆，<accent>只停留在单个应用里。</accent>",
+    "lead": "一换应用或模型，你就得把自己重新介绍一遍。",
+    "without": {
+      "label": "没有通用记忆",
+      "scratch": "每个模型都从零开始。",
+      "scattered": "你的背景信息四处分散。",
+      "repeat": "同样的细节要反复交代。",
+      "startOver": "换模型就得重头来过。"
+    },
+    "with": {
+      "label": "有了通用记忆",
+      "pickUp": "从上次中断的地方继续。",
+      "follows": "背景随对话延续。",
+      "available": "重要细节随时可用。",
+      "switch": "换模型，无需重来。"
+    }
+  },
+  "how": {
+    "eyebrow": "通用记忆如何运作",
+    "title": "你的记忆属于你。<br/><accent>而不是模型。</accent>",
+    "lead": "你的背景信息存放在一个私密记忆中，可跨模型使用。切换模型，合适的背景信息也会随你而来。"
+  },
+  "cta": {
+    "tags": {
+      "memory": "通用记忆",
+      "private": "默认私密",
+      "crossModel": "跨模型通用"
+    },
+    "title": "别再和 AI 从头开始。",
+    "lead": "无论接下来使用哪个模型，你的项目、偏好和背景信息都会一直跟随你。",
+    "chat": "开始带记忆聊天 →",
+    "models": "查看所有模型"
+  },
+  "settings": {
+    "title": "记忆",
+    "storageNote": "记忆仅存储在此浏览器中，不会同步，清除网站数据后会被删除。",
+    "toggles": {
+      "use": {
+        "label": "使用记忆",
+        "detail": "允许助手在新对话中使用它了解的你的信息。"
+      },
+      "generate": {
+        "label": "从对话中生成记忆",
+        "detail": "聊天时自动保存长期有效的信息。"
+      },
+      "share": {
+        "label": "与外部模型共享记忆",
+        "detail": "默认关闭。关闭后，记忆不会发送给由外部服务商提供的模型（OpenAI、Anthropic、Google、OpenRouter 等）。"
+      }
+    },
+    "savedCount": "已保存的记忆 <muted>（{{n}}）</muted>",
+    "add": "添加",
+    "nav": {
+      "general": "通用",
+      "appearance": "外观",
+      "memory": "记忆",
+      "payments": "支付",
+      "billing": "账单",
+      "usage": "用量",
+      "data": "数据与信息",
+      "storage": "存储"
+    },
+    "saved": {
+      "concise": "偏好简洁回答，无需开场白",
+      "vegetarian": "素食者",
+      "trip": "正在规划 10 月的 7 天日本之旅",
+      "budget": "旅行预算为 $2,000",
+      "kyoto": "已将京都加入行程"
+    },
+    "openAria": "打开 HeyOpen 并管理它的记忆",
+    "unlock": "解锁更多功能",
+    "addTitle": "添加记忆",
+    "addPlaceholder": "例如：我喜欢简洁的回答，并使用 pnpm",
+    "filesCount": "文件 <muted>（{{n}}）</muted>",
+    "filesDetail": "上传 PDF 或文本文件。文件内容会被分块，并与你的记忆一同被检索，每个文件最大 10.0 MB。",
+    "upload": "上传"
+  }
+}

@@ -1,0 +1,16 @@
+node_modules/
+out/
+release/
+.env.local
+.DS_Store
+*.log
+# .env holds public values only (docs/DESKTOP_SETUP_GUIDE.md). shared/ is committed on purpose.
+
+node_modules/
+out/
+dist/
+.env
+.env.*
+!.env.example
+.DS_Store
+Claude outputs/

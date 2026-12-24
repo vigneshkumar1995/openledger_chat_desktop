@@ -1,0 +1,583 @@
+{
+  "accountPage": {
+    "homeAria": "{{appName}} home",
+    "title": "Account",
+    "loading": "Loading account…"
+  },
+  "affiliate": {
+    "steps": {
+      "apply": {
+        "title": "Apply in minutes",
+        "description": "Fill out a short application. We review it within 48 hours and send you your unique affiliate link and dashboard access."
+      },
+      "share": {
+        "title": "Share your link",
+        "description": "Add it to your content, newsletter, social profile, or recommend heyOpen directly. We provide banners, copy, and creative assets to make it easy."
+      },
+      "earn": {
+        "title": "Earn recurring commission",
+        "description": "You earn 10% of every payment made by users you refer, for as long as they stay subscribed. Credited to your account as credits every month."
+      }
+    },
+    "features": {
+      "dashboard": {
+        "title": "Real-time dashboard",
+        "description": "Track clicks, conversions, and earnings in real time. See exactly which content drives the most affiliate sign-ups."
+      },
+      "cookie": {
+        "title": "1-year cookie window",
+        "description": "If someone clicks your link and subscribes anytime within 365 days, the conversion is credited to you."
+      },
+      "product": {
+        "title": "A product worth recommending",
+        "description": "heyOpen is privacy-first and genuinely useful. Recommend something you believe in — your audience will thank you."
+      },
+      "assets": {
+        "title": "Creative assets",
+        "description": "Access a library of banners, copy snippets, social posts, and email templates — ready to use, always on-brand."
+      },
+      "support": {
+        "title": "Dedicated affiliate support",
+        "description": "Get a direct contact for questions, custom campaigns, or co-marketing opportunities. We treat partners as partners."
+      }
+    },
+    "faq": {
+      "who": {
+        "question": "Who can apply?",
+        "answer": "Anyone — creators, bloggers, developers, AI enthusiasts, newsletters, or communities. As long as you have an audience that could benefit from heyOpen, we'd love to have you."
+      },
+      "payout": {
+        "question": "When and how do I get paid?",
+        "answer": "Commissions are credited to your heyOpen account as credits on the 1st of every month, for all earnings from the previous month. There is no minimum payout."
+      },
+      "duration": {
+        "question": "How long does commission last?",
+        "answer": "For as long as your affiliate sign-ups stay subscribed. If someone you refer subscribes to Pro, Pro+ or Max, you earn 10% of every payment they make. No cap on the number of affiliate sign-ups."
+      },
+      "referral": {
+        "question": "What counts as an affiliate sign-up?",
+        "answer": "An affiliate sign-up is a user who clicks your unique affiliate link and subscribes to a paid heyOpen plan within 365 days. Free plan sign-ups do not earn commission — only paid subscriptions do."
+      },
+      "platforms": {
+        "question": "Can I promote heyOpen on multiple platforms?",
+        "answer": "Yes. You can share your link on blogs, YouTube, newsletters, social media, podcasts, or anywhere your audience lives. One link works everywhere."
+      },
+      "limit": {
+        "question": "Is there a limit to how much I can earn?",
+        "answer": "No. There's no cap on commissions. Refer as many people as you like — your earnings scale with every paying affiliate sign-up you bring in."
+      },
+      "upgrade": {
+        "question": "What if an affiliate sign-up upgrades their plan?",
+        "answer": "Your commission automatically adjusts to 10% of their new plan price. If they upgrade from Pro to Pro+ or Max, your monthly commission increases accordingly."
+      },
+      "title": "Frequently asked<br/> questions"
+    },
+    "hero": {
+      "eyebrow": "Affiliate program",
+      "title": "Earn with Affiliate",
+      "accent": "{{rate}} for life",
+      "subtitle": "Refer users to heyOpen and earn 10% recurring commission for every paying subscriber you bring in. No cap. No complexity.",
+      "cta": "See how it works",
+      "noWaitlist": "No approval waitlist",
+      "paidVia": "Paid monthly as credits",
+      "cookieWindow": "1-year cookie window"
+    },
+    "stats": {
+      "commission": "Recurring commission",
+      "cookieUnit": "days",
+      "cookie": "Cookie window",
+      "cost": "Cost to join",
+      "potential": "Earning potential"
+    },
+    "product": {
+      "title": "A product your audience will<br/> actually love",
+      "subtitle": "You earn more when you recommend something people genuinely use.",
+      "payouts": {
+        "title": "Monthly payouts",
+        "body": "Credited to your account as credits on the 1st of every month. No delays, no chasing invoices."
+      },
+      "privacy": {
+        "title": "Privacy-first",
+        "body": "Recommend a product that respects user data. Something worth standing behind."
+      },
+      "free": {
+        "title": "$0 to join",
+        "body": "No fees, no inventory, no risk. Just sign up and start sharing your link."
+      },
+      "cookie": {
+        "title": "1-year cookie",
+        "body": "Long attribution window. If they click today and subscribe within 365 days, it still counts."
+      }
+    },
+    "how": {
+      "title": "How it works",
+      "subtitle": "Three steps from sign-up to your first payout.",
+      "step": "Step {{step}}"
+    },
+    "earn": {
+      "title": "What you earn",
+      "subtitle": "You earn 10% of every payment from your affiliate sign-ups, every month, for as long as they stay subscribed. It is credited to your account as credits monthly.",
+      "perMonth": "/mo",
+      "paidMonthly": "Paid monthly as credits",
+      "recurring": "Recurring for life of subscription",
+      "plan": {
+        "name": "<b>{{plan}}</b> affiliate",
+        "body": "{{rate}} of every {{plan}} payment from your affiliate sign-ups.",
+        "share": "{{rate}} of {{price}}/mo"
+      }
+    },
+    "calc": {
+      "title": "Calculate your earnings",
+      "subtitle": "See how much you could earn as an affiliate on each plan, at 10% of every payment.",
+      "referrals": "Affiliate sign-ups",
+      "rate": "Your rate",
+      "min": "0 sign-ups",
+      "max": "100 sign-ups",
+      "monthly": "Monthly earnings",
+      "cumulative": "Cumulative (12 months)"
+    },
+    "partners": {
+      "title": "Built for real partners",
+      "subtitle": "Everything you need to promote confidently and get paid reliably."
+    }
+  },
+  "apiAccess": {
+    "comingSoon": "Coming Soon"
+  },
+  "checkoutReturn": {
+    "metaTitle": "Payment · {{appName}}",
+    "paid": {
+      "title": "Payment complete",
+      "body": "Your plan is being activated. Head back to the {{appName}} app to start using it."
+    },
+    "cancelled": {
+      "title": "Payment cancelled",
+      "body": "No charge was made. Head back to the {{appName}} app to pick a plan whenever you’re ready."
+    },
+    "returnButton": "Return to {{appName}}",
+    "fallbackHint": "If the app didn’t open, tap the button above."
+  },
+  "account": {
+    "copy": {
+      "copiedAria": "Address copied",
+      "aria": "Copy wallet address"
+    },
+    "profile": {
+      "heading": "Account",
+      "noAddress": "No wallet address on this session",
+      "connectedWallet": "Connected wallet",
+      "wallet": "Wallet",
+      "primary": "Primary",
+      "signInForAddress": "Sign in with a wallet to see the connected address here.",
+      "fallbackName": "Account"
+    },
+    "delete": {
+      "failed": "Could not delete account.",
+      "scheduledTitle": "Account scheduled for deletion",
+      "scheduled_one": "Deletion is scheduled ({{count}}-day grace period).",
+      "scheduled_other": "Deletion is scheduled ({{count}}-day grace period).",
+      "scheduledBody_one": "Sign in again during this window to cancel deletion and keep your account. After {{count}} days with no sign-in it is permanently removed; the same wallet can then create a new account.",
+      "scheduledBody_other": "Sign in again during this window to cancel deletion and keep your account. After {{count}} days with no sign-in it is permanently removed; the same wallet can then create a new account.",
+      "returnPrompt": "Tap below to return to {{appName}} and sign out on this device.",
+      "returnNote": "The app cannot clear its session until you open this link — switching apps alone is not enough while the grace-period token is still valid.",
+      "returnTo": "Return to {{appName}}",
+      "heading": "Delete account",
+      "intro_one": "Request deletion to start a {{count}}-day grace period. Signing in again during that window cancels the deletion and restores your account. After {{count}} days the account is permanently removed; the same wallet can then create a new account.",
+      "intro_other": "Request deletion to start a {{count}}-day grace period. Signing in again during that window cancels the deletion and restores your account. After {{count}} days the account is permanently removed; the same wallet can then create a new account.",
+      "button": "Delete account",
+      "confirmPrompt_one": "Confirm deletion? You can recover by signing in within {{count}} days.",
+      "confirmPrompt_other": "Confirm deletion? You can recover by signing in within {{count}} days.",
+      "submitting": "Submitting…",
+      "confirm": "Confirm delete"
+    },
+    "title": "Account",
+    "signInPrompt": "Sign in to manage your {{appName}} account and deletion settings.",
+    "signIn": "Sign in",
+    "tabs": {
+      "profile": "Profile",
+      "security": "Security",
+      "aria": "Account sections"
+    }
+  },
+  "onboarding": {
+    "memory": {
+      "title": "Enable Persistent Chat Storage",
+      "later": "Enable this later",
+      "keep": "Keep Chats",
+      "body": "Keep Chats lets {{appName}} save useful details from your conversations and use them in later chats. Quick Chat keeps them on this device, and Agentic Chat keeps them in your account. They’re sent to the model you chat with, which you can limit in Memory settings. Your chat history is kept either way."
+    },
+    "privacy": {
+      "title": "We Believe in Privacy",
+      "body": "Your privacy matters to us. Your personal details will not be shared with third-party AI model providers, and your identity remains protected while using our platform.",
+      "zdrTitle": "Privacy Models:",
+      "zdrBody": "Privacy Models run on providers that don't keep your prompts or answers. Requests still pass through our gateway; our Privacy Policy explains what it keeps and for how long."
+    }
+  },
+  "referral": {
+    "banner": {
+      "aria": "Invite and earn",
+      "body": "Give {{give}} credits, Get {{get}} credits. Refer a friend and earn credits."
+    },
+    "title": "Invite & Earn",
+    "button": {
+      "title": "Invite & Earn {{amount}} credits",
+      "aria": "Invite and earn {{amount}} credits",
+      "dismissAria": "Dismiss invite and earn",
+      "dismiss": "Dismiss"
+    },
+    "cards": {
+      "agents": {
+        "title": "Power Agents",
+        "body": "Integrate {{appName}} directly into your workflow. Use credits to power autonomous agents, applications, and tools via our developer API."
+      },
+      "media": {
+        "title": "Create Media",
+        "body": "Generate and edit high-resolution images and videos. Use your credits to access cutting-edge visual models without subscriptions."
+      },
+      "models": {
+        "title": "Every Model",
+        "body": "Spend credits across every model in the catalogue — reasoning, vision, voice — without committing to any single provider."
+      }
+    },
+    "carousel": {
+      "title": "Unleash your credits",
+      "aria": "Benefits",
+      "intro": "Your referral credits unlock the full power of {{appName}}. Build, create and converse without limits."
+    },
+    "earnings": {
+      "title": "Credits Breakdown",
+      "earned": "You’ve earned"
+    },
+    "share": {
+      "title": "Share Your Link",
+      "unavailable": "Your referral link isn’t available right now. Please try again later.",
+      "loading": "Loading…",
+      "linkAria": "Your referral link",
+      "copy": "Copy referral link",
+      "share": "Share referral link",
+      "copied": "Referral link copied"
+    },
+    "signup": {
+      "title": "Create an account to start earning",
+      "body": "Sign up to get your unique referral link. Share it with friends and earn {{give}} credits for every subscriber you refer.",
+      "signUp": "Sign Up",
+      "haveAccount": "Already have an account?",
+      "signIn": "Sign In"
+    },
+    "panel": {
+      "title": "Give {{give}} credits, <accent>Get {{get}} credits.</accent>",
+      "intro": "Refer your friends to {{appName}}. When they sign up for Pro, you’ll earn {{give}} credits and they’ll receive {{get}} bonus credits to explore unrestricted AI."
+    }
+  },
+  "billing": {
+    "cycle": {
+      "renewsMonthly": "Renews every month until cancelled",
+      "renewsYearly": "Renews every 12 months until cancelled",
+      "perMo": "/mo",
+      "perYr": "/yr",
+      "title": "Billing",
+      "perMonthEquivalent": "{{price}}/mo"
+    },
+    "period": {
+      "aria": "Billing period"
+    },
+    "save": "Save {{percent}}%",
+    "interval": {
+      "monthly": "Monthly",
+      "yearly": "Yearly",
+      "perMonth": "/Month",
+      "perYear": "/Year"
+    },
+    "credits": {
+      "errors": {
+        "signIn": "Sign in to view your credits.",
+        "unavailable": "Credit history isn’t available for this account.",
+        "empty": "No credit history for this account yet.",
+        "load": "Couldn’t load your credit history."
+      },
+      "exact": "{{value}} credits"
+    },
+    "range": "{{from}} to {{to}}",
+    "invoices": {
+      "errors": {
+        "signIn": "Sign in to view your invoices.",
+        "load": "Couldn’t load your invoices."
+      }
+    },
+    "usage": {
+      "errors": {
+        "signIn": "Sign in to view your usage.",
+        "unavailable": "Usage data isn’t available for this account.",
+        "load": "Couldn’t load your usage."
+      }
+    },
+    "modelUsage": {
+      "errors": {
+        "load": "Couldn’t load your model usage."
+      }
+    },
+    "payment": {
+      "btcSoon": "Onchain BTC payments are coming soon.",
+      "optionSoon": "This payment option is coming soon."
+    },
+    "checkout": {
+      "errors": {
+        "signIn": "Sign in to continue with payment.",
+        "alreadySubscribed": "You already have an active subscription.",
+        "tooMany": "Too many attempts — try again in a moment.",
+        "start": "Couldn’t start checkout. Please try again."
+      }
+    },
+    "subscription": {
+      "errors": {
+        "signIn": "Sign in to view your subscription.",
+        "notFound": "No subscription found for this account.",
+        "load": "Couldn’t load your subscription."
+      }
+    },
+    "topUp": {
+      "errors": {
+        "chooseAmount": "Choose how many credits to buy.",
+        "noLink": "Checkout did not return a payment link."
+      }
+    }
+  },
+  "plans": {
+    "choose": "Choose the plan that’s right for you",
+    "title": "Simple pricing. <em>One bill for every AI.</em>",
+    "popular": "Popular",
+    "homeAria": "{{appName}} home",
+    "button": {
+      "current": "Current Plan",
+      "currentInterval": "Current Plan ({{interval}})",
+      "switchTo": "Switch to {{interval}}",
+      "planName": "{{plan}} Plan",
+      "contactSales": "Contact Sales",
+      "upgradeTo": "Upgrade to {{plan}}",
+      "signUp": "Sign up"
+    },
+    "active": "Active",
+    "contactSent": {
+      "title": "Request received",
+      "body": "Thank you. Our sales team will contact you by email shortly."
+    },
+    "free": {
+      "subtitle": "Explore HeyOpen with essential AI features."
+    },
+    "features": {
+      "limitedConversations": "Limited daily conversations",
+      "limitedToolsAccess": "Limited AI tools access",
+      "exploreSouls": "Explore AI Souls",
+      "webSearch": "Web search",
+      "inclFree": "Everything in Free, plus:",
+      "videoWithCredits": "Generate video with credits",
+      "imagesPerDay": "1,000 images per day",
+      "frontierModels": "Use frontier image and text models with credits",
+      "soulsConversations": "Access to AI Souls conversations",
+      "toolsCount": "Access to 150+ AI tools for text, images",
+      "inclPro": "Everything in Pro, plus:",
+      "higherLimits": "Higher platform usage limits",
+      "priorityTools": "Priority access to AI tools",
+      "prioritySouls": "Priority access to new AI Souls",
+      "rollover2": "2-month credit rollover",
+      "inclProPlus": "Everything in Pro+, plus:",
+      "highestLimits": "Highest platform usage limits",
+      "highestConcurrent": "Highest concurrent generation limits",
+      "earlyModels": "Early access to experimental AI models",
+      "rollover3": "3-month credit rollover"
+    },
+    "pro": {
+      "subtitle": "More access, more tools, and greater flexibility."
+    },
+    "proPlus": {
+      "subtitle": "Higher limits, more power, and priority access."
+    },
+    "enterprise": {
+      "subtitle": "Our most advanced plan with the highest limits and early access."
+    },
+    "usage": {
+      "limited": "Limited daily usage",
+      "credits": "{{credits}} credits / month"
+    },
+    "firstMonth": {
+      "off": "{{percent}}% off your first month",
+      "short": "{{percent}}% off 1st month",
+      "then": "then {{price}}/mo",
+      "suffix": "first month",
+      "thenMonth": "Then {{price}}/month"
+    }
+  },
+  "support": {
+    "errors": {
+      "emailRequired": "Enter your email address.",
+      "emailInvalid": "Enter a valid email address.",
+      "descriptionRequired": "Tell us what you need help with.",
+      "descriptionShort_one": "Please add a little more detail (at least {{count}} characters).",
+      "descriptionShort_other": "Please add a little more detail (at least {{count}} characters).",
+      "sessionExpired": "Your session expired. Sign in again and retry.",
+      "tooMany": "Too many requests — try again in a moment.",
+      "unreachable": "We couldn’t reach the server. Please check your connection and try again.",
+      "sendFailed": "Couldn’t send your request. Please try again."
+    },
+    "title": "Contact support",
+    "intro": "Tell us what went wrong and we’ll get back to you by email.",
+    "close": "Close support",
+    "received": "Request received",
+    "sendAnother": "Send another request",
+    "email": {
+      "label": "Email",
+      "hint": "We’ll reply to this address."
+    },
+    "description": {
+      "label": "Description",
+      "placeholder": "Describe your support request…"
+    },
+    "sending": "Sending…",
+    "submit": "Submit",
+    "success": "Your support request has been submitted. Our team will reach out to you shortly.",
+    "ask": {
+      "panelAria": "Support assistant",
+      "title": "Support",
+      "intro": "Ask about your account, credits or how HeyOpen works.",
+      "tab": "Ask",
+      "contact": "Contact",
+      "errors": {
+        "generic": "Something went wrong. Please try again.",
+        "summaryShort": "Add a few words about what happened.",
+        "emailNeeded": "Enter the email address our team should reply to.",
+        "sendFailed": "Couldn't send it. Try again."
+      },
+      "reference": "Reference {{reference}}.",
+      "sent": "Sent. Our team will reply by email.",
+      "introSignedIn": "Ask about your credits, charges, plan or how to use HeyOpen. I can look at your own account, but I can’t change it.",
+      "introSignedOut": "Ask how HeyOpen works. To ask about your own credits or charges, sign in first.",
+      "pending": "Looking into it…",
+      "history": {
+        "hide": "Hide my billing history",
+        "show": "See my billing history",
+        "loadFailed": "Couldn't load it.",
+        "loading": "Loading your last 30 days…",
+        "account": "<b>{{plan}}</b> plan, {{status}}. {{left}} credits left.",
+        "accountWithTopUp": "<b>{{plan}}</b> plan, {{status}}. {{left}} credits left ({{topUp}} from top-ups).",
+        "empty": "Nothing in the last 30 days."
+      },
+      "input": {
+        "placeholder": "Ask a question…",
+        "aria": "Your question",
+        "send": "Send question"
+      },
+      "disclaimer": "Answers can be wrong. Our team has the final word.",
+      "new": "New",
+      "escalation": {
+        "title": "Send this to our team?",
+        "body": "They’ll look at your account and reply by email. You can edit the summary first.",
+        "summaryAria": "Summary for our team",
+        "emailAria": "Email for the reply",
+        "send": "Send to our team",
+        "notNow": "Not now"
+      }
+    }
+  },
+  "usage": {
+    "range": {
+      "billing": "This billing period",
+      "week": "Last 7 days",
+      "month": "Last 30 days",
+      "today": "Today"
+    },
+    "otherModels": "Other models"
+  },
+  "payment": {
+    "metaTitle": "Payment confirmation · {{appName}}",
+    "success": {
+      "eyebrow": "Payment successful",
+      "title": "You’re on <em>{{plan}}</em>",
+      "lead": "Thanks for upgrading. Your plan is active and your credits are ready to use."
+    },
+    "actions": {
+      "explore": "Start exploring",
+      "manage": "Manage plan",
+      "again": "Check again",
+      "backToPlans": "Back to plans",
+      "seePlans": "See plans",
+      "login": "Log in",
+      "tryAgain": "Try again",
+      "home": "Return to home"
+    },
+    "details": {
+      "title": "Payment details",
+      "plan": "Plan",
+      "planPeriod": "{{plan}} · {{period}}",
+      "amount": "Amount paid",
+      "status": "Status",
+      "active": "Active",
+      "paidOn": "Paid on",
+      "endsOn": "Ends on",
+      "renewsOn": "Next billing date",
+      "reference": "Reference",
+      "receipt": "View receipt",
+      "method": "Payment method"
+    },
+    "included": {
+      "title": "Included with {{plan}}"
+    },
+    "checking": {
+      "title": "Confirming your payment…",
+      "body": "This usually takes a few seconds. Please keep this page open."
+    },
+    "pending": {
+      "title": "Your payment is still processing",
+      "body": "We haven’t received confirmation from our payment provider yet. This can take a few minutes, especially for crypto or UPI payments. Please don’t pay again — your plan activates on its own once the payment clears."
+    },
+    "error": {
+      "title": "We couldn’t check your payment",
+      "body": "Something went wrong while confirming your payment. If you completed checkout, please don’t pay again. Try checking again in a moment."
+    },
+    "cancelled": {
+      "metaTitle": "Payment cancelled · {{appName}}",
+      "eyebrow": "Payment cancelled",
+      "title": "Payment cancelled",
+      "lead": "You left checkout before paying, so no payment was completed. Your plan hasn’t changed.",
+      "summary": "Checkout summary",
+      "status": "Cancelled",
+      "included": "What you get with {{plan}}"
+    },
+    "none": {
+      "title": "No recent payment found",
+      "body": "We couldn’t find a payment from the last 30 minutes on this account. You can see your current plan on the plans page."
+    },
+    "signin": {
+      "title": "Sign in to see your payment",
+      "body": "Your payment details belong to your account. Sign in to view them."
+    },
+    "help": "Questions about a payment? Visit the <a>Help Center</a>."
+  },
+  "cancelSurvey": {
+    "metaTitle": "Cancellation survey · {{appName}}",
+    "heading": "One last step before cancellation is complete",
+    "intro": "Tell us why you’re leaving. Your subscription is cancelled when you send your answers.",
+    "loading": "Loading…",
+    "step": "Step {{index}} of {{total}}",
+    "back": "Back",
+    "next": "Continue",
+    "finish": "Cancel subscription",
+    "sending": "Cancelling…",
+    "chooseAll": "Choose all that apply.",
+    "chooseUpTo": "Choose up to {{max}}.",
+    "otherPlaceholder": "Tell us more",
+    "tooLong": "Keep it under {{max}} characters.",
+    "thanks": {
+      "title": "Your subscription is cancelled",
+      "body": "You keep access until your billing period ends.",
+      "bodyDate": "You keep access until {{date}}.",
+      "action": "Back to {{appName}}",
+      "titlePlan": "Your {{plan}} subscription is cancelled",
+      "note": "Thanks for telling us why."
+    },
+    "cancelError": "Couldn’t cancel your subscription. Try again.",
+    "loadError": "Couldn’t load the questions.",
+    "retry": "Try again",
+    "counter_one": "{{count}} / {{max}}",
+    "counter_other": "{{count}} / {{max}}"
+  }
+}

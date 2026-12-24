@@ -1,0 +1,260 @@
+{
+  "meta": {
+    "title": "Campaña de lista de espera de HeyOpen | Acceso gratis a los mejores modelos de IA",
+    "description": "Forma parte de lo que viene con HeyOpen. Completa misiones sociales, acumula puntos y sube en la clasificación para tener la oportunidad de desbloquear acceso gratis a los mejores modelos de IA de vanguardia."
+  },
+  "topbar": {
+    "sections": {
+      "quests": "Misiones",
+      "rewards": "Recompensas y reglas"
+    },
+    "sectionsAria": "Secciones",
+    "homeAria": "Inicio de HeyOpen",
+    "yourPoints": "Tus puntos",
+    "loadingPoints": "Cargando puntos",
+    "ptsUnit_one": "pt",
+    "ptsUnit_other": "pts"
+  },
+  "account": {
+    "join": "Únete a la campaña",
+    "signingIn": "Iniciando sesión…",
+    "reownOff": "Configura NEXT_PUBLIC_REOWN_PROJECT_ID para activar el inicio de sesión",
+    "loading": "Cargando cuenta",
+    "logOut": "Cerrar sesión"
+  },
+  "footer": {
+    "rights": "© {{year}} HeyOpen. Todos los derechos reservados.",
+    "terms": "Términos y condiciones",
+    "socialAria": "HeyOpen en {{name}} (se abre en una pestaña nueva)",
+    "socialTitle": "HeyOpen en {{name}}"
+  },
+  "banner": {
+    "aria": "Únete a la lista de espera",
+    "alt": "Deja de pagar por cada IA: acceso gratis a los mejores modelos de vanguardia. Privado, sin censura, con memoria unificada. Más de 100 modelos de IA de vanguardia en un solo plan, incluidos ChatGPT, Claude, Gemini, Grok, DeepSeek, Midjourney y Llama: un total de $200 al mes, ahora gratis. La lista de espera ya está abierta."
+  },
+  "terms": {
+    "eyebrow": "Campaña de lista de espera de HeyOpen",
+    "title": "Términos y condiciones",
+    "lastUpdated": "Última actualización: {{date}}"
+  },
+  "shared": {
+    "close": "Cerrar",
+    "copy": "Copiar",
+    "copied": "Copiado",
+    "pointsPlus_one": "+{{count}} pt",
+    "pointsPlus_other": "+{{count}} pts"
+  },
+  "countdown": {
+    "aria": "Tiempo restante de la campaña",
+    "ended": "Campaña finalizada",
+    "left": "Quedan {{d}} d {{h}} h {{m}} min",
+    "short": {
+      "d": "D",
+      "h": "H",
+      "m": "M",
+      "s": "S"
+    },
+    "days": "Días",
+    "hrs": "Hrs",
+    "hours": "Horas",
+    "min": "Min",
+    "sec": "Seg"
+  },
+  "dashboard": {
+    "waysToEarn": "Cómo ganar puntos",
+    "plusEach": "+{{points}} c/u",
+    "processing": "En proceso",
+    "rewardPool": "Bolsa de recompensas",
+    "rewardHeadline": "Créditos de IA gratis para los mejores modelos de vanguardia",
+    "rewardBody": "Completa misiones, gana puntos y desbloquea créditos de IA gratis para modelos de vanguardia por valor de<accent> $200.</accent>",
+    "campaignEndsIn": "La campaña termina en",
+    "live": "En vivo",
+    "totalPoints": "Puntos totales",
+    "rulesAria": "Reglas de la campaña",
+    "rules": "Reglas",
+    "yourTasks": "Tus tareas",
+    "tasksIntro": "Complétalas para ganar puntos. Toca la i para ver las reglas.",
+    "updatingTasks": "Actualizando tareas",
+    "loadError": "No pudimos cargar tus tareas. Inténtalo de nuevo.",
+    "retry": "Reintentar",
+    "loadingTasks": "Cargando tareas",
+    "noTasks": "No hay tareas por ahora. Vuelve pronto.",
+    "lock": {
+      "both": "Conecta tu cuenta de X y envía tu correo para desbloquear esta tarea.",
+      "x": "Conecta tu cuenta de X para desbloquear esta tarea.",
+      "email": "Envía tu correo para desbloquear esta tarea."
+    },
+    "card": {
+      "title": "Presume tu Alpha Pass",
+      "alt": "HeyOpen Alpha Pass",
+      "generateHint": "Genérala en la tarea Post Twitter Card.",
+      "signInHint": "Inicia sesión para generar tu tarjeta"
+    }
+  },
+  "rules": {
+    "oneAccount": "Una cuenta de X y una billetera por participante.",
+    "wallet": "Conecta tu billetera cuando quieras antes de la distribución de recompensas.",
+    "public": "Mantén públicas todas las publicaciones de las misiones hasta que se complete la verificación.",
+    "spam": "Los envíos con spam, copiados o no válidos no ganan puntos.",
+    "fake": "Los registros por referido falsos o duplicados serán descalificados.",
+    "regional": "La elegibilidad por región está sujeta a revisión legal."
+  },
+  "verification": {
+    "connect": {
+      "title": "Conecta tu cuenta de X",
+      "text": "Vincula tu cuenta de X a tu perfil de la campaña para empezar."
+    },
+    "email": {
+      "title": "Conecta tu correo",
+      "text": "Envía tu correo electrónico y completa el proceso de verificación."
+    },
+    "follow": {
+      "title": "Sigue a @HeyOpenAI en X",
+      "text": "Comprobaremos que nos sigues después de que lo envíes."
+    },
+    "card": {
+      "title": "Reclama tu Alpha Pass",
+      "text": "Compártelo públicamente en X con el texto predefinido."
+    },
+    "video": {
+      "title": "Tu pulso diario",
+      "text": "Tu publicación debe ser pública para contar. Cuenta una publicación válida por día."
+    },
+    "invite": {
+      "title": "Invita a tus amigos",
+      "text": "Comparte tu enlace de referido único. Tu referido cuenta cuando tu amigo se une y completa la misión Follow HeyOpen."
+    }
+  },
+  "rewards": {
+    "eyebrow": "Recompensas y reglas",
+    "title": "La bolsa de recompensas y cómo se gana",
+    "totalPool": "Bolsa total de recompensas",
+    "poolHeadline": "Acceso gratis a los mejores modelos de vanguardia",
+    "poolBody": "Crea imágenes, genera videos y haz realidad tus ideas con los mejores modelos de IA de vanguardia.",
+    "rulesTitle": "Reglas y juego limpio",
+    "verifyTitle": "Cómo se verifica cada misión",
+    "faqTitle": "Preguntas frecuentes",
+    "faq": {
+      "rewardsQ": "¿Cómo se deciden las recompensas?",
+      "rewardsA": "Las recompensas se basan en las tareas completadas. Solo los 100 primeros participantes de la clasificación obtendrán acceso gratis a la IA.",
+      "verifyQ": "¿Cómo se verifican mis misiones?",
+      "verifyA": "Cada misión se comprueba según sus requisitos específicos, así que asegúrate de que tus envíos sean válidos y de que tus publicaciones en X sigan públicas hasta la verificación.",
+      "referralQ": "¿Cuándo cuenta un referido?",
+      "referralA_one": "Tu referido cuenta cuando tu amigo se une con tu enlace único y completa la misión Follow HeyOpen, y ganas {{count}} punto.",
+      "referralA_other": "Tu referido cuenta cuando tu amigo se une con tu enlace único y completa la misión Follow HeyOpen, y ganas {{count}} puntos.",
+      "accountsQ": "¿Puedo usar más de una cuenta de X?",
+      "accountsA": "No, solo se permite una cuenta de X por participante; usar varias cuentas puede llevar a la descalificación."
+    }
+  },
+  "quest": {
+    "connectSignIn": "Primero inicia sesión y luego conecta tu cuenta de X.",
+    "followAccount": "Seguir a {{account}}",
+    "followed": "Siguiendo",
+    "follow": "Seguir",
+    "submitForReview": "Enviar a revisión",
+    "followedCount": "{{done}} / {{total}} seguidas",
+    "socialsHint": "Sigue cada una y luego envía. Tu estado se actualiza unas horas después del envío.",
+    "presetCaption": "Texto predefinido",
+    "cardSignIn": "Inicia sesión para generar tu tarjeta.",
+    "cardGenerateError": "No pudimos generar tu tarjeta. Inténtalo de nuevo.",
+    "generating": "Generando…",
+    "generateCard": "Genera tu tarjeta y únete",
+    "connectXForCard": "Conecta tu X para generar tu tarjeta.",
+    "usernameUnavailable": "Tu nombre de usuario aún no está disponible.",
+    "cardCheckError": "No pudimos comprobar tu tarjeta. Inténtalo de nuevo más tarde.",
+    "postOnXAria": "Publicar en X",
+    "postOn": "Publicar en <x></x>",
+    "copyText": "Copiar texto",
+    "videoBy": "Video publicado por {{handle}}",
+    "watchOnX": "Ver en X",
+    "openPostAria": "Abrir publicación en X",
+    "openPostOn": "Abrir en <x></x>",
+    "emailRequired": "Escribe tu correo electrónico.",
+    "emailInvalid": "Escribe un correo válido, como name@example.com.",
+    "yourEmail": "Tu correo",
+    "emailPlaceholder": "name@example.com",
+    "saving": "Guardando…",
+    "submit": "Enviar",
+    "emailSignIn": "Inicia sesión para enviar tu correo.",
+    "offSignIn": "Inicia sesión para desbloquear esta tarea.",
+    "offLocked": "Completa primero las tareas de arriba para desbloquear esta.",
+    "verifySignIn": "Inicia sesión para verificar esta tarea.",
+    "notCompleted": "Aún no está completa. Termina la tarea y vuelve a verificar.",
+    "alreadyCompleted": "Ya está completa. Puede tardar un momento en aparecer aquí.",
+    "alreadyCompletedRefresh": "Ya está completa. Actualiza la página para verla.",
+    "verifyError": "No pudimos verificar ahora. Inténtalo de nuevo.",
+    "emailSaved": "Correo guardado. Puede tardar un momento en aparecer como completado.",
+    "emailError": "No pudimos guardar tu correo ahora. Inténtalo de nuevo.",
+    "verified": "Verificado",
+    "submittedNote": "Enviado. Los puntos se otorgarán después de la verificación.",
+    "processing": "En proceso",
+    "doThisNow": "Haz esto ya",
+    "taskNumber": "Tarea {{n}}",
+    "checking": "Comprobando…",
+    "perInvite_one": "+{{count}} / invitación",
+    "perInvite_other": "+{{count}} / invitación",
+    "points_one": "{{count}} pt",
+    "points_other": "{{count}} pts",
+    "locked": "Bloqueada",
+    "verify": "Verificar",
+    "howWeVerify": "Cómo verificamos",
+    "connectYourXAria": "Conecta tu X",
+    "connecting": "Conectando…",
+    "connectYour": "Conecta tu <x></x>",
+    "finishLinking": "Termina de vincular en la pestaña de X. Esto se actualiza solo."
+  },
+  "referral": {
+    "signIn": "Inicia sesión para obtener tu enlace de referido",
+    "unavailable": "Tu enlace de referido no está disponible ahora. Inténtalo de nuevo más tarde.",
+    "loading": "Cargando…",
+    "linkAria": "Tu enlace de referido",
+    "copyLink": "Copiar enlace de referido",
+    "shareLink": "Compartir enlace de referido",
+    "copiedLink": "Enlace de referido copiado",
+    "notQualified": "No válido",
+    "waiting": "En espera",
+    "title": "TRAE A TU GENTE",
+    "intro_one": "Invita a tus amigos a descubrir HeyOpen y gana +{{count}} punto por cada referido exitoso.",
+    "intro_other": "Invita a tus amigos a descubrir HeyOpen y gana +{{count}} puntos por cada referido exitoso.",
+    "friendsJoined": "Amigos unidos",
+    "pointsEarned": "Puntos ganados",
+    "loadError": "No pudimos cargar tus referidos ahora.",
+    "step1": "Comparte tu enlace",
+    "step2": "Un amigo se une con él",
+    "step3": "Completa la misión Follow y ganas +{{points}}",
+    "inviteAria": "Invitar en X",
+    "needLink": "Necesitas tu enlace de referido para compartir",
+    "inviteOn": "Invitar en <x></x>",
+    "fakeNote": "* Los registros falsos o duplicados quedan descalificados.",
+    "friend": "Amigo"
+  },
+  "card": {
+    "altWithRef": "Tu tarjeta HeyOpen {{ref}}",
+    "alt": "Tu tarjeta HeyOpen",
+    "altFor": "Tarjeta HeyOpen de @{{handle}}",
+    "postCard": "Publicar tarjeta",
+    "downloadPng": "Descargar PNG",
+    "savedNote": "Tarjeta guardada. Adjunta el PNG a tu publicación.",
+    "joinedTitle": "Te uniste a la lista de espera",
+    "joinedBody": "Tu tarjeta HeyOpen está lista. Publícala en X para ganar +10 puntos.",
+    "joinedBodyNumber": "Tu tarjeta HeyOpen está lista (<mono>{{number}}</mono>). Publícala en X para ganar +10 puntos.",
+    "done": "Listo",
+    "generateFailed": "No se pudo generar la tarjeta."
+  },
+  "xConnect": {
+    "emailVerified": "Correo verificado",
+    "title": "¡Ya <accent>casi</accent> está!",
+    "body": "Conecta tu cuenta de X y completa las misiones para aumentar tus posibilidades de obtener acceso anticipado a HeyOpen.",
+    "connecting": "Conectando…",
+    "connectContinue": "Conectar<x></x> y continuar",
+    "maybeLater": "Quizás más tarde",
+    "error": "No pudimos conectar tu cuenta de X. Inténtalo de nuevo.",
+    "noTask": "Conectar X no está disponible ahora. Inténtalo de nuevo más tarde.",
+    "noSession": "Tu sesión caducó. Vuelve a iniciar sesión y luego conecta X.",
+    "linkFailed": "No pudimos confirmar el vínculo con X. Inténtalo de nuevo."
+  },
+  "store": {
+    "videoLinkInvalid": "Pega el enlace a tu publicación, como https://x.com/yourname/status/123…",
+    "videoLinkOriginal": "Esa es la publicación original del video. Pega el enlace a tu propia publicación."
+  }
+}

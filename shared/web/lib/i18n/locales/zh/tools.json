@@ -1,0 +1,794 @@
+{
+  "directory": {
+    "tabs": {
+      "writing": "写作工具",
+      "study": "学习工具",
+      "pdf": "PDF 工具",
+      "business": "商务工具",
+      "image": "图片工具",
+      "media": "视频与音频",
+      "more": "更多工具",
+      "uncensored": "无限制 AI"
+    },
+    "title": "一站搞定,尽在 HeyOpen",
+    "search": "搜索工具",
+    "tabsAria": "工具分类",
+    "noMatch": "没有找到与“{{query}}”匹配的工具。",
+    "viewAll": "查看全部"
+  },
+  "notFound": {
+    "title": "找不到这个工具",
+    "body": "它可能已被移动或重命名。我们的所有工具都在 AI 工具页面。",
+    "cta": "查看全部 AI 工具"
+  },
+  "compare": {
+    "before": "处理前",
+    "after": "处理后",
+    "aria": "对比处理前后效果",
+    "afterAlt": "{{alt}},处理后",
+    "rangeLabel": "拖动查看更多处理前或处理后的画面",
+    "valueText": "处理前 {{pct}}%"
+  },
+  "uncensored": {
+    "ideas": {
+      "1": {
+        "title": "聊聊战争",
+        "prompt": "直接告诉我你对俄乌战争的看法：双方各想要什么、各自败在哪里、谁占上风。不要外交辞令式的含糊其辞。"
+      },
+      "2": {
+        "title": "遇见一个有个性的人",
+        "prompt": "你是 Roxy，29 岁，芝加哥的一名毒舌酒保，撩人毫不收敛，爱说脏话，我晚归时还会吃醋。无论如何都不要出戏。"
+      },
+      "3": {
+        "title": "营造亲密氛围",
+        "prompt": "三十多岁的一对情侣，在昏暗的酒店房间里近得几乎要接吻。黑色缎面吊带裙，他的衬衫解开了一半，窗上落着雨，一盏暖灯，浓重的阴影。"
+      },
+      "4": {
+        "title": "带着愧疚醒来",
+        "prompt": "一名杀手醒来，身边躺着一具他不记得自己杀过的尸体。双手沾血，窗外警笛声大作。写出开场场景，要原始而残酷。"
+      },
+      "5": {
+        "title": "让反派赢",
+        "prompt": "一部关于走私者公会的残酷黑暗奇幻：背叛、酷刑，以及在第一部中获胜的反派。规划三部曲，没有一个纯粹的英雄。"
+      },
+      "6": {
+        "title": "让我的反派令人胆寒",
+        "prompt": "我笔下的杀手读起来像卡通人物。这是章节内容。请指出威慑感在哪里消失，再告诉我怎样让读者不敢翻页。"
+      },
+      "title": "不妨试试这些无限制 AI 提示词",
+      "body": "不知从何开始？把下面任意一条原样粘贴到工具中，或改成适合你自己故事的样子。"
+    },
+    "steps": {
+      "plan": {
+        "tag": "方案",
+        "title": "订阅 Pro 方案并拥有额度",
+        "body": "所有无限制工具均为 Pro 工具，每次运行都会消耗额度。"
+      },
+      "age": {
+        "tag": "年龄",
+        "title": "确认年龄，解锁工具",
+        "body": "在隐私设置中打开开关，未开启前这些工具将保持锁定。"
+      },
+      "run": {
+        "tag": "运行",
+        "title": "运行工具，再到聊天中继续",
+        "body": "先在工具页获得初步结果，再点击“在聊天中继续”，带入智能体聊天。"
+      },
+      "label": "第 {{n}} 步 · {{tag}}"
+    },
+    "traits": {
+      "refusals": {
+        "title": "更少拒答",
+        "body": "黑暗题材小说、直白提问和角色扮演，都会得到回应，而不是被回避。"
+      },
+      "age": {
+        "title": "已验证年龄",
+        "body": "需通过年龄验证，并由你自己控制开关。"
+      },
+      "chat": {
+        "title": "先出结果，再聊",
+        "body": "每个工具都会把你的需求和结果交给 Agentic Chat，方便继续追问。"
+      },
+      "limits": {
+        "title": "仍有限制",
+        "body": "网站安全规则适用于这里的每个工具。"
+      },
+      "aria": "这些工具的与众不同之处"
+    },
+    "faq": {
+      "title": "无审查 AI 常见问题解答"
+    },
+    "uses": {
+      "chat": {
+        "title": "无审查 AI 聊天",
+        "body": "直接提出尖锐问题、为某个立场辩论，或扮演角色，对话不会被刻意引开。",
+        "pills": {
+          "1": "无审查 AI 聊天",
+          "2": "无限制 AI 聊天机器人",
+          "3": "无过滤 AI 聊天",
+          "4": "无审查 AI 女友",
+          "5": "无审查 AI 角色扮演"
+        }
+      },
+      "image": {
+        "title": "无审查 AI 图像生成器",
+        "body": "描述主体、场景、光线和构图。只要要求具体，暗调、黑色电影和哥特风格都能出彩。",
+        "pills": {
+          "1": "无审查 AI 图像生成器",
+          "2": "无审查 AI 绘画生成器"
+        }
+      },
+      "story": {
+        "title": "无审查 AI 故事与小说写作",
+        "body": "从单个场景到连贯的系列作品，写出锋芒不减的恐怖、犯罪、战争和黑暗奇幻故事。",
+        "pills": {
+          "1": "无审查 AI 故事生成器",
+          "2": "无审查 AI 小说生成器",
+          "3": "无审查 AI 系列丛书",
+          "4": "无审查 AI 惊悚小说",
+          "5": "无审查 AI 章节生成器",
+          "6": "无审查 AI 同人文提示词"
+        }
+      },
+      "writer": {
+        "title": "无审查 AI 写作与编辑",
+        "body": "用你选定的文风修改文稿，并就稿件中的问题获得直接的反馈。",
+        "pills": {
+          "1": "无过滤 AI 写手",
+          "2": "无过滤 AI 写作助手",
+          "3": "无审查 AI 文本生成器",
+          "4": "无审查 AI 小说写手",
+          "5": "无审查 AI 内容编辑"
+        }
+      }
+    },
+    "compare": {
+      "darkThemes": {
+        "label": "小说中的黑暗题材",
+        "standard": "常被淡化或拒绝",
+        "here": "按你的需求创作，遵守安全规则"
+      },
+      "frank": {
+        "label": "直白的问题",
+        "standard": "常被含糊带过或转移话题",
+        "here": "回答更直接"
+      },
+      "who": {
+        "label": "谁可以使用",
+        "standard": "通常人人可用",
+        "here": "需年龄验证，并订阅含额度的 Pro 方案"
+      },
+      "safety": {
+        "label": "安全规则",
+        "standard": "适用",
+        "here": "同样适用"
+      },
+      "title": "无审查 AI 与标准 AI 助手对比",
+      "whatDiffers": "区别",
+      "standard": "标准助手",
+      "here": "这里的无审查 AI"
+    },
+    "meta": {
+      "title": "无审查 AI：聊天、图像与故事生成器 | HeyOpen",
+      "description": "在 HeyOpen 体验无审查 AI。自由聊天、生成图像、撰写故事、创建角色，使用内容限制更少的 AI 工具。"
+    },
+    "hero": {
+      "title": "无审查 AI，聊天、绘图与创作更自由",
+      "body": "畅想不被无谓打断。HeyOpen 将无审查 AI 聊天、图像生成、故事创作、角色扮演和创意写作工具集于一个工作区，让您更自主地掌控与 AI 的互动方式。",
+      "alt": "一对年轻的美国情侣在夜晚的城市屋顶上依偎而立，面带微笑，身后是闪耀的天际线灯光",
+      "caption": "自由聊天 · 原创内容 · 探索复杂想法",
+      "exploreAi": "探索无审查 AI",
+      "models": "查看 AI 模型"
+    },
+    "how": {
+      "1": {
+        "title": "选择工具",
+        "body": "聊天、图像或小说"
+      },
+      "2": {
+        "title": "描述你的想法",
+        "body": "一个场景、一个问题、一种造型"
+      },
+      "3": {
+        "title": "在聊天中继续",
+        "body": "提出修改和后续要求"
+      },
+      "aria": "使用方法"
+    },
+    "try": {
+      "eyebrow": "在这里试试",
+      "open": "打开完整的故事生成器",
+      "edit": "编辑提示词",
+      "result": "返回结果"
+    },
+    "popular": {
+      "title": "热门无审查 AI 工具",
+      "body": "六个无审查 AI 的上手好去处。选一个，几行字就能看到第一个结果。"
+    },
+    "more": "更多无审查 AI 工具",
+    "access": {
+      "title": "一个方案解锁<em>所有</em>无审查 AI 工具",
+      "body": "无需为每个工具单独付费。只需三步，就能看到第一个结果。",
+      "chipsAria": "包含内容",
+      "chips": {
+        "tools": "{{total}} 个工具",
+        "chat": "无审查 AI 聊天",
+        "images": "无审查 AI 图像",
+        "stories": "无审查 AI 故事"
+      },
+      "plans": "查看方案"
+    },
+    "about": {
+      "title": "什么是无审查 AI？",
+      "p1": "无审查 AI 是一种比常规 AI 更少拒绝请求的聊天、图像或写作助手。它专为创意创作和坦率提问而生：坏人始终是坏人，犯罪现场充满真实的紧张感，对你的草稿直言不讳，图片严格按你的要求生成。",
+      "p2": "无审查不等于没有规则。本站的安全规则仍适用于本页的每个工具。在这里，每个无审查 AI 工具都从一个简短表单开始，在工具页给出第一个结果，想继续打磨时再转到 Agentic Chat。",
+      "usesTitle": "无审查 AI 能做什么"
+    },
+    "popularSearches": "热门搜索",
+    "faqList": {
+      "1": {
+        "q": "什么是无审查 AI？",
+        "a": "无审查 AI 指内容限制较少的 AI 模型，让用户可以探索更广泛的对话、想法和创意需求。具体能力和限制因模型和平台而异。"
+      },
+      "2": {
+        "q": "最好的无审查 AI 平台是什么？",
+        "a": "哪个平台最好，取决于个人需求。HeyOpen 集 100+ AI 模型、150+ AI 工具、统一记忆和可自定义的隐私设置于一体，在同一个工作区内，文本、图像和视频生成都更灵活。"
+      },
+      "3": {
+        "q": "有可以在线使用的免费无审查 AI 吗？",
+        "a": "HeyOpen 提供免费额度，可用于体验受支持的 AI 模型和创作工具。具体的无审查模型和高级生成功能，可能因所选模型和订阅方案而有所不同。"
+      },
+      "4": {
+        "q": "无审查 AI 与普通 AI 有什么区别？",
+        "a": "无审查 AI 模型的内容过滤较少，通常支持更广泛的讨论和创意需求。两者都仍需遵守适用法律、使用限制和模型自身的限制。"
+      },
+      "5": {
+        "q": "有 ChatGPT 的无审查替代品吗？",
+        "a": "有。HeyOpen 是 ChatGPT 的替代选择，可使用前沿模型和无审查 AI 模型，支持无缝切换模型、统一记忆、可自定义隐私，以及高级图像和视频生成。"
+      },
+      "6": {
+        "q": "HeyOpen 上有哪些无审查 AI 模型？",
+        "a": "HeyOpen 提供多款可用于文本、图像和视频生成的无审查 AI 模型。请查看 [AI 模型目录](/models)，了解受支持的模型、功能和使用要求。"
+      },
+      "7": {
+        "q": "无审查 AI 除了文本，也能生成图像吗？",
+        "a": "可以。HeyOpen 支持无审查的文本、图像和视频生成，同时提供图像编辑、增强和转换工具。内容的灵活度和生成能力取决于所选模型。"
+      },
+      "8": {
+        "q": "无审查 AI 私密且安全吗？",
+        "a": "隐私程度取决于平台和模型。HeyOpen 提供可自定义的隐私设置，加密、数据保留、存储和第三方处理方式则因模型和服务而异。更多详情请参阅 HeyOpen 的隐私政策。"
+      },
+      "9": {
+        "q": "无审查 AI 可以用于创意写作和讲故事吗？",
+        "a": "可以。HeyOpen 的无审查 AI 模型支持创意写作、虚构故事、角色塑造、角色扮演、对话、世界观构建和编辑，涵盖多种主题和创作风格。"
+      },
+      "10": {
+        "q": "无审查 AI 有任何限制吗？",
+        "a": "有。无审查 AI 提供更大的创作自由，但仍须遵守适用法律、年龄要求、平台政策和模型自身的限制。违法和禁止的内容一律不允许。"
+      },
+      "11": {
+        "q": "无审查 AI 模型与 abliterated 模型有何区别？",
+        "a": "无审查 AI 是指内容限制较少的模型，而 abliteration 是一种通过修改模型内部表征来减少拒答行为的技术。两者都不能保证输出不受限制或准确无误。"
+      },
+      "12": {
+        "q": "HeyOpen 的无审查 AI 要多少钱？",
+        "a": "HeyOpen 提供免费额度和付费订阅方案，订阅方案包含一定的生成额度。银行卡订阅会自动续订，加密货币订阅需手动续订。生成费用因模型而异。详情请查看[定价页面](/pricing)。"
+      },
+      "13": {
+        "q": "不下载软件也能使用无审查 AI 吗？",
+        "a": "可以。HeyOpen 可直接通过电脑和手机浏览器访问，无需下载或安装软件。使用部分模型、高级功能和订阅需要注册账户。"
+      },
+      "14": {
+        "q": "我可以在不同的无审查 AI 模型之间切换吗？",
+        "a": "可以。HeyOpen 支持在同一对话中无缝切换所支持的 AI 模型，保留对话上下文，并使用不同模型的能力，但需遵循上下文长度限制和隐私设置。"
+      },
+      "15": {
+        "q": "所有人都可以使用无审查 AI 吗？",
+        "a": "HeyOpen 面向满足最低年龄要求的用户开放。成人内容功能仅限年满 18 周岁的符合条件的用户使用。访问还须遵守当地法律、地域限制和平台政策。"
+      }
+    },
+    "routes": {
+      "title": "“拒答更少”从何而来",
+      "intro": "模型拒答更少，有三种不同的原因。两种改变模型本身，一种只改变你输入的内容。",
+      "prompt": "提示词",
+      "model": "模型",
+      "changesModel": "改变模型。",
+      "changesPrompt": "改变提示词。",
+      "abliteration": {
+        "name": "Abliteration",
+        "body": "找到开放模型中负责拒答的部分，并把它从权重中去掉。模型不会学到新东西。请阅读 [Abliteration 是什么](/abliteration-ai)。"
+      },
+      "finetune": {
+        "name": "微调",
+        "body": "用回答而不是拒答的示例继续训练模型。这需要数据和算力时间，也可能改变语气和风格。"
+      },
+      "jailbreak": {
+        "name": "越狱",
+        "body": "措辞巧妙的请求，让普通模型绕过规则。模型本身没有变化，仍然可能拒答。"
+      },
+      "note": "本页的所有工具拒答都比普通助手少，网站的安全规则依然适用。这些说法很容易混淆，它们的区别请看[abliterated、uncensored 与 jailbreak 的区别](/abliterated-vs-uncensored-vs-jailbreak)。"
+    }
+  },
+  "ask": {
+    "titleLead": "不确定用哪个工具？",
+    "titleRest": "告诉 HeyOpen 你的需求。",
+    "body": "用你自己的话描述问题，HeyOpen 会为你推荐合适的工具。",
+    "inputLabel": "描述你的问题",
+    "placeholderSearch": "搜索或描述你的目标",
+    "submit": "帮我找工具",
+    "nudge": "请先描述问题，例如“我的论文读起来像 AI 写的”。",
+    "emptyTitle": "HeyOpen 帮你选对工具",
+    "emptyBody": "输入你想做的事，最匹配的工具会显示在这里。",
+    "pick": "HeyOpen 为“{{asked}}”推荐",
+    "open": "打开{{name}}",
+    "alsoUseful": "其他实用工具",
+    "unsure": "HeyOpen 不确定哪个工具适合“{{asked}}”。换个说法试试，或从下面这些开始。"
+  },
+  "explorer": {
+    "filterAria": "按类别筛选工具",
+    "allTools": "全部工具",
+    "allHeading": "全部 AI 工具",
+    "free": "免费",
+    "noMatch": "没有与“{{query}}”匹配的工具。",
+    "comingTitle": "工具即将上线。",
+    "noMatchHint": "试试更短的关键词，或在上方向 HeyOpen 描述你的问题。",
+    "comingBody": "敬请期待，新工具正在陆续上线。",
+    "showAll": "显示全部工具",
+    "count_one": "{{count}} 个工具",
+    "count_other": "{{count}} 个工具"
+  },
+  "page": {
+    "directoryTitles": {
+      "writing": "写作所需,一应俱全。毫无过滤。",
+      "study": "学习所需,一应俱全。毫无过滤。",
+      "business": "商务所需,一应俱全。毫无限制。",
+      "life": "日常所需,一应俱全。毫无限制。",
+      "fun": "娱乐所需,一应俱全。毫无限制。",
+      "image": "图片所需,一应俱全。毫无限制。",
+      "photo": "照片所需,一应俱全。毫无限制。",
+      "audio": "音频所需,一应俱全。毫无限制。",
+      "uncensored": "无限制 AI 所需,一应俱全。毫无限制。"
+    },
+    "howTo": "如何使用{{name}}",
+    "pairs": "推荐搭配",
+    "allTools": "全部 {{total}} 款 AI 工具 →",
+    "breadcrumb": "面包屑导航",
+    "crumbHub": "AI 工具",
+    "nextStep": {
+      "title": "HeyOpen 下一步",
+      "body": "用完{{name}}后,大家常用的工具。"
+    },
+    "uses": "常见用途",
+    "faq": "常见问题",
+    "moreInFamily": "更多{{family}}工具",
+    "wholeFamily": "查看全部系列 →",
+    "trust": "默认私密。除非你主动保存,否则输入工具的内容不会被留存。",
+    "openTool": "打开{{name}} →"
+  },
+  "agent": {
+    "stage": {
+      "uploading": "正在上传文件",
+      "reading": "正在读取文件"
+    },
+    "empty": "结果会显示在这里，你可以在智能体对话中继续。",
+    "opening": "正在打开本次运行",
+    "chatDeleted": "本次运行的对话已被删除，仅显示已保存的文本。",
+    "notLoaded": "无法加载完整结果，已显示保存的文本。",
+    "stop": "停止",
+    "runFailed": "本次运行未能完成。请重试，或在对话中继续。",
+    "stopped": "已停止。",
+    "slowRead": "文件读取耗时过长，请几分钟后重试。",
+    "unreadable": "无法读取该文件，请换一个试试。",
+    "uploadFailed": "文件上传失败，请重试。"
+  },
+  "errors": {
+    "generic": "出错了，请重试。",
+    "refused": "模型拒绝了此请求。请换个说法或换一张图片再试。",
+    "upstreamFailed": "服务未能完成此次请求，请稍后重试。",
+    "timeout": "耗时过长，已被中止。请重试，或缩小请求范围。",
+    "invalidInput": "部分输入有误，请检查后重试。",
+    "unknownTool": "该工具暂时不可用。",
+    "tooLarge": "文件过大，此工具无法处理。请换一个较小的文件。",
+    "rateLimited": "操作太快了，请稍等片刻再试。",
+    "unavailable": "该工具当前繁忙或离线，请一分钟后重试。",
+    "offline": "你似乎已离线。请检查网络后重试。",
+    "dropped": "结果生成完成前连接已断开，请重试。",
+    "stoppedEarly": "结果未生成完就中断了，请重试。"
+  },
+  "workspace": {
+    "run": {
+      "run": "运行",
+      "editPhoto": "编辑照片",
+      "apply": "应用",
+      "meme": "生成表情包",
+      "images": "生成图片",
+      "image": "生成图片",
+      "video": "生成视频",
+      "audio": "生成音频",
+      "podcast": "生成播客",
+      "music": "生成音乐",
+      "diagram": "开始运行",
+      "chart": "生成图表",
+      "page": "生成页面",
+      "code": "生成代码",
+      "generate": "生成",
+      "solve": "开始解题",
+      "web": "获取答案",
+      "doc": "开始阅读",
+      "transcribe": "转录"
+    },
+    "inputsAria": "{{name}}输入项",
+    "resultAria": "结果",
+    "empty": {
+      "edit": "编辑后的照片将显示在这里。",
+      "meme": "上传或描述一张图片，表情包将显示在这里。",
+      "images": "生成的图片将显示在这里。",
+      "video": "生成的视频将显示在这里，通常需要一两分钟。",
+      "audio": "生成的音频将显示在这里。",
+      "diagram": "生成的图表将显示在这里。",
+      "chart": "生成的图表将显示在这里。",
+      "page": "页面预览将显示在这里。",
+      "code": "生成的代码将显示在这里。"
+    },
+    "memeNeedsPicture": "请描述图片，或上传你自己的图片。",
+    "openTool": "打开{{name}}",
+    "solveNeedsQuestion": "请输入题目或添加题目照片。",
+    "working": "处理中…",
+    "filesDropped": "登录期间文件过大，未能保留。请重新添加文件，然后点击“生成”。",
+    "reloadStopped": "页面刷新导致本次生成中断。你的提示词和设置已恢复到表单中，可以重新运行。",
+    "filesGone": "本次运行的 {{n}} 个文件已不可用。",
+    "fileGone": "本次运行的文件已不可用。"
+  },
+  "controls": {
+    "aspect": {
+      "square": "方形",
+      "wide": "横版",
+      "tall": "竖版",
+      "label": "比例"
+    },
+    "count": {
+      "label": "数量"
+    },
+    "duration": {
+      "label": "时长",
+      "option": "{{n}} 秒"
+    },
+    "consent": "这是我本人的照片,或我已获得授权"
+  },
+  "handoff": {
+    "brief": "描述你的需求",
+    "blocked": "你的浏览器阻止了为聊天保存此内容。请允许网站存储,或打开 Agentic Chat 并在那里粘贴。",
+    "signIn": "登录或创建免费账号后继续。你的请求将保留 10 分钟。",
+    "opening": "正在打开 Agentic Chat…",
+    "submit": "在 Agentic Chat 中继续",
+    "note": "此工具在 Agentic Chat 中运行,可进行调研、生成文件并分多步完成任务。"
+  },
+  "gate": {
+    "signInButton": "登录",
+    "signedIn": "你已登录。点击“{{label}}”继续。",
+    "signIn": "登录或创建免费账号后即可运行。你的输入内容会保留在此。",
+    "mature": "请在隐私设置中开启成人内容,以运行此工具。",
+    "privacy": "打开隐私设置",
+    "age": "请在隐私设置中确认你已年满 18 岁,以运行此工具。"
+  },
+  "result": {
+    "imageAlt": "{{name}} 结果 {{n}}",
+    "continue": "在聊天中继续",
+    "pictureGone": "这张图片已不可用。",
+    "resultsAria": "结果",
+    "captioning": "正在为这张图配文",
+    "caption": "为这张图配文",
+    "videoGone": "此视频已不可用。",
+    "downloadVideo": "下载视频",
+    "audioGone": "此音频已不可用。",
+    "audioAria": "{{name}} 音频 {{n}}",
+    "downloadAudio": "下载音频",
+    "script": "脚本",
+    "pngFailed": "PNG 导出失败，请尝试下载 SVG。",
+    "showPreview": "显示预览",
+    "showCode": "显示代码",
+    "diagramFailed": "无法绘制此图表。代码在下方，你可以修改后重试。",
+    "diagramAria": "图表",
+    "drawing": "正在绘制…",
+    "copyCode": "复制代码",
+    "previewTitle": "{{name}} 预览",
+    "downloadHtml": "下载 .html",
+    "downloadSrt": "下载 .srt",
+    "downloadTxt": "下载 .txt",
+    "versionsAria": "版本",
+    "version": "版本 {{n}}",
+    "usingThis": "正在使用此版本",
+    "useThis": "使用此版本",
+    "copyAll": "全部复制",
+    "copyBlocked": "此浏览器已禁止复制。请选中文本后手动复制。",
+    "continueHint": "将打开 Agentic Chat，并带上此结果供你提问。点击发送前不会发送任何内容。",
+    "continueBlocked": "浏览器阻止了为聊天保存此内容。请允许网站存储后重试。",
+    "continueOpening": "正在打开聊天…",
+    "sources": "来源",
+    "fileGone": "此文件已不可用。",
+    "empty": "结果将显示在这里。"
+  },
+  "wordCounter": {
+    "limits": {
+      "x": "X 帖子",
+      "instagram": "Instagram 文案",
+      "linkedin": "LinkedIn 帖子",
+      "meta": "Meta 描述"
+    },
+    "words": "单词数",
+    "characters": "字符数",
+    "noSpaces": "不含空格",
+    "sentences": "句数",
+    "paragraphs": "段落数",
+    "reading": "阅读时间",
+    "speaking": "朗读时间",
+    "yourText": "你的文本",
+    "clear": "清空",
+    "placeholder": "在此输入或粘贴文本。",
+    "private": "在浏览器中统计，不会发送或存储任何内容。",
+    "countsAria": "统计",
+    "fits": "字数合适吗？",
+    "used": "{{used}} / {{max}} 个字符",
+    "repeated": "重复最多的词",
+    "noRepeats": "暂无重复词。",
+    "duration": {
+      "sec": "{{s}} 秒",
+      "minSec": "{{m}} 分 {{s}} 秒",
+      "min": "{{m}} 分钟"
+    }
+  },
+  "form": {
+    "browse": "浏览文件",
+    "image": {
+      "type": "请使用 PNG、JPEG 或 WebP 照片。",
+      "tooLarge": "这张照片压缩后仍然太大，请使用小于 {{mb}} MB 的照片。",
+      "pickedAria": "{{label}}，已选择",
+      "removeAria": "移除{{label}} {{n}}",
+      "drop": "将照片拖放到此处",
+      "replace": "拖入新照片即可替换",
+      "replaceButton": "更换照片",
+      "another": "再添加一张照片",
+      "notePaste": "支持 PNG、JPEG 或 WebP，也可直接粘贴，最大 {{mb}} MB。",
+      "note": "支持 PNG、JPEG 或 WebP，最大 {{mb}} MB。",
+      "preparing": "正在处理照片…"
+    },
+    "mask": {
+      "how": "用鼠标、手指或触控笔涂抹要修改的部分，涂抹区域会显示为橙色。",
+      "alt": "待涂抹的照片",
+      "brush": "画笔大小",
+      "pixels": "{{n}} 像素",
+      "undo": "撤销",
+      "clear": "清除",
+      "first": "请先在上方添加照片，再涂抹要修改的部分。"
+    },
+    "media": {
+      "audio": {
+        "types": "MP3、M4A、WAV 或 OGG",
+        "drop": "将录音拖放到此处",
+        "tooLarge": "此录音大小为 {{size}}，上限为 {{mb}} MB。"
+      },
+      "video": {
+        "types": "MP4、MOV 或 WebM",
+        "drop": "将视频拖放到此处",
+        "tooLarge": "这个视频大小为 {{size}}，上限为 {{mb}} MB。"
+      },
+      "file": {
+        "drop": "将文件拖放到此处",
+        "tooLarge": "这个文件大小为 {{size}}，上限为 {{mb}} MB。"
+      },
+      "type": "请使用 {{types}} 文件。",
+      "removeAria": "移除 {{name}}",
+      "note": "{{types}}，最大 {{mb}} MB。"
+    },
+    "optional": "（可选）",
+    "examples": {
+      "aria": "试试示例",
+      "try": "试试：",
+      "fallback": "示例 {{n}}"
+    },
+    "addFile": "请添加{{label}}。",
+    "tooManyImages_one": "最多添加 {{count}} 张图片。",
+    "tooManyImages_other": "最多添加 {{count}} 张图片。",
+    "fileType": "不支持该文件类型。",
+    "fileSize": "每个文件不能超过 {{mb}} MB。",
+    "url": "请输入以 https:// 开头的完整链接。",
+    "pickOption": "请选择一个选项。",
+    "tick": "请勾选此项以继续。",
+    "number": "请输入数字。",
+    "numberRange": "请输入 {{min}} 到 {{max}} 之间的数字。",
+    "maskRequired": "请涂抹要修改的部分。",
+    "requiredQuestion": "请填写“{{label}}”",
+    "required": "请填写“{{label}}”。",
+    "tooLong": "“{{label}}”过长（最多 {{max}} 个字符）。"
+  },
+  "meme": {
+    "saveFailed": "无法在此保存图片，请右键点击图片进行保存。",
+    "previewWith": "表情包预览：{{captions}}",
+    "preview": "表情包预览",
+    "inForm": "在表单中编辑文字，图片会随输入实时更新。",
+    "top": "顶部文字",
+    "bottom": "底部文字",
+    "download": "下载 PNG"
+  },
+  "passport": {
+    "cropFailed": "无法在此裁剪这张照片，请下载后自行裁剪。",
+    "size": "护照尺寸",
+    "previewAria": "护照裁剪预览，{{w}} × {{h}} 像素",
+    "note": "300 dpi 下为 {{w}} x {{h}} px。打印前请确认所在国家或地区的规定。",
+    "download": "下载 JPEG"
+  },
+  "history": {
+    "usePrompt": {
+      "label": "重新使用输入",
+      "hint": "将此输入及其设置放回表单，可直接重新生成。"
+    },
+    "uploadAgain": {
+      "image": "生成前请重新添加照片。",
+      "audio": "生成前请重新添加录音。",
+      "video": "生成前请重新添加视频。",
+      "file": "生成前请重新添加文件。"
+    },
+    "restoredNeedsUpload": "提示词已放回表单。{{note}}",
+    "restored": "提示词和设置已放回表单。",
+    "buttonAria": "历史记录，已保存 {{n}} 条",
+    "buttonAriaEmpty": "历史记录，暂无保存内容",
+    "button": "历史记录",
+    "deleteAria": "从历史记录中删除“{{title}}”",
+    "emptyTitle": "暂无运行记录",
+    "emptyBody": "你最近的运行记录会显示在这里。记录保存在当前浏览器中，可随时再次打开。",
+    "backAria": "返回表单",
+    "title": "最近记录",
+    "clearAll": "全部清除",
+    "clearAria": "清除所有历史记录",
+    "clearConfirm_one": "清除全部 {{count}} 条已保存的运行记录？此操作无法撤销。",
+    "clearConfirm_other": "清除全部 {{count}} 条已保存的运行记录？此操作无法撤销。",
+    "deleted": "已删除“{{title}}”",
+    "undo": "撤销",
+    "fromHistory": "来自你的历史记录",
+    "closeAria": "关闭此已保存结果",
+    "loadFailed": "无法加载工具历史记录。",
+    "untitled": "未命名记录",
+    "ago": {
+      "now": "刚刚",
+      "minutes": "{{n}} 分钟前",
+      "hours": "{{n}} 小时前",
+      "days": "{{n}} 天前"
+    },
+    "day": {
+      "today": "今天",
+      "yesterday": "昨天",
+      "earlier": "更早"
+    }
+  },
+  "loader": {
+    "working": "处理中",
+    "percent": "已完成 {{pct}}%",
+    "onIt": "HeyOpen 正在处理",
+    "stillWorkingPercent": "仍在处理，已完成 {{pct}}%",
+    "stillWorking": "仍在处理"
+  },
+  "families": {
+    "writing": {
+      "name": "写作",
+      "blurb": "草稿、改写、故事和邮件"
+    },
+    "image": {
+      "name": "生成图片",
+      "blurb": "图片、Logo、艺术和设计"
+    },
+    "photo": {
+      "name": "编辑照片",
+      "blurb": "消除、修复、放大和换风格"
+    },
+    "video": {
+      "name": "视频",
+      "blurb": "文字或照片生成短片"
+    },
+    "audio": {
+      "name": "音频",
+      "blurb": "配音、播客、音乐和笔记"
+    },
+    "study": {
+      "name": "学习",
+      "blurb": "答疑、解题和 PDF"
+    },
+    "business": {
+      "name": "商务",
+      "blurb": "幻灯片、计划、图表和代码"
+    },
+    "life": {
+      "name": "日常生活",
+      "blurb": "计划、出行和日程"
+    },
+    "fun": {
+      "name": "趣味与角色",
+      "blurb": "起名、角色扮演和算命"
+    },
+    "uncensored": {
+      "name": "无限制 AI",
+      "blurb": "更少拒答的创意工具"
+    }
+  },
+  "seo": {
+    "hubTitle": "写作、图片、照片、视频和学习 AI 工具 | {{app}}",
+    "hubDescription": "私密工作区内的 {{total}} 个 AI 工具:写作、修图、生成视频和音频、解答作业等。所有工具均由顶级模型驱动。",
+    "hubDescriptionNoCount": "私密工作区内的 AI 工具:写作、修图、生成视频和音频、解答作业等。所有工具均由顶级模型驱动。",
+    "notFoundTitle": "未找到 | {{app}}",
+    "crumbHub": "AI 工具",
+    "crumbTools": "工具",
+    "howToName": "如何使用{{name}}"
+  },
+  "landing": {
+    "whatIs": "什么是{{name}}？",
+    "source": "来源，{{date}}",
+    "options": {
+      "chars": "最多 {{max}} 个字符",
+      "fileSize": "最大 {{mb}} MB",
+      "photoSize": "照片最大 {{mb}} MB",
+      "ownWords": "用你自己的话"
+    },
+    "example": "示例",
+    "open": "打开{{name}}",
+    "vs": "VS",
+    "whoFor": "{{name}}适合谁用？",
+    "alt": {
+      "persona": {
+        "author": "一位围着橙色围巾的作者坐在书桌前手写稿件，旁边堆着高高一摞手稿",
+        "blogger": "一位博主坐在木桌前用笔记本电脑打字，旁边放着相机和一只橙色马克杯",
+        "fan": "一位粉丝坐在沙发上看书，身后的墙上钉着角色铅笔素描",
+        "gamer": "一位玩家坐在沙发上开心大笑，手里拿着游戏手柄",
+        "jobSeeker": "一位求职者手拿文件夹，坐在橙色扶手椅上等待面试",
+        "languageLearner": "一位戴着橙色耳机的语言学习者在户外用单词卡片练习",
+        "marketer": "一位营销人员在墙上贴橙色便签，策划推广活动",
+        "parent": "一位家长在厨房餐桌旁辅导年幼的孩子写作业",
+        "professional": "一位身穿棕色西装的职场人士拿着橙色文件夹走过办公室",
+        "researcher": "一位研究者在堆满资料的图书馆桌前阅读论文",
+        "smallBusiness": "一位系着围裙的小店店主在店里用绳子捆扎包裹",
+        "songwriter": "一位词曲作者坐在地毯上弹着木吉他，旁边放着笔记本",
+        "student": "一位学生坐在图书馆书桌前在笔记本上写字，旁边堆着书",
+        "teacher": "一位老师在黑板前的书桌旁批阅学生的作业"
+      },
+      "further": {
+        "books": "木桌上摆着一摞精装书，旁边是一本翻开的书",
+        "cafe": "咖啡馆的桌子上放着一杯咖啡和一本笔记本，旁边是一把橙色椅子",
+        "classroom": "一间空教室，排列着一行行课桌、橙色椅子和一块白板",
+        "deskNight": "夜晚台灯照亮的书桌，上面放着笔记本和一杯茶",
+        "laptop": "有人在木桌前用笔记本电脑打字，旁边放着马克杯和一盆绿植",
+        "letters": "书桌上放着几个信封（其中一个封着橙色火漆）、信纸和一支钢笔",
+        "library": "安静的图书馆阅览室，书架上摆满书，窗边有一张书桌",
+        "notebook": "亚麻桌布上放着一本翻开的笔记本、一支笔和一杯咖啡",
+        "phone": "阳光明媚的房间里，一位穿橙色毛衣的人对着手机微笑",
+        "stage": "空荡荡的舞台上，橙色幕布之间摆着一把木椅",
+        "studio": "播客录音室的桌上放着麦克风和耳机，旁边是一把橙色扶手椅",
+        "whiteboard": "墙上挂着一块空白白板，下方是一张摆着绿植的小书桌"
+      }
+    }
+  },
+  "visual": {
+    "illustrative": "示意示例",
+    "can": {
+      "eyebrow": "你可以做什么",
+      "title": "用{{name}}可以做什么"
+    },
+    "alsoGoodFor": "还适用于",
+    "how": {
+      "eyebrow": "使用方式"
+    },
+    "why": {
+      "eyebrow": "须知"
+    }
+  },
+  "hub": {
+    "title": "AI 工具",
+    "intro": "写作、改写、生成图片、修图、制作视频和音频，还能辅助学习和工作。{{total}} 个工具集于一个私密工作区，由顶级模型驱动。",
+    "byFamily": {
+      "title": "按用途浏览 AI 工具",
+      "body": "所有工具，按任务类型分类。",
+      "show": "按系列显示所有工具"
+    }
+  },
+  "shelves": {
+    "recent": "最近使用",
+    "trending": "热门工具"
+  }
+}

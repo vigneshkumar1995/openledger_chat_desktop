@@ -1,0 +1,403 @@
+/*
+ * /subscription in the Home page Pricing look (user, 2026-12-21).
+ * ------------------------------------------------------------------
+ * The values are components/landing/landing.css's pricing section
+ * (.lp .price, .pl, .amt, .pinc, .pf2, .seg, .btn), copied rather than
+ * imported: landing.css only works under the landing's .lp root, and it
+ * resets parts of the app (`all:revert` on .menu/.tag/.chip/.card, a
+ * box-sizing/margin reset on everything inside). Everything here is
+ * scoped under .sp, so nothing outside the plans grid changes.
+ *
+ * ⚠️ UNLAYERED ON PURPOSE. Tailwind's utilities live in @layer
+ * utilities, so these rules win over them without !important. That is
+ * what restyles BillingIntervalToggle and FirstMonthBadge here through
+ * their data attributes without touching the components (the badge is
+ * shared; the toggle's pill measuring is load-bearing).
+ *
+ * ⚠️ RESPONSIVE BY THE SPACE THE PAGE HAS, not the window: the app
+ * sidebar takes ~260px on desktop, so the grid answers to its own
+ * container (container queries on .sp).
+ *
+ * Light only, like Home: since 2026-12-22 the page sits inside the Home
+ * page's header and footer (app/subscription/layout.jsx), which have no
+ * dark theme.
+ */
+
+@property --sp-ang { syntax: "<angle>"; inherits: false; initial-value: 0deg; }
+@keyframes sp-spin { to { --sp-ang: 360deg; } }
+
+/* The page under the Home header: landing .sec spacing and .wrap width. */
+.sp-page {
+  background: #fbfaf8;
+  color: #0b0b0c;
+  padding: clamp(28px, 4vw, 56px) 0 clamp(48px, 5.6vw, 80px);
+}
+.sp-wrap { width: min(1240px, 100% - 48px); margin: 0 auto; }
+.sp-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  margin: 0 0 8px -8px;
+  padding: 0 8px;
+  border-radius: 99px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #55524e;
+  transition: color 0.2s;
+}
+.sp-back:hover { color: #0b0b0c; }
+.sp-back:focus-visible { outline: 2px solid #f97316; outline-offset: 2px; }
+
+.sp {
+  --paper: #fff;
+  --stone: #f3f1ee;
+  --ink: #0b0b0c;
+  --ink2: #55524e;
+  --ink3: #8a857f;
+  --line: rgba(11, 11, 12, 0.08);
+  --acc: #f97316;
+  --acc2: #ff9a4d;
+  --accd: #c2560f;
+  --ok-bg: #e4f0e7;
+  --ok-fg: #2c6a45;
+  --feat-bg: linear-gradient(160deg, #fff3e8, #fdeff5 55%, #f2effc);
+  --feat-shadow: 0 30px 60px -38px rgba(226, 70, 140, 0.6);
+  --lift: 0 0 0 0.5px rgba(0, 0, 0, 0.12), 0 1px 2px rgba(0, 0, 0, 0.04), 0 10px 24px -14px rgba(0, 0, 0, 0.14);
+  --lift-hover: 0 0 0 0.5px rgba(0, 0, 0, 0.12), 0 30px 60px -34px rgba(40, 20, 0, 0.38);
+  --btn-ink: #0b0b0c;
+  --btn-ink-fg: #fff;
+  --btn-ink-hover: #2a2a2e;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --display: var(--lp-font-tight), var(--lp-font-inter), system-ui, -apple-system, sans-serif;
+
+  container: sp / inline-size;
+  color: var(--ink);
+  font: 15px/1.55 var(--lp-font-inter), system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ---- heading row: title on the left, Monthly/Yearly on the right ---- */
+.sp-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px 40px;
+}
+.sp-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 14px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accd);
+}
+a.sp-brand { transition: opacity 0.2s; }
+a.sp-brand:hover { opacity: 0.8; }
+.sp-title {
+  font-family: var(--display);
+  font-weight: 350;
+  font-size: clamp(30px, 5cqi, 56px);
+  line-height: 1.03;
+  letter-spacing: -0.038em;
+  text-wrap: balance;
+}
+.sp-title em {
+  font-style: normal;
+  background: linear-gradient(100deg, var(--acc), #e2468c 55%, #7c5ce0);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.sp-sub {
+  max-width: 560px;
+  margin-top: 14px;
+  font-size: 16.5px;
+  line-height: 1.6;
+  color: var(--ink2);
+}
+
+/* ---- Monthly / Yearly: BillingIntervalToggle in the landing's .seg look ---- */
+.sp [data-billing-toggle] {
+  margin: 0 0 4px;
+  gap: 2px;
+  padding: 4px;
+  border: 0;
+  background: var(--stone);
+  isolation: isolate;
+  max-width: 100%;
+}
+.sp [data-billing-pill] {
+  top: 4px;
+  bottom: 4px;
+  left: 4px;
+  background: var(--paper);
+  box-shadow: var(--lift);
+  transition: transform 0.45s var(--ease), width 0.45s var(--ease);
+}
+.sp [data-billing-option] {
+  height: 36px;
+  padding: 0 15px;
+  font-size: 13.5px;
+  font-weight: 500;
+  color: var(--ink2);
+}
+.sp [data-billing-option][aria-checked="true"] { color: var(--ink); }
+.sp [data-billing-option]:hover { color: var(--ink); }
+.sp [data-billing-save] {
+  margin-left: 0;
+  padding: 1px 7px;
+  background: var(--ok-bg);
+  color: var(--ok-fg);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+/* ---- the grid ---- */
+.sp-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  /* One row of four: rows here are the cards' own parts (subgrid below). */
+  row-gap: 0;
+  align-items: stretch;
+  margin-top: clamp(28px, 3vw, 40px);
+}
+
+/* ---- a card ----
+   ⚠️ SUBGRID, so the parts line up ACROSS a row of cards. Beside the
+   app sidebar the cards are narrower than on Home, and "first month"
+   wraps under a long price on some cards but not others; as flex
+   columns that pushed those cards' buttons lower than their
+   neighbours'. Each card spans five rows of the grid (name, price,
+   button, usage, features), and every row is as tall as its tallest
+   card. Only in the single row of four: two or one per row go back to
+   plain columns (see "narrower spaces"), where the cards are wide. */
+.sp-card {
+  position: relative;
+  display: grid;
+  grid-row: span 5;
+  grid-template-rows: subgrid;
+  row-gap: 0;
+  align-content: start;
+  min-width: 0;
+  padding: 28px 26px 30px;
+  border-radius: 28px;
+  background: var(--paper);
+  box-shadow: var(--lift);
+  isolation: isolate;
+  transition: box-shadow 0.4s var(--ease);
+}
+.sp-card:hover { box-shadow: var(--lift-hover); }
+.sp-card.feat { background: var(--feat-bg); box-shadow: var(--feat-shadow); }
+/* The featured card's moving gradient border (landing .pl.feat::before). */
+.sp-card.feat::before {
+  content: "";
+  position: absolute;
+  inset: -1.5px;
+  z-index: -1;
+  border-radius: inherit;
+  padding: 1.5px;
+  background: conic-gradient(from var(--sp-ang), var(--acc), #e2468c, #7c5ce0, var(--acc));
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  animation: sp-spin 6s linear infinite;
+  pointer-events: none;
+}
+
+.sp-pn { grid-row: 1; }
+.sp-pp { grid-row: 2; }
+.sp-act { grid-row: 3; }
+.sp-pinc { grid-row: 4; align-self: start; }
+.sp-pf2 { grid-row: 5; align-self: start; }
+
+.sp-pn-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 10px;
+}
+.sp-pn-row h3 {
+  font-family: var(--display);
+  font-size: 28px;
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: -0.03em;
+}
+.sp-tag {
+  padding: 3px 10px;
+  border-radius: 99px;
+  background: var(--acc);
+  color: #fff;
+  font-size: 11.5px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+.sp-tag.act { background: var(--ok-bg); color: var(--ok-fg); }
+/* Two lines held, so the prices line up across the cards. */
+.sp-pn p {
+  min-height: 3em;
+  margin-top: 4px;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--ink2);
+}
+
+.sp-pp { margin-top: 22px; }
+.sp [data-first-month-badge] {
+  margin-bottom: 12px;
+  padding: 5px 12px;
+  background: rgba(249, 115, 22, 0.12);
+  color: var(--accd);
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+.sp-card.feat [data-first-month-badge] { background: rgba(249, 115, 22, 0.16); }
+.sp-amt {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 2px 6px;
+}
+.sp-amt [data-plan-price] {
+  font-family: var(--display);
+  font-weight: 300;
+  font-size: 48px;
+  line-height: 1;
+  letter-spacing: -0.045em;
+  font-variant-numeric: tabular-nums;
+}
+.sp-amt [data-plan-list-price] {
+  font-family: var(--display);
+  font-weight: 300;
+  font-size: 22px;
+  letter-spacing: -0.02em;
+  color: var(--ink3);
+  text-decoration: line-through;
+}
+.sp-amt [data-plan-period] { font-size: 14px; color: var(--ink3); }
+.sp-billed {
+  margin-top: 6px;
+  min-height: 1.5em;
+  font-size: 13px;
+  color: var(--ink3);
+}
+
+/* ---- buttons (landing .btn + .acc / .ink / .ghost / .off) ---- */
+.sp-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 48px;
+  margin-top: 22px;
+  padding: 0 20px;
+  border-radius: 99px;
+  font-size: 14.5px;
+  font-weight: 500;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  transition: background 0.2s, color 0.2s, box-shadow 0.25s;
+}
+.sp-btn:focus-visible { outline: 2px solid var(--acc); outline-offset: 3px; }
+.sp-btn.acc {
+  background: linear-gradient(135deg, var(--acc), var(--acc2));
+  color: #fff;
+  box-shadow: 0 12px 26px -12px rgba(249, 115, 22, 0.7);
+}
+.sp-btn.acc:hover { box-shadow: 0 16px 30px -12px rgba(249, 115, 22, 0.85); }
+.sp-btn.ink { background: var(--btn-ink); color: var(--btn-ink-fg); }
+.sp-btn.ink:hover { background: var(--btn-ink-hover); box-shadow: 0 12px 24px -12px rgba(0, 0, 0, 0.5); }
+.sp-btn.ghost { background: var(--paper); color: var(--ink); box-shadow: var(--lift); }
+.sp-btn.ghost:hover { background: var(--stone); }
+.sp-btn.off,
+.sp-btn.off:hover { cursor: default; background: var(--stone); color: var(--ink3); box-shadow: none; }
+.sp-btn:disabled { cursor: default; }
+
+/* ---- usage line and features ---- */
+.sp-pinc {
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+}
+.sp-card.feat .sp-pinc { border-top-color: rgba(226, 70, 140, 0.16); }
+.sp-pf2 {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 14px;
+  list-style: none;
+}
+.sp-pinc + .sp-pf2 { margin-top: 14px; }
+.sp-pf2 li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 14.5px;
+  line-height: 1.45;
+  color: var(--ink);
+}
+.sp-pf2 li b { font-weight: 600; }
+.sp-pf2 li small { display: block; margin-top: 2px; font-size: 13px; color: var(--ink3); }
+.sp-check {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--ok-bg);
+  color: var(--ok-fg);
+}
+.sp-check svg { width: 12px; height: 12px; stroke-width: 2.8; }
+.sp-card.feat .sp-check { background: rgba(249, 115, 22, 0.15); color: var(--accd); }
+
+/* ---- narrower spaces ---- */
+/* Four cards beside the sidebar: a little less padding and a smaller
+   price, so "$97.99 first month" stays on one line where it can. */
+@container sp (max-width: 1200px) {
+  .sp-card { padding: 26px 22px 28px; }
+  .sp-amt [data-plan-price] { font-size: 42px; }
+}
+@container sp (max-width: 1040px) {
+  .sp-grid { row-gap: 16px; }
+  .sp-card { display: flex; flex-direction: column; grid-row: auto; padding: 28px 26px 30px; }
+  /* In a flex column align-self is horizontal: stretch, or the usage
+     line's divider shrinks to the width of its text. */
+  .sp-pinc, .sp-pf2 { align-self: stretch; }
+  .sp-amt [data-plan-price] { font-size: 48px; }
+  .sp-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@container sp (max-width: 640px) {
+  .sp-grid { grid-template-columns: minmax(0, 1fr); max-width: 560px; margin-inline: auto; }
+  .sp-card { padding: 24px 20px 26px; }
+  .sp-amt [data-plan-price] { font-size: 40px; }
+  .sp-sub { font-size: 15px; }
+  .sp-head { gap: 18px; }
+  /* One column (user, 2026-12-23): the paid plans first, Free last
+     (Pro, Pro+, Max, Free). Visual order only; the DOM keeps PLANS order. */
+  .sp-card[data-plan-card="free"] { order: 1; }
+  /* Nothing to line up with in one column: drop the invisible copies of
+     the offer pill and the "Then …" line (Free, your own plan), and the
+     two-line hold under the plan name. Removes the gaps around Free's $0. */
+  .sp-pp > .invisible { display: none; }
+  .sp-pn p { min-height: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sp-card.feat::before { animation: none; }
+  .sp [data-billing-pill] { transition: none; }
+}

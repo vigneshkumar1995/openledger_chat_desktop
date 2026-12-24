@@ -1,0 +1,583 @@
+{
+  "accountPage": {
+    "homeAria": "{{appName}} 首页",
+    "title": "账户",
+    "loading": "正在加载账户…"
+  },
+  "affiliate": {
+    "steps": {
+      "apply": {
+        "title": "几分钟完成申请",
+        "description": "填写一份简短的申请。我们会在 48 小时内审核，并发送你的专属联盟推广链接和仪表板访问权限。"
+      },
+      "share": {
+        "title": "分享你的链接",
+        "description": "把链接放进你的内容、邮件通讯或社交主页，也可以直接向身边的人推荐 heyOpen。我们提供横幅、文案和创意素材，轻松上手。"
+      },
+      "earn": {
+        "title": "持续赚取佣金",
+        "description": "只要你推荐的用户保持订阅，你就能获得他们每笔付款的 10%。每月以积分形式计入你的账户。"
+      }
+    },
+    "features": {
+      "dashboard": {
+        "title": "实时数据看板",
+        "description": "实时跟踪点击、转化和收益。清楚了解哪些内容带来最多的联盟注册。"
+      },
+      "cookie": {
+        "title": "1 年 Cookie 有效期",
+        "description": "只要有人点击你的链接并在 365 天内订阅，这次转化就会记在你名下。"
+      },
+      "product": {
+        "title": "值得推荐的好产品",
+        "description": "heyOpen 以隐私为先，实用可靠。推荐你真心认可的产品，你的受众会感谢你。"
+      },
+      "assets": {
+        "title": "创意素材",
+        "description": "提供横幅、文案、社交帖子和邮件模板素材库，拿来即用，风格统一。"
+      },
+      "support": {
+        "title": "专属推广支持",
+        "description": "有问题、定制活动或联合营销的想法，都可以直接联系我们。我们把合作伙伴当作真正的伙伴。"
+      }
+    },
+    "faq": {
+      "who": {
+        "question": "谁可以申请？",
+        "answer": "人人都可以：创作者、博主、开发者、AI 爱好者、邮件通讯作者或社区运营者。只要你的受众能从 heyOpen 中受益，我们都欢迎你加入。"
+      },
+      "payout": {
+        "question": "佣金何时发放？如何发放？",
+        "answer": "佣金会在每月 1 日以积分形式计入你的 heyOpen 账户，涵盖上个月的全部收益。没有最低提现门槛。"
+      },
+      "duration": {
+        "question": "佣金能持续多久？",
+        "answer": "只要你的联盟注册用户保持订阅就一直有效。你推荐的人订阅 Pro、Pro+ 或 Max 后，你可获得其每笔付款的 10%。联盟注册数量不设上限。"
+      },
+      "referral": {
+        "question": "什么算作一次联盟注册？",
+        "answer": "联盟注册是指点击你的专属联盟链接，并在 365 天内订阅 heyOpen 付费方案的用户。免费方案注册不计佣金，只有付费订阅才计算。"
+      },
+      "platforms": {
+        "question": "可以在多个平台推广 heyOpen 吗？",
+        "answer": "可以。你可以在博客、YouTube、邮件通讯、社交媒体、播客等任何受众所在的地方分享链接。一个链接，通用所有渠道。"
+      },
+      "limit": {
+        "question": "收益有上限吗？",
+        "answer": "没有。佣金不设上限。想推荐多少人都可以，每多一位付费联盟注册用户，你的收益就随之增长。"
+      },
+      "upgrade": {
+        "question": "如果联盟注册用户升级方案怎么办？",
+        "answer": "你的佣金会自动调整为其新方案价格的 10%。如果对方从 Pro 升级到 Pro+ 或 Max，你的每月佣金也会相应增加。"
+      },
+      "title": "常见<br/>问题"
+    },
+    "hero": {
+      "eyebrow": "联盟推广计划",
+      "title": "加入联盟计划赚取收益",
+      "accent": "终身 {{rate}}",
+      "subtitle": "推荐用户使用 heyOpen，每带来一位付费订阅用户，即可获得 10% 的持续佣金。无上限，无门槛。",
+      "cta": "了解如何运作",
+      "noWaitlist": "无需候补名单审核",
+      "paidVia": "每月以积分发放",
+      "cookieWindow": "1 年 Cookie 有效期"
+    },
+    "stats": {
+      "commission": "持续佣金",
+      "cookieUnit": "天",
+      "cookie": "Cookie 有效期",
+      "cost": "加入费用",
+      "potential": "收益潜力"
+    },
+    "product": {
+      "title": "一款你的受众<br/>真心喜爱的产品",
+      "subtitle": "推荐人们真正在用的产品，你的收益也会更高。",
+      "payouts": {
+        "title": "按月结算",
+        "body": "每月 1 日以积分形式计入你的账户。无延迟，无需追讨账单。"
+      },
+      "privacy": {
+        "title": "隐私至上",
+        "body": "推荐一款尊重用户数据的产品，值得你为它背书。"
+      },
+      "free": {
+        "title": "0 元加入",
+        "body": "无费用、无库存、无风险。注册后即可开始分享你的链接。"
+      },
+      "cookie": {
+        "title": "1 年 Cookie",
+        "body": "超长归因期。今天点击，365 天内订阅，依然算数。"
+      }
+    },
+    "how": {
+      "title": "运作方式",
+      "subtitle": "从注册到首次提现，只需三步。",
+      "step": "第 {{step}} 步"
+    },
+    "earn": {
+      "title": "你能赚多少",
+      "subtitle": "只要你的联盟注册用户保持订阅，你每月都能获得其每笔付款的 10%，并按月以积分形式计入你的账户。",
+      "perMonth": "/月",
+      "paidMonthly": "每月以积分发放",
+      "recurring": "订阅期间持续有效",
+      "plan": {
+        "name": "<b>{{plan}}</b> 联盟",
+        "body": "你的联盟注册用户每笔 {{plan}} 付款的 {{rate}}。",
+        "share": "{{price}}/月的 {{rate}}"
+      }
+    },
+    "calc": {
+      "title": "计算你的收益",
+      "subtitle": "看看作为联盟推广者，按每笔付款 10% 计算，你在各方案能赚多少。",
+      "referrals": "联盟注册",
+      "rate": "你的佣金比例",
+      "min": "0 位",
+      "max": "100 位",
+      "monthly": "月收益",
+      "cumulative": "累计收益（12 个月）"
+    },
+    "partners": {
+      "title": "为真正的合作伙伴打造",
+      "subtitle": "从放心推广到稳定收款，你需要的一应俱全。"
+    }
+  },
+  "apiAccess": {
+    "comingSoon": "即将推出"
+  },
+  "checkoutReturn": {
+    "metaTitle": "支付 · {{appName}}",
+    "paid": {
+      "title": "支付完成",
+      "body": "你的套餐正在开通中。请返回 {{appName}} 应用开始使用。"
+    },
+    "cancelled": {
+      "title": "支付已取消",
+      "body": "未产生任何扣款。准备好后，请返回 {{appName}} 应用选择套餐。"
+    },
+    "returnButton": "返回 {{appName}}",
+    "fallbackHint": "如果应用没有打开，请点击上方按钮。"
+  },
+  "account": {
+    "copy": {
+      "copiedAria": "地址已复制",
+      "aria": "复制钱包地址"
+    },
+    "profile": {
+      "heading": "账户",
+      "noAddress": "当前会话没有钱包地址",
+      "connectedWallet": "已连接的钱包",
+      "wallet": "钱包",
+      "primary": "主钱包",
+      "signInForAddress": "使用钱包登录后，可在此查看已连接的地址。",
+      "fallbackName": "账户"
+    },
+    "delete": {
+      "failed": "无法删除账户。",
+      "scheduledTitle": "账户已安排删除",
+      "scheduled_one": "已安排删除（{{count}} 天宽限期）。",
+      "scheduled_other": "已安排删除（{{count}} 天宽限期）。",
+      "scheduledBody_one": "在此期间再次登录即可取消删除并保留账户。{{count}} 天内未登录，账户将被永久删除；之后可使用同一钱包创建新账户。",
+      "scheduledBody_other": "在此期间再次登录即可取消删除并保留账户。{{count}} 天内未登录，账户将被永久删除；之后可使用同一钱包创建新账户。",
+      "returnPrompt": "点击下方按钮返回 {{appName}}，并在此设备上退出登录。",
+      "returnNote": "打开此链接后，应用才能清除会话。宽限期令牌仍有效时，仅切换应用是不够的。",
+      "returnTo": "返回 {{appName}}",
+      "heading": "删除账户",
+      "intro_one": "申请删除后将开始 {{count}} 天宽限期。期间再次登录即可取消删除并恢复账户。{{count}} 天后账户将被永久删除；之后可使用同一钱包创建新账户。",
+      "intro_other": "申请删除后将开始 {{count}} 天宽限期。期间再次登录即可取消删除并恢复账户。{{count}} 天后账户将被永久删除；之后可使用同一钱包创建新账户。",
+      "button": "删除账户",
+      "confirmPrompt_one": "确认删除？{{count}} 天内登录即可恢复。",
+      "confirmPrompt_other": "确认删除？{{count}} 天内登录即可恢复。",
+      "submitting": "正在提交…",
+      "confirm": "确认删除"
+    },
+    "title": "账户",
+    "signInPrompt": "登录后可管理你的 {{appName}} 账户和删除设置。",
+    "signIn": "登录",
+    "tabs": {
+      "profile": "个人资料",
+      "security": "安全",
+      "aria": "账户分区"
+    }
+  },
+  "onboarding": {
+    "memory": {
+      "title": "开启持久聊天存储",
+      "later": "稍后开启",
+      "keep": "保留聊天",
+      "body": "开启“保留聊天”后，{{appName}} 会保存对话中的有用信息，并在之后的聊天中使用。快速聊天将信息保存在本设备，智能体聊天则保存在你的账户中。这些信息会发送给你正在对话的模型，你可以在记忆设置中进行限制。无论是否开启，你的聊天记录都会保留。"
+    },
+    "privacy": {
+      "title": "我们重视隐私",
+      "body": "你的隐私对我们至关重要。你的个人信息不会分享给第三方 AI 模型提供商，使用平台期间你的身份也会受到保护。",
+      "zdrTitle": "隐私模型：",
+      "zdrBody": "隐私模型运行在不会保留你的提示词或回答的提供商上。请求仍会经过我们的网关，隐私政策中说明了网关保留哪些内容以及保留多久。"
+    }
+  },
+  "referral": {
+    "banner": {
+      "aria": "邀请并赚取奖励",
+      "body": "你得 {{give}} 额度，好友得 {{get}} 额度。推荐好友，即可赚取额度。"
+    },
+    "title": "邀请有礼",
+    "button": {
+      "title": "邀请并赚取 {{amount}} 额度",
+      "aria": "邀请并赚取 {{amount}} 额度",
+      "dismissAria": "关闭邀请有礼",
+      "dismiss": "关闭"
+    },
+    "cards": {
+      "agents": {
+        "title": "驱动智能体",
+        "body": "将 {{appName}} 直接接入你的工作流。通过开发者 API，用额度驱动自主智能体、应用和工具。"
+      },
+      "media": {
+        "title": "创作媒体",
+        "body": "生成并编辑高分辨率图片和视频。无需订阅，用额度即可使用尖端视觉模型。"
+      },
+      "models": {
+        "title": "全部模型",
+        "body": "额度可用于目录中的所有模型，包括推理、视觉和语音，无需绑定任何单一提供商。"
+      }
+    },
+    "carousel": {
+      "title": "尽情使用你的额度",
+      "aria": "权益",
+      "intro": "你的推荐额度可解锁 {{appName}} 的全部功能。构建、创作、对话，畅享无限。"
+    },
+    "earnings": {
+      "title": "额度明细",
+      "earned": "你已赚取"
+    },
+    "share": {
+      "title": "分享你的链接",
+      "unavailable": "你的推荐链接暂时无法使用，请稍后再试。",
+      "loading": "加载中…",
+      "linkAria": "你的推荐链接",
+      "copy": "复制推荐链接",
+      "share": "分享推荐链接",
+      "copied": "推荐链接已复制"
+    },
+    "signup": {
+      "title": "创建账号，开始赚取奖励",
+      "body": "注册即可获得你的专属推荐链接。分享给好友，每成功推荐一位订阅用户，你就能赚取 {{give}} 额度。",
+      "signUp": "注册",
+      "haveAccount": "已有账号？",
+      "signIn": "登录"
+    },
+    "panel": {
+      "title": "你得 {{give}} 额度，<accent>好友得 {{get}} 额度。</accent>",
+      "intro": "推荐好友使用 {{appName}}。好友注册 Pro 后，你将获得 {{give}} 额度，好友也会收到 {{get}} 奖励额度，畅享无限制 AI。"
+    }
+  },
+  "billing": {
+    "cycle": {
+      "renewsMonthly": "每月自动续订，直至取消",
+      "renewsYearly": "每 12 个月自动续订，直至取消",
+      "perMo": "/月",
+      "perYr": "/年",
+      "title": "计费",
+      "perMonthEquivalent": "{{price}}/月"
+    },
+    "period": {
+      "aria": "计费周期"
+    },
+    "save": "省 {{percent}}%",
+    "interval": {
+      "monthly": "按月",
+      "yearly": "按年",
+      "perMonth": "/月",
+      "perYear": "/年"
+    },
+    "credits": {
+      "errors": {
+        "signIn": "请登录后查看你的额度。",
+        "unavailable": "此账户暂无额度记录。",
+        "empty": "此账户暂无额度记录。",
+        "load": "无法加载额度记录。"
+      },
+      "exact": "{{value}} 额度"
+    },
+    "range": "{{from}} 至 {{to}}",
+    "invoices": {
+      "errors": {
+        "signIn": "请登录后查看你的发票。",
+        "load": "无法加载发票。"
+      }
+    },
+    "usage": {
+      "errors": {
+        "signIn": "请登录后查看你的用量。",
+        "unavailable": "此账户暂无用量数据。",
+        "load": "无法加载用量。"
+      }
+    },
+    "modelUsage": {
+      "errors": {
+        "load": "无法加载模型用量。"
+      }
+    },
+    "payment": {
+      "btcSoon": "链上 BTC 支付即将上线。",
+      "optionSoon": "此支付方式即将上线。"
+    },
+    "checkout": {
+      "errors": {
+        "signIn": "请登录后继续支付。",
+        "alreadySubscribed": "你已有有效订阅。",
+        "tooMany": "尝试次数过多，请稍后再试。",
+        "start": "无法发起结账，请重试。"
+      }
+    },
+    "subscription": {
+      "errors": {
+        "signIn": "请登录后查看你的订阅。",
+        "notFound": "此账户暂无订阅。",
+        "load": "无法加载订阅信息。"
+      }
+    },
+    "topUp": {
+      "errors": {
+        "chooseAmount": "请选择要购买的额度数量。",
+        "noLink": "结账未返回支付链接。"
+      }
+    }
+  },
+  "plans": {
+    "choose": "选择适合你的方案",
+    "title": "定价简单，<em>一份账单畅用所有 AI。</em>",
+    "popular": "热门",
+    "homeAria": "{{appName}} 首页",
+    "button": {
+      "current": "当前方案",
+      "currentInterval": "当前方案（{{interval}}）",
+      "switchTo": "切换为{{interval}}",
+      "planName": "{{plan}} 方案",
+      "contactSales": "联系销售",
+      "upgradeTo": "升级到 {{plan}}",
+      "signUp": "注册"
+    },
+    "active": "使用中",
+    "contactSent": {
+      "title": "已收到你的请求",
+      "body": "感谢你的提交，我们的销售团队将尽快通过邮件联系你。"
+    },
+    "free": {
+      "subtitle": "通过基础 AI 功能探索 HeyOpen。"
+    },
+    "features": {
+      "limitedConversations": "每日对话次数有限",
+      "limitedToolsAccess": "有限的 AI 工具使用权限",
+      "exploreSouls": "探索 AI Souls",
+      "webSearch": "网页搜索",
+      "inclFree": "包含 Free 的全部功能，另有：",
+      "videoWithCredits": "使用积分生成视频",
+      "imagesPerDay": "每天 1,000 张图片",
+      "frontierModels": "使用积分调用前沿图像和文本模型",
+      "soulsConversations": "可与 AI Souls 对话",
+      "toolsCount": "可使用 150 多款文本和图像 AI 工具",
+      "inclPro": "包含 Pro 的全部功能，另有：",
+      "higherLimits": "更高的平台使用限额",
+      "priorityTools": "优先使用 AI 工具",
+      "prioritySouls": "优先体验新的 AI Souls",
+      "rollover2": "积分可结转 2 个月",
+      "inclProPlus": "包含 Pro+ 的全部功能，另有：",
+      "highestLimits": "最高的平台使用限额",
+      "highestConcurrent": "最高的并发生成限额",
+      "earlyModels": "抢先体验实验性 AI 模型",
+      "rollover3": "积分可结转 3 个月"
+    },
+    "pro": {
+      "subtitle": "更多权限、更多工具、更高灵活性。"
+    },
+    "proPlus": {
+      "subtitle": "更高限额、更强性能、优先使用。"
+    },
+    "enterprise": {
+      "subtitle": "我们最高级的方案，拥有最高限额和抢先体验。"
+    },
+    "usage": {
+      "limited": "每日用量有限",
+      "credits": "每月 {{credits}} 额度"
+    },
+    "firstMonth": {
+      "off": "首月立减 {{percent}}%",
+      "short": "首月减 {{percent}}%",
+      "then": "之后 {{price}}/月",
+      "suffix": "首月",
+      "thenMonth": "之后 {{price}}/月"
+    }
+  },
+  "support": {
+    "errors": {
+      "emailRequired": "请输入邮箱地址。",
+      "emailInvalid": "请输入有效的邮箱地址。",
+      "descriptionRequired": "请告诉我们你需要什么帮助。",
+      "descriptionShort_one": "请再补充一些细节（至少 {{count}} 个字符）。",
+      "descriptionShort_other": "请再补充一些细节（至少 {{count}} 个字符）。",
+      "sessionExpired": "登录已过期，请重新登录后再试。",
+      "tooMany": "请求过于频繁，请稍后再试。",
+      "unreachable": "无法连接服务器，请检查网络后重试。",
+      "sendFailed": "请求发送失败，请重试。"
+    },
+    "title": "联系客服",
+    "intro": "告诉我们遇到了什么问题，我们会通过邮件回复你。",
+    "close": "关闭客服",
+    "received": "已收到请求",
+    "sendAnother": "再提交一个请求",
+    "email": {
+      "label": "邮箱",
+      "hint": "我们会回复到这个地址。"
+    },
+    "description": {
+      "label": "问题描述",
+      "placeholder": "请描述你的问题…"
+    },
+    "sending": "正在发送…",
+    "submit": "提交",
+    "success": "你的请求已提交，我们的团队会尽快与你联系。",
+    "ask": {
+      "panelAria": "客服助手",
+      "title": "客服",
+      "intro": "可咨询账户、额度或 HeyOpen 的使用问题。",
+      "tab": "提问",
+      "contact": "联系我们",
+      "errors": {
+        "generic": "出了点问题，请重试。",
+        "summaryShort": "请简单说明发生了什么。",
+        "emailNeeded": "请输入我们团队可以回复的邮箱地址。",
+        "sendFailed": "发送失败，请重试。"
+      },
+      "reference": "参考编号：{{reference}}。",
+      "sent": "已发送。我们的团队会通过邮件回复你。",
+      "introSignedIn": "可咨询积分、扣费、套餐或 HeyOpen 的使用方法。我能查看你的账户，但无法修改。",
+      "introSignedOut": "可咨询 HeyOpen 的使用方法。若要询问你自己的积分或扣费，请先登录。",
+      "pending": "正在查询…",
+      "history": {
+        "hide": "隐藏我的账单记录",
+        "show": "查看我的账单记录",
+        "loadFailed": "加载失败。",
+        "loading": "正在加载最近 30 天的记录…",
+        "account": "<b>{{plan}}</b> 套餐，{{status}}。剩余 {{left}} 积分。",
+        "accountWithTopUp": "<b>{{plan}}</b> 套餐，{{status}}。剩余 {{left}} 积分（其中 {{topUp}} 来自充值）。",
+        "empty": "最近 30 天暂无记录。"
+      },
+      "input": {
+        "placeholder": "输入你的问题…",
+        "aria": "你的问题",
+        "send": "发送问题"
+      },
+      "disclaimer": "回答可能有误，最终以我们团队的答复为准。",
+      "new": "新对话",
+      "escalation": {
+        "title": "转给我们的团队？",
+        "body": "他们会查看你的账户，并通过邮件回复。你可以先修改摘要。",
+        "summaryAria": "给团队的摘要",
+        "emailAria": "接收回复的邮箱",
+        "send": "发送给团队",
+        "notNow": "暂不需要"
+      }
+    }
+  },
+  "usage": {
+    "range": {
+      "billing": "本计费周期",
+      "week": "最近 7 天",
+      "month": "最近 30 天",
+      "today": "今天"
+    },
+    "otherModels": "其他模型"
+  },
+  "payment": {
+    "metaTitle": "付款确认 · {{appName}}",
+    "success": {
+      "eyebrow": "付款成功",
+      "title": "您已开通 <em>{{plan}}</em>",
+      "lead": "感谢升级。您的方案已生效，额度现在即可使用。"
+    },
+    "actions": {
+      "explore": "开始探索",
+      "manage": "管理方案",
+      "again": "再次检查",
+      "backToPlans": "返回方案",
+      "seePlans": "查看方案",
+      "login": "登录",
+      "tryAgain": "重试",
+      "home": "返回首页"
+    },
+    "details": {
+      "title": "付款详情",
+      "plan": "方案",
+      "planPeriod": "{{plan}} · {{period}}",
+      "amount": "支付金额",
+      "status": "状态",
+      "active": "已生效",
+      "paidOn": "付款日期",
+      "endsOn": "结束日期",
+      "renewsOn": "下次扣费日期",
+      "reference": "参考编号",
+      "receipt": "查看收据",
+      "method": "支付方式"
+    },
+    "included": {
+      "title": "{{plan}} 包含的权益"
+    },
+    "checking": {
+      "title": "正在确认您的付款…",
+      "body": "通常只需几秒钟，请保持此页面打开。"
+    },
+    "pending": {
+      "title": "您的付款仍在处理中",
+      "body": "我们尚未收到支付服务商的确认。这可能需要几分钟，尤其是加密货币或 UPI 付款。请勿重复付款——付款确认后，您的方案将自动生效。"
+    },
+    "error": {
+      "title": "无法核实您的付款",
+      "body": "确认付款时出现问题。如果您已完成付款，请勿重复付款，稍后再检查一次。"
+    },
+    "cancelled": {
+      "metaTitle": "支付已取消 · {{appName}}",
+      "eyebrow": "支付已取消",
+      "title": "支付已取消",
+      "lead": "您在完成付款前离开了结账页面，因此没有完成任何付款。您的方案没有变化。",
+      "summary": "结账摘要",
+      "status": "已取消",
+      "included": "{{plan}} 包含的权益"
+    },
+    "none": {
+      "title": "未找到最近的付款",
+      "body": "我们未在此账户中找到最近 30 分钟内的付款。您可以在方案页面查看当前方案。"
+    },
+    "signin": {
+      "title": "登录以查看您的付款",
+      "body": "付款详情与您的账户关联，请登录后查看。"
+    },
+    "help": "对付款有疑问？请访问<a>帮助中心</a>。"
+  },
+  "cancelSurvey": {
+    "metaTitle": "取消订阅调查 · {{appName}}",
+    "heading": "完成取消前的最后一步",
+    "intro": "请告诉我们你离开的原因。提交回答后，你的订阅将被取消。",
+    "loading": "加载中…",
+    "step": "第 {{index}} 步，共 {{total}} 步",
+    "back": "上一步",
+    "next": "继续",
+    "finish": "取消订阅",
+    "sending": "正在取消…",
+    "chooseAll": "请选择所有符合的选项。",
+    "chooseUpTo": "最多选择 {{max}} 项。",
+    "otherPlaceholder": "请告诉我们更多",
+    "tooLong": "请控制在 {{max}} 个字符以内。",
+    "thanks": {
+      "title": "你的订阅已取消",
+      "body": "你可以继续使用至本计费周期结束。",
+      "bodyDate": "你可以继续使用至 {{date}}。",
+      "action": "返回 {{appName}}",
+      "titlePlan": "你的 {{plan}} 订阅已取消",
+      "note": "感谢你告诉我们原因。"
+    },
+    "cancelError": "无法取消你的订阅，请重试。",
+    "loadError": "无法加载问题。",
+    "retry": "重试",
+    "counter_one": "{{count}} / {{max}}",
+    "counter_other": "{{count}} / {{max}}"
+  }
+}

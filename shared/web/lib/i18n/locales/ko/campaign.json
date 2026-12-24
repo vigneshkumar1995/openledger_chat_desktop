@@ -1,0 +1,260 @@
+{
+  "meta": {
+    "title": "HeyOpen 웨이트리스트 캠페인 | 최고의 AI 모델 무료 이용",
+    "description": "HeyOpen과 함께 다음을 준비하세요. 소셜 퀘스트를 완료하고 포인트를 모아 리더보드에 오르면 최고의 프론티어 AI 모델을 무료로 이용할 기회를 얻을 수 있어요."
+  },
+  "topbar": {
+    "sections": {
+      "quests": "퀘스트",
+      "rewards": "보상 및 규칙"
+    },
+    "sectionsAria": "섹션",
+    "homeAria": "HeyOpen 홈",
+    "yourPoints": "내 포인트",
+    "loadingPoints": "포인트 불러오는 중",
+    "ptsUnit_one": "P",
+    "ptsUnit_other": "P"
+  },
+  "account": {
+    "join": "캠페인 참여하기",
+    "signingIn": "로그인 중…",
+    "reownOff": "로그인을 사용하려면 NEXT_PUBLIC_REOWN_PROJECT_ID를 설정하세요",
+    "loading": "계정 불러오는 중",
+    "logOut": "로그아웃"
+  },
+  "footer": {
+    "rights": "© {{year}} HeyOpen. All rights reserved.",
+    "terms": "이용약관",
+    "socialAria": "{{name}}의 HeyOpen (새 탭에서 열림)",
+    "socialTitle": "{{name}}의 HeyOpen"
+  },
+  "banner": {
+    "aria": "웨이트리스트 참여하기",
+    "alt": "AI마다 따로 결제하지 마세요 — 최고의 프론티어 모델을 무료로. 프라이빗, 무검열, 통합 메모리. ChatGPT, Claude, Gemini, Grok, DeepSeek, Midjourney, Llama를 포함한 100개 이상의 프론티어 AI 모델을 하나의 플랜으로: 총 월 $200, 이제 무료. 지금 웨이트리스트 신청을 받고 있어요."
+  },
+  "terms": {
+    "eyebrow": "HeyOpen 웨이트리스트 캠페인",
+    "title": "이용약관",
+    "lastUpdated": "최종 업데이트: {{date}}"
+  },
+  "shared": {
+    "close": "닫기",
+    "copy": "복사",
+    "copied": "복사됨",
+    "pointsPlus_one": "+{{count}}P",
+    "pointsPlus_other": "+{{count}}P"
+  },
+  "countdown": {
+    "aria": "캠페인 남은 시간",
+    "ended": "캠페인 종료",
+    "left": "{{d}}일 {{h}}시간 {{m}}분 남음",
+    "short": {
+      "d": "일",
+      "h": "시",
+      "m": "분",
+      "s": "초"
+    },
+    "days": "일",
+    "hrs": "시간",
+    "hours": "시간",
+    "min": "분",
+    "sec": "초"
+  },
+  "dashboard": {
+    "waysToEarn": "포인트 얻는 방법",
+    "plusEach": "건당 +{{points}}",
+    "processing": "처리 중",
+    "rewardPool": "보상 풀",
+    "rewardHeadline": "최고의 프론티어 모델 무료 AI 크레딧",
+    "rewardBody": "퀘스트를 완료하고 포인트를 모아 프론티어 모델에 쓸 수 있는<accent> $200</accent> 상당의 무료 AI 크레딧을 받으세요.",
+    "campaignEndsIn": "캠페인 종료까지",
+    "live": "진행 중",
+    "totalPoints": "총 포인트",
+    "rulesAria": "캠페인 규칙",
+    "rules": "규칙",
+    "yourTasks": "내 미션",
+    "tasksIntro": "미션을 완료하고 포인트를 받으세요. 규칙은 i를 눌러 확인하세요.",
+    "updatingTasks": "미션 업데이트 중",
+    "loadError": "미션을 불러오지 못했어요. 다시 시도해 주세요.",
+    "retry": "다시 시도",
+    "loadingTasks": "미션 불러오는 중",
+    "noTasks": "지금은 미션이 없어요. 곧 다시 확인해 주세요.",
+    "lock": {
+      "both": "이 미션을 열려면 먼저 X 계정을 연결하고 이메일을 제출하세요.",
+      "x": "이 미션을 열려면 먼저 X 계정을 연결하세요.",
+      "email": "이 미션을 열려면 먼저 이메일을 제출하세요."
+    },
+    "card": {
+      "title": "Alpha Pass 자랑하기",
+      "alt": "HeyOpen Alpha Pass",
+      "generateHint": "Post Twitter Card 미션에서 생성하세요.",
+      "signInHint": "로그인하고 카드를 생성하세요"
+    }
+  },
+  "rules": {
+    "oneAccount": "참가자 1명당 X 계정 1개, 지갑 1개만 허용돼요.",
+    "wallet": "보상 지급 전에 언제든지 지갑을 연결하세요.",
+    "public": "인증이 끝날 때까지 퀘스트 관련 게시물을 모두 공개 상태로 유지하세요.",
+    "spam": "스팸, 복사 또는 유효하지 않은 제출물은 포인트를 받을 수 없어요.",
+    "fake": "가짜 또는 중복 추천 가입은 자격이 박탈돼요.",
+    "regional": "지역별 참여 자격은 법률 검토에 따라 달라질 수 있어요."
+  },
+  "verification": {
+    "connect": {
+      "title": "X 계정 연결하기",
+      "text": "시작하려면 X 계정을 캠페인 프로필에 연결하세요."
+    },
+    "email": {
+      "title": "이메일 연결하기",
+      "text": "이메일 주소를 제출하고 인증 절차를 완료하세요."
+    },
+    "follow": {
+      "title": "X에서 @HeyOpenAI 팔로우하기",
+      "text": "제출 후 팔로우 여부를 확인해요."
+    },
+    "card": {
+      "title": "Alpha Pass 받기",
+      "text": "기본 캡션을 사용해 X에 공개로 공유하세요."
+    },
+    "video": {
+      "title": "데일리 펄스",
+      "text": "게시물이 공개 상태여야 인정돼요. 하루에 한 개의 게시물만 인정돼요."
+    },
+    "invite": {
+      "title": "친구 초대하기",
+      "text": "나만의 추천 링크를 공유하세요. 초대한 친구가 가입하고 Follow HeyOpen 퀘스트를 완료하면 추천이 인정돼요."
+    }
+  },
+  "rewards": {
+    "eyebrow": "보상 및 규칙",
+    "title": "보상 풀과 받는 방법",
+    "totalPool": "총 보상 풀",
+    "poolHeadline": "최고의 프론티어 모델 무료 이용",
+    "poolBody": "최고의 프론티어 AI 모델로 이미지를 만들고, 동영상을 생성하고, 아이디어를 현실로 만들어 보세요.",
+    "rulesTitle": "규칙 및 공정한 참여",
+    "verifyTitle": "퀘스트별 인증 방법",
+    "faqTitle": "자주 묻는 질문",
+    "faq": {
+      "rewardsQ": "보상은 어떻게 정해지나요?",
+      "rewardsA": "보상은 미션 완료를 기준으로 해요. 리더보드 상위 100명만 무료 AI 이용 자격을 받아요.",
+      "verifyQ": "퀘스트는 어떻게 인증되나요?",
+      "verifyA": "각 퀘스트는 해당 요구 사항에 따라 확인돼요. 제출물이 유효한지, X 게시물이 인증 때까지 공개 상태인지 꼭 확인하세요.",
+      "referralQ": "추천은 언제 인정되나요?",
+      "referralA_one": "친구가 내 추천 링크로 가입하고 Follow HeyOpen 퀘스트를 완료하면 추천이 인정되고 {{count}}포인트를 받아요.",
+      "referralA_other": "친구가 내 추천 링크로 가입하고 Follow HeyOpen 퀘스트를 완료하면 추천이 인정되고 {{count}}포인트를 받아요.",
+      "accountsQ": "X 계정을 여러 개 사용할 수 있나요?",
+      "accountsA": "아니요, 참가자 1명당 X 계정 1개만 허용돼요. 여러 계정을 사용하면 자격이 박탈될 수 있어요."
+    }
+  },
+  "quest": {
+    "connectSignIn": "먼저 로그인한 다음 X 계정을 연결하세요.",
+    "followAccount": "{{account}} 팔로우",
+    "followed": "팔로우함",
+    "follow": "팔로우",
+    "submitForReview": "검토 요청",
+    "followedCount": "{{done}} / {{total}} 팔로우함",
+    "socialsHint": "각 계정을 팔로우한 다음 제출하세요. 제출 후 몇 시간 안에 상태가 업데이트돼요.",
+    "presetCaption": "기본 캡션",
+    "cardSignIn": "로그인하고 카드를 생성하세요.",
+    "cardGenerateError": "카드를 생성하지 못했어요. 다시 시도해 주세요.",
+    "generating": "생성 중…",
+    "generateCard": "카드 생성하고 웨이트리스트 참여",
+    "connectXForCard": "카드를 생성하려면 X를 연결하세요.",
+    "usernameUnavailable": "아직 사용자 이름을 확인할 수 없어요.",
+    "cardCheckError": "지금은 카드를 확인할 수 없어요. 잠시 후 다시 시도해 주세요.",
+    "postOnXAria": "X에 게시하기",
+    "postOn": "<x></x>에 게시",
+    "copyText": "텍스트 복사",
+    "videoBy": "{{handle}}의 동영상 게시물",
+    "watchOnX": "X에서 보기",
+    "openPostAria": "X에서 게시물 열기",
+    "openPostOn": "<x></x>에서 게시물 열기",
+    "emailRequired": "이메일 주소를 입력하세요.",
+    "emailInvalid": "name@example.com처럼 올바른 이메일을 입력하세요.",
+    "yourEmail": "이메일",
+    "emailPlaceholder": "name@example.com",
+    "saving": "저장 중…",
+    "submit": "제출",
+    "emailSignIn": "로그인하고 이메일을 제출하세요.",
+    "offSignIn": "로그인하면 이 미션이 열려요.",
+    "offLocked": "이 미션을 열려면 위의 미션을 먼저 완료하세요.",
+    "verifySignIn": "로그인하고 이 미션을 인증하세요.",
+    "notCompleted": "아직 완료되지 않았어요. 미션을 마친 뒤 다시 인증하세요.",
+    "alreadyCompleted": "이미 완료했어요. 여기에 표시되기까지 잠시 걸릴 수 있어요.",
+    "alreadyCompletedRefresh": "이미 완료했어요. 페이지를 새로고침해서 확인하세요.",
+    "verifyError": "지금은 인증할 수 없어요. 다시 시도해 주세요.",
+    "emailSaved": "이메일을 저장했어요. 완료로 표시되기까지 잠시 걸릴 수 있어요.",
+    "emailError": "지금은 이메일을 저장할 수 없어요. 다시 시도해 주세요.",
+    "verified": "인증됨",
+    "submittedNote": "제출했어요. 인증 후 포인트가 지급돼요.",
+    "processing": "처리 중",
+    "doThisNow": "지금 하기",
+    "taskNumber": "미션 {{n}}",
+    "checking": "확인 중…",
+    "perInvite_one": "초대당 +{{count}}",
+    "perInvite_other": "초대당 +{{count}}",
+    "points_one": "{{count}}P",
+    "points_other": "{{count}}P",
+    "locked": "잠김",
+    "verify": "인증",
+    "howWeVerify": "인증 방법",
+    "connectYourXAria": "X 연결하기",
+    "connecting": "연결 중…",
+    "connectYour": "<x></x> 연결하기",
+    "finishLinking": "X 탭에서 연결을 완료하세요. 자동으로 업데이트돼요."
+  },
+  "referral": {
+    "signIn": "로그인하고 추천 링크를 받으세요",
+    "unavailable": "지금은 추천 링크를 사용할 수 없어요. 잠시 후 다시 시도해 주세요.",
+    "loading": "불러오는 중…",
+    "linkAria": "내 추천 링크",
+    "copyLink": "추천 링크 복사",
+    "shareLink": "추천 링크 공유",
+    "copiedLink": "추천 링크를 복사했어요",
+    "notQualified": "자격 없음",
+    "waiting": "대기 중",
+    "title": "친구를 초대하세요",
+    "intro_one": "친구를 HeyOpen에 초대하고 추천에 성공할 때마다 +{{count}}포인트를 받으세요.",
+    "intro_other": "친구를 HeyOpen에 초대하고 추천에 성공할 때마다 +{{count}}포인트를 받으세요.",
+    "friendsJoined": "가입한 친구",
+    "pointsEarned": "받은 포인트",
+    "loadError": "지금은 추천 내역을 불러올 수 없어요.",
+    "step1": "링크 공유하기",
+    "step2": "친구가 링크로 가입",
+    "step3": "친구가 Follow 퀘스트를 마치면 +{{points}}",
+    "inviteAria": "X로 초대하기",
+    "needLink": "공유하려면 추천 링크가 필요해요",
+    "inviteOn": "<x></x>로 초대하기",
+    "fakeNote": "* 가짜 또는 중복 가입은 자격이 박탈돼요.",
+    "friend": "친구"
+  },
+  "card": {
+    "altWithRef": "내 HeyOpen 카드 {{ref}}",
+    "alt": "내 HeyOpen 카드",
+    "altFor": "@{{handle}}의 HeyOpen 카드",
+    "postCard": "카드 게시",
+    "downloadPng": "PNG 다운로드",
+    "savedNote": "카드를 저장했어요. 게시물에 PNG를 첨부하세요.",
+    "joinedTitle": "웨이트리스트에 참여했어요",
+    "joinedBody": "HeyOpen 카드가 준비됐어요. X에 게시하고 +10포인트를 받으세요.",
+    "joinedBodyNumber": "HeyOpen 카드가 준비됐어요 (<mono>{{number}}</mono>). X에 게시하고 +10포인트를 받으세요.",
+    "done": "완료",
+    "generateFailed": "카드를 생성할 수 없었어요."
+  },
+  "xConnect": {
+    "emailVerified": "이메일 인증 완료",
+    "title": "<accent>거의</accent> 다 왔어요!",
+    "body": "X 계정을 연결하고 퀘스트를 완료하면 HeyOpen 얼리 액세스를 받을 가능성이 높아져요.",
+    "connecting": "연결 중…",
+    "connectContinue": "<x></x> 연결하고 계속하기",
+    "maybeLater": "나중에",
+    "error": "X 계정을 연결하지 못했어요. 다시 시도해 주세요.",
+    "noTask": "지금은 X를 연결할 수 없어요. 잠시 후 다시 시도해 주세요.",
+    "noSession": "세션이 만료됐어요. 다시 로그인한 다음 X를 연결하세요.",
+    "linkFailed": "X 연결을 확인하지 못했어요. 다시 시도해 주세요."
+  },
+  "store": {
+    "videoLinkInvalid": "https://x.com/yourname/status/123…처럼 내 게시물 링크를 붙여넣으세요.",
+    "videoLinkOriginal": "원본 동영상 게시물이에요. 내가 올린 게시물의 링크를 붙여넣으세요."
+  }
+}

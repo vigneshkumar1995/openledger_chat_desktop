@@ -1,0 +1,260 @@
+{
+  "meta": {
+    "title": "HeyOpen 候补名单活动｜免费使用顶级 AI 模型",
+    "description": "与 HeyOpen 一起抢先体验。完成社交任务，赚取积分，冲上排行榜，即有机会解锁顶级前沿模型的免费使用权。"
+  },
+  "topbar": {
+    "sections": {
+      "quests": "任务",
+      "rewards": "奖励与规则"
+    },
+    "sectionsAria": "栏目",
+    "homeAria": "HeyOpen 首页",
+    "yourPoints": "你的积分",
+    "loadingPoints": "正在加载积分",
+    "ptsUnit_one": "积分",
+    "ptsUnit_other": "积分"
+  },
+  "account": {
+    "join": "参与活动",
+    "signingIn": "登录中…",
+    "reownOff": "请设置 NEXT_PUBLIC_REOWN_PROJECT_ID 以启用登录",
+    "loading": "正在加载账号",
+    "logOut": "退出登录"
+  },
+  "footer": {
+    "rights": "© {{year}} HeyOpen。保留所有权利。",
+    "terms": "条款与条件",
+    "socialAria": "HeyOpen 的 {{name}}（在新标签页打开）",
+    "socialTitle": "HeyOpen 的 {{name}}"
+  },
+  "banner": {
+    "aria": "加入候补名单",
+    "alt": "别再为每个 AI 单独付费——免费使用顶级前沿模型。私密、无审查、统一记忆。一个套餐囊括 100+ 前沿 AI 模型，包括 ChatGPT、Claude、Gemini、Grok、DeepSeek、Midjourney 和 Llama：原价共 $200/月，现在免费。候补名单现已开放。"
+  },
+  "terms": {
+    "eyebrow": "HeyOpen 候补名单活动",
+    "title": "条款与条件",
+    "lastUpdated": "最后更新：{{date}}"
+  },
+  "shared": {
+    "close": "关闭",
+    "copy": "复制",
+    "copied": "已复制",
+    "pointsPlus_one": "+{{count}} 积分",
+    "pointsPlus_other": "+{{count}} 积分"
+  },
+  "countdown": {
+    "aria": "活动剩余时间",
+    "ended": "活动已结束",
+    "left": "还剩 {{d}}天 {{h}}时 {{m}}分",
+    "short": {
+      "d": "天",
+      "h": "时",
+      "m": "分",
+      "s": "秒"
+    },
+    "days": "天",
+    "hrs": "时",
+    "hours": "小时",
+    "min": "分",
+    "sec": "秒"
+  },
+  "dashboard": {
+    "waysToEarn": "赚取方式",
+    "plusEach": "每次 +{{points}}",
+    "processing": "处理中",
+    "rewardPool": "奖励池",
+    "rewardHeadline": "免费 AI 额度，畅用顶级前沿模型",
+    "rewardBody": "完成任务，赚取积分，解锁价值 <accent>$200</accent> 的前沿模型免费 AI 额度。",
+    "campaignEndsIn": "活动倒计时",
+    "live": "进行中",
+    "totalPoints": "总积分",
+    "rulesAria": "活动规则",
+    "rules": "规则",
+    "yourTasks": "你的任务",
+    "tasksIntro": "完成任务即可赚取积分。点按 i 查看规则。",
+    "updatingTasks": "正在更新任务",
+    "loadError": "无法加载你的任务，请重试。",
+    "retry": "重试",
+    "loadingTasks": "正在加载任务",
+    "noTasks": "暂无任务，请稍后再来。",
+    "lock": {
+      "both": "请先连接 X 账号并提交邮箱，以解锁此任务。",
+      "x": "请先连接 X 账号，以解锁此任务。",
+      "email": "请先提交邮箱，以解锁此任务。"
+    },
+    "card": {
+      "title": "秀出你的 Alpha Pass",
+      "alt": "HeyOpen Alpha Pass",
+      "generateHint": "请在“发布 Twitter 卡片”任务中生成。",
+      "signInHint": "登录后生成你的卡片"
+    }
+  },
+  "rules": {
+    "oneAccount": "每位参与者限绑定一个 X 账号和一个钱包。",
+    "wallet": "请在奖励发放前连接你的钱包。",
+    "public": "验证完成前，请保持所有任务相关帖子公开。",
+    "spam": "垃圾、抄袭或无效的提交不会获得积分。",
+    "fake": "虚假或重复的推荐注册将被取消资格。",
+    "regional": "地区参与资格需经法律审核。"
+  },
+  "verification": {
+    "connect": {
+      "title": "连接你的 X 账号",
+      "text": "将 X 账号绑定到活动个人资料，即可开始。"
+    },
+    "email": {
+      "title": "连接你的邮箱",
+      "text": "提交邮箱地址并完成验证。"
+    },
+    "follow": {
+      "title": "在 X 上关注 @HeyOpenAI",
+      "text": "提交后将检查你的关注状态。"
+    },
+    "card": {
+      "title": "领取你的 Alpha Pass",
+      "text": "使用预设文案，在 X 上公开分享。"
+    },
+    "video": {
+      "title": "你的每日脉动",
+      "text": "帖子须公开才符合条件。每天仅计入一条有效帖子。"
+    },
+    "invite": {
+      "title": "邀请好友",
+      "text": "分享你的专属推荐链接。好友加入并成功完成“关注 HeyOpen”任务后，该推荐才会计入。"
+    }
+  },
+  "rewards": {
+    "eyebrow": "奖励与规则",
+    "title": "奖励池及获取方式",
+    "totalPool": "奖励池总额",
+    "poolHeadline": "免费使用顶级前沿模型",
+    "poolBody": "借助顶级前沿 AI 模型，生成图片和视频，让你的创意成真。",
+    "rulesTitle": "规则与公平参与",
+    "verifyTitle": "各任务的验证方式",
+    "faqTitle": "常见问题",
+    "faq": {
+      "rewardsQ": "奖励如何确定？",
+      "rewardsA": "奖励根据任务完成情况发放。仅排行榜前 100 名参与者可获得免费 AI 使用权。",
+      "verifyQ": "我的任务如何验证？",
+      "verifyA": "每个任务都会按其具体要求进行检查，请确保提交内容有效，并在验证完成前保持你的 X 帖子公开。",
+      "referralQ": "推荐何时生效？",
+      "referralA_one": "好友通过你的专属链接加入，并成功完成“关注 HeyOpen”任务后，推荐即生效，你将获得 {{count}} 积分。",
+      "referralA_other": "好友通过你的专属链接加入，并成功完成“关注 HeyOpen”任务后，推荐即生效，你将获得 {{count}} 积分。",
+      "accountsQ": "我可以使用多个 X 账号吗？",
+      "accountsA": "不可以，每位参与者只能使用一个 X 账号；使用多个账号可能会被取消资格。"
+    }
+  },
+  "quest": {
+    "connectSignIn": "请先登录，再绑定你的 X 账号。",
+    "followAccount": "关注 {{account}}",
+    "followed": "已关注",
+    "follow": "关注",
+    "submitForReview": "提交审核",
+    "followedCount": "已关注 {{done}} / {{total}}",
+    "socialsHint": "逐个关注后再提交。提交几小时后，你的状态会更新。",
+    "presetCaption": "预设文案",
+    "cardSignIn": "登录后即可生成你的卡片。",
+    "cardGenerateError": "无法生成卡片，请重试。",
+    "generating": "生成中…",
+    "generateCard": "生成卡片并加入候补名单",
+    "connectXForCard": "请绑定你的 X 以生成卡片。",
+    "usernameUnavailable": "你的用户名暂不可用。",
+    "cardCheckError": "暂时无法检查你的卡片，请稍后重试。",
+    "postOnXAria": "在 X 上发帖",
+    "postOn": "在 <x></x> 上发帖",
+    "copyText": "复制文案",
+    "videoBy": "{{handle}} 发布的视频",
+    "watchOnX": "在 X 上观看",
+    "openPostAria": "在 X 上打开帖子",
+    "openPostOn": "在 <x></x> 上打开帖子",
+    "emailRequired": "请输入你的邮箱地址。",
+    "emailInvalid": "请输入有效的邮箱，例如 name@example.com。",
+    "yourEmail": "你的邮箱",
+    "emailPlaceholder": "name@example.com",
+    "saving": "保存中…",
+    "submit": "提交",
+    "emailSignIn": "登录后即可提交邮箱。",
+    "offSignIn": "登录后即可解锁此任务。",
+    "offLocked": "请先完成上方任务，再解锁此任务。",
+    "verifySignIn": "登录后即可验证此任务。",
+    "notCompleted": "尚未完成。请完成任务后再次验证。",
+    "alreadyCompleted": "已完成。这里可能需要稍等片刻才会显示。",
+    "alreadyCompletedRefresh": "已完成。刷新页面即可查看。",
+    "verifyError": "暂时无法验证，请重试。",
+    "emailSaved": "邮箱已保存。可能需要稍等片刻才会显示为已完成。",
+    "emailError": "暂时无法保存邮箱，请重试。",
+    "verified": "已验证",
+    "submittedNote": "已提交。验证通过后将发放积分。",
+    "processing": "处理中",
+    "doThisNow": "立即去做",
+    "taskNumber": "任务 {{n}}",
+    "checking": "检查中…",
+    "perInvite_one": "每邀请 +{{count}}",
+    "perInvite_other": "每邀请 +{{count}}",
+    "points_one": "{{count}} 积分",
+    "points_other": "{{count}} 积分",
+    "locked": "未解锁",
+    "verify": "验证",
+    "howWeVerify": "验证方式",
+    "connectYourXAria": "绑定你的 X",
+    "connecting": "绑定中…",
+    "connectYour": "绑定你的 <x></x>",
+    "finishLinking": "请在 X 标签页完成绑定，状态会自动更新。"
+  },
+  "referral": {
+    "signIn": "登录后获取你的推荐链接",
+    "unavailable": "暂时无法获取你的推荐链接，请稍后重试。",
+    "loading": "加载中…",
+    "linkAria": "你的推荐链接",
+    "copyLink": "复制推荐链接",
+    "shareLink": "分享推荐链接",
+    "copiedLink": "推荐链接已复制",
+    "notQualified": "不符合条件",
+    "waiting": "等待中",
+    "title": "邀请你的圈子",
+    "intro_one": "邀请好友体验 HeyOpen，每成功推荐一位即可获得 +{{count}} 积分。",
+    "intro_other": "邀请好友体验 HeyOpen，每成功推荐一位即可获得 +{{count}} 积分。",
+    "friendsJoined": "已加入的好友",
+    "pointsEarned": "已获积分",
+    "loadError": "暂时无法加载你的推荐记录。",
+    "step1": "分享你的链接",
+    "step2": "好友通过链接加入",
+    "step3": "好友完成关注任务，你即可获得 +{{points}}",
+    "inviteAria": "在 X 上邀请",
+    "needLink": "需要你的推荐链接才能分享",
+    "inviteOn": "在 <x></x> 上邀请",
+    "fakeNote": "* 虚假或重复注册将被取消资格。",
+    "friend": "好友"
+  },
+  "card": {
+    "altWithRef": "你的 HeyOpen 卡片 {{ref}}",
+    "alt": "你的 HeyOpen 卡片",
+    "altFor": "@{{handle}} 的 HeyOpen 卡片",
+    "postCard": "发布卡片",
+    "downloadPng": "下载 PNG",
+    "savedNote": "卡片已保存，请将 PNG 附加到你的帖子中。",
+    "joinedTitle": "你已加入候补名单",
+    "joinedBody": "你的 HeyOpen 卡片已就绪，在 X 上发布即可获得 +10 积分。",
+    "joinedBodyNumber": "你的 HeyOpen 卡片（<mono>{{number}}</mono>）已就绪，在 X 上发布即可获得 +10 积分。",
+    "done": "完成",
+    "generateFailed": "无法生成卡片。"
+  },
+  "xConnect": {
+    "emailVerified": "邮箱已验证",
+    "title": "<accent>就差</accent>一步！",
+    "body": "绑定你的 X 账号并完成任务，即可提高获得 HeyOpen 抢先体验资格的机会。",
+    "connecting": "正在连接…",
+    "connectContinue": "连接<x></x>并继续",
+    "maybeLater": "以后再说",
+    "error": "无法连接你的 X 账号，请重试。",
+    "noTask": "暂时无法连接 X，请稍后再试。",
+    "noSession": "你的登录已过期。请重新登录，然后再连接 X。",
+    "linkFailed": "无法确认你的 X 绑定，请重试。"
+  },
+  "store": {
+    "videoLinkInvalid": "请粘贴你的帖子链接，例如 https://x.com/yourname/status/123…",
+    "videoLinkOriginal": "这是原视频帖子。请粘贴你自己发布的帖子链接。"
+  }
+}
