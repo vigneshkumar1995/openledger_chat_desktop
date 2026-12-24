@@ -77,7 +77,7 @@ async function run() {
 
   const updater = createUpdater({ config, prefs, log, publish: (state) => windows.broadcast(IPC.UPDATE_STATE, state) });
   registerIpc({ appSession, auth, updater });
-  installMenu({ command, checkForUpdates: () => (command({ name: "navigate", to: "/settings/general" }), void updater.check()), openWeb: (p) => shell.openExternal(config.webOrigin + p) });
+  installMenu({ command, checkForUpdates: () => (command({ name: "navigate", to: "/settings/desktop" }), void updater.check()), openWeb: (p) => shell.openExternal(config.webOrigin + p) });
   applyPreferences(prefs.get());
 
   windows.create().webContents.once("did-finish-load", () => {

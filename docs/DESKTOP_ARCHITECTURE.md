@@ -50,27 +50,41 @@ This is not a website wrapper: the UI is compiled into the app and loads from `h
 ## 4. The workbench
 
 ```
-┌ toolbar: panes, back, forward, title, search, the screen's own actions ────┐
-├ rail ┬ sidebar ┊ main (the screen) ┊ inspector ─────────────────────────────┤
-│ areas│ chats,  ┊ chat, tool,       ┊ models, outline of the chat,           │
-│      │ tools or┊ history table,    ┊ or facts about the tool                │
-│      │ settings┊ settings, plans   ┊                                        │
-└ status bar: what is happening, model, credits, plan ────────────────────────┘
-        ┊ = divider: drag, arrow keys, double-click to reset
+┌ controls, mode ┬ header: title · the screen's own actions · details ┬──────────┐
+│ New            │                                                    │ details  │
+│ Search         │                                                    │ (off by  │
+│ AI Tools       │              main (the screen)                     │ default) │
+│ History        │                                                    │ models,  │
+│ Connected apps │                                                    │ outline, │
+│ Pinned         │                                                    │ tool     │
+│ Folders        │                                                    │ facts    │
+│ Recents        │                                                    │          │
+│ account · plan │                                                    │          │
+└────────────────┴────────────────────────────────────────────────────┴──────────┘
+Over any screen: Search (Cmd/Ctrl+K), Settings (Cmd/Ctrl+,), Plans
 ```
+
+| Rule | How |
+|---|---|
+| One sidebar, the same on every screen | `workbench/sidebar.jsx`. Order: places, then chats, then the account |
+| Screens keep their place | Settings and Plans are dialogs (`overlay-state.js`), so a chat that is answering is never unmounted. Their addresses still work: `navigate()` hands them over |
+| Pages look alike | `Page`, `Tabs` and `SearchBox` in `workbench/controls.jsx`. `Cmd/Ctrl+F` goes to the page's search box |
+| The window controls never vanish | On the sidebar when it is open, on the header when it is not. The left window edge slides a closed sidebar out |
+| Quiet by default | No status bar. Notices appear at the bottom only when there is one |
 
 | Part | File | Note |
 |---|---|---|
-| Commands | `src/common/commands.js` | One list. The native menu, shortcuts, palette and shortcuts sheet are built from it, so they cannot disagree |
+| Commands | `src/common/commands.js` | One list for the native menu, shortcuts, search and shortcuts sheet |
 | Frame | `workbench/workbench.jsx` | Mounts once. Only the screen inside changes |
-| Screen to frame | `workbench/screen-controls.js` | Shared screens hand actions to `<AppShell>`; our override passes them to the frame. This is how the web layout is replaced without editing shared code |
+| Dialog frame | `workbench/overlay.jsx` | Not a browser `<dialog>`: the shared checkout and confirmations must be able to open above it |
+| Screen to frame | `workbench/screen-controls.js` | Shared screens hand actions to `<AppShell>`; our override passes them to the frame |
 | Pane sizes | `workbench/layout.js` | The user's sizes are kept; `fitLayout` decides what fits this window |
-| History | `workbench/history/*` | One list for the sidebar, the History table and search |
+| History | `workbench/history/*` | One list for the sidebar, the History page and search |
 | Look of shared screens | `styles/shared-screens.css` | Density and layout only |
 
 **What is shared and what is new.** The chat engine, composer, tool forms and payments are the web app's code, so behaviour and money logic exist once. The frame, navigation, history, search, settings structure, model list and plan layout are new.
 
-**Three places read the shared markup** instead of an API: the outline (`data-message-id`), Stop (the button's icon), and the tool divider (`.ws-cols`). Each has an end-to-end test, so a web change that breaks one fails a test after a sync.
+**Four places read the shared markup** instead of an API: the greeting and recent tools (the empty chat's container), the outline (`data-message-id`), Stop (the button's icon), and the tool divider (`.ws-cols`). Each has an end-to-end test, so a web change that breaks one fails a test after a sync.
 
 **Windows.** Any chat, tool or screen can open in its own window. Windows share the session and stored chats, as browser tabs do on the web.
 

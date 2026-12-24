@@ -44,7 +44,7 @@ describe("guest", () => {
     assert.equal(ran, false);
   });
 
-  const screens = { "/chat": "New chat", "/agentic-chat": "Agentic Chat", "/ai-tools": "Good places to start", "/ai-tools/ai-humanizer": "AI Humanizer", "/history": "Last active", "/subscription": "Simple pricing", "/settings/general": "Open at login", "/settings/storage": "Storage", "/settings/usage": "Usage", "/settings/memory": "Memory", "/settings/account": "Sign in to see this", "/login": "Sign in to your", "/signup": "Create your" };
+  const screens = { "/chat": /^Good (morning|afternoon|evening)$/, "/agentic-chat": /^Good (morning|afternoon|evening)$/, "/ai-tools": "AI Writer", "/ai-tools/ai-humanizer": "AI Humanizer", "/history": "Last active", "/login": "Sign in to your", "/signup": "Create your" };
   for (const [path, words] of Object.entries(screens)) {
     it(`${path} opens without crashing`, async () => {
       await t.go(path);
@@ -55,6 +55,28 @@ describe("guest", () => {
       assert.equal(await t.page.getByTestId("screen-not-found").count(), 0);
     });
   }
+  const settings = { appearance: "Match system", memory: "Memory", storage: "Storage", usage: "Usage", desktop: "Open at login" };
+  for (const [id, words] of Object.entries(settings)) {
+    it(`settings: ${id} opens over the screen`, async () => {
+      await t.go("/history");
+      await t.go(`/settings/${id}`);
+      await text(t.page.getByTestId(`settings-${id}`), words);
+      assert.equal(await t.page.evaluate(() => location.pathname), "/history");
+      await t.page.getByRole("button", { name: "Close settings" }).click();
+    });
+  }
+  it("plans open over the screen", async () => {
+    await t.go("/subscription");
+    await text(t.page.getByRole("dialog", { name: "Plans" }), "Simple pricing");
+    assert.equal(await t.page.evaluate(() => location.pathname), "/history");
+    await t.page.keyboard.press("Escape");
+    await until(async () => (await t.page.getByTestId("plans").count()) === 0, "plans close");
+  });
+  it("a guest asked for an account section gets one they can use", async () => {
+    await t.go("/settings/billing");
+    await t.page.getByTestId("settings-usage").waitFor();
+    await t.page.keyboard.press("Escape");
+  });
   it("an unknown address says so", async () => {
     await t.go("/nowhere");
     await t.page.getByTestId("screen-not-found").waitFor();
@@ -150,7 +172,24 @@ describe("signed in", () => {
     await text(t.page, "Simple pricing");
     await t.page.evaluate(() => window.location.assign("https://checkout.stripe.com/c/pay/cs_test_mock"));
     await until(async () => (await t.opened()).some((u) => u.startsWith("https://checkout.stripe.com/")), "checkout in the browser");
-    assert.equal(await t.page.evaluate(() => location.pathname), "/subscription");
+    await t.page.evaluate(() => history.replaceState(null, "", location.href)); // the test tool still waits for the page load the app refused
+    await t.page.getByRole("dialog", { name: "Plans" }).waitFor();
+  });
+  it("paying opens above the plans, and Esc there never closes the plans behind it", async () => {
+    const plans = t.page.getByTestId("plans");
+    await plans.locator('[data-plan-card="pro"] .sp-act button').click();
+    const pay = t.page.locator('[role="dialog"][aria-modal="true"]').last();
+    await until(async () => (await t.page.locator('[aria-modal="true"]').count()) === 2, "the checkout opens");
+    const onTop = await pay.evaluate((el) => {
+      const b = (el.firstElementChild ?? el).getBoundingClientRect();
+      return el.contains(document.elementFromPoint(b.x + b.width / 2, b.y + b.height / 2));
+    });
+    assert.equal(onTop, true);
+    await t.page.keyboard.press("Escape");
+    await plans.waitFor();
+    await pay.locator("button").first().click(); // its own close button
+    await until(async () => (await t.page.locator('[aria-modal="true"]').count()) === 1, "only the checkout closes");
+    await plans.waitFor();
   });
   it("coming back from checkout reloads the plan", async () => {
     server.state.plan = "PRO";
@@ -158,7 +197,20 @@ describe("signed in", () => {
     const before = asked();
     await t.app.evaluate(({ BrowserWindow }) => BrowserWindow.getAllWindows()[0].webContents.send("app:command", { name: "checkout-returned", status: "success" }));
     await until(() => asked() > before, "a fresh plan");
-    await until(async () => /credits\s*Pro/.test(await t.page.getByTestId("status-bar").innerText()), "Pro in the status bar");
+    await until(async () => (await t.page.getByTestId("account-plan").innerText()) === "Pro", "Pro beside the name");
+  });
+  it("a plain link to plans keeps the window as it is", async () => {
+    await t.page.keyboard.press("Escape");
+    await t.page.evaluate(() => {
+      window.__same = true;
+      const a = Object.assign(document.createElement("a"), { href: "/subscription" });
+      document.body.append(a);
+      a.click();
+      a.remove();
+    });
+    await t.page.getByTestId("plans").waitFor();
+    assert.equal(await t.page.evaluate(() => window.__same), true);
+    await t.page.keyboard.press("Escape");
   });
   it("small and large windows keep the composer on screen", async () => {
     await t.go("/quick-chat");
@@ -179,18 +231,19 @@ describe("signed in", () => {
   });
 
   it("the session, chats and settings survive a restart", async () => {
-    await t.go("/settings/general");
+    await t.go("/settings/desktop");
     await t.page.getByRole("switch", { name: "Notifications" }).click();
     await t.app.close();
     t = await launch({ backend: server, profile: t.profile });
     await t.page.getByRole("button", { name: "Account: test@example.com" }).waitFor();
-    await text(t.page.getByTestId("history-pane"), "Hello from the test");
-    await t.go("/settings/general");
+    await text(t.page.getByTestId("chat-list"), "Hello from the test");
+    await t.go("/settings/desktop");
     await until(async () => (await t.page.getByRole("switch", { name: "Notifications" }).getAttribute("aria-checked")) === "false", "the saved switch");
   });
   it("signing out clears the session here and at the backend", async () => {
-    await t.answer("Log Out");
+    await t.page.getByRole("button", { name: "Close settings" }).click();
     await t.page.getByRole("button", { name: "Account: test@example.com" }).click();
+    await t.page.getByRole("menuitem", { name: "Log Out" }).click();
     await t.page.getByRole("button", { name: "Sign in / Sign up" }).waitFor();
     const left = await t.app.evaluate(async ({ session }) => (await session.fromPartition("persist:heyopen").cookies.get({})).map((c) => c.name).filter((n) => n.startsWith("ethos_")));
     assert.deepEqual(left, []);

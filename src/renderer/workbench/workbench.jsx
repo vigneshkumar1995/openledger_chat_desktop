@@ -1,177 +1,160 @@
 /**
- * The window: toolbar, activity rail, sidebar, the screen, inspector, status
- * bar. It mounts once; only the screen inside changes.
+ * The window: one full-height sidebar, the screen under a slim header, and an
+ * optional details panel. It mounts once; only the screen inside changes.
  */
-import { useEffect, useRef, useState } from "react";
-import { useSelector } from "react-redux";
+import { Suspense, lazy, useEffect, useState, useSyncExternalStore } from "react";
 import { useTranslation } from "react-i18next";
 import { usePathname } from "next/navigation";
-import { ArrowLeft, ArrowRight, Bot, Check, History, MessageSquare, PanelLeft, PanelRight, Search, Settings, Share2, UserRound, Wrench } from "lucide-react";
-import { useDisplayIdentity } from "@/components/auth/use-display-name";
-import { useWalletSession } from "@/components/providers/wallet-session-provider";
-import { whenLogoutAllowed } from "@/lib/generation/leave-guard";
+import { Check, ChevronRight, PanelRight, Share2 } from "lucide-react";
+import { useCatalogStatus } from "@/lib/chat/model-store";
 import { useOpenSettingsListener } from "@/lib/settings-open";
-import { commandById, keysLabel } from "../../common/commands.js";
 import { findTool, useToolText } from "../app/tools-catalog";
 import { AskTextHost } from "./ask-text";
 import { installKeys, runCommand, setCommandHistory } from "./command-runner";
-import { IconButton, HistoryPane } from "./history/history-pane";
+import { IconButton, tip } from "./controls";
 import { HistoryProvider, go, useHistoryList } from "./history/history-provider";
 import { Inspector } from "./inspector";
 import { LIMITS, fitLayout, layoutStore, useLayout } from "./layout";
+import { useNotice } from "./notice";
 import { Palette } from "./palette";
 import { screenHandlers, slotRef, useScreenControls } from "./screen-controls";
-import { settingsHref, SETTINGS } from "./settings-sections";
-import { SettingsPane } from "./settings-pane";
+import { Overlay } from "./overlay";
+import { useOverlay } from "./overlay-state";
+import { SettingsDialog } from "./settings-dialog";
+import { settingsHref } from "./settings-sections";
+import { Sidebar, WindowControls } from "./sidebar";
 import { Splitter } from "./splitter";
-import { StatusBar } from "./status-bar";
-import { ToolsPane } from "./tools-pane";
+import { StartPanel } from "./start-panel";
 import { viewFor } from "./views";
 
-const mac = window.heyopen.platform === "darwin";
-const withKeys = (id) => {
-  const { label, keys } = commandById(id);
-  return keys ? `${label} (${keysLabel(keys, mac)})` : label;
-};
 const toolbarSlot = slotRef("toolbar");
-const PANES = { history: HistoryPane, tools: ToolsPane, settings: SettingsPane };
+const resized = (l) => {
+  window.addEventListener("resize", l);
+  return () => window.removeEventListener("resize", l);
+};
+const network = (l) => {
+  window.addEventListener("online", l);
+  window.addEventListener("offline", l);
+  return () => {
+    window.removeEventListener("online", l);
+    window.removeEventListener("offline", l);
+  };
+};
 
 export function Workbench({ children }) {
   return (
     <HistoryProvider>
       <Frame>{children}</Frame>
+      <Overlays />
       <Palette />
       <AskTextHost />
     </HistoryProvider>
   );
 }
 
-function useWindowWidth() {
-  const [width, setWidth] = useState(window.innerWidth);
-  useEffect(() => {
-    const onResize = () => setWidth(window.innerWidth);
-    window.addEventListener("resize", onResize);
-    return () => window.removeEventListener("resize", onResize);
-  }, []);
-  return width;
+const Plans = lazy(() => import("../screens/plans"));
+function Overlays() {
+  const state = useOverlay();
+  if (state?.kind === "settings") return <SettingsDialog state={state} />;
+  return state ? <Overlay title="Plans"><Suspense fallback={null}><Plans query={state.query} /></Suspense></Overlay> : null;
 }
 
 function Frame({ children }) {
   const view = viewFor(usePathname());
   const layout = useLayout();
-  const width = useWindowWidth();
+  const width = useSyncExternalStore(resized, () => window.innerWidth);
   const history = useHistoryList();
-  const fit = fitLayout(layout, width, { sidebar: Boolean(view.sidebar), inspector: Boolean(view.inspector) });
-  const Pane = PANES[view.sidebar];
+  const overlay = useOverlay();
+  const fit = fitLayout(layout, width, { sidebar: view.sidebar, inspector: Boolean(view.details) });
 
   useEffect(() => installKeys(), []);
   useEffect(() => setCommandHistory(history), [history]);
+  useEffect(() => {
+    if ((view.area === "chat" || view.area === "agentic") && layoutStore.get().mode !== view.area) layoutStore.set({ mode: view.area });
+  }, [view.area]);
   useOpenSettingsListener((tab) => go(settingsHref(tab)));
 
   return (
-    <div className="wb" data-area={view.area}>
-      <Toolbar view={view} sidebar={fit.sidebar > 0} inspector={fit.inspector > 0} />
-      <div className="flex min-h-0 flex-1">
-        <Rail area={view.area} />
-        {Pane && fit.sidebar ? (
-          <>
-            <aside data-pane="sidebar" style={{ width: fit.sidebar }} className="wb-side"><Pane area={view.area} /></aside>
-            <Splitter label="Resize sidebar" value={fit.sidebar} limit={LIMITS.sidebar} onChange={(sidebar) => layoutStore.set({ sidebar })} onCollapse={() => layoutStore.set({ sidebarOpen: false })} />
-          </>
-        ) : null}
+    <div className="wb" data-area={view.area} inert={Boolean(overlay)}>
+      {fit.sidebar ? (
+        <>
+          <aside data-pane="sidebar" aria-label="Sidebar" style={{ width: fit.sidebar }} className="wb-side wb-sidebar"><Sidebar area={view.area} /></aside>
+          <Splitter label="Resize sidebar" value={fit.sidebar} limit={LIMITS.sidebar} onChange={(sidebar) => layoutStore.set({ sidebar })} onCollapse={() => layoutStore.set({ sidebarOpen: false })} />
+        </>
+      ) : view.sidebar ? <PeekSidebar area={view.area} width={layout.sidebar} /> : null}
+      <div className="relative flex min-w-0 flex-1 flex-col">
+        <Header view={view} sidebar={fit.sidebar > 0} details={fit.inspector > 0} />
         <main data-pane="main" tabIndex={-1} data-wide={layout.wide || undefined} className="wb-main">{children}</main>
-        {fit.inspector ? (
-          <>
-            <Splitter reverse label="Resize inspector" value={fit.inspector} limit={LIMITS.inspector} onChange={(inspector) => layoutStore.set({ inspector })} onCollapse={() => layoutStore.set({ inspectorOpen: false })} />
-            <aside data-pane="inspector" aria-label="Inspector" style={{ width: fit.inspector }} className="wb-side"><Inspector kind={view.inspector} /></aside>
-          </>
-        ) : null}
+        {view.area === "chat" || view.area === "agentic" ? <StartPanel /> : null}
+        <Toast />
       </div>
-      <StatusBar area={view.area} />
+      {fit.inspector ? (
+        <>
+          <Splitter reverse label="Resize details" value={fit.inspector} limit={LIMITS.inspector} onChange={(inspector) => layoutStore.set({ inspector })} onCollapse={() => layoutStore.set({ inspectorOpen: false })} />
+          <aside data-pane="inspector" aria-label="Details" style={{ width: fit.inspector }} className="wb-side"><Inspector kind={view.details} /></aside>
+        </>
+      ) : null}
     </div>
   );
 }
 
-const AREAS = { chat: "New chat", agentic: "New agentic chat", tools: "AI Tools", history: "History", settings: "Settings", account: "HeyOpen" };
+/** With the sidebar closed, touching the window's left edge slides it over the screen until the pointer leaves. */
+function PeekSidebar({ area, width }) {
+  const [open, setOpen] = useState(false);
+  const pathname = usePathname();
+  useEffect(() => setOpen(false), [pathname]);
+  /* A quick swipe can leave without ever touching the panel, so its own "leave" event is not enough. */
+  useEffect(() => {
+    if (!open) return undefined;
+    const onMove = (e) => e.clientX > width && setOpen(false);
+    window.addEventListener("pointermove", onMove);
+    return () => window.removeEventListener("pointermove", onMove);
+  }, [open, width]);
+  return (
+    <>
+      <div className="wb-peek-edge" data-testid="peek-edge" onPointerEnter={() => setOpen(true)} />
+      {open ? <aside aria-label="Sidebar" data-testid="peek" style={{ width }} className="wb-side wb-sidebar wb-peek"><Sidebar area={area} /></aside> : null}
+    </>
+  );
+}
+
+const AREAS = { chat: "New chat", agentic: "New agentic chat", tools: "AI Tools", history: "History", connections: "Connected apps", plans: "Credits", account: "HeyOpen" };
+/** { name, chat, tool }: the window's name, and what the header shows. Pages carry their own title. */
 function useTitle(area) {
   const pathname = usePathname();
   const { rows, activeId } = useHistoryList();
   const localize = useToolText();
-  if (area === "chat" || area === "agentic") return rows.find((r) => r.id === activeId)?.title || AREAS[area];
-  if (area === "tools") {
-    const tool = findTool(pathname.split("/")[2] ?? "");
-    return tool ? localize(tool).name : AREAS.tools;
-  }
-  if (area === "settings") return SETTINGS.flatMap((g) => g.items).find((i) => i.to === pathname)?.label ?? AREAS.settings;
-  return AREAS[area];
+  const chat = area === "chat" || area === "agentic" ? rows.find((r) => r.id === activeId)?.title : null;
+  const found = area === "tools" ? findTool(pathname.split("/")[2] ?? "") : null;
+  const tool = found ? localize(found).name : null;
+  return { chat, tool, name: chat || tool || AREAS[area] };
 }
 
-function Toolbar({ view, sidebar, inspector }) {
+function Header({ view, sidebar, details }) {
   const { t } = useTranslation("common");
   const { canShare, shareCopied } = useScreenControls();
-  const title = useTitle(view.area);
+  const { name, chat, tool } = useTitle(view.area);
   useEffect(() => {
-    document.title = title === "HeyOpen" ? title : `${title} - HeyOpen`;
-  }, [title]);
+    document.title = name === "HeyOpen" ? name : `${name} - HeyOpen`;
+  }, [name]);
   return (
-    <header className="wb-toolbar">
-      <IconButton label="Toggle sidebar" title={withKeys("sidebar.toggle")} aria-pressed={sidebar} disabled={!view.sidebar} onClick={() => runCommand("sidebar.toggle")}><PanelLeft /></IconButton>
-      <IconButton label="Back" title={withKeys("go.back")} onClick={() => runCommand("go.back")}><ArrowLeft /></IconButton>
-      <IconButton label="Forward" title={withKeys("go.forward")} onClick={() => runCommand("go.forward")}><ArrowRight /></IconButton>
-      <h1 className="wb-title" data-testid="window-title">{title}</h1>
-      <button type="button" className="wb-search" onClick={() => runCommand("palette.open")}>
-        <Search aria-hidden /> <span className="flex-1 truncate text-left">Search everything</span> <kbd>{keysLabel("CmdOrCtrl+K", mac)}</kbd>
-      </button>
+    <header className="wb-drag wb-header" data-alone={sidebar ? undefined : ""}>
+      {sidebar || !view.sidebar ? null : <WindowControls open={false} />}
+      <div className="wb-title" data-testid="window-title">
+        {tool ? <><button type="button" className="wb-crumb" onClick={() => go("/ai-tools")}>AI Tools</button><ChevronRight aria-hidden /><h1 className="truncate">{tool}</h1></> : chat ? <h1 className="truncate">{chat}</h1> : null}
+      </div>
       <div ref={toolbarSlot} className="wb-actions" />
       {canShare ? <IconButton label={shareCopied ? t("actions.copied", "Copied") : t("actions.share", "Share")} onClick={() => screenHandlers().share?.()}>{shareCopied ? <Check /> : <Share2 />}</IconButton> : null}
-      <IconButton label="Toggle inspector" title={withKeys("inspector.toggle")} aria-pressed={inspector} disabled={!view.inspector} onClick={() => runCommand("inspector.toggle")}><PanelRight /></IconButton>
+      {view.details ? <IconButton label="Toggle details" title={tip("inspector.toggle")} aria-pressed={details} onClick={() => runCommand("inspector.toggle")}><PanelRight /></IconButton> : null}
     </header>
   );
 }
 
-const PLACES = [
-  ["chat", "go.chat", MessageSquare],
-  ["agentic", "go.agentic", Bot],
-  ["tools", "go.tools", Wrench],
-  ["history", "go.history", History],
-];
-function Rail({ area }) {
-  return (
-    <nav aria-label="Areas" className="wb-rail">
-      {PLACES.map(([id, command, Icon]) => (
-        <IconButton key={id} label={commandById(command).label} title={withKeys(command)} aria-current={area === id ? "page" : undefined} onClick={() => runCommand(command)}><Icon /></IconButton>
-      ))}
-      <span className="flex-1" />
-      <IconButton label="Settings" title={withKeys("settings.open")} aria-current={area === "settings" ? "page" : undefined} onClick={() => runCommand("settings.open")}><Settings /></IconButton>
-      <AccountButton />
-    </nav>
-  );
-}
-
-function AccountButton() {
-  const { t } = useTranslation(["chat", "app"]);
-  const signedIn = Boolean(useSelector((s) => s.auth.authToken));
-  const userInfo = useSelector((s) => s.auth.userInfo);
-  const { name } = useDisplayIdentity({ userInfo });
-  const { performLogout } = useWalletSession();
-  const [busy, setBusy] = useState(false);
-  const button = useRef(null);
-  if (!signedIn) {
-    const label = t("app:auth.connectLabel", "Sign in / Sign up");
-    return <IconButton label={label} onClick={() => go(`/login?from=${encodeURIComponent(window.location.pathname)}`)}><UserRound /></IconButton>;
-  }
-  const open = async () => {
-    setBusy(true);
-    const choice = await window.heyopen
-      .menu([{ id: "who", label: name || "Signed in", enabled: false }, { type: "separator" }, { id: "account", label: "Profile and security" }, { id: "plans", label: "Plans" }, { id: "usage", label: "Usage" }, { type: "separator" }, { id: "out", label: t("chat:account.logOut", "Log Out") }])
-      .finally(() => setBusy(false));
-    button.current?.focus();
-    if (choice === "out") whenLogoutAllowed(() => performLogout());
-    else if (choice) go(settingsHref(choice));
-  };
-  return (
-    <button ref={button} type="button" aria-haspopup="menu" aria-expanded={busy} aria-label={`Account: ${name || "signed in"}`} title={name} className="wb-avatar" onClick={open}>
-      {(name || "?").slice(0, 1).toUpperCase()}
-    </button>
-  );
+/** Says something only when there is something to say. */
+function Toast() {
+  const notice = useNotice();
+  const isOnline = useSyncExternalStore(network, () => navigator.onLine);
+  const catalog = useCatalogStatus();
+  const text = notice || (!isOnline ? "You’re offline. Your chats are still here; answers need a connection." : catalog === "error" ? "HeyOpen’s servers can’t be reached." : "");
+  return <div role="status" className="wb-toast" data-testid="notice" data-empty={text ? undefined : ""}>{text}</div>;
 }

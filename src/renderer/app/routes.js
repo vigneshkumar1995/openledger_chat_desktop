@@ -40,12 +40,13 @@ export const ROUTES = [
   // History
   screen("/history", () => import("../screens/history")),
 
-  // Settings, account and billing
-  alias("/settings", "/settings/general"),
-  screen("/settings/:section", () => import("../screens/settings"), { props: ({ params, query }) => ({ section: params.section, query }) }),
-  alias("/desktop-preferences", "/settings/general"),
+  // Settings and plans are dialogs; as addresses they only open one (a new window, a saved link).
+  screen("/settings/:section?", () => import("../screens/overlay-link")),
+  screen("/subscription", () => import("../screens/overlay-link")),
+  alias("/desktop-preferences", "/settings/desktop"),
   alias("/account", "/settings/account"),
-  screen("/subscription", () => import("../screens/subscription")),
+
+  // Billing
   screen("/credits", () => import("@/app/credits/page")),
   screen("/cancellation-survey", () => import("../screens/cancellation-survey")),
   screen("/login", () => import("../screens/sign-in"), { props: ({ query }) => ({ from: query.get("from"), mode: "login" }) }),

@@ -1,7 +1,7 @@
 /**
- * AI Tools. The list lives in the sidebar, so the hub is only a starting
- * point, and a tool is its workspace: form and result side by side with a
- * divider the user can move. Facts about the tool go to the inspector.
+ * AI Tools. The hub is one page to search and browse; a tool is its workspace:
+ * form and result side by side with a divider the user can move. Facts about
+ * the tool go to the details panel.
  */
 import "@/components/tools-hub/shell/tools-hub.css";
 import { useEffect, useMemo, useRef, useState } from "react";
@@ -16,37 +16,74 @@ import { toolPath } from "@/lib/tools-hub/contract";
 import { familyName } from "@/lib/tools-hub/family-text";
 import { navigate } from "../next/location-store";
 import { ScreenNotFound } from "../app/screen-states";
-import { aliasOf, findTool, useToolText } from "../app/tools-catalog";
+import { aliasOf, allTools, familiesWith, findTool, useToolText } from "../app/tools-catalog";
 import { recentTools, rememberTool } from "../app/recent-tools";
 import { go } from "../workbench/history/history-provider";
 import { LIMITS, layoutStore, useLayout } from "../workbench/layout";
+import { Page, SearchBox, Tabs } from "../workbench/controls";
+import { focusFirstItem, moveFocus } from "../workbench/list-keys";
 import { useSlot } from "../workbench/screen-controls";
 import { Splitter } from "../workbench/splitter";
 
-const STARTERS = ["ai-humanizer", "ai-image-generator", "background-remover", "ai-writer"];
+const open = (slug, newWindow) => (newWindow ? void window.heyopen.openWindow(toolPath(slug)) : go(toolPath(slug)));
 
-function ToolButton({ tool, onOpen }) {
+function ToolButton({ tool }) {
   return (
-    <button type="button" className="wb-row !h-auto w-full py-2 text-left" onClick={() => onOpen(tool.slug)}>
+    <button
+      type="button"
+      data-item
+      className="wb-tool-item"
+      onClick={(e) => open(tool.slug, e.metaKey || e.ctrlKey)}
+      onAuxClick={(e) => e.button === 1 && open(tool.slug, true)}
+      onContextMenu={async (e) => {
+        e.preventDefault();
+        const choice = await window.heyopen.menu([{ id: "open", label: "Open" }, { id: "window", label: "Open in new window" }]);
+        if (choice) open(tool.slug, choice === "window");
+      }}
+    >
       <ToolGlyph icon={tool.icon} family={tool.family} size="md" />
       <span className="min-w-0 flex-1"><span className="block truncate font-medium">{tool.name}</span><span className="block truncate text-xs text-muted">{tool.summary}</span></span>
     </button>
   );
 }
-const open = (slug) => go(toolPath(slug));
+
+const ToolGroup = ({ title, tools }) => (
+  <section aria-label={title} className="mt-7">
+    <h2 className="mb-1 text-[13px] font-semibold text-ink">{title}</h2>
+    <div className="wb-tool-grid">{tools.map((tool) => <ToolButton key={tool.slug} tool={tool} />)}</div>
+  </section>
+);
 
 export function ToolsHubScreen() {
+  const { t } = useTranslation("tools");
   const localize = useToolText();
-  const recent = recentTools().map(findTool).filter(Boolean);
-  const shown = recent.length ? recent : STARTERS.map(findTool).filter(Boolean);
+  const [text, setText] = useState("");
+  const [family, setFamily] = useState("all");
+  const page = useRef(null);
+  const tools = useMemo(() => allTools().map(localize), [localize]);
+  const families = useMemo(() => familiesWith(tools), [tools]);
+  const words = text.trim().toLowerCase().split(/\s+/).filter(Boolean);
+  /* Searching looks through every family, whichever tab is showing. */
+  const found = words.length ? tools.filter((tool) => words.every((w) => `${tool.name} ${tool.summary} ${tool.keywords ?? ""}`.toLowerCase().includes(w))) : null;
+  const recent = family === "all" ? recentTools().map((slug) => tools.find((tool) => tool.slug === slug)).filter(Boolean).slice(0, 4) : [];
   return (
     <AppShell>
-      <div className="wb-scroll tools-hub h-full px-6 py-6" data-testid="tools-start">
-        <div className="mx-auto max-w-xl">
-          <h2 className="text-sm font-semibold text-ink">{recent.length ? "Recently used" : "Good places to start"}</h2>
-          <div className="mt-2">{shown.map((tool) => <ToolButton key={tool.slug} tool={localize(tool)} onOpen={open} />)}</div>
-          <p className="mt-4 text-xs text-muted">Pick any tool from the sidebar, or press the search shortcut and type its name.</p>
-        </div>
+      <div ref={page} className="tools-hub h-full" onKeyDown={(e) => e.target.closest("[data-item]") && moveFocus(e)}>
+        <Page
+          title="AI Tools"
+          data-testid="tools-page"
+          actions={<SearchBox page className="w-64" value={text} onChange={setText} placeholder="Search tools" onDown={() => focusFirstItem(page.current)} />}
+          toolbar={found ? null : <Tabs label="Kind of tool" value={family} onChange={setFamily} tabs={[["all", "All"], ...families.map((f) => [f.id, familyName(t, f)])]} />}
+        >
+          {found ? (
+            found.length ? <ToolGroup title={found.length === 1 ? "1 tool" : `${found.length} tools`} tools={found} /> : <p className="py-10 text-center text-sm text-muted">No tools match “{text.trim()}”.</p>
+          ) : (
+            <>
+              {recent.length ? <ToolGroup title="Recently used" tools={recent} /> : null}
+              {families.filter((f) => family === "all" || f.id === family).map((f) => <ToolGroup key={f.id} title={familyName(t, f)} tools={f.tools} />)}
+            </>
+          )}
+        </Page>
       </div>
     </AppShell>
   );
@@ -86,7 +123,7 @@ function ToolFacts({ tool, english, localize }) {
       <p className="mt-0.5 text-xs text-muted">{familyName(t, familyById(tool.family))}</p>
       <p className="mt-3 text-[13px] leading-relaxed text-ink">{tool.sub}</p>
       {related.length ? <h3 className="mb-1 mt-5 text-xs font-medium text-muted">{t("tools:page.pairs", "Pairs well with")}</h3> : null}
-      <div className="-mx-2">{related.map((r) => <ToolButton key={r.slug} tool={r} onOpen={open} />)}</div>
+      <div className="-mx-2">{related.map((r) => <ToolButton key={r.slug} tool={r} />)}</div>
     </div>
   );
 }

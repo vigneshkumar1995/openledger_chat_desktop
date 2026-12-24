@@ -1,5 +1,7 @@
-/** One box for everything: chats (titles and messages), tools, settings and commands. Type ">" for commands only. */
+/** Search: chats (titles and messages), tools, settings and commands in one box. Tab narrows it to one type. */
 import { useEffect, useMemo, useRef, useState } from "react";
+import { Bot, Command, CornerDownLeft, LayoutGrid, MessageSquare, X } from "lucide-react";
+import { KIND_AGENTIC } from "@/lib/chat/unified-history";
 import { createDeviceRepository } from "@/lib/agentic-v2/thread-repository";
 import { agenticApi } from "@/lib/agentic-v2/agentic-api";
 import { searchAgenticThreads } from "@/lib/agentic-v2/sidebar-search";
@@ -11,12 +13,13 @@ import { runCommand } from "./command-runner";
 import { go, openRow, useHistoryList } from "./history/history-provider";
 import { timeLabel } from "./history/history-model";
 import { moveIndex } from "./list-keys";
-import { rank } from "./palette-model";
+import { rank, score } from "./palette-model";
 import { closePalette, usePalette } from "./palette-state";
 import { settingsFor } from "./settings-sections";
-import { useSettingsAccess } from "./settings-pane";
+import { openSettings } from "./overlay-state";
+import { useAccess } from "./use-access";
+import { IconButton, mac } from "./controls";
 
-const mac = window.heyopen.platform === "darwin";
 const plain = (s) => String(s ?? "").replace(/<[^>]*>|\[\[|\]\]/g, "");
 
 /** Message matches, from this computer and from the account. */
@@ -64,29 +67,34 @@ function Dialog({ label, children, className }) {
   );
 }
 
+const TYPES = [["all", "All"], ["chats", "Chats"], ["tools", "Tools"], ["settings", "Settings"], ["commands", "Commands"]];
+const COMMAND_ITEMS = COMMANDS.filter((c) => !c.id.startsWith("palette.")).map((c) => ({ id: c.id, label: c.label, icon: Command, side: keysLabel(c.keys, mac), run: () => runCommand(c.id) }));
+const ACTIONS = new Set(["chat.new", "agentic.new", "window.new"]);
+
 function Search({ commandsOnly }) {
   const history = useHistoryList();
-  const access = useSettingsAccess();
+  const access = useAccess();
   const localize = useToolText();
-  const [text, setText] = useState(commandsOnly ? ">" : "");
+  const [type, setType] = useState(commandsOnly ? "commands" : "all");
+  const [query, setQuery] = useState("");
   const [index, setIndex] = useState(0);
-  const only = text.startsWith(">");
-  const query = only ? text.slice(1) : text;
-  const hits = useMessageHits(only ? "" : query, access.signedIn);
+  const input = useRef(null);
+  const hits = useMessageHits(type === "all" || type === "chats" ? query : "", access.signedIn);
 
   const sections = useMemo(() => {
-    const commands = { id: "commands", label: "Commands", initial: only ? 60 : 5, items: COMMANDS.filter((c) => !c.id.startsWith("palette.")).map((c) => ({ id: c.id, label: c.label, side: keysLabel(c.keys, mac), run: () => runCommand(c.id) })) };
-    if (only) return rank(query, [commands], { limit: 60 });
     const known = new Map(history.rows.map((r) => [r.id, r]));
-    const titled = new Set(history.rows.filter((r) => rank(query, [{ items: [{ label: r.title }] }]).length).map((r) => r.id));
-    return rank(query, [
-      { id: "chats", label: "Chats", initial: 7, items: history.rows.filter((r) => query || !r.archived).map((r) => ({ id: r.key, label: r.title || "Untitled", side: timeLabel(r.at), run: (o) => openRow(r, o) })) },
-      { id: "messages", label: "In messages", items: hits.filter((h) => known.has(h.id) && !titled.has(h.id)).map((h) => ({ id: `m:${h.id}`, label: h.title || "Untitled", hint: plain(h.snippet), found: true, run: (o) => openRow(known.get(h.id), o) })) },
-      { id: "tools", label: "Tools", initial: 0, items: allTools().map(localize).map((tool) => ({ id: tool.slug, label: tool.name, hint: tool.summary, run: (o) => (o?.newWindow ? window.heyopen.openWindow(toolPath(tool.slug)) : go(toolPath(tool.slug))) })) },
-      { id: "settings", label: "Settings", initial: 0, items: settingsFor(access).flatMap((g) => g.items).map((i) => ({ id: i.id, label: i.label, run: () => go(i.to) })) },
-      commands,
-    ]);
-  }, [query, only, history.rows, hits, access.signedIn, access.agentic, localize]); // eslint-disable-line react-hooks/exhaustive-deps
+    const titled = new Set(history.rows.filter((r) => score(query, r.title)).map((r) => r.id));
+    const chat = (r) => ({ id: r.key, label: r.title || "Untitled", icon: r.kind === KIND_AGENTIC ? Bot : MessageSquare, side: timeLabel(r.at), run: (o) => openRow(r, o) });
+    const every = [
+      { id: "chats", label: query ? "Chats" : "Recents", initial: 7, items: history.rows.filter((r) => query || !r.archived).map(chat) },
+      { id: "messages", type: "chats", label: "In messages", items: hits.filter((h) => known.has(h.id) && !titled.has(h.id)).map((h) => ({ ...chat(known.get(h.id)), id: `m:${h.id}`, hint: plain(h.snippet), found: true })) },
+      { id: "tools", label: "Tools", initial: 0, items: allTools().map(localize).map((tool) => ({ id: tool.slug, label: tool.name, icon: LayoutGrid, hint: tool.summary, run: (o) => (o?.newWindow ? window.heyopen.openWindow(toolPath(tool.slug)) : go(toolPath(tool.slug))) })) },
+      { id: "settings", label: "Settings", initial: 0, items: settingsFor(access).flat().map((i) => ({ id: i.id, label: i.label, icon: i.icon, hint: i.words, hideHint: true, run: () => (i.to ? go(i.to) : openSettings(i.id)) })) },
+      { id: "commands", label: query || type !== "all" ? "Commands" : "Actions", items: query || type !== "all" ? COMMAND_ITEMS : COMMAND_ITEMS.filter((c) => ACTIONS.has(c.id)) },
+    ];
+    if (type === "all") return rank(query, every);
+    return rank(query, every.filter((s) => (s.type ?? s.id) === type).map((s) => ({ ...s, initial: 60 })), { limit: 60 });
+  }, [query, type, history.rows, hits, access.signedIn, access.agentic, localize]); // eslint-disable-line react-hooks/exhaustive-deps
   const items = sections.flatMap((s) => s.items);
   const at = Math.min(index, Math.max(0, items.length - 1));
 
@@ -95,37 +103,53 @@ function Search({ commandsOnly }) {
     /* After the dialog has given focus back, so a "focus…" command keeps it. */
     if (item) setTimeout(() => item.run(options));
   };
+  const show = (id) => {
+    setType(id);
+    setIndex(0);
+    input.current.focus();
+  };
   const onKeyDown = (e) => {
     const next = ["Home", "End"].includes(e.key) ? null : moveIndex(e.key, at, items.length);
     if (next !== null) setIndex(next);
+    else if (e.key === "Tab") show(TYPES[(TYPES.findIndex(([id]) => id === type) + (e.shiftKey ? -1 : 1) + TYPES.length) % TYPES.length][0]);
     else if (e.key === "Enter" && !e.nativeEvent.isComposing) choose(items[at], { newWindow: e.metaKey || e.ctrlKey });
     else return;
     e.preventDefault();
   };
   let n = -1;
   return (
-    <Dialog label="Search everything" className="wb-palette">
-      <input
-        autoFocus
-        role="combobox"
-        aria-expanded="true"
-        aria-controls="palette-list"
-        aria-activedescendant={items.length ? `palette-${at}` : undefined}
-        aria-label={only ? "Run a command" : "Search chats, tools, settings and commands"}
-        placeholder={only ? "Run a command" : "Search chats, tools, settings and commands"}
-        value={text}
-        spellCheck={false}
-        className="h-11 w-full shrink-0 border-b border-line bg-transparent px-4 text-sm text-ink outline-none placeholder:text-muted"
-        onChange={(e) => {
-          setText(e.target.value);
-          setIndex(0);
-        }}
-        onKeyDown={onKeyDown}
-      />
-      <div id="palette-list" role="listbox" aria-label="Results" className="wb-scroll min-h-0 flex-1 p-1.5">
+    <Dialog label="Search" className="wb-palette">
+      <div className="flex shrink-0 items-center pl-5 pr-3 pt-2.5">
+        <input
+          ref={input}
+          autoFocus
+          role="combobox"
+          aria-expanded="true"
+          aria-controls="palette-list"
+          aria-activedescendant={items.length ? `palette-${at}` : undefined}
+          aria-label="Search"
+          placeholder="Search"
+          value={query}
+          spellCheck={false}
+          className="h-9 min-w-0 flex-1 bg-transparent text-[15px] text-ink outline-none placeholder:text-muted"
+          onChange={(e) => {
+            const { value } = e.target;
+            /* ">" is the usual way into commands. */
+            if (value === ">") setType("commands");
+            setQuery(value === ">" ? "" : value);
+            setIndex(0);
+          }}
+          onKeyDown={onKeyDown}
+        />
+        <IconButton label="Close search" tabIndex={-1} onClick={closePalette}><X /></IconButton>
+      </div>
+      <div role="group" aria-label="Type" className="wb-types">
+        {TYPES.map(([id, label]) => <button key={id} type="button" tabIndex={-1} aria-pressed={type === id} onClick={() => show(id)}>{label}</button>)}
+      </div>
+      <div id="palette-list" role="listbox" aria-label="Results" className="wb-scroll min-h-0 flex-1 px-2.5 pb-2">
         {sections.map((section) => (
           <div key={section.id} role="group" aria-label={section.label}>
-            <h3 className="px-2 pb-1 pt-2 text-xs text-muted">{section.label}</h3>
+            <h3 className="px-2.5 pb-1 pt-3 text-xs text-muted">{section.label}</h3>
             {section.items.map((item) => {
               n += 1;
               const mine = n;
@@ -136,30 +160,32 @@ function Search({ commandsOnly }) {
                   role="option"
                   aria-selected={mine === at}
                   ref={mine === at ? (el) => el?.scrollIntoView({ block: "nearest" }) : undefined}
-                  className="wb-row"
+                  className="wb-row wb-result"
                   onMouseMove={() => mine !== at && setIndex(mine)}
                   onClick={(e) => choose(item, { newWindow: e.metaKey || e.ctrlKey })}
                 >
+                  <item.icon aria-hidden />
                   <span className="shrink-0 truncate">{item.label}</span>
-                  <span className="min-w-0 flex-1 truncate text-xs text-muted">{item.hint}</span>
-                  {item.side ? <kbd>{item.side}</kbd> : null}
+                  <span className="min-w-0 flex-1 truncate text-xs text-muted">{item.hideHint ? null : item.hint}</span>
+                  {item.side ? <span className="wb-side-text">{item.side}</span> : null}
+                  {mine === at ? <CornerDownLeft aria-hidden className="wb-enter" /> : null}
                 </div>
               );
             })}
           </div>
         ))}
-        {items.length ? null : <p className="px-2 py-6 text-center text-sm text-muted">Nothing matches “{query}”.</p>}
+        {items.length ? null : <p className="px-2 py-8 text-center text-sm text-muted">{query ? `Nothing matches “${query}”.` : "Nothing here yet."}</p>}
       </div>
-      <footer className="flex h-8 shrink-0 items-center gap-4 border-t border-line px-4 text-xs text-muted">
-        <span><kbd>↵</kbd> open</span>
-        <span><kbd>{keysLabel("CmdOrCtrl", mac)} ↵</kbd> new window</span>
-        <span><kbd>&gt;</kbd> commands</span>
+      <footer className="wb-hints">
+        <span>Close <kbd>Esc</kbd></span>
+        <span>Change type <kbd>Tab</kbd></span>
+        <span>Open in new window <kbd>{mac ? "⌘↵" : "Ctrl+Enter"}</kbd></span>
       </footer>
     </Dialog>
   );
 }
 
-const IN_LISTS = [["Enter", "Open"], ["CmdOrCtrl+Enter", "Open in new window"], ["F2", "Rename"], ["Delete", "Delete"], ["Shift+F10", "Open the menu"], ["↑ ↓", "Move"]];
+const IN_LISTS = [["Enter", "Open"], ["CmdOrCtrl+Enter", "Open in new window"], ["F2", "Rename"], ["Delete", "Delete"], ["Shift+F10", "Actions"], ["↑ ↓", "Move"]];
 function Shortcuts() {
   const groups = Object.entries(Object.groupBy(COMMANDS.filter((c) => c.keys), (c) => c.group));
   return (

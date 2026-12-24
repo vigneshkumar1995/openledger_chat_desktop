@@ -24,6 +24,7 @@ Window, menu, tray, updates: independent of the screens
 | 12 | Installers and signing | High | Medium | `electron-builder.config.cjs` | Signed builds install on clean machines | Linux done; macOS and Windows need certificates |
 | 13 | Auto-update | Medium | Medium | `updater.js` | An old build updates itself | Built; needs a host and signed builds |
 | 14 | Desktop workbench: panes, commands, palette, history, inspector, windows | High | High | `src/renderer/workbench`, `src/common` | Keyboard and mouse tests pass | Done on Linux; macOS and Windows check open |
+| 16 | One sidebar, dialogs for settings and plans, shared page layout | High | Medium | `src/renderer/workbench`, `styles` | Reviewed on each OS, then merged to `main` | Built on branch `redesign/desktop-layout` |
 | 15 | Translate the frame | Medium | Low | `workbench`, `commands.js` | Seven languages | Not started |
 
 ## Testing strategy

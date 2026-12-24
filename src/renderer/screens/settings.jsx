@@ -1,4 +1,4 @@
-/** Settings: one address per section, chosen in the sidebar. The bodies are the web app's own; the frame is not. */
+/** What each settings section contains. workbench/settings-dialog.jsx draws the frame around it. */
 import { useEffect, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { AccountPanel } from "@/components/account/account-panel";
@@ -15,12 +15,12 @@ import { announcePreferences } from "@/lib/agentic-v2/preferences-events";
 import { openSubscriptionPage } from "@/lib/billing/subscription-nav";
 import { settingsRequest } from "@/lib/settings-open";
 import { useTheme } from "@/lib/theme";
-import { ScreenNotFound } from "../app/screen-states";
 import { navigate } from "../next/location-store";
 import { agenticHistory } from "../workbench/history/agentic-history";
 import { go } from "../workbench/history/history-provider";
 import { settingsHref } from "../workbench/settings-sections";
-import { useSettingsAccess } from "../workbench/settings-pane";
+import { layoutStore, useLayout } from "../workbench/layout";
+import { useAccess } from "../workbench/use-access";
 
 const api = agenticApi();
 const usagePreferences = {
@@ -33,38 +33,22 @@ const usagePreferences = {
 };
 
 const BODIES = {
-  general: General,
+  appearance: Appearance,
+  desktop: DesktopApp,
   storage: StorageTab,
-  account: ({ query }) => <AccountPanel initialTab={query.get("tab") === "security" ? "security" : "profile"} />,
+  account: ({ tab }) => <AccountPanel initialTab={tab === "security" ? "security" : "profile"} />,
   billing: () => <BillingTab onNavigateTab={(tab) => go(settingsHref(settingsRequest(tab).tab))} onOpenPlans={openSubscriptionPage} onCancelled={(href) => navigate(href)} />,
   usage: ({ agentic }) => <UsagePage preferences={agentic ? usagePreferences : undefined} />,
   credits: CreditsTab,
   memory: Memory,
   privacy: ({ agentic }) => (agentic ? <AgenticPrivacyBody api={api} onDeleted={() => agenticHistory.refresh()} onMatureChange={(mature) => announcePreferences({ mature_content: mature })} /> : <Unavailable />),
 };
-const NEEDS_ACCOUNT = new Set(["account", "billing", "credits"]);
 const Unavailable = () => <p className="text-sm text-muted">This is part of Agentic Chat, which comes with paid plans.</p>;
 
-export default function SettingsScreen({ section, query }) {
-  const access = useSettingsAccess();
-  const Body = BODIES[section];
-  if (!Body) return <ScreenNotFound />;
-  return (
-    <div className="wb-scroll h-full" data-testid={`settings-${section}`}>
-      <div className="mx-auto max-w-3xl px-6 py-6">
-        {NEEDS_ACCOUNT.has(section) && !access.signedIn ? <SignInFirst /> : <Body query={query} agentic={access.agentic} />}
-      </div>
-    </div>
-  );
-}
-
-function SignInFirst() {
-  return (
-    <div className="flex flex-col items-start gap-3">
-      <p className="text-sm text-muted">Sign in to see this.</p>
-      <button type="button" className="wb-button wb-primary" onClick={() => navigate(`/login?from=${encodeURIComponent(window.location.pathname)}`)}>Sign in</button>
-    </div>
-  );
+export function SettingsBody({ id, tab }) {
+  const { agentic } = useAccess();
+  const Body = BODIES[id];
+  return <Body tab={tab} agentic={agentic} />;
 }
 
 function Memory({ agentic }) {
@@ -104,36 +88,42 @@ function Switch({ checked, onChange, labelledBy, disabled }) {
   );
 }
 
-function General() {
+const Row = ({ id, label, hint, children }) => (
+  <li className="wb-setting"><div><p id={id}>{label}</p>{hint ? <p className="mt-0.5 text-xs text-muted">{hint}</p> : null}</div>{children}</li>
+);
+
+function Appearance() {
   const { t } = useTranslation("app");
+  const [theme, setTheme] = useTheme();
+  const { wide } = useLayout();
+  return (
+    <ul className="divide-y divide-line">
+      <Row label={t("settings.appearance.theme", "Theme")}>
+        <div className="wb-segments !w-auto" role="group" aria-label={t("settings.appearance.theme", "Theme")}>
+          {THEMES.map(([value, label]) => <button key={value} type="button" className="px-3" aria-pressed={theme === value} onClick={() => setTheme(value)}>{label}</button>)}
+        </div>
+      </Row>
+      <Row label={t("settings.appearance.language", "Language")}><LanguageSwitcher /></Row>
+      <Row id="wide" label="Wide reading" hint="Use more of a large window for each chat."><Switch checked={wide} labelledBy="wide" onChange={(v) => layoutStore.set({ wide: v })} /></Row>
+    </ul>
+  );
+}
+
+function DesktopApp() {
   const { preferences, updates, versions } = window.heyopen;
   const [prefs, setPrefs] = useState(null);
   const [update, setUpdate] = useState({ status: "idle" });
-  const [theme, setTheme] = useTheme();
   useEffect(() => void preferences.get().then(setPrefs), [preferences]);
   useEffect(() => updates.onState(setUpdate), [updates]);
   const change = async (key, value) => setPrefs(await preferences.set({ [key]: value }));
   return (
-    <>
-      <ul className="divide-y divide-line border-y border-line">
-        <li className="wb-setting">
-          <span>{t("settings.appearance.theme", "Theme")}</span>
-          <div className="wb-segments !w-auto" role="group" aria-label={t("settings.appearance.theme", "Theme")}>
-            {THEMES.map(([value, label]) => <button key={value} type="button" className="px-3" aria-pressed={theme === value} onClick={() => setTheme(value)}>{label}</button>)}
-          </div>
-        </li>
-        <li className="wb-setting"><span>{t("settings.appearance.language", "Language")}</span><LanguageSwitcher /></li>
-        {TOGGLES.map(([key, label, hint]) => (
-          <li key={key} className="wb-setting">
-            <div><p id={`pref-${key}`}>{label}</p><p className="mt-0.5 text-xs text-muted">{hint}</p></div>
-            <Switch checked={Boolean(prefs?.[key])} disabled={!prefs} labelledBy={`pref-${key}`} onChange={(v) => change(key, v)} />
-          </li>
-        ))}
-      </ul>
-      <div className="wb-setting">
-        <p className="text-muted" aria-live="polite">HeyOpen {versions.app}. {UPDATE_TEXT[update.status] ?? ""}</p>
+    <ul className="divide-y divide-line">
+      {TOGGLES.map(([key, label, hint]) => (
+        <Row key={key} id={`pref-${key}`} label={label} hint={hint}><Switch checked={Boolean(prefs?.[key])} disabled={!prefs} labelledBy={`pref-${key}`} onChange={(v) => change(key, v)} /></Row>
+      ))}
+      <Row label={`Version ${versions.app}`} hint={<span aria-live="polite">{UPDATE_TEXT[update.status] ?? ""}</span>}>
         {update.status === "ready" ? <button type="button" className="wb-button wb-primary" onClick={() => updates.install()}>Restart and install</button> : <button type="button" className="wb-button" disabled={update.status === "checking"} onClick={() => updates.check()}>Check for updates</button>}
-      </div>
-    </>
+      </Row>
+    </ul>
   );
 }

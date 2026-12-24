@@ -2,7 +2,7 @@
 import { Menu, app } from "electron";
 import { COMMANDS, commandById } from "../common/commands.js";
 
-const LABELS = { "settings.open": "Settings…", "palette.open": "Search everything…", "palette.commands": "Command palette…" };
+const LABELS = { "settings.open": "Settings…", "palette.open": "Search…", "palette.commands": "Command palette…" };
 
 export function menuTemplate({ command, openWeb, checkForUpdates, mac = process.platform === "darwin", dev = !app.isPackaged }) {
   const item = (id) => {

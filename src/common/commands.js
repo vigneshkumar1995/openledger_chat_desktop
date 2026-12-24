@@ -7,15 +7,15 @@
  * that a focused text field keeps for itself.
  */
 export const COMMANDS = Object.freeze([
-  { id: "chat.new", label: "New chat", group: "File", keys: "CmdOrCtrl+N" },
+  { id: "chat.new", label: "New chat", group: "File", keys: "CmdOrCtrl+N" }, // in whichever mode is showing,
   { id: "agentic.new", label: "New agentic chat", group: "File", keys: "CmdOrCtrl+Shift+N" },
   { id: "window.new", label: "Open in new window", group: "File", keys: "CmdOrCtrl+Shift+O" },
   { id: "settings.open", label: "Settings", group: "File", keys: "CmdOrCtrl+," },
 
-  { id: "palette.open", label: "Search everything", group: "View", keys: "CmdOrCtrl+K" },
+  { id: "palette.open", label: "Search", group: "View", keys: "CmdOrCtrl+K" },
   { id: "palette.commands", label: "Command palette", group: "View", keys: "CmdOrCtrl+Shift+P" },
   { id: "sidebar.toggle", label: "Toggle sidebar", group: "View", keys: "CmdOrCtrl+B" },
-  { id: "inspector.toggle", label: "Toggle inspector", group: "View", keys: "CmdOrCtrl+J" },
+  { id: "inspector.toggle", label: "Toggle details", group: "View", keys: "CmdOrCtrl+J" },
   { id: "reading.toggle", label: "Toggle wide reading", group: "View", keys: "CmdOrCtrl+Shift+W" },
   { id: "layout.reset", label: "Reset layout", group: "View" },
   { id: "theme.toggle", label: "Switch light or dark theme", group: "View" },
@@ -26,6 +26,7 @@ export const COMMANDS = Object.freeze([
   { id: "go.agentic", label: "Agentic Chat", group: "Go", keys: "CmdOrCtrl+2" },
   { id: "go.tools", label: "AI Tools", group: "Go", keys: "CmdOrCtrl+3" },
   { id: "go.history", label: "History", group: "Go", keys: "CmdOrCtrl+4" },
+  { id: "go.connections", label: "Connected apps", group: "Go", keys: "CmdOrCtrl+5" },
   { id: "go.plans", label: "Plans and billing", group: "Go" },
   { id: "go.account", label: "Account", group: "Go" },
   { id: "chat.next", label: "Next chat", group: "Go", keys: "Ctrl+Tab" },
@@ -34,7 +35,7 @@ export const COMMANDS = Object.freeze([
   { id: "focus.next", label: "Next pane", group: "Focus", keys: "F6" },
   { id: "focus.previous", label: "Previous pane", group: "Focus", keys: "Shift+F6" },
   { id: "focus.composer", label: "Message box", group: "Focus", keys: "CmdOrCtrl+L" },
-  { id: "focus.filter", label: "Filter the sidebar", group: "Focus", keys: "CmdOrCtrl+Shift+F" },
+  { id: "focus.search", label: "Find on this page", group: "Focus", keys: "CmdOrCtrl+F" },
   { id: "model.choose", label: "Choose a model", group: "Focus", keys: "CmdOrCtrl+Shift+M" },
   { id: "chat.stop", label: "Stop answering", group: "Focus", keys: "CmdOrCtrl+." },
 

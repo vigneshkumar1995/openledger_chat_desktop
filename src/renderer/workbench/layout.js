@@ -2,12 +2,12 @@
 import { useSyncExternalStore } from "react";
 
 export const LIMITS = Object.freeze({
-  sidebar: { min: 200, max: 460, initial: 264 },
+  sidebar: { min: 256, // the window controls fit beside the macOS buttons
+    max: 420, initial: 272 },
   inspector: { min: 240, max: 520, initial: 300 },
   toolForm: { min: 25, max: 70, initial: 40 }, // percent of the tool workspace
 });
-const RAIL = 52;
-const MAIN_MIN = 440;
+const MAIN_MIN = 380;
 export const DEFAULT_LAYOUT = Object.freeze({
   sidebar: LIMITS.sidebar.initial,
   inspector: LIMITS.inspector.initial,
@@ -15,6 +15,7 @@ export const DEFAULT_LAYOUT = Object.freeze({
   sidebarOpen: true,
   inspectorOpen: false,
   wide: false,
+  mode: "chat", // which chat "New" starts: "chat" (Quick) or "agentic"
   last: "sidebar", // the pane asked for most recently wins when only one fits
 });
 
@@ -24,6 +25,7 @@ export function cleanLayout(saved) {
   const next = { ...DEFAULT_LAYOUT };
   for (const [key, limit] of Object.entries(LIMITS)) if (Number.isFinite(saved?.[key])) next[key] = clamp(saved[key], limit);
   for (const key of ["sidebarOpen", "inspectorOpen", "wide"]) if (typeof saved?.[key] === "boolean") next[key] = saved[key];
+  if (saved?.mode === "agentic") next.mode = "agentic";
   return next;
 }
 
@@ -35,7 +37,7 @@ export function cleanLayout(saved) {
 export function fitLayout(layout, width, { sidebar = true, inspector = true } = {}) {
   let left = sidebar && layout.sidebarOpen ? layout.sidebar : 0;
   let right = inspector && layout.inspectorOpen ? layout.inspector : 0;
-  const room = width - RAIL - MAIN_MIN;
+  const room = width - MAIN_MIN;
   if (left + right > room && right) right = Math.max(LIMITS.inspector.min, room - left);
   if (left + right > room && left) left = Math.max(LIMITS.sidebar.min, room - right);
   if (left + right > room && left && right) {
@@ -69,7 +71,7 @@ export const layoutStore = {
     }
     listeners.forEach((l) => l());
   },
-  reset: () => layoutStore.set({ ...DEFAULT_LAYOUT }),
+  reset: () => layoutStore.set({ ...DEFAULT_LAYOUT, mode: layoutStore.get().mode }),
   subscribe(l) {
     listeners.add(l);
     return () => listeners.delete(l);

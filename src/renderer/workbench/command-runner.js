@@ -9,9 +9,11 @@ import { getSnapshot } from "@desktop/next/location-store";
 import { commandForEvent } from "../../common/commands.js";
 import { go, openRow, startNew } from "./history/history-provider";
 import { layoutStore } from "./layout";
-import { cyclePane, focusComposer, focusFilter, stopAnswer } from "./focus";
+import { cyclePane, focusComposer, focusPageSearch, stopAnswer } from "./focus";
 import { openPalette } from "./palette-state";
+import { viewFor } from "./views";
 import { showNotice } from "./notice";
+import { openPlans, openSettings } from "./overlay-state";
 
 const DOUBLE_MS = 120;
 let history = null;
@@ -27,11 +29,21 @@ function step(by) {
   openRow(rows[at < 0 ? 0 : (at + by + rows.length) % rows.length]);
 }
 
+/* Read from the address: the stored mode follows a moment later, and keys can come faster than that. */
+function currentMode() {
+  const { area } = viewFor(window.location.pathname);
+  return area === "chat" || area === "agentic" ? area : layoutStore.get().mode;
+}
+function showMode(mode, to) {
+  layoutStore.set({ mode });
+  go(to);
+}
+
 const RUN = {
-  "chat.new": () => startNew(KIND_QUICK),
+  "chat.new": () => startNew(currentMode() === "agentic" ? KIND_AGENTIC : KIND_QUICK),
   "agentic.new": () => startNew(KIND_AGENTIC),
   "window.new": () => window.heyopen.openWindow(getSnapshot().href),
-  "settings.open": () => go("/settings/general"),
+  "settings.open": () => openSettings(),
   "palette.open": () => openPalette("all"),
   "palette.commands": () => openPalette("commands"),
   "sidebar.toggle": () => layoutStore.set({ sidebarOpen: !layoutStore.get().sidebarOpen }),
@@ -41,21 +53,20 @@ const RUN = {
   "theme.toggle": () => themeStore.set(document.documentElement.classList.contains("dark") ? "light" : "dark"),
   "go.back": () => window.history.back(),
   "go.forward": () => window.history.forward(),
-  "go.chat": () => go("/chat"),
-  "go.agentic": () => go("/agentic-chat"),
+  "go.chat": () => showMode("chat", "/chat"),
+  "go.agentic": () => showMode("agentic", "/agentic-chat"),
   "go.tools": () => go("/ai-tools"),
   "go.history": () => go("/history"),
-  "go.plans": () => go("/subscription"),
-  "go.account": () => go("/settings/account"),
+  "go.plans": () => openPlans(),
+  "go.account": () => openSettings("account"),
+  "go.connections": () => go("/agentic-chat/connectors"),
   "chat.next": () => step(1),
   "chat.previous": () => step(-1),
   "focus.next": () => cyclePane(1),
   "focus.previous": () => cyclePane(-1),
   "focus.composer": focusComposer,
-  "focus.filter": () => {
-    layoutStore.set({ sidebarOpen: true });
-    requestAnimationFrame(focusFilter);
-  },
+  /* A page with a search box of its own gets it; a chat has none, so search opens. */
+  "focus.search": () => focusPageSearch() || openPalette("all"),
   "model.choose": () => {
     if (!/^\/(quick-)?chat(\/|$)/.test(window.location.pathname)) go("/chat");
     layoutStore.set({ inspectorOpen: true });

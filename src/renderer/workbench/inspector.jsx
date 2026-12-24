@@ -17,7 +17,7 @@ import { modelStore, useCatalogMode, useCatalogPrivacy, useModelCatalog, useSele
 import { useUserPlan } from "@/lib/chat/plan-store";
 import { tm } from "@/lib/i18n/msg";
 import { INSPECTOR_TAB_EVENT, takeInspectorTab } from "./command-runner";
-import { FilterInput, PaneHeader } from "./history/history-pane";
+import { SearchBox } from "./controls";
 import { focusFirstItem, moveFocus } from "./list-keys";
 import { slotRef } from "./screen-controls";
 import { useOutline } from "./use-outline";
@@ -44,8 +44,8 @@ export function Inspector({ kind }) {
   const shown = tabs.some(([id]) => id === tab) ? tab : tabs[0][0];
   return (
     <div ref={root} className="flex h-full min-h-0 flex-col" data-testid="inspector">
-      {tabs.length === 1 ? <PaneHeader title={tabs[0][1]} /> : <div className="px-2 pb-2 pt-1.5">
-        <div className="wb-segments" role="tablist" aria-label="Inspector">
+      {tabs.length === 1 ? <h2 className="px-4 pb-2 pt-3 text-xs font-medium text-muted">{tabs[0][1]}</h2> : <div className="px-2 pb-2 pt-2">
+        <div className="wb-segments" role="tablist" aria-label="Details">
           {tabs.map(([id, label]) => <button key={id} type="button" role="tab" aria-selected={shown === id} onClick={() => setTab(id)}>{label}</button>)}
         </div>
       </div>}
@@ -87,7 +87,7 @@ function ModelList() {
   };
   return (
     <>
-      <div className="px-2 pb-2"><FilterInput value={text} onChange={setText} placeholder="Filter models" onDown={() => focusFirstItem(list.current)} /></div>
+      <div className="px-2 pb-2"><SearchBox value={text} onChange={setText} placeholder="Filter models" onDown={() => focusFirstItem(list.current)} /></div>
       <div ref={list} role="listbox" aria-label="Models" className="wb-scroll flex-1 px-1.5 pb-3" onKeyDown={moveFocus}>
         {groups.map(({ tab, models }) => (
           <div key={tab.id} role="group" aria-label={tm(t, tabLabelMsg(tab))}>

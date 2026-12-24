@@ -4,26 +4,28 @@ import { createRoot } from "react-dom/client";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { COMMANDS, commandForEvent, keysLabel } from "../../src/common/commands.js";
 import { createAgenticHistory } from "../../src/renderer/workbench/history/agentic-history.js";
-import { ageGroup, filterRows, groupHistory, selectWith, sortRows } from "../../src/renderer/workbench/history/history-model.js";
+import { ageGroup, filterRows, selectWith, sidebarGroups, sortRows } from "../../src/renderer/workbench/history/history-model.js";
 import { DEFAULT_LAYOUT, LIMITS, cleanLayout, fitLayout, layoutStore } from "../../src/renderer/workbench/layout.js";
 import { moveIndex } from "../../src/renderer/workbench/list-keys.js";
 import { rank, score } from "../../src/renderer/workbench/palette-model.js";
 import { publishControls, releaseControls, screenHandlers } from "../../src/renderer/workbench/screen-controls.js";
-import { settingsFor, settingsHref } from "../../src/renderer/workbench/settings-sections.js";
+import { firstName, greeting } from "../../src/renderer/app/greeting.js";
+import { matchSettings, settingsFor, settingsHref } from "../../src/renderer/workbench/settings-sections.js";
+import { overlayAt } from "../../src/renderer/workbench/overlay-state.js";
 import { Splitter } from "../../src/renderer/workbench/splitter.jsx";
 import { readOutline } from "../../src/renderer/workbench/use-outline.js";
-import { chatIdIn, viewFor } from "../../src/renderer/workbench/views.js";
+import { chatIdIn, isStart, viewFor } from "../../src/renderer/workbench/views.js";
 
 globalThis.IS_REACT_ACT_ENVIRONMENT = true;
 
 describe("layout", () => {
   const both = { ...DEFAULT_LAYOUT, inspectorOpen: true };
-  it("a wide window gets the sizes the user chose", () => expect(fitLayout(both, 1400)).toEqual({ sidebar: 264, inspector: 300 }));
+  it("a wide window gets the sizes the user chose", () => expect(fitLayout(both, 1400)).toEqual({ sidebar: 272, inspector: 300 }));
   it("the main area always keeps its room", () => {
     for (let width = 640; width <= 2000; width += 20) {
       for (const last of ["sidebar", "inspector"]) {
         const { sidebar, inspector } = fitLayout({ ...both, sidebar: LIMITS.sidebar.max, inspector: LIMITS.inspector.max, last }, width);
-        expect(width - 52 - sidebar - inspector, `${width} ${last}`).toBeGreaterThanOrEqual(440);
+        expect(width - sidebar - inspector, `${width} ${last}`).toBeGreaterThanOrEqual(380);
         if (sidebar) expect(sidebar).toBeGreaterThanOrEqual(LIMITS.sidebar.min);
         if (inspector) expect(inspector).toBeGreaterThanOrEqual(LIMITS.inspector.min);
       }
@@ -129,10 +131,10 @@ describe("history", () => {
     expect(ageGroup(now - 6 * 86_400_000, now)).toBe("Previous 7 days");
     expect(ageGroup(now - 7 * 86_400_000, now)).toBe("Older");
   });
-  it("shows each chat once: pinned, then folders, then by age", () => {
-    const rows = [row("a", 0), row("b", 0, { pinned: true, folder: "Work" }), row("c", 3, { folder: "Work" }), row("d", 30)];
-    const groups = groupHistory(rows, { created: ["Empty"], now });
-    expect(groups.map((g) => [g.label, g.rows.map((r) => r.id)])).toEqual([["Pinned", ["b"]], ["Empty", []], ["Work", ["c"]], ["Today", ["a"]], ["Older", ["d"]]]);
+  it("the sidebar shows each chat once: pinned, folders, then recents by last use", () => {
+    const rows = [row("d", 30), row("a", 0), row("b", 0, { pinned: true, folder: "Work" }), row("c", 3, { folder: "Work" })];
+    expect(sidebarGroups(rows, { created: ["Empty"] }).map((g) => [g.label, g.rows.map((r) => r.id)])).toEqual([["Pinned", ["b"]], ["Empty", []], ["Work", ["c"]], ["Recents", ["a", "d"]]]);
+    expect(sidebarGroups([]).map((g) => g.label)).toEqual(["Recents"]); // it also holds the New folder button
   });
   it("filters by words, kind and archive", () => {
     const rows = [row("Launch plan", 0), row("Budget", 1, { folder: "Launch", kind: "agentic" }), row("Old launch", 2, { archived: true })];
@@ -209,15 +211,20 @@ describe("palette", () => {
 
 describe("frame", () => {
   it.each([
-    ["/chat/abc", "chat", "history", "chat"],
-    ["/agentic-chat", "agentic", "history", "agentic"],
-    ["/agentic-chat/connectors", "settings", "settings", null],
-    ["/ai-tools", "tools", "tools", null],
-    ["/ai-tools/ai-humanizer", "tools", "tools", "tool"],
-    ["/history", "history", null, null],
-    ["/subscription", "settings", "settings", null],
-    ["/login", "account", null, null],
-  ])("%s", (p, area, sidebar, inspector) => expect(viewFor(p)).toEqual({ area, sidebar, inspector }));
+    ["/chat/abc", "chat", true, "chat"],
+    ["/agentic-chat", "agentic", true, "agentic"],
+    ["/agentic-chat/sheets/s1", "agentic", true, null],
+    ["/agentic-chat/connectors", "connections", true, null],
+    ["/ai-tools", "tools", true, null],
+    ["/ai-tools/ai-humanizer", "tools", true, "tool"],
+    ["/history", "history", true, null],
+    ["/credits", "plans", true, null],
+    ["/login", "account", false, null],
+  ])("%s", (p, area, sidebar, details) => expect(viewFor(p)).toEqual({ area, sidebar, details }));
+  it("knows an empty new chat", () => {
+    expect(["/chat", "/chat/", "/agentic-chat", "/quick-chat"].every(isStart)).toBe(true);
+    expect(["/chat/a", "/agentic-chat/connectors", "/ai-tools"].some(isStart)).toBe(false);
+  });
   it("finds the open chat", () => {
     expect(chatIdIn("/chat/a%20b")).toBe("a b");
     expect(chatIdIn("/agentic-chat/x1")).toBe("x1");
@@ -234,12 +241,33 @@ describe("frame", () => {
     expect(screenHandlers().create).toBeUndefined();
   });
   it("settings: old tab names land somewhere real, and gated ones stay hidden", () => {
-    expect(settingsHref("appearance")).toBe("/settings/general");
+    expect(settingsHref("behavior")).toBe("/settings/appearance");
     expect(settingsHref({ id: "memory", chatType: "quick" })).toBe("/settings/memory");
-    expect(settingsHref("unknown")).toBe("/settings/general");
-    const ids = (access) => settingsFor(access).flatMap((g) => g.items.map((i) => i.id));
-    expect(ids({ signedIn: false, agentic: false })).toEqual(["general", "storage", "plans", "usage", "memory"]);
+    expect(settingsHref("plans")).toBe("/subscription");
+    expect(settingsHref("unknown")).toBe("/settings");
+    const ids = (access) => settingsFor(access).flat().map((i) => i.id);
+    expect(ids({ signedIn: false, agentic: false })).toEqual(["usage", "appearance", "memory", "storage", "desktop", "plans"]);
     expect(ids({ signedIn: true, agentic: true })).toContain("privacy");
+    expect(matchSettings(settingsFor({ signedIn: true, agentic: true }), "dark").flat().map((i) => i.id)).toEqual(["appearance"]);
+    expect(matchSettings(settingsFor({ signedIn: true, agentic: true }), "zzz")).toEqual([]);
+  });
+  it.each([
+    ["/settings", { section: null, tab: null }],
+    ["/settings/usage", { section: "usage", tab: null }],
+    ["/account?tab=security", { section: "account", tab: "security" }],
+    ["/desktop-preferences", { section: "desktop", tab: null }],
+    ["/chat", null],
+    ["/settings/a/b", null],
+  ])("%s is settings", (href, expected) => expect(overlayAt(new URL(href, "http://x"))).toEqual(expected && { kind: "settings", ...expected }));
+  it("plans keep what was asked for", () => {
+    const { kind, query } = overlayAt(new URL("/subscription?plan=pro&interval=year", "http://x"));
+    expect([kind, query.get("plan"), query.get("interval")]).toEqual(["plans", "pro", "year"]);
+  });
+  it("greets by time, language and a name a person would use", () => {
+    expect([4, 5, 11, 12, 17, 18, 23].map((h) => greeting("en", h).split(" ")[1])).toEqual(["evening", "morning", "morning", "afternoon", "afternoon", "evening", "evening"]);
+    expect(greeting("es-MX", 9)).toBe("Buenos días");
+    expect(greeting("xx", 9)).toBe("Good morning");
+    expect(["ada.lovelace42@x.com", "@ada", "12345@x.com", "", null].map(firstName)).toEqual(["Ada", "@ada", "", "", ""]);
   });
   it("arrow keys stop at the ends", () => {
     expect([moveIndex("ArrowDown", 2, 3), moveIndex("ArrowUp", 0, 3), moveIndex("End", 0, 3), moveIndex("ArrowDown", 0, 0), moveIndex("x", 0, 3)]).toEqual([2, 0, 2, null, null]);

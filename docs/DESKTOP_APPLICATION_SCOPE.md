@@ -23,8 +23,8 @@ Source of truth for what the desktop app contains. Based on the web app's source
 | Tools | `/ai-tools`, `/ai-tools/[slug]` | Same: 174 live tools, including the Uncensored group |
 | History | `/history`, and the sidebar | New: the web only has its sidebar |
 | Sign-in | `/login`, `/signup` | Same panel, desktop layout |
-| Subscriptions | `/subscription`, `/credits`, `/cancellation-survey` | Same payment logic, new layout |
-| Settings | `/settings/[section]`, `/agentic-chat/connectors` | The web's Settings dialog and `/account` |
+| Subscriptions | Plans dialog (`/subscription`), `/credits`, `/cancellation-survey` | Same payment logic, new layout |
+| Settings | Settings dialog (`/settings/[section]`), `/agentic-chat/connectors` | The web's Settings dialog and `/account` |
 
 ### On the website only
 
@@ -64,7 +64,7 @@ Links to these from inside the app (Terms, Privacy, Help) open in the browser.
 | Plans, credits, top-up, invoices, cancel | Core | `lib/billing`, `components/subscription` | `/api/upstream/studio/{subscriptions,stripe,users}/*` |
 | Account | Core | `components/account` | `/api/upstream/*` |
 | Design system, languages, redirect-safe helpers | Shared infrastructure | `app/globals.css`, `lib/i18n`, `lib/redux` | |
-| Panes, command palette, shortcuts, history table, inspector | Desktop-specific | `src/renderer/workbench` | |
+| Sidebar, search, shortcuts, history table, dialogs, details panel | Desktop-specific | `src/renderer/workbench` | |
 | Windows, menus, tray, deep links, updates, preferences | Desktop-specific | `src/main`, `src/preload` | |
 | Analytics tags, Google One Tap, SEO metadata | Website | Not included | |
 

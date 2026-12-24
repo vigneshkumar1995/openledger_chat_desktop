@@ -1,4 +1,4 @@
-/** Pure history logic: grouping for the sidebar, filtering and sorting for the History screen. */
+/** Pure history logic: groups for the sidebar, filtering and sorting for the History screen. */
 import { KIND_AGENTIC, KIND_QUICK, withCreatedFolders } from "@/lib/chat/unified-history";
 
 const DAY = 86_400_000;
@@ -11,7 +11,6 @@ export function ageGroup(at, now = Date.now()) {
   if (days < 7) return "Previous 7 days";
   return "Older";
 }
-const AGES = ["Today", "Yesterday", "Previous 7 days", "Older"];
 const KINDS = { all: null, chat: KIND_QUICK, agentic: KIND_AGENTIC };
 
 export function filterRows(rows, { kind = "all", text = "", archived = false } = {}) {
@@ -19,17 +18,16 @@ export function filterRows(rows, { kind = "all", text = "", archived = false } =
   return rows.filter((r) => Boolean(r.archived) === archived && (!KINDS[kind] || r.kind === KINDS[kind]) && words.every((w) => `${r.title} ${r.folder ?? ""}`.toLowerCase().includes(w)));
 }
 
-/** [{ id, label, folder?, rows }] in display order: pinned, folders, then by age. */
-export function groupHistory(rows, { created = [], now = Date.now() } = {}) {
+/** The sidebar, in order: pinned, folders by name, then everything else by last use. [{ id, label, folder?, rows }] */
+export function sidebarGroups(rows, { created = [] } = {}) {
   const pinned = rows.filter((r) => r.pinned);
   const rest = rows.filter((r) => !r.pinned);
   const names = [...new Set(rest.map((r) => r.folder).filter(Boolean))];
   const folders = withCreatedFolders(names.map((name) => ({ name, rows: rest.filter((r) => r.folder === name) })), created);
-  const loose = rest.filter((r) => !r.folder);
   return [
     ...(pinned.length ? [{ id: "pinned", label: "Pinned", rows: pinned }] : []),
     ...folders.map((f) => ({ id: `folder:${f.name}`, label: f.name, folder: f.name, rows: f.rows })),
-    ...AGES.map((label) => ({ id: label, label, rows: loose.filter((r) => ageGroup(r.at, now) === label) })).filter((g) => g.rows.length),
+    { id: "recents", label: "Recents", rows: sortRows(rest.filter((r) => !r.folder)) },
   ];
 }
 

@@ -52,6 +52,10 @@ export function Splitter({ label, value, limit, onChange, onCollapse, scale = 1,
       title="Drag to resize. Double-click to reset."
       className={`wb-splitter ${className}`}
       style={style}
+      onMouseDown={(e) => {
+        e.preventDefault(); // or the chat row beside it starts a drag of its own, which cancels this one
+        e.currentTarget.focus();
+      }}
       onPointerDown={onPointerDown}
       onPointerMove={onPointerMove}
       onPointerUp={stop}

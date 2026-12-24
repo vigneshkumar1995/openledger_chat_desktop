@@ -3,23 +3,27 @@
  * layout and density change here; the components and their logic are shared.
  */
 
-/* ---- chat: a reading column the user can widen, and flat rows instead of bubbles */
-.wb-main { --column: 780px; }
+/* ---- chat: a reading column the user can widen */
+.wb-main { --column: 760px; }
 .wb-main[data-wide] { --column: 1200px; }
 .wb-main .max-w-3xl { max-width: var(--column); }
-.wb-main [data-message-id].items-end { flex-flow: row wrap; align-items: flex-start; justify-content: space-between; padding: 8px 8px 8px 14px; border-left: 2px solid var(--color-brand, #f16622); border-radius: 0 6px 6px 0; background: var(--bg-request); }
-.wb-main [data-message-id].items-end > .break-words { flex: 1 1 0; min-width: 0; max-width: none; padding: 2px 0; border: 0; border-radius: 0; background: none; }
-.wb-main [data-message-id].items-end > .flex-wrap { flex-basis: 100%; }
-.wb-main [data-message-id].items-end .justify-end { justify-content: flex-start; }
+.wb-main [data-testid="chat-header"] { border: 0; padding-block: 0; }
 
-
-/* An empty chat starts at the message box, docked at the bottom like every other chat. */
-.wb-main [data-thread-viewport] > .min-h-full { justify-content: flex-end; gap: 12px; padding-bottom: 16px; }
-.wb-main [data-thread-viewport] > .min-h-full > .text-center { text-align: left; }
-.wb-main [data-thread-viewport] > .min-h-full h1 { font: 600 18px/1.4 var(--font-sans, inherit); letter-spacing: 0; }
-.wb-main [data-thread-viewport] > .min-h-full h1 span { font-style: normal; }
-.wb-main [data-thread-viewport] > .min-h-full h1 + p { display: none; }
-.wb-main [data-testid="chat-stage"][data-centred] > [aria-hidden]:last-child { display: none; }
+/* An empty chat: greeting, message box, recent tools (workbench/start-panel.jsx), together in the middle. */
+.wb-main [data-thread-viewport] > .min-h-full { gap: 24px; }
+.wb-main [data-thread-viewport] > .min-h-full > .text-center { display: none; } /* the website's hero */
+.wb-greeting { order: -1; width: 100%; font-size: 30px; font-weight: 500; letter-spacing: -0.02em; text-align: center; color: var(--text-primary); }
+.wb-start-tools { order: 3; width: 100%; max-width: var(--column); padding: 0 4px; }
+.wb-start-tools header { display: flex; justify-content: space-between; margin-bottom: 8px; font-size: 13px; color: var(--text-secondary); }
+.wb-start-tools header button:hover { color: var(--text-primary); }
+.wb-start-tools > div { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.wb-start-tool { display: flex; align-items: center; gap: 10px; min-width: 0; padding: 10px; border: 1px solid var(--border-default); border-radius: 10px; font-size: 13px; text-align: left; }
+.wb-start-tool:hover { border-color: var(--border-strong); }
+[data-testid="chat-stage"][data-centred] > [aria-hidden]:first-child { order: -2; }
+[data-testid="chat-stage"][data-centred] > [aria-hidden]:not(:first-child) { order: 4; }
+[data-testid="chat-stage"][data-centred] > .wb-greeting { margin-bottom: 20px; }
+[data-testid="chat-stage"][data-centred] > .wb-start-tools { margin: 16px auto 0; padding: 0 20px; }
+@media (max-height: 620px) { .wb-start-tools { display: none; } }
 
 /* ---- tools: form and result share the width by the user's divider */
 .wb-tool { padding: 8px; }
@@ -28,28 +32,25 @@
   .wb-tool .ws-cols:not(.ws-cols-wide) { grid-template-columns: minmax(0, var(--tool-form)) minmax(0, var(--tool-result)); }
 }
 .wb-tool .ws-card { border-radius: 10px; }
-.tools-hub .wb-row { font-size: 13px; }
 
-/* ---- plans: one row per plan, to read across and compare */
-.wb-plans .sp { --paper: var(--bg-surface); --stone: var(--bg-selected); --ink: var(--text-primary); --ink2: var(--text-secondary); --ink3: var(--text-secondary); --line: var(--border-default); --feat-bg: var(--bg-surface); --feat-shadow: none; --lift: none; --lift-hover: none; --btn-ink: var(--bg-inverse); --btn-ink-fg: var(--text-on-inverse); --btn-ink-hover: var(--bg-inverse); --display: inherit; max-width: 1080px; margin: 0 auto; font: inherit; font-size: 13px; }
-.wb-plans .sp-title { font-size: 18px; font-weight: 600; letter-spacing: 0; line-height: 1.4; }
+/* ---- plans: cards side by side. The shared grid already lines their parts up in rows; this fits it to the dialog. */
+.wb-plans { padding: 28px 28px 36px; }
+.wb-plans .sp { --paper: var(--bg-canvas); --stone: var(--bg-selected); --ink: var(--text-primary); --ink2: var(--text-secondary); --ink3: var(--text-secondary); --line: var(--border-default); --feat-bg: var(--bg-canvas); --feat-shadow: none; --lift: 0 0 0 1px var(--border-default); --lift-hover: 0 0 0 1px var(--border-strong); --btn-ink: var(--bg-inverse); --btn-ink-fg: var(--text-on-inverse); --btn-ink-hover: var(--bg-inverse); --display: inherit; font: inherit; }
+.wb-plans .sp-head { flex-direction: column; align-items: center; gap: 16px; text-align: center; }
+.wb-plans :is(.sp-brand, .sp-sub) { display: none; }
+.wb-plans .sp-title { font-size: 26px; font-weight: 600; letter-spacing: -0.02em; line-height: 1.3; }
 .wb-plans .sp-title em { background: none; color: inherit; }
-.wb-plans .sp-sub { display: none; }
-.wb-plans .sp-grid { display: block; margin-top: 12px; border-top: 1px solid var(--border-default); }
-.wb-plans .sp-card { display: grid; grid-template-columns: 170px 150px minmax(0, 1fr) 190px; grid-template-areas: "name price list action" "name price usage action"; align-items: start; gap: 6px 20px; padding: 16px 8px; border: 0; border-bottom: 1px solid var(--border-default); border-radius: 0; background: none; box-shadow: none; transform: none; }
-.wb-plans .sp-card::before, .wb-plans .sp-card::after { display: none; }
-.wb-plans .sp-pn { grid-area: name; }
-.wb-plans .sp-pn h3 { font-size: 15px; font-weight: 600; letter-spacing: 0; }
-.wb-plans .sp-pp { grid-area: price; margin: 0; }
-.wb-plans .sp-act { grid-area: action; margin: 0; }
-.wb-plans .sp-card .sp-pinc { grid-area: usage; margin: 6px 0 0; font-size: 13px; padding: 0; border: 0; background: none; }
-.wb-plans .sp-card .sp-pf2 { grid-area: list; display: grid; grid-template-columns: 1fr 1fr; gap: 4px 16px; margin: 0; padding: 0; border: 0; }
-.wb-plans .sp-amt { flex-wrap: wrap; font-size: 13px; }
-.wb-plans .sp-amt [data-plan-price] { font-size: 20px; font-weight: 600; letter-spacing: 0; }
-.wb-plans .sp-pf2 li { font-size: 13px; gap: 6px; }
-.wb-plans .sp-pn p { min-height: 0; margin-top: 2px; font-size: 12px; }
-.wb-plans .sp-check { width: 14px; height: 14px; margin-top: 2px; background: none; color: var(--ink2); }
-.wb-plans .sp-btn { margin: 0; box-shadow: none !important; width: 100%; min-height: 32px; height: auto; padding: 6px 12px; border-radius: 6px; font-size: 13px; }
-@media (max-width: 1080px) {
-  .wb-plans .sp-card { grid-template-columns: 1fr 170px; grid-template-areas: "name action" "price action" "list list" "usage usage"; }
-}
+.wb-plans .sp [data-billing-pill] { background: var(--bg-surface); }
+.wb-plans .sp-grid { column-gap: 14px; margin-top: 24px; }
+.wb-plans .sp-check { background: none; color: var(--text-secondary); }
+.wb-plans .sp-card { padding: 20px 18px 22px; border-radius: 14px; }
+.wb-plans .sp-card.feat { box-shadow: 0 0 0 1.5px var(--color-brand, #f16622); }
+.wb-plans .sp-card.feat::before { display: none; }
+.wb-plans .sp-pn-row h3 { font-size: 18px; font-weight: 600; letter-spacing: 0; }
+.wb-plans .sp-pn p { font-size: 13px; }
+.wb-plans .sp-pp { margin-top: 14px; }
+.wb-plans .sp-amt [data-plan-price] { font-size: 30px; font-weight: 600; letter-spacing: -0.02em; }
+.wb-plans .sp-btn { height: 38px; margin-top: 14px; padding: 0 12px; border-radius: 9px; font-size: 13.5px; box-shadow: none; }
+.wb-plans .sp-btn.acc { background: var(--color-brand, #f16622); box-shadow: none; }
+.wb-plans .sp-card .sp-pinc { margin-top: 18px; padding-top: 16px; font-size: 14px; }
+.wb-plans .sp-pf2 li { font-size: 13px; }

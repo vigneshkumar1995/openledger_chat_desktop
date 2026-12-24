@@ -2,7 +2,7 @@
 
 Last updated: 24 December 2026.
 
-**Next step:** on the Mac, run `npm run setup && npm run test:all`. Then sign in with a test account and work through the live checklist in the testing report.
+**Next step:** review branch `redesign/desktop-layout`, then merge it. After that, on the Mac, run `npm run setup && npm run test:all`. Then sign in with a test account and work through the live checklist in the testing report.
 
 "Verified Completed" is used only where every completion condition was tested.
 
@@ -11,18 +11,18 @@ Last updated: 24 December 2026.
 | Analysis, scope, architecture, roadmap | Verified Completed | Review against source | |
 | Shared source sync | Verified Completed | Clean-checkout run, unit tests | |
 | Build | Verified Completed | Clean-checkout run | |
-| Router and Next.js replacements | Verified Completed | Unit, e2e: 15 screens, reload, Back | |
+| Router and Next.js replacements | Verified Completed | Unit, e2e: 8 screens, 6 dialogs, reload, Back | |
 | API forwarding | Verified Completed | Unit, e2e: stream, stop, offline, headers | Live backend |
 | Sign-in: email | Testing In Progress | Unit, e2e with mock Clerk | Live Clerk instance |
 | Sign-in: Google, Apple, Discord, X | Testing In Progress | Unit with mock Clerk | Live Clerk instance and redirect |
 | Session, restart, sign-out | Verified Completed | e2e | |
 | Quick Chat | Testing In Progress | e2e: send, stream, stop, history | Media, attachments, voice |
 | Agentic Chat | Testing In Progress | e2e: one run | Approvals, files, media |
-| Workbench: panes, shortcuts, palette, inspector | Testing In Progress | Unit, e2e (Linux) | macOS and Windows by hand |
+| Workbench: sidebar, search, shortcuts, dialogs, details | Testing In Progress | Unit, e2e (Linux) | macOS and Windows by hand |
 | History: sidebar, table, folders, bulk actions | Testing In Progress | Unit, e2e with a mock account | Live account |
 | Multiple windows, native context menus | Testing In Progress | e2e; menus answered by a stand-in | By hand on each OS |
 | AI Tools | Testing In Progress | e2e: opens, divider | Live run |
-| Settings | Testing In Progress | e2e: 5 of 10 sections open | Live data |
+| Settings | Testing In Progress | e2e: 5 of 9 sections open | Live data |
 | Documents, sheets, slides | Implementation Completed | Builds | Open a real document |
 | Account, plans, credits, cancel | Testing In Progress | e2e: plan reload, checkout opens outside | Stripe test payment |
 | Connectors | Implementation Completed | Screen opens | Live connection; Google may refuse an app window |
@@ -33,11 +33,12 @@ Last updated: 24 December 2026.
 
 ## Record
 
+- **Third pass (24 December, branch `redesign/desktop-layout`):** icon rail, top toolbar, per-area sidebars and status bar replaced by one sidebar; settings and plans became dialogs; AI Tools and History became pages; start screen centred. Fixed: resizing beside a chat row could drag the chat instead; a plain link to plans reloaded the window.
 - **Second pass (24 December):** the web-style frame was replaced by the workbench, and the scope cut to seven features. Compare, Souls, Library, Feed, Agents, Notes, Scheduled, Styles and Rooms were removed; 90 fewer shared files ship.
 - **Modified in the web app:** nothing.
 - **Reused:** 762 source files, listed with hashes in `shared/manifest.json`; 16 overrides.
 - **APIs:** unchanged. The web app's `/api/*`, Studio, the account API, Clerk's native API.
-- **Tests:** 141 unit, 50 end to end, all passing.
+- **Tests:** 151 unit, 59 end to end, all passing.
 
 ## Decisions waiting for the owner
 

@@ -50,7 +50,23 @@ export function installHistory() {
   };
   window.addEventListener("popstate", (e) => commit(routeOf(e.state) ?? here()));
   window.addEventListener("hashchange", () => commit(snapshot.route));
+  /* Shared screens link to plans with a plain <a>, which would reload the window and lose the chat in it. */
+  document.addEventListener("click", (e) => {
+    const link = e.target instanceof Element ? e.target.closest("a[href]") : null;
+    if (!link || e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || link.target === "_blank") return;
+    const url = new URL(link.href, window.location.href);
+    if (url.origin === window.location.origin && intercept?.(url, true)) e.preventDefault();
+  });
 }
+
+/**
+ * Settings and plans are dialogs over the current screen, not places to go.
+ * workbench/overlay-state.js takes their addresses here, before the route changes.
+ */
+let intercept = null;
+export const interceptNavigation = (fn) => {
+  intercept = fn;
+};
 
 export function navigate(href, { replace = false } = {}) {
   const url = new URL(href, window.location.href);
@@ -58,6 +74,7 @@ export function navigate(href, { replace = false } = {}) {
     window.open(url.href, "_blank", "noopener");
     return;
   }
+  if (intercept?.(url)) return;
   if (isWebsitePath(url.pathname)) {
     window.open(__WEB_ORIGIN__ + url.pathname + url.search + url.hash, "_blank", "noopener");
     return;

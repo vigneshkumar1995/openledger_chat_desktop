@@ -4,8 +4,10 @@ import { ArrowDown, ArrowUp, Bot, MessageSquare, Pin } from "lucide-react";
 import { KIND_AGENTIC } from "@/lib/chat/unified-history";
 import { chatMenu, deleteRows } from "../workbench/history/history-actions";
 import { filterRows, selectWith, sortRows, timeLabel } from "../workbench/history/history-model";
-import { FilterInput, RenameField } from "../workbench/history/history-pane";
+import { RenameField } from "../workbench/history/chat-list";
 import { openRow, useHistoryList } from "../workbench/history/history-provider";
+import { runCommand } from "../workbench/command-runner";
+import { Page, SearchBox, Tabs } from "../workbench/controls";
 import { moveIndex } from "../workbench/list-keys";
 
 const COLUMNS = [["title", "Name"], ["kind", "Kind"], ["folder", "Folder"], ["at", "Last active"]];
@@ -53,18 +55,20 @@ export default function HistoryScreen() {
   };
 
   return (
-    <div className="flex h-full min-h-0 flex-col" data-testid="history-screen">
-      <div className="flex shrink-0 items-center gap-2 border-b border-line px-3 py-2">
-        <div className="w-64"><FilterInput value={text} onChange={setText} placeholder="Filter by name or folder" onDown={() => focusKey && focusRow(focusKey)} /></div>
-        <div className="wb-segments !w-auto" role="group" aria-label="Show">
-          {VIEWS.map(([id, label]) => <button key={id} type="button" className="px-3" aria-pressed={view === id} onClick={() => setView(id)}>{label}</button>)}
-        </div>
+    <Page
+      title="History"
+      data-testid="history-screen"
+      actions={<><SearchBox page className="w-64" value={text} onChange={setText} placeholder="Search history" onDown={() => focusKey && focusRow(focusKey)} /><button type="button" className="wb-button wb-primary" onClick={() => runCommand("chat.new")}>New chat</button></>}
+      toolbar={<>
+        <Tabs label="Show" tabs={VIEWS} value={view} onChange={setView} />
         <span className="flex-1" />
-        <span className="text-xs text-muted" aria-live="polite">{selected.length ? `${selected.length} selected` : ""}</span>
-        <button type="button" className="wb-button" disabled={!selected.length} onClick={() => menu(selected)}>Actions…</button>
-        <button type="button" className="wb-button" disabled={!selected.length} onClick={() => deleteRows(history, selected)}>Delete…</button>
-      </div>
-      <div className="wb-scroll min-h-0 flex-1">
+        {selected.length ? <>
+          <span className="text-xs text-muted" aria-live="polite">{selected.length} selected</span>
+          <button type="button" className="wb-button" onClick={() => menu(selected)}>Actions…</button>
+          <button type="button" className="wb-button" onClick={() => deleteRows(history, selected)}>Delete…</button>
+        </> : null}
+      </>}
+    >
         <table className="wb-table" role="grid" aria-multiselectable="true" aria-label="All chats">
           <thead>
             <tr>
@@ -110,7 +114,6 @@ export default function HistoryScreen() {
         </table>
         {history.loaded && !rows.length ? <p className="px-4 py-8 text-center text-sm text-muted">{text ? "No chats match." : view === "archived" ? "Nothing is archived." : "No chats yet. Start one with New chat."}</p> : null}
         {history.more ? <button type="button" className="wb-link px-4 py-3" onClick={history.showMore}>Load more</button> : null}
-      </div>
-    </div>
+    </Page>
   );
 }

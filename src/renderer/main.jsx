@@ -32,8 +32,6 @@ const NAMESPACES = [...APP_NAMESPACES, "tools"];
 async function start() {
   document.documentElement.dataset.platform = window.heyopen.platform;
   const i18n = await loadResources(savedLanguage(), NAMESPACES);
-  /* An empty Quick Chat says "New chat" (already translated in the web app) instead of the website's hero line. */
-  for (const { chat } of Object.values(i18n.resources)) if (chat?.welcome) chat.welcome = { ...chat.welcome, title: chat.sidebar?.newChat ?? "New chat" };
   document.documentElement.lang = i18n.lang;
   createRoot(document.getElementById("root")).render(
     <SessionHintProvider hasSession={Boolean(window.heyopen.session.marker())}>

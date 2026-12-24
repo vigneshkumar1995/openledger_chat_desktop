@@ -27,7 +27,7 @@ describe("routes", () => {
     expect(matchRoute("/agentic-chat/connectors").route.path).toBe("/agentic-chat/connectors");
     expect(matchRoute("/agentic-chat/studio/image").route.redirect({})).toBe("/agentic-chat");
     expect(matchRoute("/account").route.redirect({})).toBe("/settings/account");
-    expect(matchRoute("/desktop-preferences").route.redirect({})).toBe("/settings/general");
+    expect(matchRoute("/desktop-preferences").route.redirect({})).toBe("/settings/desktop");
   });
   it.each(["/terms", "/blog/post", "/models/x", "/pricing", "/share/abc", "/compare", "/soul/ada", "/library", "/feed", "/agents", "/agentic-chat/notes", "/agentic-chat/rooms"])("%s stays on the website", (p) => expect(isWebsitePath(p)).toBe(true));
   it("no app screen is also a website path", () => {

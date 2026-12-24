@@ -75,7 +75,7 @@ export function createWindowManager({ config, prefs, log, isQuitting }) {
       title: "HeyOpen",
       backgroundColor: prefs.getState("theme") === "light" ? "#f5f4f0" : "#0f0f10",
       titleBarStyle: mac ? "hiddenInset" : "default",
-      ...(mac ? { trafficLightPosition: { x: 16, y: 15 } } : { autoHideMenuBar: true }),
+      ...(mac ? { trafficLightPosition: { x: 16, y: 16 } } : { autoHideMenuBar: true }),
       webPreferences: { preload: path.join(import.meta.dirname, "preload.cjs"), partition: PARTITION, sandbox: true, contextIsolation: true, nodeIntegration: false, webviewTag: false, spellcheck: true },
     });
     open.add(win);

@@ -9,7 +9,12 @@ export function focusComposer() {
   (box ?? pane("main"))?.focus();
   return Boolean(box);
 }
-export const focusFilter = () => document.querySelector("[data-pane-filter]")?.focus();
+export function focusPageSearch() {
+  const box = [...document.querySelectorAll('[data-pane="main"] [data-page-search]')].find(visible);
+  box?.focus();
+  box?.select();
+  return Boolean(box);
+}
 
 const ENTER = {
   sidebar: () => focusFirstItem(pane("sidebar")),

@@ -9,8 +9,8 @@ Where: Linux x64 container, as an ordinary user with the sandbox on, against `te
 
 | Suite | Result |
 |---|---|
-| Unit (`npm test`) | 141 of 141 passed |
-| End to end (`npm run test:e2e`) | 50 of 50 passed: 30 app, 20 workbench |
+| Unit (`npm test`) | 151 of 151 passed |
+| End to end (`npm run test:e2e`) | 59 of 59 passed: 34 app, 25 workbench |
 | Fresh sync, build, then both suites | Passed |
 | Packaged Linux app starts (`npm run test:packaged`) | Passed |
 | AppImage and deb | Built from the previous version; not rebuilt since the workbench |
@@ -37,8 +37,9 @@ Where: Linux x64 container, as an ordinary user with the sandbox on, against `te
 | Model list and message outline in the inspector | Tested |
 | A chat in its own window, same session | Tested |
 | Context menus and confirmations | Tested with a stand-in: a test cannot click a native menu |
-| AI Tools, Plans, Settings (general, storage, usage, memory, account) | Opens |
-| Settings (billing, credits, privacy, connected apps), top-up | Built; no automatic test |
+| Settings and Plans over a chat that is answering; checkout above the plans | Tested, with a mock |
+| AI Tools, Settings (appearance, desktop, storage, usage, memory) | Opens |
+| Settings (account, billing, credits, privacy), top-up | Built; no automatic test |
 | Documents, sheets, slides | Built; not opened |
 | Attachments, uploads, dictation, read aloud | Not run |
 | Tray, native menu, notifications, auto-update | Not checked by hand |

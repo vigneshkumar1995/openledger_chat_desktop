@@ -19,15 +19,17 @@ describe("workbench", () => {
   let server;
   const at = () => p.evaluate(() => location.pathname);
   const arrive = (path) => until(async () => (await at()) === path, `address ${path}`);
+  /* Quick Chat calls an empty new chat /quick-chat once one has been open. */
+  const arriveNew = () => until(async () => /^\/(quick-)?chat$/.test(await at()), "an empty Quick Chat");
   const pane = (name) => p.locator(`[data-pane="${name}"]`);
   const width = async (name) => Math.round((await pane(name).boundingBox()).width);
   const box = () => pane("main").locator("textarea:visible, [contenteditable=true]:visible").last();
-  const row = (name) => p.getByTestId("history-pane").getByRole("treeitem", { name });
+  const row = (name) => p.getByTestId("chat-list").getByRole("treeitem", { name });
   const say = async (words) => {
     await box().fill(words);
     await p.keyboard.press("Enter");
     await pane("main").getByText(/word12/).last().waitFor();
-    await until(async () => (await p.getByTestId("status-bar").innerText()).includes("Ready"), "the answer ends");
+    await until(async () => (await pane("main").locator("button:has(> svg.lucide-square)").count()) === 0, "the answer ends");
   };
 
   before(async () => {
@@ -52,12 +54,12 @@ describe("workbench", () => {
   });
 
   it("the shortcuts for each area work", async () => {
-    for (const [keys, path] of [["ControlOrMeta+2", "/agentic-chat"], ["ControlOrMeta+3", "/ai-tools"], ["ControlOrMeta+4", "/history"], ["ControlOrMeta+,", "/settings/general"], ["ControlOrMeta+1", "/chat"]]) {
+    for (const [keys, path] of [["ControlOrMeta+2", "/agentic-chat"], ["ControlOrMeta+3", "/ai-tools"], ["ControlOrMeta+4", "/history"], ["ControlOrMeta+5", "/agentic-chat/connectors"], ["ControlOrMeta+1", "/chat"]]) {
       await p.keyboard.press(keys);
       await arrive(path);
     }
     await p.keyboard.press("ControlOrMeta+[");
-    await arrive("/settings/general");
+    await arrive("/agentic-chat/connectors");
     await p.keyboard.press("ControlOrMeta+]");
     await arrive("/chat");
   });
@@ -86,15 +88,15 @@ describe("workbench", () => {
     await p.mouse.down();
     await p.mouse.move(from.x + 80, 400, { steps: 5 });
     await p.mouse.up();
-    assert.equal(await width("sidebar"), 344);
+    await until(async () => (await width("sidebar")) === 352, "a sidebar of 352");
     await divider.focus();
     await p.keyboard.press("ArrowLeft");
-    assert.equal(await width("sidebar"), 328);
+    await until(async () => (await width("sidebar")) === 336, "a sidebar of 336");
     await p.reload();
     await pane("sidebar").waitFor();
-    assert.equal(await width("sidebar"), 328);
+    await until(async () => (await width("sidebar")) === 336, "a sidebar of 336");
     await p.getByRole("separator", { name: "Resize sidebar" }).dblclick();
-    assert.equal(await width("sidebar"), 264);
+    await until(async () => (await width("sidebar")) === 272, "a sidebar of 272");
     const now = await p.getByRole("separator", { name: "Resize sidebar" }).boundingBox();
     await p.mouse.move(now.x, 400);
     await p.mouse.down();
@@ -116,7 +118,7 @@ describe("workbench", () => {
   it("a finished chat stays in history on every screen", async () => {
     await say("Pricing models for a small team");
     await say("And for a large one?");
-    for (const path of ["/agentic-chat", "/settings/general", "/agentic-chat"]) await t.go(path);
+    for (const path of ["/agentic-chat", "/ai-tools", "/agentic-chat"]) await t.go(path);
     await row(/Pricing models/).waitFor();
     await t.go("/history");
     await p.getByRole("row", { name: /Pricing models/ }).waitFor();
@@ -144,7 +146,7 @@ describe("workbench", () => {
     await p.keyboard.type("deep");
     await p.keyboard.press("ArrowDown");
     await p.keyboard.press("Enter");
-    await until(async () => (await p.getByTestId("status-bar").innerText()).includes("Mock Deep"), "the new model in the status bar");
+    await until(async () => (await pane("main").innerText()).includes("Mock Deep"), "the new model beside the message box");
     assert.equal(await models.getByRole("option", { name: "Mock Deep" }).getAttribute("aria-selected"), "true");
     await p.keyboard.press("ControlOrMeta+l");
     await say("Use the other model");
@@ -184,6 +186,19 @@ describe("workbench", () => {
     await p.keyboard.press("Enter");
     await arrive("/history");
   });
+  it("Tab narrows a search to one type, and > goes to commands", async () => {
+    const type = (name) => p.getByRole("group", { name: "Type" }).getByRole("button", { name });
+    await p.keyboard.press("ControlOrMeta+k");
+    await p.keyboard.type("a");
+    await p.keyboard.press("Tab");
+    await p.keyboard.press("Tab");
+    assert.equal(await type("Tools").getAttribute("aria-pressed"), "true");
+    assert.deepEqual(await p.getByRole("listbox", { name: "Results" }).getByRole("group").evaluateAll((g) => g.map((x) => x.getAttribute("aria-label"))), ["Tools"]);
+    await p.keyboard.press("ControlOrMeta+a");
+    await p.keyboard.type(">");
+    assert.equal(await type("Commands").getAttribute("aria-pressed"), "true");
+    await p.keyboard.press("Escape");
+  });
   it("typing in a dialog never triggers a shortcut behind it", async () => {
     await p.keyboard.press("ControlOrMeta+k");
     await p.keyboard.press("ControlOrMeta+1");
@@ -191,6 +206,78 @@ describe("workbench", () => {
     assert.equal(await at(), "/history");
     await p.keyboard.press("Escape");
     await until(async () => (await p.locator("dialog[open]").count()) === 0, "the dialog closes");
+  });
+
+  it("settings open over a chat that is still answering, and leave it alone", async () => {
+    server.state.chatWords = 60;
+    server.state.chatDelay = 40;
+    await p.keyboard.press("ControlOrMeta+1");
+    await p.keyboard.press("ControlOrMeta+n");
+    await arriveNew();
+    await box().fill("A longer answer please");
+    await p.keyboard.press("Enter");
+    await pane("main").getByText(/word3/).waitFor();
+    await p.keyboard.press("ControlOrMeta+,");
+    await p.getByRole("dialog", { name: "Settings" }).waitFor();
+    await until(() => p.getByRole("searchbox", { name: "Search settings" }).evaluate((el) => el === document.activeElement), "the settings search has focus");
+    await p.keyboard.type("theme");
+    await p.keyboard.press("ArrowDown");
+    await p.keyboard.press("Enter");
+    await p.getByTestId("settings-appearance").getByText("Match system").waitFor();
+    for (let i = 0; i < 12; i += 1) await p.keyboard.press("Tab");
+    assert.equal(await p.evaluate(() => Boolean(document.activeElement.closest('[data-testid="settings"]'))), true);
+    await p.keyboard.press("Escape");
+    await until(async () => (await p.getByTestId("settings").count()) === 0, "settings close");
+    await pane("main").getByText(/word60/).waitFor();
+    server.state.chatWords = 12;
+    server.state.chatDelay = 15;
+  });
+  it("the account menu works from the keyboard", async () => {
+    const account = p.getByRole("button", { name: "Account: test@example.com" });
+    await account.focus();
+    await p.keyboard.press("Enter");
+    const menu = p.getByRole("menu", { name: "Account" });
+    await menu.getByText("499 credits").waitFor();
+    await p.keyboard.press("ArrowDown");
+    assert.equal(await p.evaluate(() => document.activeElement.innerText.split("\n")[0].trim()), "Usage");
+    await p.keyboard.press("Escape");
+    assert.equal(await menu.count(), 0);
+    assert.equal(await account.evaluate((el) => el === document.activeElement), true);
+  });
+  it("New starts a chat in the mode that is showing", async () => {
+    await p.keyboard.press("ControlOrMeta+2");
+    await p.keyboard.press("ControlOrMeta+3");
+    await p.keyboard.press("ControlOrMeta+n");
+    await arrive("/agentic-chat");
+    await p.getByRole("group", { name: "Chat mode" }).getByRole("button", { name: "Quick Chat" }).click();
+    await p.getByRole("navigation", { name: "Places" }).getByRole("button", { name: "New" }).click();
+    await arriveNew();
+    await p.getByTestId("greeting").getByText(/^Good (morning|afternoon|evening), Test$/).waitFor();
+  });
+  it("with the sidebar closed, its controls move to the header and the window edge shows it", async () => {
+    await p.keyboard.press("ControlOrMeta+b");
+    await until(async () => !(await pane("sidebar").isVisible()), "the sidebar closes");
+    assert.equal(await p.getByRole("button", { name: "Toggle sidebar" }).count(), 1);
+    await p.mouse.move(400, 300);
+    await p.mouse.move(2, 300);
+    await p.getByTestId("peek").getByRole("treeitem").first().waitFor();
+    await p.mouse.move(700, 300);
+    await until(async () => (await p.getByTestId("peek").count()) === 0, "it slides away");
+    await p.keyboard.press("ControlOrMeta+b");
+    await pane("sidebar").waitFor();
+  });
+  it("tools: find with the keyboard, browse by kind", async () => {
+    await t.go("/ai-tools");
+    await p.keyboard.press("ControlOrMeta+f");
+    await p.keyboard.type("humaniz");
+    await p.keyboard.press("ArrowDown");
+    await p.keyboard.press("Enter");
+    await arrive("/ai-tools/ai-humanizer");
+    await p.getByRole("button", { name: "AI Tools", exact: true }).last().click(); // the way back, in the header
+    await arrive("/ai-tools");
+    await p.getByRole("region", { name: "Recently used" }).getByText("AI Humanizer").waitFor();
+    await p.getByRole("tab", { name: "Study" }).click();
+    assert.equal(await p.getByTestId("tools-page").getByRole("region").count(), 1);
   });
 
   it("a tool's form and result are divided by a movable divider", async () => {
@@ -247,7 +334,7 @@ describe("workbench", () => {
     await t.answer("Delete chat");
     await p.getByRole("row", { name: /Rival notes/ }).click();
     await p.keyboard.press("Delete");
-    await p.getByTestId("status-bar").getByText(/couldn’t be deleted/).waitFor();
+    await p.getByTestId("notice").getByText(/couldn’t be deleted/).waitFor();
     await p.getByRole("row", { name: /Rival notes/ }).waitFor();
     server.state.refuseThreads = false;
   });
