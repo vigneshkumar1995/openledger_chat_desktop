@@ -13,18 +13,22 @@ export const DEFAULT_LAYOUT = Object.freeze({
   inspector: LIMITS.inspector.initial,
   toolForm: LIMITS.toolForm.initial,
   sidebarOpen: true,
-  inspectorOpen: false,
+  inspectorOpen: false, // beside a chat or a tool
+  pageDetailsOpen: true, // beside a list: the Library, the feed, Souls…
   wide: false,
   mode: "chat", // which chat "New" starts: "chat" (Quick) or "agentic"
   last: "sidebar", // the pane asked for most recently wins when only one fits
 });
+
+/** A list needs its details panel far more than a chat does, so the two are remembered apart. */
+export const detailsKey = (kind) => (kind === "page" ? "pageDetailsOpen" : "inspectorOpen");
 
 export const clamp = (value, { min, max }) => Math.min(max, Math.max(min, Math.round(value)));
 
 export function cleanLayout(saved) {
   const next = { ...DEFAULT_LAYOUT };
   for (const [key, limit] of Object.entries(LIMITS)) if (Number.isFinite(saved?.[key])) next[key] = clamp(saved[key], limit);
-  for (const key of ["sidebarOpen", "inspectorOpen", "wide"]) if (typeof saved?.[key] === "boolean") next[key] = saved[key];
+  for (const key of ["sidebarOpen", "inspectorOpen", "pageDetailsOpen", "wide"]) if (typeof saved?.[key] === "boolean") next[key] = saved[key];
   if (saved?.mode === "agentic") next.mode = "agentic";
   return next;
 }
@@ -49,6 +53,13 @@ export function fitLayout(layout, width, { sidebar = true, inspector = true } = 
   return { sidebar: left, inspector: right };
 }
 
+const GAP = 6;
+/** Where a small panel goes: beside a button in the sidebar, under one in the top bar, and always inside the window. */
+export function placeBeside(box, inSidebar, view, width = 304) {
+  const left = inSidebar ? box.right + GAP : box.right - width;
+  return { left: Math.max(8, Math.min(left, view.width - width - 8)), top: inSidebar ? box.top - 4 : box.bottom + GAP };
+}
+
 const KEY = "heyopen:layout";
 function read() {
   try {
@@ -62,7 +73,7 @@ const listeners = new Set();
 export const layoutStore = {
   get: () => (state ??= read()),
   set(patch) {
-    const last = patch.inspectorOpen ? "inspector" : patch.sidebarOpen ? "sidebar" : layoutStore.get().last;
+    const last = patch.last ?? (patch.inspectorOpen || patch.pageDetailsOpen ? "inspector" : patch.sidebarOpen ? "sidebar" : layoutStore.get().last);
     state = { ...cleanLayout({ ...layoutStore.get(), ...patch }), last };
     try {
       localStorage.setItem(KEY, JSON.stringify(state));

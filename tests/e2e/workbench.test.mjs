@@ -213,6 +213,7 @@ describe("workbench", () => {
     server.state.chatDelay = 40;
     await p.keyboard.press("ControlOrMeta+1");
     await p.keyboard.press("ControlOrMeta+n");
+    await p.keyboard.press("Enter");
     await arriveNew();
     await box().fill("A longer answer please");
     await p.keyboard.press("Enter");
@@ -244,15 +245,85 @@ describe("workbench", () => {
     assert.equal(await menu.count(), 0);
     assert.equal(await account.evaluate((el) => el === document.activeElement), true);
   });
-  it("New starts a chat in the mode that is showing", async () => {
-    await p.keyboard.press("ControlOrMeta+2");
-    await p.keyboard.press("ControlOrMeta+3");
-    await p.keyboard.press("ControlOrMeta+n");
-    await arrive("/agentic-chat");
-    await p.getByRole("group", { name: "Chat mode" }).getByRole("button", { name: "Quick Chat" }).click();
-    await p.getByRole("navigation", { name: "Places" }).getByRole("button", { name: "New" }).click();
-    await arriveNew();
-    await p.getByTestId("greeting").getByText(/^Good (morning|afternoon|evening), Test$/).waitFor();
+  describe("New", () => {
+    const menu = () => p.getByRole("menu", { name: "New chat" });
+    const choice = (name) => menu().getByRole("menuitem", { name });
+    const button = () => p.getByRole("navigation", { name: "Places" }).getByRole("button", { name: "New", exact: true });
+    const focused = (locator) => locator.evaluate((el) => el === document.activeElement);
+    const closed = () => until(async () => (await menu().count()) === 0, "the choice is closed");
+    it("opens a choice beside the button and goes nowhere by itself", async () => {
+      await p.keyboard.press("ControlOrMeta+3");
+      await arrive("/ai-tools");
+      await button().click();
+      await menu().waitFor();
+      assert.deepEqual(await menu().getByRole("menuitem").evaluateAll((all) => all.map((el) => el.getAttribute("aria-label"))), ["Quick Chat", "Agentic Chat"]);
+      assert.equal(await at(), "/ai-tools");
+      assert.equal(await button().getAttribute("aria-expanded"), "true");
+      const [b, m] = await Promise.all([button().boundingBox(), menu().boundingBox()]);
+      assert.ok(m.x >= b.x + b.width && Math.abs(m.y - b.y) < 16, "to the right, level with the button");
+    });
+    it("goes away with Esc, a click elsewhere, or the button again", async () => {
+      await p.keyboard.press("Escape");
+      await closed();
+      assert.equal(await focused(button()), true);
+      await button().click();
+      await menu().waitFor();
+      await p.locator(".wb-header").getByRole("heading", { name: "AI Tools" }).click();
+      await closed();
+      await button().click();
+      await menu().waitFor();
+      await button().click();
+      await closed();
+      assert.equal(await at(), "/ai-tools");
+    });
+    it("works from the keyboard", async () => {
+      await button().focus();
+      await p.keyboard.press("ArrowRight");
+      await until(() => focused(choice("Quick Chat")), "the first one is ready");
+      await p.keyboard.press("ArrowDown");
+      assert.equal(await focused(choice("Agentic Chat")), true);
+      await p.keyboard.press("q");
+      assert.equal(await focused(choice("Quick Chat")), true);
+      await p.keyboard.press("a");
+      await p.keyboard.press("Enter");
+      await arrive("/agentic-chat");
+      await closed();
+      await until(() => box().evaluate((el) => el === document.activeElement), "you can type at once");
+    });
+    it("each choice opens its own chat with the mouse, and the shortcut opens the same choice", async () => {
+      await p.keyboard.press("ControlOrMeta+n");
+      await choice("Quick Chat").click();
+      await arriveNew();
+      await p.getByTestId("greeting").getByText(/^Good (morning|afternoon|evening), Test$/).waitFor();
+      await p.keyboard.press("ControlOrMeta+n");
+      await choice("Agentic Chat").click();
+      await arrive("/agentic-chat");
+      await p.keyboard.press("ControlOrMeta+n");
+      await menu().waitFor();
+      await p.keyboard.press("ControlOrMeta+n");
+      await closed();
+    });
+    it("still opens, inside the window, with the sidebar closed and from History", async () => {
+      await p.keyboard.press("ControlOrMeta+4");
+      await arrive("/history");
+      await pane("sidebar").waitFor();
+      await p.locator(".wb-header").getByRole("button", { name: "New chat" }).click();
+      const inside = async () => {
+        const [m, width] = [await menu().boundingBox(), await p.evaluate(() => innerWidth)];
+        assert.ok(m.x >= 0 && m.x + m.width <= width && m.y > 30);
+      };
+      await inside();
+      await p.keyboard.press("Escape");
+      await closed();
+      await p.keyboard.press("ControlOrMeta+b");
+      await until(async () => (await pane("sidebar").count()) === 0, "the sidebar is closed");
+      await p.keyboard.press("ControlOrMeta+n");
+      await inside();
+      await p.keyboard.press("Enter");
+      await arriveNew();
+      await p.keyboard.press("ControlOrMeta+b");
+      await pane("sidebar").waitFor();
+    });
   });
   it("the octopus sits beside the greeting in both chats, moves gently, and rests when asked to", async () => {
     const octopus = p.getByTestId("octopus");

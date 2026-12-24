@@ -36,14 +36,14 @@ This is not a website wrapper: the UI is compiled into the app and loads from `h
 
 ## 3. Shared code
 
-`npm run shared:sync` follows the import graph from `src/renderer/main.jsx` and copies exactly the files it reaches from `../openledger_chat` into `shared/web` (762 source files and 145 images today). It only reads the web app.
+`npm run shared:sync` follows the import graph from `src/renderer/main.jsx` and copies exactly the files it reaches from `../openledger_chat` into `shared/web` (789 source files and 145 images today). It only reads the web app.
 
 | Layer | Where | Edit it? |
 |---|---|---|
 | Shared | `shared/web` | Never. Change it in the web app and sync, or override it |
-| Overrides | `src/renderer/overrides`, same path as the file it replaces | Yes: 16 files, for the app shell, sign-in, session, language, wallet |
+| Overrides | `src/renderer/overrides`, same path as the file it replaces | Yes: 22 files, for the app shell, page shell, dialogs, viewer, Share, sign-in, session, language, wallet |
 | Next.js replacements | `src/renderer/next` | Yes: link, navigation, dynamic, image |
-| Desktop only | `src/main`, `src/preload`, `src/renderer/{app,screens,workbench,styles}` | Yes |
+| Desktop only | `src/main`, `src/preload`, `src/renderer/{app,kit,screens,workbench,styles}` | Yes |
 
 `shared/web` is committed, so the desktop app builds without the web repository. The sync stops if a shared file was edited by hand, if server code becomes reachable, or if the trace is incomplete.
 
@@ -68,9 +68,12 @@ Over any screen: Search (Cmd/Ctrl+K), Settings (Cmd/Ctrl+,), Plans
 |---|---|
 | One sidebar, the same on every screen | `workbench/sidebar.jsx`. Order: places, then chats, then the account |
 | Screens keep their place | Settings and Plans are dialogs (`overlay-state.js`), so a chat that is answering is never unmounted. Their addresses still work: `navigate()` hands them over |
-| Pages look alike | `Page`, `Tabs` and `SearchBox` in `workbench/controls.jsx`. `Cmd/Ctrl+F` goes to the page's search box |
+| Pages look alike | Built from `src/renderer/kit`: see [DESKTOP_DESIGN_SYSTEM.md](DESKTOP_DESIGN_SYSTEM.md). `Cmd/Ctrl+F` goes to the page's search box |
+| A chat's controls are in the window's top bar | Title, its menu and where it is kept on the left; Share and details on the right (`workbench/window-bar.jsx`) |
 | The window controls never vanish | On the sidebar when it is open, on the header when it is not. The left window edge slides a closed sidebar out |
-| Quiet by default | No status bar. Notices appear at the bottom only when there is one |
+| A guest has every setting that needs no account | Beside "Sign in" at the foot of the sidebar: settings, theme, language, memory, storage, shortcuts, help, plans (`workbench/account-menu.jsx`) |
+| New asks which chat | A flyout beside the button (`workbench/new-chat.jsx`), also on Cmd/Ctrl+N: Quick Chat or Agentic Chat. Nothing opens until one is chosen |
+| Quiet by default | Chats have no status bar; lists have one. Notices appear at the bottom only when there is one |
 
 | Part | File | Note |
 |---|---|---|
@@ -78,7 +81,8 @@ Over any screen: Search (Cmd/Ctrl+K), Settings (Cmd/Ctrl+,), Plans
 | Frame | `workbench/workbench.jsx` | Mounts once. Only the screen inside changes |
 | Dialog frame | `workbench/overlay.jsx` | Not a browser `<dialog>`: the shared checkout and confirmations must be able to open above it |
 | Screen to frame | `workbench/screen-controls.js` | Shared screens hand actions to `<AppShell>`; our override passes them to the frame |
-| Pane sizes | `workbench/layout.js` | The user's sizes are kept; `fitLayout` decides what fits this window |
+| Downloads | `src/main/downloads.js` | Saved to Downloads; the window says where and can show the file. It can only name files this app saved |
+| Pane sizes | `workbench/layout.js` | A chat's details panel starts closed, a list's starts open. The user's sizes are kept; `fitLayout` decides what fits this window |
 | History | `workbench/history/*` | One list for the sidebar, the History page and search |
 | Look of shared screens | `styles/shared-screens.css` | Density and layout only |
 

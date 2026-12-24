@@ -77,6 +77,60 @@ describe("guest", () => {
     await t.page.getByTestId("settings-usage").waitFor();
     await t.page.keyboard.press("Escape");
   });
+  describe("without an account", () => {
+    const button = () => t.page.getByRole("button", { name: "Settings and help" });
+    const menu = () => t.page.getByRole("menu", { name: "Settings and help" });
+    const dark = () => t.page.evaluate(() => document.documentElement.classList.contains("dark"));
+    it("the menu at the foot of the sidebar has everything that needs no sign-in, and nothing that does", async () => {
+      await t.go("/chat");
+      await button().click();
+      assert.deepEqual(await menu().getByRole("menuitem").evaluateAll((all) => all.map((el) => el.querySelector("span").innerText)), ["Settings", "Language", "Memory", "Storage", "Keyboard shortcuts", "Help center", "Plans"]);
+    });
+    it("the theme changes from the menu, by mouse and by keyboard, and is remembered", async () => {
+      await menu().getByRole("menuitemradio", { name: "Light" }).click();
+      assert.equal(await dark(), false);
+      assert.equal(await menu().count(), 1, "the menu stays, to show the result");
+      await t.page.keyboard.press("ArrowRight");
+      assert.equal(await dark(), true);
+      assert.equal(await menu().getByRole("menuitemradio", { name: "Dark" }).getAttribute("aria-checked"), "true");
+      await until(async () => (await t.app.evaluate(({ nativeTheme }) => nativeTheme.themeSource)) === "dark", "the window follows");
+      await t.page.keyboard.press("ArrowDown");
+      assert.match(await t.page.evaluate(() => document.activeElement.innerText), /Language/);
+      await t.page.keyboard.press("Escape");
+      assert.equal(await menu().count(), 0);
+      assert.equal(await button().evaluate((el) => el === document.activeElement), true);
+    });
+    it("each entry opens what it says", async () => {
+      const pick = async (name) => {
+        await button().click();
+        await menu().getByRole("menuitem", { name }).click();
+      };
+      await pick("Settings");
+      await t.page.getByTestId("settings-appearance").getByText("Match system").waitFor();
+      await t.page.keyboard.press("Escape");
+      for (const [name, id] of [["Memory", "memory"], ["Storage", "storage"]]) {
+        await pick(name);
+        await t.page.getByTestId(`settings-${id}`).waitFor();
+        await t.page.keyboard.press("Escape");
+      }
+      await pick("Keyboard shortcuts");
+      await t.page.getByRole("dialog", { name: "Keyboard shortcuts" }).waitFor();
+      await t.page.keyboard.press("Escape");
+      await pick("Plans");
+      await t.page.getByRole("dialog", { name: "Plans" }).waitFor();
+      await t.page.keyboard.press("Escape");
+      await pick("Help center");
+      await until(async () => (await t.opened()).some((u) => u.endsWith("/help")), "help in the browser");
+    });
+    it("Sign in is in the top bar and beside the menu", async () => {
+      await t.page.locator(".wb-header").getByRole("button", { name: "Sign in" }).click();
+      await until(async () => (await t.page.evaluate(() => location.pathname)) === "/login", "the sign-in screen");
+      await t.go("/chat");
+      await t.page.getByRole("button", { name: "Sign in / Sign up" }).click();
+      await until(async () => (await t.page.evaluate(() => location.pathname)) === "/login", "the sign-in screen again");
+      await t.go("/history");
+    });
+  });
   it("an unknown address says so", async () => {
     await t.go("/nowhere");
     await t.page.getByTestId("screen-not-found").waitFor();

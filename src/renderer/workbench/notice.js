@@ -1,18 +1,21 @@
-/** One line in the status bar, for something the user should know but need not answer. */
+/** One line over the screen, for something the user should know but need not answer. It may offer one action. */
 import { useSyncExternalStore } from "react";
 
-let notice = "";
+const NONE = Object.freeze({ text: "", action: null });
+let notice = NONE;
 let timer;
 const listeners = new Set();
-const set = (text) => {
-  notice = text;
+const set = (next) => {
+  notice = next;
   listeners.forEach((l) => l());
 };
-export function showNotice(text, ms = 8000) {
+/** @param {{ label: string, run: () => void }} [action] */
+export function showNotice(text, ms = 8000, action = null) {
   clearTimeout(timer);
-  set(text);
-  timer = setTimeout(() => set(""), ms);
+  set({ text, action });
+  timer = setTimeout(hideNotice, ms);
 }
+export const hideNotice = () => set(NONE);
 export const useNotice = () =>
   useSyncExternalStore(
     (l) => {

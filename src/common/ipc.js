@@ -18,6 +18,8 @@ export const IPC = Object.freeze({
   MENU_POPUP: "menu:popup",
   CONFIRM: "dialog:confirm",
   WINDOW_NEW: "window:new",
+  DOWNLOAD_DONE: "download:done", // event
+  DOWNLOAD_SHOW: "download:show",
   COMMAND: "app:command", // event: menu, tray and deep-link commands
 });
 

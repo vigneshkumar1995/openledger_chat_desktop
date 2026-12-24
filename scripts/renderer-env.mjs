@@ -56,8 +56,6 @@ export function rendererDefines(config, mode) {
  */
 export const PUBLIC_LINK_FILES = Object.freeze([
   "components/chat/chat-screen.jsx",
-  "components/agentic-v2/share-dialog.jsx",
-  "components/souls/directory.jsx",
   "lib/referral/store.js",
 ]);
 export function rewritePublicLinks(relative, code) {
@@ -65,4 +63,32 @@ export function rewritePublicLinks(relative, code) {
   const out = code.replaceAll("window.location.origin", "__WEB_ORIGIN__");
   if (out === code) throw new Error(`${relative}: window.location.origin not found. Update PUBLIC_LINK_FILES in scripts/renderer-env.mjs.`);
   return out;
+}
+
+/**
+ * Small changes to shared files that have no seam to override. Copying a whole
+ * file for one tag would leave a stale copy behind; these fail the build
+ * instead when the web app changes the line they rely on.
+ */
+const VIDEO = (code) => (/<video\b(?=[^>]*?\bcontrols\b)/s.test(code) ? `import { VideoPlayer as DesktopVideo } from "@desktop/kit/player";\n${code.replace(/<video\b(?=[^>]*?\bcontrols\b)/gs, "<DesktopVideo").replaceAll("</video>", "</DesktopVideo>")}` : code);
+const CHAT_HEADER = /<div( className="[^"]*" data-testid="chat-header")>(.*?)\n        <\/div>/s;
+export const SHARED_EDITS = Object.freeze({
+  /* The chat's own bar (Synced, Share, the Soul) goes to the window's top bar. */
+  "components/agentic-v2/agentic-v2-screen.jsx": (code) => (CHAT_HEADER.test(code) && code.includes("<ChatModeSelect ") ? `import { ShareIcon, TitleChatMode, WindowBar } from "@desktop/workbench/window-bar";\n${code.replace(CHAT_HEADER, "<WindowBar$1>$2\n        </WindowBar>").replace("<ChatModeSelect ", "<TitleChatMode ").replace("icon={Share2}", "icon={ShareIcon}")}` : code),
+  /* …where its menu opens to the right, not over the sidebar. */
+  "components/agentic-v2/chat-mode-select.jsx": (code) => code.replace('placement="bottom end"', 'placement="bottom start"'),
+  /* Every video plays in the desktop player. */
+  "components/chat/generated-video.jsx": VIDEO,
+  "components/chat/request-image.jsx": VIDEO,
+  "components/agentic-v2/cards/media-job-card.jsx": VIDEO,
+  "components/agentic-v2/cards/video-proposal-card.jsx": VIDEO,
+  "components/tools-hub/workspaces/outputs/media-output.jsx": VIDEO,
+});
+export function editShared(relative, code) {
+  const edit = SHARED_EDITS[relative];
+  if (!edit) return null;
+  const out = edit(code);
+  if (out === code) throw new Error(`${relative}: the part the desktop app changes was not found. Update SHARED_EDITS in scripts/renderer-env.mjs.`);
+  /* "use client" must stay the first statement. */
+  return out.replace(/^(import [^\n]*\n)((?:\s|\/\*.*?\*\/)*"use client";\n)/s, "$2$1");
 }

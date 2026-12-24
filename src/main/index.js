@@ -1,4 +1,5 @@
 /** Main process entry: one instance, one session, any number of windows. */
+import fs from "node:fs";
 import path from "node:path";
 import { BrowserWindow, Menu, Notification, Tray, app, dialog, ipcMain, nativeImage, nativeTheme, protocol, session, shell } from "electron";
 import { IPC } from "../common/ipc.js";
@@ -6,6 +7,7 @@ import { cleanConfirm, cleanMenuItems } from "../common/menu-items.js";
 import { APP_ORIGIN, SCHEME, SCHEME_PRIVILEGES, createProtocolHandler } from "./app-protocol.js";
 import { createAuthService } from "./auth/auth-service.js";
 import { readConfig } from "./config.js";
+import { createDownloads } from "./downloads.js";
 import { LINK_SCHEME, deepLinkIn, parseDeepLink } from "./deep-links.js";
 import { createLog } from "./log.js";
 import { installMenu } from "./menu.js";
@@ -40,10 +42,11 @@ async function run() {
   let quitting = false;
   let tray = null;
   let marker = "";
+  let downloads = null;
   let pendingLink = deepLinkIn(process.argv);
 
   registerLinkScheme();
-  const windows = createWindowManager({ config, prefs, log, isQuitting: () => quitting, onStay: () => (quitting = false) });
+  const windows = createWindowManager({ config, prefs, log, isQuitting: () => quitting, onStay: () => (quitting = false), saveAs: (contents, url) => downloads.saveAs(contents, url) });
   const command = (c) => {
     windows.show();
     windows.send(IPC.COMMAND, c);
@@ -73,6 +76,7 @@ async function run() {
 
   appSession.protocol.handle(SCHEME, createProtocolHandler({ config, fetchImpl, root: path.join(import.meta.dirname, "renderer"), onError: (err, target) => log.warn("request failed", new URL(target).pathname, err) }));
   guardPermissions(appSession);
+  downloads = createDownloads({ session: appSession, folder: () => app.getPath("downloads"), log, tell: (contents, message) => contents.send(IPC.DOWNLOAD_DONE, message) });
   await watchMarker(appSession);
 
   const updater = createUpdater({ config, prefs, log, publish: (state) => windows.broadcast(IPC.UPDATE_STATE, state) });
@@ -182,6 +186,11 @@ async function run() {
       const { response } = await dialog.showMessageBox(BrowserWindow.fromWebContents(event.sender), { type: danger ? "warning" : "question", message, detail, buttons: [confirm, "Cancel"], defaultId: danger ? 1 : 0, cancelId: 1, noLink: true });
       return response === 0;
     });
+    handle(IPC.DOWNLOAD_SHOW, (id) => {
+      const file = downloads.fileOf(id);
+      if (!file || !fs.existsSync(file)) throw new Error("The file has been moved or deleted.");
+      shell.showItemInFolder(file);
+    });
     handle(IPC.WINDOW_NEW, (to) => void windows.openAt(to));
     handle(IPC.UPDATE_CHECK, () => updates.check());
     handle(IPC.UPDATE_INSTALL, () => updates.install());
@@ -212,7 +221,7 @@ async function run() {
     const icon = nativeImage.createFromPath(path.join(import.meta.dirname, "icons", process.platform === "darwin" ? "trayTemplate.png" : "tray.png"));
     const item = new Tray(icon);
     item.setToolTip("HeyOpen");
-    item.setContextMenu(Menu.buildFromTemplate([{ label: "Open HeyOpen", click: () => windows.show() }, { label: "New chat", click: () => command({ name: "run", id: "chat.new" }) }, { type: "separator" }, { label: "Quit", role: "quit" }]));
+    item.setContextMenu(Menu.buildFromTemplate([{ label: "Open HeyOpen", click: () => windows.show() }, { label: "New quick chat", click: () => command({ name: "run", id: "chat.quick" }) }, { label: "New agentic chat", click: () => command({ name: "run", id: "agentic.new" }) }, { type: "separator" }, { label: "Quit", role: "quit" }]));
     if (process.platform !== "darwin") item.on("click", () => windows.show());
     return item;
   }

@@ -55,16 +55,3 @@ export function Tabs({ label, tabs, value, onChange }) {
     </div>
   );
 }
-
-/** A page with a title: the same column, title line and spacing for every one. */
-export function Page({ title, actions, toolbar, children, ...rest }) {
-  return (
-    <div className="wb-scroll h-full" {...rest}>
-      <div className="wb-page">
-        <header className="wb-page-head"><h1>{title}</h1>{actions}</header>
-        {toolbar ? <div className="wb-page-bar">{toolbar}</div> : null}
-        {children}
-      </div>
-    </div>
-  );
-}

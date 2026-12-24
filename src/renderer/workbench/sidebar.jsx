@@ -4,7 +4,7 @@
  */
 import { useEffect, useState } from "react";
 import { usePathname } from "next/navigation";
-import { ArrowLeft, ArrowRight, Bot, CalendarClock, ChevronDown, Columns2, Drama, Globe, History, Images, LayoutGrid, MessageSquare, NotebookPen, PanelLeft, Plug, Plus, Search, Users, WandSparkles } from "lucide-react";
+import { ArrowLeft, ArrowRight, Bot, CalendarClock, ChevronDown, ChevronRight, Columns2, Drama, Globe, History, Images, LayoutGrid, MessageSquare, NotebookPen, PanelLeft, Plug, Plus, Search, Users, WandSparkles } from "lucide-react";
 import { commandById } from "../../common/commands.js";
 import { AccountMenu } from "./account-menu";
 import { isAgenticRoomsEnabled } from "@/lib/agentic-v2/flags";
@@ -13,6 +13,7 @@ import { IconButton, keysOf, tip } from "./controls";
 import { ChatList } from "./history/chat-list";
 import { go } from "./history/history-provider";
 import { useLayout } from "./layout";
+import { toggleNewChat, useNewChatOpen } from "./new-chat";
 import { useAccess } from "./use-access";
 import { isStart } from "./views";
 
@@ -34,7 +35,6 @@ export function WindowControls({ open }) {
 }
 
 const PLACES = [
-  ["start", "chat.new", Plus, "New"],
   [null, "palette.open", Search, "Search"],
   ["compare", "go.compare", Columns2, "Compare"],
   ["souls", "go.souls", Drama, "Souls"],
@@ -51,6 +51,20 @@ const MORE = [
   ["styles", "go.styles", WandSparkles, "Photo styles"],
   ...(isAgenticRoomsEnabled() ? [["rooms", null, Users, "Team chats", "/agentic-chat/rooms"]] : []),
 ];
+
+/** Opens the choice of chat beside it (new-chat.jsx), as a submenu does. */
+function NewButton({ here }) {
+  const open = useNewChatOpen();
+  return (
+    <button type="button" data-new-chat className="wb-row wb-place w-full" aria-label="New" title={tip("chat.new")} aria-haspopup="menu" aria-expanded={open} aria-controls="new-chat-menu" aria-current={here ? "page" : undefined} onClick={(e) => toggleNewChat(e.currentTarget)} onKeyDown={(e) => {
+      if (e.key !== "ArrowRight" || open) return;
+      e.preventDefault();
+      toggleNewChat(e.currentTarget);
+    }}>
+      <Plus aria-hidden /> <span className="flex-1 truncate text-left">New</span> <kbd>{keysOf("chat.new")}</kbd> <ChevronRight aria-hidden className="wb-chevron" />
+    </button>
+  );
+}
 
 function Place({ item: [id, command, Icon, label, to], here, inner = false }) {
   return (
@@ -86,6 +100,7 @@ export function Sidebar({ area }) {
       <div className="wb-drag wb-side-head"><WindowControls open /></div>
       <div className="wb-side-body">
         <nav aria-label="Places" className="shrink-0 px-2 pt-1">
+          <NewButton here={here === "start"} />
           {PLACES.filter(([id]) => id !== "connections" || agentic).map((item) => <Place key={item[1]} item={item} here={here} />)}
           {agentic ? <More here={here} /> : null}
         </nav>

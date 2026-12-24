@@ -151,6 +151,7 @@ export async function startMockBackend(port = 0) {
       send({ type: "text-delta", id: "t1", delta: `word${i} ` });
       await sleep(state.chatDelay);
     }
+    for (const url of state.chatFiles ?? []) send({ type: "file", url, mediaType: url.endsWith(".mp4") ? "video/mp4" : "image/png" });
     for (const part of [{ type: "text-end", id: "t1" }, { type: "finish-step" }, { type: "finish" }]) send(part);
     if (open) {
       res.write("data: [DONE]\n\n");

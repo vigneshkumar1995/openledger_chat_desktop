@@ -9,4 +9,5 @@
 @import "@fontsource-variable/roboto-mono";
 @import "./desktop.css";
 @import "./workbench.css";
+@import "./kit.css";
 @import "./shared-screens.css";

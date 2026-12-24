@@ -7,7 +7,6 @@
 .wb-main { --column: 760px; }
 .wb-main[data-wide] { --column: 1200px; }
 .wb-main .max-w-3xl { max-width: var(--column); }
-.wb-main [data-testid="chat-header"] { border: 0; padding-block: 0; }
 
 /* An empty chat: greeting, message box, recent tools (workbench/start-panel.jsx), together in the middle. */
 .wb-main [data-thread-viewport] > .min-h-full { gap: 24px; }
@@ -58,13 +57,13 @@
 .wb-plans .sp-card .sp-pinc { margin-top: 18px; padding-top: 16px; font-size: 14px; }
 .wb-plans .sp-pf2 li { font-size: 13px; }
 
-/* ---- pages that are not a chat: the shared pages take the same column, title and spacing as ours */
-.wb-shared .max-w-5xl { max-width: 1000px; padding: 20px 32px 48px; }
-.wb-shared h1 { font: inherit; font-size: 22px; font-weight: 600; letter-spacing: -0.01em; }
-.wb-shared [data-testid="v2-page-back"] { display: none; } /* the sidebar is always there */
+/* ---- shared page bodies inside our page frame (kit/page.jsx draws the title and the bar) */
+.wb-shared h1 { font: inherit; font-size: 16px; font-weight: 600; }
+.wb-shared .font-display { font-family: inherit; font-weight: 600; }
 .wb-shared [role="tablist"] { flex-wrap: wrap; }
-.wb-page-wide { max-width: 1400px; }
-.wb-page-sub { margin: 2px 0 20px; color: var(--text-secondary); }
 /* Titles in the start screen's type, not the website's display face. */
-.wb-main[data-area="compare"] h1.font-display, .souls-hub h1.font-display { font-family: inherit; font-size: 30px; font-weight: 500; letter-spacing: -0.02em; line-height: 1.3; }
-.souls-hub .souls { padding-top: 24px; }
+.wb-main[data-area="compare"] h1.font-display { font-family: inherit; font-size: 30px; font-weight: 500; letter-spacing: -0.02em; line-height: 1.3; }
+
+/* ---- pop-ups the shared screens draw themselves: a desktop window's corners and shade, no blur behind them */
+.fixed.backdrop-blur-sm:has(> [role="dialog"], > [role="alertdialog"]) { background: rgb(0 0 0 / 0.4); backdrop-filter: none; }
+.fixed.backdrop-blur-sm > :is([role="dialog"], [role="alertdialog"]) { border-radius: 12px; box-shadow: 0 24px 64px -16px rgb(0 0 0 / 0.45); }

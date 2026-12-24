@@ -52,7 +52,11 @@ export function forwardHeaders(headers) {
   return Object.fromEntries([...headers].filter(([name]) => !DROPPED_REQUEST_HEADERS.test(name)));
 }
 export function returnHeaders(headers) {
-  return new Headers([...headers].filter(([name]) => !DROPPED_RESPONSE_HEADERS.test(name)));
+  const out = new Headers([...headers].filter(([name]) => !DROPPED_RESPONSE_HEADERS.test(name)));
+  /* A video can only be skipped through when its length is known. The length of a compressed answer is not that of what we pass on. */
+  const length = headers.get("content-length");
+  if (length && !headers.get("content-encoding")) out.set("content-length", length);
+  return out;
 }
 /** Is `value` an https address on an approved storage host? */
 export function storageTarget(value, hosts) {

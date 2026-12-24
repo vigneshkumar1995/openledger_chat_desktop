@@ -8,8 +8,9 @@ import { KIND_AGENTIC, KIND_COMPARE, KIND_QUICK } from "@/lib/chat/unified-histo
 import { getSnapshot } from "@desktop/next/location-store";
 import { commandForEvent } from "../../common/commands.js";
 import { go, openRow, startNew } from "./history/history-provider";
-import { layoutStore } from "./layout";
+import { detailsKey, layoutStore } from "./layout";
 import { cyclePane, focusComposer, focusPageSearch, stopAnswer } from "./focus";
+import { toggleNewChat } from "./new-chat";
 import { openPalette } from "./palette-state";
 import { viewFor } from "./views";
 import { showNotice } from "./notice";
@@ -29,26 +30,23 @@ function step(by) {
   openRow(rows[at < 0 ? 0 : (at + by + rows.length) % rows.length]);
 }
 
-const NEW = { chat: KIND_QUICK, agentic: KIND_AGENTIC, compare: KIND_COMPARE };
-/* Read from the address: the stored mode follows a moment later, and keys can come faster than that. */
-function currentMode() {
-  const { area } = viewFor(window.location.pathname);
-  return Object.hasOwn(NEW, area) ? area : layoutStore.get().mode;
-}
 function showMode(mode, to) {
   layoutStore.set({ mode });
   go(to);
 }
 
+const paneShown = (name) => Boolean(document.querySelector(`[data-pane="${name}"]`));
 const RUN = {
-  "chat.new": () => startNew(NEW[currentMode()]),
+  "chat.new": () => toggleNewChat(),
+  "chat.quick": () => startNew(KIND_QUICK),
   "agentic.new": () => startNew(KIND_AGENTIC),
   "window.new": () => window.heyopen.openWindow(getSnapshot().href),
   "settings.open": () => openSettings(),
   "palette.open": () => openPalette("all"),
   "palette.commands": () => openPalette("commands"),
-  "sidebar.toggle": () => layoutStore.set({ sidebarOpen: !layoutStore.get().sidebarOpen }),
-  "inspector.toggle": () => layoutStore.set({ inspectorOpen: !layoutStore.get().inspectorOpen }),
+  /* By what is on screen: a pane that is on but has no room is opened, not switched off. */
+  "sidebar.toggle": () => layoutStore.set({ sidebarOpen: !paneShown("sidebar") }),
+  "inspector.toggle": () => layoutStore.set({ [detailsKey(viewFor(window.location.pathname).details)]: !paneShown("inspector") }),
   "reading.toggle": () => layoutStore.set({ wide: !layoutStore.get().wide }),
   "layout.reset": () => layoutStore.reset(),
   "theme.toggle": () => themeStore.set(document.documentElement.classList.contains("dark") ? "light" : "dark"),

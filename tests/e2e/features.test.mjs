@@ -126,8 +126,8 @@ describe("the web app's other features", () => {
       const sent = asked("POST", "/api/chat").map((r) => JSON.parse(r.body));
       assert.deepEqual(sent.map((b) => [b.model, b.council]).sort(), [["claude-opus-5", "member"], ["gemini-2.5-pro", "member"]]);
     });
-    it("New starts another comparison, and the first opens again from the sidebar", async () => {
-      await p.keyboard.press("ControlOrMeta+n");
+    it("Compare starts another comparison, and the first opens again from the sidebar", async () => {
+      await place("Compare").click();
       await arrive("/compare-mode");
       await main().getByText("Multiple Models. One Verdict.").waitFor();
       await row("Is water wet?, Compare").click();
@@ -189,7 +189,7 @@ describe("the web app's other features", () => {
       await p.getByRole("tab", { name: "Compare" }).click();
       const line = p.getByRole("row", { name: /Is water wet/ });
       await line.waitFor();
-      assert.equal(await p.locator(".wb-table tbody tr").count(), 3);
+      assert.equal(await p.locator(".kit-table tbody tr").count(), 3);
       await line.focus();
       await p.keyboard.press("F2");
       await p.getByRole("textbox", { name: "Chat name" }).fill("Wet water");
@@ -204,25 +204,32 @@ describe("the web app's other features", () => {
     });
   });
 
+  const head = () => p.locator(".wb-header");
+  const details = () => p.getByTestId("page-details");
+  const status = () => p.locator(".kit-status");
+  const viewer = () => p.locator(".kit-viewer");
+
   describe("souls", () => {
+    const cards = (name) => (name ? main().getByTestId("soul-card").filter({ hasText: name }) : main().getByTestId("soul-card"));
     it("lists, searches and filters", async () => {
       await place("Souls").click();
-      const tiles = main().getByTestId("souls-catalog");
-      await tiles.getByText("Emma").first().waitFor();
+      await cards("Emma").waitFor();
       await p.keyboard.press("ControlOrMeta+f");
       await p.keyboard.type("spanish");
-      await until(async () => (await tiles.getByText("Emma").count()) === 0 && (await tiles.getByText("Carlos").count()) > 0, "only Carlos is left");
+      await until(async () => (await cards("Emma").count()) === 0 && (await cards("Carlos").count()) === 1, "only Carlos is left");
       await p.getByTestId("souls-search").fill("");
-      await main().getByTestId("souls-categories").getByRole("button", { name: "Wellness" }).click();
-      await until(async () => (await tiles.getByText("Jade").count()) > 0 && (await tiles.getByText("Carlos").count()) === 0, "Wellness only");
-      await main().getByTestId("souls-categories").getByRole("button", { name: "All" }).click();
+      await main().getByRole("tab", { name: "Wellness" }).click();
+      await until(async () => (await cards("Jade").count()) === 1 && (await cards("Carlos").count()) === 0, "Wellness only");
+      await main().getByRole("tab", { name: "All" }).click();
+      await cards("Carlos").waitFor();
     });
-    it("a profile starts a chat with that Soul", async () => {
-      await main().getByTestId("souls-catalog").getByText("Carlos").first().click();
-      await p.getByRole("dialog").getByText("Personality").waitFor();
-      await p.getByTestId("soul-talk").click();
+    it("selecting one shows its profile beside the list, and it starts a chat with that Soul", async () => {
+      await cards("Carlos").click();
+      await details().getByText("Personality").waitFor();
+      assert.equal(await cards("Carlos").getAttribute("aria-selected"), "true");
+      await details().getByTestId("soul-talk").click();
       await arrive("/soul/carlos-spanish-tutor");
-      await main().getByTestId("header-soul").getByText("Carlos").waitFor();
+      await head().getByTestId("header-soul").getByText("Carlos").waitFor();
       assert.equal(await place("Souls").getAttribute("aria-current"), "page");
       const box = main().getByRole("textbox").last();
       await box.fill("Hola");
@@ -246,126 +253,278 @@ describe("the web app's other features", () => {
       await arrive(/^\/soul\/emma-english-teacher\/3333/);
       await until(async () => (await row(/Grammar with Emma/).getAttribute("aria-selected")) === "true", "it is marked in the sidebar");
     });
-    it("the link to a Soul names the website", async () => {
+    it("the list view sorts nothing but shows the same Souls, and the link to one names the website", async () => {
       await place("Souls").click();
-      await main().getByRole("button", { name: "Copy link" }).first().click();
-      await main().getByRole("button", { name: "Link copied" }).waitFor();
+      await head().getByRole("button", { name: "List" }).click();
+      await cards("Emma").click();
+      assert.equal(await main().getByRole("grid", { name: "Souls" }).count(), 1);
+      await details().getByTestId("soul-copy-link").click();
+      await p.getByTestId("notice").getByText("Link copied").waitFor();
       assert.match(await t.app.evaluate(({ clipboard }) => clipboard.readText()), /^https?:\/\/[^/]+\/soul\/emma-english-teacher$/);
+      await head().getByRole("button", { name: "Grid" }).click();
     });
   });
 
   describe("library", () => {
     const items = () => main().getByTestId("library-item");
+    const item = (name) => items().filter({ hasText: name });
+    const count = (n, what) => until(async () => (await items().count()) === n, what ?? `${n} items`);
     it("lists, filters by kind and source, and searches", async () => {
       await place("Library").click();
-      await until(async () => (await items().count()) === 5, "all five items");
+      await count(5);
       await main().getByRole("tab", { name: "Images" }).click();
-      await until(async () => (await items().count()) === 2, "two pictures");
+      await count(2, "two pictures");
       await main().getByTestId("filter-source").selectOption("upload");
-      await until(async () => (await items().count()) === 1, "one upload");
+      await count(1, "one upload");
       await main().getByTestId("filter-source").selectOption("");
       await main().getByRole("tab", { name: "All" }).click();
       await p.keyboard.press("ControlOrMeta+f");
+      await p.keyboard.type("nothing like it");
+      await main().getByRole("button", { name: "Clear filters" }).click();
+      await count(5);
+      await p.keyboard.press("ControlOrMeta+f");
       await p.keyboard.type("fox");
-      await until(async () => (await items().count()) === 1, "the fox");
-      assert.equal(await items().first().locator("img").evaluate((i) => i.decode().then(() => i.naturalWidth)), 1);
+      await count(1, "the fox");
+      assert.equal(await items().first().locator("img").evaluate((i) => i.decode().then(() => i.naturalWidth)), 640);
+      await head().getByRole("searchbox").fill("");
+      await count(5);
     });
-    it("a picture opens, and goes into a new agentic chat without reloading the window", async () => {
+    it("a selected item is described on the right; the divider and Ctrl+J change that panel", async () => {
+      await item("A red fox").click();
+      await details().getByText("512 × 512").waitFor();
+      const width = () => details().evaluate((el) => el.clientWidth);
+      const before = await width();
+      await p.getByRole("separator", { name: "Resize details" }).focus();
+      await p.keyboard.press("ArrowLeft");
+      await until(async () => (await width()) === before + 16, "wider by one step");
+      await p.keyboard.press("ControlOrMeta+j");
+      await until(async () => (await details().count()) === 0, "it is closed");
+      await p.keyboard.press("ControlOrMeta+j");
+      await details().waitFor();
+    });
+    it("arrows move, Shift extends, and several are handled together", async () => {
+      await item("A red fox").focus();
+      await p.keyboard.press("Home");
+      await p.keyboard.press("ArrowRight");
+      await until(async () => (await item("Quarterly plan").getAttribute("aria-selected")) === "true", "the next one");
+      await p.keyboard.press("Shift+ArrowRight");
+      await status().getByText("2 of 5 items selected").waitFor();
+      await details().getByRole("button", { name: "Download 2 items" }).waitFor();
+      await p.keyboard.press("ControlOrMeta+a");
+      await status().getByText("5 of 5 items selected").waitFor();
+      await p.keyboard.press("Escape");
+      await status().getByText("5 items", { exact: true }).waitFor();
+    });
+    it("the list view sorts by its headings", async () => {
+      await head().getByRole("button", { name: "List" }).click();
+      const names = () => items().evaluateAll((rows) => rows.map((r) => r.cells[0].innerText.trim()));
+      await main().getByRole("button", { name: /^Name/ }).click();
+      assert.deepEqual(await names(), ["A red fox", "Quarterly plan", "Theme tune", "Uploaded photo", "Waves at dusk"]);
+      await main().getByRole("button", { name: /^Name/ }).click();
+      assert.equal((await names())[0], "Waves at dusk");
+      await main().getByRole("button", { name: /^Added/ }).click();
+      await head().getByRole("button", { name: "Grid" }).click();
+    });
+    it("Space opens the viewer: zoom, fit, turn, next, and Space closes it", async () => {
+      await item("A red fox").click();
+      await p.keyboard.press(" ");
+      await viewer().waitFor();
+      const zoom = () => p.getByTestId("viewer-zoom").innerText();
+      await until(async () => (await zoom()) !== "0%", "it is measured");
+      const fit = await zoom();
+      await p.keyboard.press("1");
+      await until(async () => (await zoom()) === "100%", "zoom is right");
+      await p.keyboard.press("+");
+      await until(async () => (await zoom()) === "150%", "zoom is right");
+      const image = p.getByTestId("viewer-image");
+      const left = async () => (await image.boundingBox()).x;
+      const start = await left();
+      const stage = await p.getByTestId("viewer-stage").boundingBox();
+      await p.mouse.move(stage.x + stage.width / 2, stage.y + stage.height / 2);
+      await p.mouse.down();
+      await p.mouse.move(stage.x + stage.width / 2, stage.y + stage.height / 2 + 60, { steps: 4 });
+      await p.mouse.up();
+      assert.ok((await viewer().count()) === 1 && (await left()) === start, "a drag moves the picture and closes nothing");
+      await p.keyboard.press("0");
+      await until(async () => (await zoom()) === fit, "zoom is right");
+      await image.dblclick();
+      await until(async () => (await zoom()) === "100%", "zoom is right");
+      await p.mouse.wheel(0, -400);
+      await until(async () => parseInt(await zoom(), 10) > 100, "the wheel zooms in");
+      await p.keyboard.press("r");
+      assert.match(await image.evaluate((el) => el.style.transform), /rotate\(90deg\)/);
+      await p.keyboard.press("ArrowRight");
+      await viewer().getByText("2 of 5").waitFor();
+      await p.keyboard.press("ArrowLeft");
+      await viewer().getByText("1 of 5").waitFor();
+      await p.keyboard.press("f");
+      await until(() => p.evaluate(() => Boolean(document.fullscreenElement)), "full screen");
+      await p.keyboard.press("f");
+      await until(() => p.evaluate(() => !document.fullscreenElement), "back in the window");
+      await p.keyboard.press(" ");
+      await until(async () => (await viewer().count()) === 0, "it closes");
+      assert.equal(await item("A red fox").evaluate((el) => el === document.activeElement), true);
+    });
+    it("a picture is copied as a picture", async () => {
+      await p.keyboard.press("ControlOrMeta+c");
+      await p.getByTestId("notice").getByText("Picture copied.").waitFor();
+      assert.equal(await p.evaluate(async () => (await createImageBitmap(await (await navigator.clipboard.read())[0].getType("image/png"))).width), 640);
+    });
+    it("a video plays with its own controls", async () => {
+      await item("Waves at dusk").dblclick();
+      const player = viewer().getByTestId("video-player");
+      await player.locator(".kit-bar").waitFor();
+      const video = (key) => player.locator("video").evaluate((v, k) => v[k], key);
+      await until(async () => !(await video("paused")) && (await video("currentTime")) > 0, "it starts by itself");
+      await p.keyboard.press("k");
+      await until(() => video("paused"), "K pauses");
+      await player.getByRole("slider", { name: "Position" }).fill("3");
+      await until(async () => (await video("currentTime")) === 3, "it seeks");
+      await p.keyboard.press("m");
+      await until(() => video("muted"), "M mutes");
+      await t.answer("1.5×");
+      await player.getByRole("button", { name: "Speed" }).click();
+      await until(async () => (await video("playbackRate")) === 1.5, "the speed changes");
+      await p.keyboard.press("Escape");
+      await until(async () => (await viewer().count()) === 0, "Escape closes it");
+    });
+    it("a picture goes into a new agentic chat without reloading the window", async () => {
       await p.evaluate(() => (window.sameWindow = true));
-      await items().first().getByRole("button", { name: /^Open/ }).click();
-      await p.getByTestId("library-viewer").waitFor();
-      await p.getByTestId("library-viewer").getByRole("button", { name: "Use in chat" }).click();
+      await t.answer("Use in chat");
+      await item("A red fox").click({ button: "right" });
       await arrive(/^\/agentic-chat/);
       await main().locator('img[src*="000000000101"]').first().waitFor();
       assert.equal(await p.evaluate(() => window.sameWindow), true);
     });
-    it("delete asks first, then removes it", async () => {
+    it("delete asks first, in the system's own dialog, then removes it", async () => {
       await place("Library").click();
-      await until(async () => (await items().count()) === 5, "all five items");
-      const tune = items().filter({ hasText: "Theme tune" });
-      await tune.hover();
-      await tune.getByTestId("library-card-delete").click();
-      await p.getByText("Delete this item?").waitFor();
+      await count(5);
+      await item("Theme tune").click();
+      await t.answer("Cancel", "Delete");
+      await p.keyboard.press("Delete");
+      await until(async () => (await t.asked()).at(-1).message === "Delete this item?", "it asks");
       assert.equal(server.state.assets.length, 5);
-      await p.getByRole("button", { name: "Delete", exact: true }).last().click();
-      await until(async () => (await items().count()) === 4, "four are left");
+      await details().getByTestId("library-delete").click();
+      await count(4, "four are left");
       assert.equal(server.state.assets.length, 4);
     });
   });
 
   describe("community feed", () => {
-    const cards = () => main().locator('[data-testid="feed-screen"] img[src*="/cdn/"]');
+    const tiles = () => main().locator("article");
+    const body = () => main().locator(".kit-body");
     it("loads more as you scroll, and stops at the end", async () => {
       await place("Community Feed").click();
-      await cards().first().waitFor();
-      const scroller = main().getByTestId("feed-screen").locator("xpath=..");
+      await tiles().first().waitFor();
       await until(async () => {
-        await scroller.evaluate((el) => el.scrollTo(0, el.scrollHeight));
-        return asked("GET", "/feeds/feeds-storages").length >= 3 && (await cards().count()) >= 27;
-      }, "three pages");
+        await body().evaluate((el) => el.scrollTo(0, el.scrollHeight));
+        return (await tiles().count()) === 30;
+      }, "all three pages");
+      await main().getByText("You’re all caught up.").waitFor();
       const pages = asked("GET", "/feeds/feeds-storages").length;
       await new Promise((r) => setTimeout(r, 500));
       assert.equal(asked("GET", "/feeds/feeds-storages").length, pages);
+      await body().evaluate((el) => el.scrollTo(0, 0));
     });
-    it("a picture opens large and Escape closes it", async () => {
-      await main().getByTestId("feed-screen").locator("xpath=..").evaluate((el) => el.scrollTo(0, 0));
-      await cards().first().click();
-      const large = p.locator('[role="dialog"]').last();
-      await large.waitFor();
+    it("the top bar's buttons sit at its right end", async () => {
+      const [bar, button] = await Promise.all([head().boundingBox(), head().getByRole("button", { name: "Toggle details" }).boundingBox()]);
+      assert.ok(bar.x + bar.width - (button.x + button.width) < 20);
+    });
+    it("shows only videos when asked, and the size slider changes the columns", async () => {
+      await main().getByRole("tab", { name: "Videos" }).click();
+      await until(async () => (await tiles().count()) === 1, "the one video");
+      await main().getByRole("tab", { name: "All" }).click();
+      const columns = () => main().locator(".kit-columns > div").count();
+      const before = await columns();
+      await status().getByRole("slider", { name: "Tile size" }).fill("150");
+      await until(async () => (await columns()) > before, "more columns");
+      await status().getByRole("slider", { name: "Tile size" }).fill("250");
+    });
+    it("a double click opens it large, the arrows go on, and closing selects where you ended", async () => {
+      await tiles().first().dblclick();
+      await viewer().getByText("1 of 30").waitFor();
+      await p.keyboard.press("ArrowRight");
+      await p.keyboard.press("ArrowRight");
+      await viewer().getByText("3 of 30").waitFor();
       await p.keyboard.press("Escape");
-      await until(async () => (await p.locator('[role="dialog"]').count()) === 0, "it closes");
+      await until(async () => (await viewer().count()) === 0, "it closes");
+      assert.equal(await main().locator('article[data-key="502"]').getAttribute("aria-selected"), "true");
+      await details().getByRole("button", { name: "Copy link" }).click();
+      await p.getByTestId("notice").getByText("Link copied").waitFor();
+      assert.match(await t.app.evaluate(({ clipboard }) => clipboard.readText()), /^https?:\/\/[^/]+\/images\/cdn\/2\.png$/);
     });
-    it("a failure is said, and coming back tries again", async () => {
+    it("a failure is said, and trying again works", async () => {
       server.state.failFeed = 9;
       await place("Library").click();
       await arrive("/library");
       await place("Community Feed").click();
       await main().getByText("Could not load feed").waitFor();
       server.state.failFeed = 0;
-      await place("Library").click();
-      await place("Community Feed").click();
-      await cards().first().waitFor();
+      await main().getByRole("button", { name: "Try again" }).click();
+      await tiles().first().waitFor();
     });
   });
 
-  it("a picture downloads from the Library and from the feed", async () => {
-    await t.app.evaluate(({ BrowserWindow }) => {
-      globalThis.saved = [];
-      BrowserWindow.getAllWindows()[0].webContents.session.on("will-download", (_e, item) => {
-        item.setSavePath(`${process.env.HEYOPEN_USER_DATA}/dl-${globalThis.saved.length}`);
-        item.once("done", (_x, state) => globalThis.saved.push([state, item.getReceivedBytes()]));
-      });
+  it("downloads go to the Downloads folder, and the window says so", async () => {
+    await t.app.evaluate(({ app, shell }) => {
+      app.setPath("downloads", process.env.HEYOPEN_USER_DATA);
+      shell.showItemInFolder = (file) => (globalThis.shown = file);
     });
-    const saved = (n) => until(async () => (await t.app.evaluate(() => globalThis.saved)).length === n, `download ${n}`);
     await place("Library").click();
-    const card = main().getByTestId("library-item").first();
-    await card.hover();
-    await card.getByTestId("library-card-download").click();
-    await saved(1);
+    await main().getByTestId("library-item").first().click();
+    await details().getByTestId("library-download").click();
+    await p.getByTestId("notice").getByText(/^Saved “.+” to Downloads\./).waitFor();
+    await p.getByTestId("notice").getByRole("button", { name: "Show" }).click();
+    await until(async () => Boolean(await t.app.evaluate(() => globalThis.shown)), "the folder opens");
     await place("Community Feed").click();
-    const picture = main().getByTestId("feed-screen").locator("article").first();
-    await picture.hover();
-    await picture.getByRole("button", { name: "Download" }).click();
-    await saved(2);
-    for (const [state, bytes] of await t.app.evaluate(() => globalThis.saved)) assert.ok(state === "completed" && bytes > 0, state);
+    await main().locator("article").first().click();
+    await main().locator("article").nth(3).click({ modifiers: ["ControlOrMeta"] });
+    await details().getByRole("button", { name: "Download 2 items" }).click();
+    await p.getByTestId("notice").getByText("Saved 2 files to Downloads.").waitFor();
   });
   it("scheduled: make, pause and delete a reminder", async () => {
     await t.go("/agentic-chat/scheduled");
     const rows = main().getByTestId("scheduled-row");
-    await rows.filter({ hasText: "Call mum" }).waitFor();
-    await main().getByTestId("scheduled-pause").or(rows.getByRole("button", { name: "Pause" })).first().click();
-    await rows.getByRole("button", { name: "Resume" }).waitFor();
+    const mum = rows.filter({ hasText: "Call mum" });
+    await mum.click();
+    await details().getByText("Every day at 6:00 pm").waitFor();
+    await details().getByTestId("scheduled-pause").click();
+    await details().getByRole("button", { name: "Resume" }).waitFor();
     assert.equal(server.state.tasks[0].status, "paused");
-    await rows.getByTestId("scheduled-delete").click();
-    await p.getByTestId("scheduled-confirm-delete").click();
+    await t.answer("Delete…", "Delete");
+    await mum.click({ button: "right" });
     await main().getByTestId("scheduled-empty").waitFor();
-    await main().getByTestId("scheduled-new").click();
-    await p.getByRole("dialog").waitFor();
+    await p.getByTestId("scheduled-new").click();
+    const editor = p.getByRole("dialog", { name: "New reminder or task" });
+    await editor.waitFor();
+    assert.equal(await editor.locator("#sched-title").evaluate((el) => el === document.activeElement), true);
+    await p.keyboard.type("Water the plants");
+    await editor.locator("#sched-repeat").selectOption("daily");
+    await editor.getByTestId("editor-save").click();
+    await rows.filter({ hasText: "Water the plants" }).waitFor();
+    await rows.first().dblclick();
+    await p.getByRole("dialog", { name: "Edit reminder" }).waitFor();
     await p.keyboard.press("Escape");
+    await until(async () => (await p.getByRole("dialog").count()) === 0, "Escape closes the editor");
   });
-  it("meeting notes lists earlier ones; photo styles asks for a picture, then opens a chat with it", async () => {
+  it("meeting notes lists earlier ones, and takes a dropped recording", async () => {
     await t.go("/agentic-chat/notes");
     await main().getByText("Monday standup").waitFor();
+    await main().getByTestId("recording-start").waitFor();
+    const drop = (name, type) => main().locator(".kit-drop").evaluate((el, [n, kind]) => {
+      const data = new DataTransfer();
+      data.items.add(new File([`ID3\u0004${"\u0000".repeat(2000)}`], n, { type: kind }));
+      el.dispatchEvent(new DragEvent("drop", { bubbles: true, cancelable: true, dataTransfer: data }));
+    }, [name, type]);
+    await drop("notes.txt", "text/plain");
+    await main().getByTestId("notes-problem").waitFor();
+    await drop("standup.mp3", "audio/mpeg");
+    await main().getByTestId("notes-file-name").getByText("standup.mp3").waitFor();
+    await main().getByRole("button", { name: "Remove this recording" }).click();
+    await main().getByRole("row", { name: /Monday standup/ }).dblclick();
+    await arrive(/^\/agentic-chat\/docs\//);
+  });
+  it("photo styles asks for a picture, then opens a chat with it", async () => {
     await p.evaluate(() => (window.sameWindow = true));
     await t.go("/agentic-chat/styles");
     await main().getByTestId("style-card").first().click();
@@ -373,6 +532,69 @@ describe("the web app's other features", () => {
     await arrive(/^\/agentic-chat/);
     await until(async () => asked("POST", "/api/agentic/v2/runs").some((r) => /000000000101/.test(r.body)), "the picture is sent");
     assert.equal(await p.evaluate(() => window.sameWindow), true);
+  });
+  it("a chat's title, where it is kept, Share and its menu are in the top bar", async () => {
+    await row(/Launch plan/).click();
+    await arrive(/^\/agentic-chat\/.+/);
+    await head().getByRole("heading", { name: /Launch plan/ }).waitFor();
+    await head().getByTestId("chat-mode-fixed").waitFor();
+    assert.equal(await main().getByTestId("share-link").count(), 0);
+    await head().getByTestId("share-link").click();
+    const panel = p.getByRole("dialog", { name: "Share and export" });
+    await panel.getByTestId("share-create").click();
+    await until(async () => /^https?:\/\//.test(await panel.getByRole("textbox", { name: "Share link" }).inputValue()), "a link to the website");
+    await panel.getByTestId("export-pdf").waitFor();
+    await p.keyboard.press("Escape");
+    await until(async () => (await panel.count()) === 0, "Escape closes it");
+    await t.answer("Rename…");
+    await head().getByRole("button", { name: "Chat actions" }).click();
+    await p.getByRole("dialog", { name: "Rename chat" }).getByRole("textbox").fill("Launch plan, final");
+    await p.keyboard.press("Enter");
+    await head().getByRole("heading", { name: "Launch plan, final" }).waitFor();
+  });
+  it("pictures and videos in a chat use the same viewer and player", async () => {
+    server.state.chatFiles = ["/images/cdn/3.png", "/images/cdn/4.png", "/images/cdn/1.mp4"];
+    await t.go("/chat");
+    await main().getByRole("textbox").last().fill("Draw something");
+    await p.keyboard.press("Enter");
+    const player = main().getByTestId("video-player");
+    await player.locator(".kit-bar").waitFor();
+    const shape = await player.boundingBox();
+    assert.ok(shape.width > 300 && Math.abs(shape.width / shape.height - 16 / 9) < 0.05, `the video's own shape, not ${shape.width}x${shape.height}`);
+    await player.getByRole("button", { name: "Play" }).click();
+    await until(() => player.locator("video").evaluate((v) => v.currentTime > 0), "it plays in the chat");
+    await player.getByRole("button", { name: "Pause" }).click();
+    await main().locator('img[src*="/cdn/3.png"]').first().click();
+    await viewer().getByText("1 of 2").waitFor();
+    await viewer().getByRole("button", { name: "Next" }).click();
+    await viewer().getByText("2 of 2").waitFor();
+    assert.equal(await viewer().getByRole("button", { name: "Copy image" }).count(), 1);
+    await p.keyboard.press("Escape");
+    await until(async () => (await viewer().count()) === 0, "it closes");
+    server.state.chatFiles = [];
+  });
+  it("every page fits the smallest window without scrolling sideways", async () => {
+    const size = (w, h) => t.app.evaluate(({ BrowserWindow }, [a, b]) => BrowserWindow.getAllWindows()[0].setSize(a, b), [w, h]);
+    await size(640, 480);
+    for (const path of ["/library", "/feed", "/soul", "/agentic-chat/scheduled", "/agentic-chat/notes", "/agentic-chat/styles", "/history", "/ai-tools"]) {
+      await t.go(path);
+      await arrive(path);
+      await until(async () => (await main().locator(".kit-body").count()) === 1 && (await head().getByRole("heading").isVisible()), `${path} is drawn with its title`);
+      const wide = await p.evaluate(() => [document.documentElement, document.querySelector(".kit-page"), document.querySelector(".kit-body"), document.querySelector(".wb-header")].filter((el) => el.scrollWidth > el.clientWidth + 1).map((el) => el.className || "page"));
+      assert.deepEqual(wide, [], path);
+    }
+    /* There is room for the sidebar or the details, never both; the button brings the details and takes them away. */
+    await t.go("/library");
+    await arrive("/library");
+    const shown = async () => [await p.locator('[data-pane="sidebar"]').count(), await details().count()];
+    const [, before] = await shown();
+    for (const open of [!before, Boolean(before)]) {
+      await head().getByRole("button", { name: "Toggle details" }).click();
+      await until(async () => (await details().count()) === Number(open), open ? "details" : "no details");
+      const [sidebar, panel] = await shown();
+      assert.ok(sidebar + panel <= 1);
+    }
+    await size(1400, 880);
   });
   it("invite shows a link to the website", async () => {
     await p.getByRole("button", { name: /^Account:/ }).click();

@@ -68,8 +68,8 @@ function Dialog({ label, children, className }) {
 }
 
 const TYPES = [["all", "All"], ["chats", "Chats"], ["tools", "Tools"], ["settings", "Settings"], ["commands", "Commands"]];
-const COMMAND_ITEMS = COMMANDS.filter((c) => !c.id.startsWith("palette.")).map((c) => ({ id: c.id, label: c.label, icon: Command, side: keysLabel(c.keys, mac), run: () => runCommand(c.id) }));
-const ACTIONS = new Set(["chat.new", "agentic.new", "window.new"]);
+const COMMAND_ITEMS = COMMANDS.filter((c) => !c.id.startsWith("palette.") && c.id !== "chat.new").map((c) => ({ id: c.id, label: c.label, icon: Command, side: keysLabel(c.keys, mac), run: () => runCommand(c.id) }));
+const ACTIONS = new Set(["chat.quick", "agentic.new", "window.new"]);
 
 function Search({ commandsOnly }) {
   const history = useHistoryList();
@@ -185,6 +185,8 @@ function Search({ commandsOnly }) {
   );
 }
 
+const ON_PAGES = [["Space", "Preview"], ["Enter", "Open or edit"], ["Shift+↑ ↓", "Select several"], ["CmdOrCtrl+A", "Select all"], ["CmdOrCtrl+C", "Copy the picture"], ["Delete", "Delete"], ["Shift+F10", "Actions"]];
+const IN_VIEWER = [["← →", "Previous or next"], ["+ −", "Zoom"], ["0", "Fit in the window"], ["1", "Actual size"], ["R", "Turn, or repeat a video"], ["F", "Full screen"], ["K", "Play or pause"], ["J L", "Back or on 10 seconds"], ["M", "Mute"], ["Esc", "Close"]];
 const IN_LISTS = [["Enter", "Open"], ["CmdOrCtrl+Enter", "Open in new window"], ["F2", "Rename"], ["Delete", "Delete"], ["Shift+F10", "Actions"], ["↑ ↓", "Move"]];
 function Shortcuts() {
   const groups = Object.entries(Object.groupBy(COMMANDS.filter((c) => c.keys), (c) => c.group));
@@ -195,7 +197,7 @@ function Shortcuts() {
         <button type="button" autoFocus className="wb-button" onClick={closePalette}>Close</button>
       </header>
       <div className="wb-scroll mt-3 max-h-[70vh] columns-2 gap-8">
-        {[...groups.map(([name, list]) => [name, list.map((c) => [c.keys, c.label])]), ["In the chat list", IN_LISTS]].map(([name, list]) => (
+        {[...groups.map(([name, list]) => [name, list.map((c) => [c.keys, c.label])]), ["In the chat list", IN_LISTS], ["In the Library, the feed and other lists", ON_PAGES], ["Viewer and player", IN_VIEWER]].map(([name, list]) => (
           <section key={name} className="mb-4 break-inside-avoid">
             <h3 className="pb-1 text-xs font-medium text-muted">{name}</h3>
             <dl>

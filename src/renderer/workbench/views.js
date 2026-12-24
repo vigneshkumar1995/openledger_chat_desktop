@@ -7,6 +7,9 @@ const PAGES = {
   "/agentic-chat/scheduled": "scheduled", "/agentic-chat/notes": "notes", "/agentic-chat/styles": "styles", "/agentic-chat/rooms": "rooms",
 };
 
+/** The ones that show the selected item in the right-hand panel (kit/page.jsx, `details`). */
+const WITH_DETAILS = new Set(["library", "feed", "scheduled"]);
+
 /**
  * `area` lights up the sidebar. `details` is the kind of right-hand panel the
  * screen has, or null. The sidebar itself is the same everywhere; only
@@ -16,8 +19,8 @@ export function viewFor(pathname) {
   if (["/login", "/signup", "/cancellation-survey"].some((p) => under(pathname, p))) return { area: "account", sidebar: false, details: null };
   if (under(pathname, "/agentic-chat/connectors")) return { area: "connections", sidebar: true, details: null };
   const page = Object.keys(PAGES).find((path) => under(pathname, path));
-  if (page) return { area: PAGES[page], sidebar: true, details: null };
-  if (under(pathname, "/soul")) return { area: "souls", sidebar: true, details: pathname.length > "/soul/".length ? "agentic" : null };
+  if (page) return { area: PAGES[page], sidebar: true, details: WITH_DETAILS.has(PAGES[page]) ? "page" : null };
+  if (under(pathname, "/soul")) return { area: "souls", sidebar: true, details: pathname.length > "/soul/".length ? "agentic" : "page" };
   if (under(pathname, "/credits")) return { area: "plans", sidebar: true, details: null };
   if (under(pathname, "/ai-tools")) return { area: "tools", sidebar: true, details: pathname.length > "/ai-tools/".length ? "tool" : null };
   if (under(pathname, "/history")) return { area: "history", sidebar: true, details: null };

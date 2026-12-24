@@ -42,6 +42,7 @@ contextBridge.exposeInMainWorld("heyopen", {
   menu: value(IPC.MENU_POPUP), // resolves to the chosen id, or null
   confirm: value(IPC.CONFIRM), // resolves to true or false
   openWindow: value(IPC.WINDOW_NEW),
+  downloads: { onDone: listen(IPC.DOWNLOAD_DONE), show: value(IPC.DOWNLOAD_SHOW) },
   onCommand: listen(IPC.COMMAND),
   takeCheckoutFlag: () => ipcRenderer.sendSync("checkout:take"),
 });

@@ -39,15 +39,18 @@ Last updated: 24 December 2026.
 
 ## Record
 
+- **Without an account (24 December, `feature/web-features`):** a settings menu beside "Sign in", with theme and language, and a Sign in button in the top bar of chats. The theme is in the signed-in account menu too.
+- **New (24 December, `feature/web-features`):** it opens a small choice beside the button, Quick Chat or Agentic Chat, instead of a chat. A new comparison starts from Compare.
+- **Desktop-native pages (24 December, `feature/web-features`):** a design system (`src/renderer/kit`, [DESKTOP_DESIGN_SYSTEM.md](DESKTOP_DESIGN_SYSTEM.md)) and Library, Community Feed, Souls, Scheduled, Meeting notes, Photo styles, History and AI Tools rebuilt on it, over the web app's own data code. One media viewer and one video player everywhere. Synced, Share and the Soul moved to the window's top bar; Share is a panel under its button. Confirmations are the system's. Downloads go to Downloads and say so. No new packages. The backend has no polls, and no names, likes or comments for the feed, so none are shown.
 - **Web features (24 December, `feature/web-features`):** Compare, Souls, Library, Community Feed, Scheduled, Meeting notes, Photo styles, Team chats (flagged) and Invite, on the web app's own code. Comparisons joined the history, search and folders. Fixed: Quit did nothing, silently, while an answer was being written; it now asks.
 
 - **Octopus (24 December, same branch):** the website's 3D octopus, at rest and without the seasonal hat, beside the start screen's greeting. It ships as a 0.3 MB image strip, so the app doesn't load the 3D engine. `scripts/render-octopus.mjs` makes the strip again if the website's octopus changes.
 - **Third pass (24 December, branch `redesign/desktop-layout`):** icon rail, top toolbar, per-area sidebars and status bar replaced by one sidebar; settings and plans became dialogs; AI Tools and History became pages; start screen centred. Fixed: resizing beside a chat row could drag the chat instead; a plain link to plans reloaded the window.
 - **Second pass (24 December):** the web-style frame was replaced by the workbench, and the scope cut to seven features. Compare, Souls, Library, Feed, Agents, Notes, Scheduled, Styles and Rooms were removed; 90 fewer shared files ship.
 - **Modified in the web app:** nothing.
-- **Reused:** 804 source files, listed with hashes in `shared/manifest.json`; 16 overrides.
+- **Reused:** 789 source files, listed with hashes in `shared/manifest.json`; 22 overrides.
 - **APIs:** unchanged. The web app's `/api/*`, Studio, the account API, Clerk's native API.
-- **Tests:** 157 unit, 90 end to end, all passing.
+- **Tests:** 189 unit, 110 end to end, all passing.
 
 ## Decisions waiting for the owner
 

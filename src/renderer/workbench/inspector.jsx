@@ -22,7 +22,7 @@ import { focusFirstItem, moveFocus } from "./list-keys";
 import { slotRef } from "./screen-controls";
 import { useOutline } from "./use-outline";
 
-const toolSlot = slotRef("inspector");
+const slot = slotRef("inspector");
 const TABS = { chat: [["model", "Model"], ["outline", "Outline"]], agentic: [["outline", "Outline"]] };
 
 export function Inspector({ kind }) {
@@ -39,7 +39,9 @@ export function Inspector({ kind }) {
     window.addEventListener(INSPECTOR_TAB_EVENT, onTab);
     return () => window.removeEventListener(INSPECTOR_TAB_EVENT, onTab);
   }, []);
-  if (kind === "tool") return <div ref={toolSlot} className="wb-scroll h-full" data-testid="tool-inspector" />;
+  /* The screen fills these itself. */
+  if (kind === "tool") return <div ref={slot} className="wb-scroll h-full" data-testid="tool-inspector" />;
+  if (kind === "page") return <div ref={slot} className="h-full" data-testid="page-details" />;
   const tabs = TABS[kind];
   const shown = tabs.some(([id]) => id === tab) ? tab : tabs[0][0];
   return (

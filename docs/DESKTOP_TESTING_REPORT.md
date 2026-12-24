@@ -9,8 +9,8 @@ Where: Linux x64 container, as an ordinary user with the sandbox on, against `te
 
 | Suite | Result |
 |---|---|
-| Unit (`npm test`) | 157 of 157 passed |
-| End to end (`npm run test:e2e`) | 90 of 90 passed, three runs in a row: 34 app, 27 workbench, 29 features |
+| Unit (`npm test`) | 189 of 189 passed |
+| End to end (`npm run test:e2e`) | 110 of 110 passed |
 | Fresh sync, build, then both suites | Passed |
 | Packaged Linux app starts (`npm run test:packaged`) | Passed |
 | AppImage and deb | Built from the previous version; not rebuilt since the workbench |
@@ -63,6 +63,8 @@ Where: Linux x64 container, as an ordinary user with the sandbox on, against `te
 | An unknown service name returned the page instead of an error | Now refused |
 | A finished chat left the history list when you left the chat screen | The list is held until storage has been read again |
 | The current model was not marked in the model list | Fixed, with a test |
+| No video could be skipped forward or back: the app dropped the file's length | The length is passed on, with a test |
+| Esc did nothing after the button just pressed was switched off | Open dialogs also get keys that nothing else has, with a test |
 | Quit did nothing while an answer was being written | It asks "Leave" or "Stay", with a test |
 | In a short window the longer sidebar hid the chats and the account | Everything scrolls together, with a test |
 | Electron 39 had known high-severity advisories | Moved to 45.8.2 |
@@ -86,7 +88,8 @@ Use a test account and Stripe **test mode**.
 - [ ] Agentic Chat: a run with an approval; a document, a sheet, slides
 - [ ] Compare two models with a judge, then two picture models; check the credits charged
 - [ ] Talk to a Soul; open it again from History
-- [ ] Library: open, download and delete one of each kind; Community Feed: play a video, download
+- [ ] Library: open, preview, copy, download and delete one of each kind; Community Feed: play and skip through a video, copy a picture, download
+- [ ] On a Mac: pinch and two-finger pan in the viewer, full screen, picture in picture, the viewer's bar beside the window buttons
 - [ ] A reminder that fires; meeting notes from a short recording
 - [ ] One tool of each kind; share a chat and open the link
 - [ ] Dictation and read aloud: the system asks for the microphone once

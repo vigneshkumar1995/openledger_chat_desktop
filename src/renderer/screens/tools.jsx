@@ -7,6 +7,7 @@ import "@/components/tools-hub/shell/tools-hub.css";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { useTranslation } from "react-i18next";
+import { Search } from "lucide-react";
 import { AppShell } from "@/components/layout/app-shell";
 import { ToolGlyph } from "@/components/tools-hub/shell/tool-glyph";
 import { UpgradeFlash } from "@/components/tools-hub/shell/upgrade-flash";
@@ -18,9 +19,10 @@ import { navigate } from "../next/location-store";
 import { ScreenNotFound } from "../app/screen-states";
 import { aliasOf, allTools, familiesWith, findTool, useToolText } from "../app/tools-catalog";
 import { recentTools, rememberTool } from "../app/recent-tools";
+import { PageFrame, PageState } from "../kit/page";
 import { go } from "../workbench/history/history-provider";
 import { LIMITS, layoutStore, useLayout } from "../workbench/layout";
-import { Page, SearchBox, Tabs } from "../workbench/controls";
+import { SearchBox, Tabs } from "../workbench/controls";
 import { focusFirstItem, moveFocus } from "../workbench/list-keys";
 import { useSlot } from "../workbench/screen-controls";
 import { Splitter } from "../workbench/splitter";
@@ -67,25 +69,23 @@ export function ToolsHubScreen() {
   const found = words.length ? tools.filter((tool) => words.every((w) => `${tool.name} ${tool.summary} ${tool.keywords ?? ""}`.toLowerCase().includes(w))) : null;
   const recent = family === "all" ? recentTools().map((slug) => tools.find((tool) => tool.slug === slug)).filter(Boolean).slice(0, 4) : [];
   return (
-    <AppShell>
-      <div ref={page} className="tools-hub h-full" onKeyDown={(e) => e.target.closest("[data-item]") && moveFocus(e)}>
-        <Page
+        <PageFrame
           title="AI Tools"
           data-testid="tools-page"
-          actions={<SearchBox page className="w-64" value={text} onChange={setText} placeholder="Search tools" onDown={() => focusFirstItem(page.current)} />}
-          toolbar={found ? null : <Tabs label="Kind of tool" value={family} onChange={setFamily} tabs={[["all", "All"], ...families.map((f) => [f.id, familyName(t, f)])]} />}
+          tools={<SearchBox page className="kit-search" value={text} onChange={setText} placeholder="Search tools" onDown={() => focusFirstItem(page.current)} />}
+          scope={found ? null : <Tabs label="Kind of tool" value={family} onChange={setFamily} tabs={[["all", "All"], ...families.map((f) => [f.id, familyName(t, f)])]} />}
         >
+          <div ref={page} className="tools-hub kit-pad" onKeyDown={(e) => e.target.closest("[data-item]") && moveFocus(e)}>
           {found ? (
-            found.length ? <ToolGroup title={found.length === 1 ? "1 tool" : `${found.length} tools`} tools={found} /> : <p className="py-10 text-center text-sm text-muted">No tools match “{text.trim()}”.</p>
+            found.length ? <ToolGroup title={found.length === 1 ? "1 tool" : `${found.length} tools`} tools={found} /> : <PageState icon={Search} title={`No tools match “${text.trim()}”.`} />
           ) : (
             <>
               {recent.length ? <ToolGroup title="Recently used" tools={recent} /> : null}
               {families.filter((f) => family === "all" || f.id === family).map((f) => <ToolGroup key={f.id} title={familyName(t, f)} tools={f.tools} />)}
             </>
           )}
-        </Page>
-      </div>
-    </AppShell>
+          </div>
+        </PageFrame>
   );
 }
 

@@ -3,6 +3,38 @@
  * Meeting notes, Photo styles, Team chats and Invite. Off until a test sets `state.features`.
  * Shapes follow lib/agentic-v2/agentic-api.js, lib/feed and lib/council in the web app.
  */
+import fs from "node:fs";
+import { crc32, deflateSync } from "node:zlib";
+
+/** A real picture: `n` decides its shape and colour, so a page of them looks like one. */
+const SHAPES = [[960, 640], [640, 960], [800, 800], [1280, 720], [720, 1080]];
+function picture(n) {
+  const [w, h] = SHAPES[n % SHAPES.length];
+  const rows = Buffer.alloc((w * 3 + 1) * h);
+  for (let y = 0; y < h; y += 1) for (let x = 0; x < w; x += 1) {
+    const at = y * (w * 3 + 1) + 1 + x * 3;
+    const ring = Math.hypot(x - w * 0.6, y - h * 0.4) < Math.min(w, h) * 0.22;
+    rows[at] = ring ? 245 : (60 + n * 47 + (x * 90) / w) % 230;
+    rows[at + 1] = ring ? 225 : (90 + n * 29 + (y * 110) / h) % 210;
+    rows[at + 2] = ring ? 200 : (130 + n * 61) % 220;
+  }
+  const chunk = (type, data) => {
+    const body = Buffer.concat([Buffer.from(type), data]);
+    const out = Buffer.alloc(body.length + 8);
+    out.writeUInt32BE(data.length, 0);
+    body.copy(out, 4);
+    out.writeUInt32BE(crc32(body), body.length + 4);
+    return out;
+  };
+  const head = Buffer.alloc(13);
+  head.writeUInt32BE(w, 0);
+  head.writeUInt32BE(h, 4);
+  head.set([8, 2, 0, 0, 0], 8);
+  return Buffer.concat([Buffer.from([137, 80, 78, 71, 13, 10, 26, 10]), chunk("IHDR", head), chunk("IDAT", deflateSync(rows)), chunk("IEND", Buffer.alloc(0))]);
+}
+const pictures = new Map();
+const pictureOf = (n) => pictures.get(n % 40) ?? pictures.set(n % 40, picture(n % 40)).get(n % 40);
+const CLIP = fs.readFileSync(new URL("./fixtures/clip.webm", import.meta.url));
 const PIXEL = Buffer.from("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg==", "base64");
 const uuid = (n) => `aaaaaaaa-0000-4000-8000-${String(n).padStart(12, "0")}`;
 export const SOUL_ID = uuid(1);
@@ -36,8 +68,17 @@ export function featureState() {
 export async function answerFeature({ req, res, url, path, data, state, origin, signedIn, json }) {
   const { method } = req;
   const ok = (body) => (json(200, body), true);
-  const image = () => (res.writeHead(200, { "content-type": "image/png" }), res.end(PIXEL), true);
-  if (path.startsWith("/images/cdn/")) return path.endsWith(".mp4") ? (json(404, {}), true) : image();
+  const image = (n) => (res.writeHead(200, { "content-type": "image/png" }), res.end(n === undefined ? PIXEL : pictureOf(n)), true);
+  /* Players ask for a part of the file; without an answer in kind they cannot seek. */
+  const clip = () => {
+    const [, from, to] = /bytes=(\d+)-(\d*)/.exec(req.headers.range ?? "") ?? [];
+    const start = Number(from ?? 0);
+    const end = to ? Number(to) : CLIP.length - 1;
+    res.writeHead(from ? 206 : 200, { "content-type": "video/webm", "accept-ranges": "bytes", "content-length": end - start + 1, ...(from ? { "content-range": `bytes ${start}-${end}/${CLIP.length}` } : {}) });
+    return res.end(CLIP.subarray(start, end + 1)), true;
+  };
+  const number = Number(/(\d+)(?:\.\w+)?$/.exec(path)?.[1] ?? 0);
+  if (path.startsWith("/images/cdn/")) return path.endsWith(".mp4") ? clip() : image(number);
 
   // Souls are public: the app asks Studio directly, without the session.
   const souls = /^\/studio\/public\/agentic\/souls(?:\/([^/]+))?$/.exec(path);
@@ -78,10 +119,12 @@ export async function answerFeature({ req, res, url, path, data, state, origin, 
   if (removed && method === "DELETE") return (state.assets = state.assets.filter((a) => a.id !== removed[1])), ok({ ok: true });
   if (up === "/agentic/documents") return ok({ documents: [{ document_id: NOTE_ID, template: "meeting_notes", title: "Monday standup", version: 1, created_at: new Date().toISOString() }] });
 
+  if (path.startsWith("/api/tools/assets/")) return image(number); // the bytes themselves, for copying
+
   const v2 = path.replace("/api/agentic/v2", "");
   if (v2 === path) return false;
   if (/^\/assets\/[^/]+\/versions$/.test(v2)) return ok({ versions: [] });
-  if (/^\/assets\/[^/]+$/.test(v2) && method === "GET") return image();
+  if (/^\/assets\/[^/]+$/.test(v2) && method === "GET") return state.assets.find((a) => v2.endsWith(a.id))?.kind === "video" ? clip() : image(number);
   if (v2 === "/preferences") return ok({ mature_content: false });
 
   if (v2 === "/tasks" && method === "GET") return ok({ tasks: state.tasks });

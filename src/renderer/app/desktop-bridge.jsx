@@ -6,6 +6,7 @@ import { planStore } from "@/lib/chat/plan-store";
 import { refreshUsage } from "@/lib/billing/usage-store";
 import { themeStore } from "@/lib/theme";
 import { navigate } from "../next/location-store";
+import { downloadDone } from "./downloads";
 import { runCommand } from "../workbench/command-runner";
 
 const CHECKOUT_RECHECK_MS = [0, 2000, 6000, 15000];
@@ -28,6 +29,7 @@ const COMMANDS = {
 
 export function DesktopBridge() {
   const signedIn = Boolean(useSelector((s) => s.auth.authToken));
+  useEffect(() => window.heyopen.downloads.onDone(downloadDone), []);
   useEffect(() => window.heyopen.onCommand((c) => COMMANDS[c.name]?.(c)), []);
 
   useEffect(() => {

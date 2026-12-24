@@ -7,7 +7,8 @@
  * that a focused text field keeps for itself.
  */
 export const COMMANDS = Object.freeze([
-  { id: "chat.new", label: "New chat", group: "File", keys: "CmdOrCtrl+N" }, // of whichever kind is showing
+  { id: "chat.new", label: "New", group: "File", keys: "CmdOrCtrl+N" }, // asks which kind of chat
+  { id: "chat.quick", label: "New quick chat", group: "File" },
   { id: "agentic.new", label: "New agentic chat", group: "File", keys: "CmdOrCtrl+Shift+N" },
   { id: "window.new", label: "Open in new window", group: "File", keys: "CmdOrCtrl+Shift+O" },
   { id: "settings.open", label: "Settings", group: "File", keys: "CmdOrCtrl+," },

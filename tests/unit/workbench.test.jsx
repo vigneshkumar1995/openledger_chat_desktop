@@ -5,7 +5,7 @@ import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { COMMANDS, commandForEvent, keysLabel } from "../../src/common/commands.js";
 import { createAgenticHistory } from "../../src/renderer/workbench/history/agentic-history.js";
 import { ageGroup, filterRows, selectWith, sidebarGroups, sortRows } from "../../src/renderer/workbench/history/history-model.js";
-import { DEFAULT_LAYOUT, LIMITS, cleanLayout, fitLayout, layoutStore } from "../../src/renderer/workbench/layout.js";
+import { DEFAULT_LAYOUT, LIMITS, cleanLayout, detailsKey, fitLayout, placeBeside, layoutStore } from "../../src/renderer/workbench/layout.js";
 import { moveIndex } from "../../src/renderer/workbench/list-keys.js";
 import { rank, score } from "../../src/renderer/workbench/palette-model.js";
 import { publishControls, releaseControls, screenHandlers } from "../../src/renderer/workbench/screen-controls.js";
@@ -44,6 +44,13 @@ describe("layout", () => {
     expect(JSON.parse(localStorage.getItem("heyopen:layout")).sidebar).toBe(333);
     layoutStore.reset();
     expect(layoutStore.get()).toEqual(DEFAULT_LAYOUT);
+  });
+  it("a list's details panel is on from the start and remembered apart from a chat's", () => {
+    expect([DEFAULT_LAYOUT.pageDetailsOpen, DEFAULT_LAYOUT.inspectorOpen]).toEqual([true, false]);
+    expect([detailsKey("page"), detailsKey("chat"), detailsKey("tool")]).toEqual(["pageDetailsOpen", "inspectorOpen", "inspectorOpen"]);
+    layoutStore.set({ pageDetailsOpen: true });
+    expect(layoutStore.get().last).toBe("inspector");
+    layoutStore.reset();
   });
 });
 
@@ -220,11 +227,11 @@ describe("frame", () => {
     ["/history", "history", true, null],
     ["/compare-mode", "compare", true, null],
     ["/compare/abc", "compare", true, null],
-    ["/soul", "souls", true, null],
+    ["/soul", "souls", true, "page"],
     ["/soul/emma/t1", "souls", true, "agentic"],
-    ["/library", "library", true, null],
-    ["/feed", "feed", true, null],
-    ["/agentic-chat/scheduled", "scheduled", true, null],
+    ["/library", "library", true, "page"],
+    ["/feed", "feed", true, "page"],
+    ["/agentic-chat/scheduled", "scheduled", true, "page"],
     ["/credits", "plans", true, null],
     ["/login", "account", false, null],
   ])("%s", (p, area, sidebar, details) => expect(viewFor(p)).toEqual({ area, sidebar, details }));
@@ -286,5 +293,14 @@ describe("frame", () => {
   it("the outline holds the user's messages only", () => {
     document.body.innerHTML = '<div data-message-id="1" class="flex items-end"><div class="break-words"> Hello\n there </div><div>Copy</div></div><div data-message-id="2"><div class="break-words">answer</div></div><div data-message-id="3" class="items-end"><img></div>';
     expect(readOutline(document.body)).toEqual([{ id: "1", text: "Hello there" }, { id: "3", text: "Attachment" }]);
+  });
+});
+
+describe("where the choice of chat opens", () => {
+  const box = { left: 8, right: 264, top: 48, bottom: 80 };
+  it("beside the sidebar's button, under one in the top bar, never outside the window", () => {
+    expect(placeBeside(box, true, { width: 1400 })).toEqual({ left: 270, top: 44 });
+    expect(placeBeside({ ...box, left: 900, right: 1000 }, false, { width: 1100 })).toEqual({ left: 696, top: 86 });
+    expect(placeBeside({ ...box, right: 420 }, true, { width: 640 }).left).toBe(328);
   });
 });

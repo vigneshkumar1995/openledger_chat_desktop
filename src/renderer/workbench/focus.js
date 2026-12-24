@@ -10,8 +10,7 @@ export function focusComposer() {
   return Boolean(box);
 }
 export function focusPageSearch() {
-  /* Our own pages mark their search box; the shared Library and Souls pages have one each. */
-  const box = [...document.querySelectorAll('[data-pane="main"] :is([data-page-search], [data-testid="library-filters"] input, [data-testid="souls-search"])')].find(visible);
+  const box = [...document.querySelectorAll(".wb [data-page-search]")].find(visible);
   box?.focus();
   box?.select();
   return Boolean(box);
@@ -19,7 +18,12 @@ export function focusPageSearch() {
 
 const ENTER = {
   sidebar: () => focusFirstItem(pane("sidebar")),
-  main: focusComposer,
+  /* A list gets the focus on its current item, a chat on its message box. */
+  main: () => {
+    const item = [...pane("main").querySelectorAll('[data-item][tabindex="0"]')].find(visible);
+    if (item) item.focus();
+    else focusComposer();
+  },
   inspector: () => pane("inspector").querySelector("[data-item][tabindex='0'], button, input")?.focus(),
 };
 export function cyclePane(by) {

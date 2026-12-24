@@ -30,7 +30,7 @@ export function classifyUrl(raw) {
   return ["https:", "mailto:"].includes(url.protocol) ? "external" : "blocked";
 }
 
-export function createWindowManager({ config, prefs, log, isQuitting, onStay = () => {} }) {
+export function createWindowManager({ config, prefs, log, isQuitting, onStay = () => {}, saveAs }) {
   const open = new Set();
   let checkoutOpened = false;
 
@@ -106,7 +106,7 @@ export function createWindowManager({ config, prefs, log, isQuitting, onStay = (
       if (choice === 0) event.preventDefault(); // allows the page to close
       else onStay();
     });
-    webContents.on("context-menu", (_e, params) => contextMenu(webContents, params));
+    webContents.on("context-menu", (_e, params) => contextMenu(webContents, params, saveAs));
     webContents.on("render-process-gone", (_e, details) => {
       log.error("window crashed", details.reason);
       if (details.reason !== "clean-exit" && !isQuitting()) webContents.reload();
@@ -153,13 +153,13 @@ export function createWindowManager({ config, prefs, log, isQuitting, onStay = (
   };
 }
 
-function contextMenu(webContents, params) {
+function contextMenu(webContents, params, saveAs) {
   const { editFlags: can, isEditable, linkURL, mediaType, selectionText } = params;
   const items = [
     ...params.dictionarySuggestions.slice(0, 5).map((word) => ({ label: word, click: () => webContents.replaceMisspelling(word) })),
     ...(params.dictionarySuggestions.length ? [{ type: "separator" }] : []),
     ...(linkURL && classifyUrl(linkURL) === "external" ? [{ label: "Copy link", click: () => clipboard.writeText(linkURL) }] : []),
-    ...(mediaType === "image" ? [{ label: "Copy image", click: () => webContents.copyImageAt(params.x, params.y) }, { label: "Save image as…", click: () => webContents.downloadURL(params.srcURL) }] : []),
+    ...(mediaType === "image" ? [{ label: "Copy image", click: () => webContents.copyImageAt(params.x, params.y) }, { label: "Save image as…", click: () => saveAs(webContents, params.srcURL) }] : []),
     ...(isEditable ? [{ role: "cut", enabled: can.canCut }, { role: "copy", enabled: can.canCopy }, { role: "paste", enabled: can.canPaste }, { role: "selectAll" }] : selectionText ? [{ role: "copy" }] : []),
   ];
   if (items.length) Menu.buildFromTemplate(items).popup();

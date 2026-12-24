@@ -18,8 +18,8 @@
 
 /* ---- the top strip: moves the window where the system title bar is hidden (macOS) */
 .wb-drag { -webkit-app-region: drag; user-select: none; }
-.wb-drag :is(button, .wb-actions, .wb-segments) { -webkit-app-region: no-drag; }
-.wb-header { display: flex; align-items: center; gap: 4px; height: var(--wb-toolbar); flex: none; padding: 0 10px 0 16px; }
+.wb-drag :is(button, a, input, .wb-actions, .wb-title-side, .wb-segments) { -webkit-app-region: no-drag; }
+.wb-header { display: flex; align-items: center; gap: 4px; height: var(--wb-toolbar); flex: none; padding: 0 10px 0 16px; border-bottom: 1px solid var(--border-default); }
 .wb-header[data-alone] { padding-left: 8px; }
 .wb-side-head { display: flex; align-items: center; height: var(--wb-toolbar); flex: none; padding: 0 8px; }
 html[data-platform="darwin"] :is(.wb-side-head, .wb-header[data-alone]) { padding-left: 82px; }
@@ -32,7 +32,25 @@ html[data-platform="darwin"] :is(.wb-side-head, .wb-header[data-alone]) { paddin
 .wb-title svg { width: 14px; height: 14px; flex: none; color: var(--text-secondary); }
 .wb-crumb { flex: none; color: var(--text-secondary); font-weight: 400; }
 .wb-crumb:hover { color: var(--text-primary); }
-.wb-actions { display: flex; align-items: center; gap: 4px; }
+.wb-title h1 { min-width: 0; }
+.wb-title:has(> .contents h1) { flex: 1 0 auto; } /* a page: its search box gives way first */
+.wb-title-side { display: flex; align-items: center; flex: none; margin-left: 4px; }
+.wb-title-side:empty { display: none; }
+.wb-actions { display: flex; align-items: center; justify-content: flex-end; gap: 4px; min-width: 0; }
+/* A chat's own controls, moved up here from the page (window-bar.jsx). Share looks the same in every chat. */
+.wb-chatbar, .wb-chatbar > div { display: flex; align-items: center; gap: 4px; min-width: 0; }
+.wb-chatbar > div:empty { display: none; }
+.wb-share, .wb-chatbar [data-testid="share-link"] { display: inline-flex; align-items: center; gap: 7px; height: 28px; padding: 0 9px; border-radius: 6px; font-size: 13px; color: var(--text-primary); }
+.wb-share:hover, .wb-chatbar [data-testid="share-link"]:hover { background: var(--bg-selected); }
+.wb-share svg, .wb-chatbar [data-testid="share-link"] svg { width: 15px; height: 15px; }
+.wb-share:focus-visible, .wb-chatbar [data-testid="share-link"]:focus-visible { outline: 2px solid var(--color-brand, #f16622); outline-offset: -2px; }
+.wb-title-side :is([data-testid="chat-mode-fixed"], [data-testid="chat-mode-trigger"]) { height: 26px; border-radius: 6px; font-size: 12px; }
+/* Once a chat has started this is only a sign, so an icon with its tooltip is enough. */
+.wb-title-side [data-testid="chat-mode-fixed"] > span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.wb-chatbar [data-testid="header-soul"] { gap: 6px; border-radius: 6px; }
+.wb-chatbar [data-testid="header-soul"] > :is(img, span[aria-hidden]) { width: 22px; height: 22px; font-size: 11px; }
+.wb-chatbar [data-testid="header-soul"] > span:last-child { height: 26px; padding: 0 6px; border: 0; background: none; font-size: 13px; }
+.wb-chatbar [data-testid="soul-catalog-link"] { display: none; } /* Souls is in the sidebar */
 .wb-actions:empty { display: none; }
 
 /* ---- sidebar */
@@ -54,16 +72,28 @@ html[data-platform="darwin"] :is(.wb-side-head, .wb-header[data-alone]) { paddin
 .wb-avatar { display: grid; place-items: center; width: 24px; height: 24px; flex: none; border-radius: 50%; background: var(--color-brand, #f16622); color: #fff; font-size: 12px; font-weight: 600; }
 .wb-menu { position: absolute; bottom: calc(100% + 6px); left: 0; z-index: 60; width: max(100%, 250px); padding: 6px; border: 1px solid var(--border-default); border-radius: 12px; background: var(--bg-surface); box-shadow: 0 16px 40px -12px rgb(0 0 0 / 0.4); }
 .wb-menu hr { margin: 5px 8px; border: 0; border-top: 1px solid var(--border-default); }
+.wb-place[aria-expanded="true"]:not(.wb-more) { background: var(--bg-selected); }
+.wb-row > .wb-chevron { width: 14px; height: 14px; }
+/* The choice of chat beside "New". Under dialogs and the viewer, over everything in the frame. */
+.wb-flyout { position: fixed; z-index: 140; padding: 5px; border: 1px solid var(--border-default); border-radius: 10px; background: var(--bg-surface); color: var(--text-primary); font-size: 13.5px; box-shadow: 0 16px 40px -12px rgb(0 0 0 / 0.4); animation: wb-flyout 0.1s ease-out; -webkit-app-region: no-drag; }
+@keyframes wb-flyout { from { transform: translateX(-6px); opacity: 0; } }
+.wb-flyout button { position: relative; display: flex; align-items: flex-start; gap: 11px; width: 100%; padding: 8px 9px; border-radius: 7px; text-align: left; cursor: default; outline: none; }
+.wb-flyout button:focus { background: var(--bg-selected); }
+.wb-flyout svg { width: 17px; height: 17px; flex: none; margin-top: 1px; color: var(--text-secondary); }
+.wb-flyout b { display: block; font-weight: 500; }
+.wb-flyout b + span { display: block; margin-top: 1px; font-size: 12px; color: var(--text-secondary); }
+.wb-flyout kbd { position: absolute; top: 8px; right: 9px; font: inherit; line-height: 20px; font-size: 11.5px; color: var(--text-secondary); white-space: nowrap; }
+.wb-theme:hover { background: none; }
+.wb-theme .wb-segments { width: 96px; }
+.wb-theme .wb-segments button { display: grid; place-items: center; }
+.wb-theme .wb-segments svg { width: 14px; height: 14px; }
+.wb-signin { height: 28px; padding: 0 11px; border-radius: 6px; }
 .wb-peek-edge { position: fixed; z-index: 40; inset: var(--wb-toolbar) auto 0 0; width: 6px; }
 .wb-peek { position: fixed; z-index: 45; inset: 0 auto 0 0; border-right: 1px solid var(--border-default); box-shadow: 12px 0 40px -16px rgb(0 0 0 / 0.45); animation: wb-peek 0.14s ease-out; }
 @keyframes wb-peek { from { transform: translateX(-24px); opacity: 0; } }
 @media (prefers-reduced-motion: reduce) { .wb-peek { animation: none; } }
 
-/* ---- pages */
-.wb-page { max-width: 1000px; margin: 0 auto; padding: 20px 32px 48px; }
-.wb-page-head { display: flex; align-items: center; gap: 10px; min-height: 36px; }
-.wb .wb-page-head h1 { flex: 1; font-family: inherit; line-height: 1.3; font-size: 24px; font-weight: 600; letter-spacing: -0.01em; }
-.wb-page-bar { display: flex; align-items: center; gap: 10px; min-height: 40px; margin-top: 12px; }
+/* ---- tabs and tool lists. Pages themselves are in kit.css. */
 .wb-tabs { display: flex; gap: 20px; min-width: 0; overflow-x: auto; scrollbar-width: none; }
 .wb-tabs button { flex: none; height: 34px; border-bottom: 2px solid transparent; color: var(--text-secondary); white-space: nowrap; }
 .wb-tabs button:hover { color: var(--text-primary); }
@@ -76,6 +106,8 @@ html[data-platform="darwin"] :is(.wb-side-head, .wb-header[data-alone]) { paddin
 
 /* ---- notices */
 .wb-toast { position: absolute; z-index: 30; bottom: 20px; left: 50%; max-width: calc(100% - 48px); padding: 8px 14px; transform: translateX(-50%); border-radius: 8px; background: var(--bg-inverse); color: var(--text-on-inverse); font-size: 13px; box-shadow: 0 8px 24px -8px rgb(0 0 0 / 0.4); }
+.wb-toast { display: flex; align-items: center; gap: 14px; }
+.wb-toast button { flex: none; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
 .wb-toast[data-empty] { padding: 0; box-shadow: none; }
 
 /* ---- panes */
@@ -95,7 +127,7 @@ html[data-resizing] iframe { pointer-events: none; }
 .wb-row time { flex: none; font-size: 11px; color: var(--text-secondary); font-variant-numeric: tabular-nums; }
 .wb-row:hover { background: color-mix(in srgb, var(--bg-selected) 55%, transparent); }
 .wb-row[aria-selected="true"], .wb-row[aria-current="page"] { background: var(--bg-selected); }
-.wb-row:focus-visible, .wb-icon:focus-visible, .wb-avatar:focus-visible, .wb-button:focus-visible, .wb-segments button:focus-visible, .wb-group-head button:focus-visible, .wb-tabs button:focus-visible, .wb-tool-item:focus-visible, .wb-start-tool:focus-visible, .wb-crumb:focus-visible, .wb-link:focus-visible, .wb-table tr:focus-visible, .wb-table th button:focus-visible { outline: 2px solid var(--color-brand, #f16622); outline-offset: -2px; }
+.wb-row:focus-visible, .wb-icon:focus-visible, .wb-avatar:focus-visible, .wb-button:focus-visible, .wb-segments button:focus-visible, .wb-group-head button:focus-visible, .wb-tabs button:focus-visible, .wb-tool-item:focus-visible, .wb-start-tool:focus-visible, .wb-crumb:focus-visible, .wb-link:focus-visible { outline: 2px solid var(--color-brand, #f16622); outline-offset: -2px; }
 .wb-group[data-drop] { border-radius: 6px; box-shadow: inset 0 0 0 2px var(--color-brand, #f16622); }
 .wb-group { margin-top: 18px; }
 .wb-group-head { display: flex; align-items: center; height: 26px; }
@@ -107,6 +139,7 @@ html[data-resizing] iframe { pointer-events: none; }
 .wb-group:hover .wb-group-head .wb-icon, .wb-group-head .wb-icon:focus-visible { opacity: 1; }
 .wb-icon { display: grid; place-items: center; width: 28px; height: 28px; flex: none; border-radius: 6px; color: var(--text-secondary); }
 .wb-icon svg { width: 16px; height: 16px; }
+.wb-icon[data-danger]:hover:not(:disabled) { color: var(--text-danger, #e5484d); }
 .wb-icon:hover:not(:disabled) { background: var(--bg-selected); color: var(--text-primary); }
 .wb-icon[aria-pressed="true"] { color: var(--text-primary); }
 .wb-icon:disabled { opacity: 0.35; }
@@ -125,6 +158,8 @@ html[data-resizing] iframe { pointer-events: none; }
 .wb-button { height: 32px; padding: 0 12px; border: 1px solid var(--border-default); border-radius: 8px; background: var(--bg-surface); color: var(--text-primary); font-size: 13px; white-space: nowrap; }
 .wb-button:hover:not(:disabled) { border-color: var(--border-strong); }
 .wb-button:disabled { opacity: 0.45; }
+.wb-button { display: inline-flex; align-items: center; justify-content: center; gap: 7px; }
+.wb-button > svg { width: 15px; height: 15px; flex: none; }
 .wb-primary { border-color: transparent; background: var(--bg-inverse); color: var(--text-on-inverse); font-weight: 500; }
 .wb-link { font-size: 12px; color: var(--text-secondary); text-decoration: underline; text-underline-offset: 3px; }
 .wb-setting { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 12px 0; font-size: 13px; }
@@ -133,20 +168,6 @@ html[data-resizing] iframe { pointer-events: none; }
 .wb-switch span { position: absolute; top: 2px; left: 2px; width: 16px; height: 16px; border-radius: 50%; background: #fff; transition: left 0.12s; }
 .wb-switch[aria-checked="true"] span { left: 18px; }
 .wb-switch:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
-
-/* ---- history table */
-.wb-table { width: 100%; border-collapse: collapse; table-layout: fixed; font-size: 13px; }
-.wb-table th { position: sticky; top: 0; z-index: 1; height: 30px; background: var(--bg-canvas); box-shadow: inset 0 -1px 0 var(--border-default); text-align: left; font-weight: 500; color: var(--text-secondary); }
-.wb-table th button { display: inline-flex; align-items: center; gap: 4px; padding: 0 12px; height: 28px; font-size: 12px; }
-.wb-table th svg, .wb-table td svg { width: 14px; height: 14px; flex: none; color: var(--text-secondary); }
-.wb-table th:nth-child(2) { width: 120px; }
-.wb-table th:nth-child(3) { width: 180px; }
-.wb-table th:nth-child(4) { width: 140px; }
-.wb-table td { height: 38px; padding: 0 12px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.wb-table td:not(:first-child) { color: var(--text-secondary); }
-.wb-table tbody tr { cursor: default; user-select: none; }
-.wb-table tbody tr:hover { background: color-mix(in srgb, var(--bg-selected) 45%, transparent); }
-.wb-table tbody tr[aria-selected="true"] { background: var(--bg-selected); }
 
 /* ---- dialogs */
 .wb-dialog { margin: auto; padding: 18px 20px; border: 1px solid var(--border-default); border-radius: 14px; background: var(--bg-surface); color: var(--text-primary); font-size: 13.5px; box-shadow: 0 24px 64px -16px rgb(0 0 0 / 0.45); }

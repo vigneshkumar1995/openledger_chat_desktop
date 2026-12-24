@@ -3,7 +3,7 @@ import path from "node:path";
 import tailwindcss from "@tailwindcss/vite";
 import react from "@vitejs/plugin-react";
 import { defineConfig, transformWithEsbuild } from "vite";
-import { loadConfig, rendererDefines, rewritePublicLinks } from "./scripts/renderer-env.mjs";
+import { editShared, loadConfig, rendererDefines, rewritePublicLinks } from "./scripts/renderer-env.mjs";
 import { ROOT, SHARED, resolveImport } from "./scripts/shared-resolver.mjs";
 
 /** The shared source: resolution, .js files that hold JSX, and links that must name the website. */
@@ -18,7 +18,7 @@ export function sharedSource() {
       const file = id.split("?")[0];
       if (!file.startsWith(SHARED) || !/\.m?jsx?$/.test(file)) return null;
       const relative = path.relative(SHARED, file).split(path.sep).join("/");
-      const linked = rewritePublicLinks(relative, code) ?? code;
+      const linked = editShared(relative, code) ?? rewritePublicLinks(relative, code) ?? code;
       return file.endsWith(".js") ? transformWithEsbuild(linked, file, { loader: "jsx", jsx: "automatic" }) : linked === code ? null : { code: linked, map: null };
     },
   };

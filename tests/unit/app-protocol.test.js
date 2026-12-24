@@ -2,7 +2,7 @@ import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
 import { afterAll, beforeAll, describe, expect, it, vi } from "vitest";
-import { CONTENT_SECURITY_POLICY, bundledPath, createProtocolHandler, storageTarget } from "../../src/main/app-protocol.js";
+import { CONTENT_SECURITY_POLICY, bundledPath, createProtocolHandler, returnHeaders, storageTarget } from "../../src/main/app-protocol.js";
 
 let root;
 beforeAll(() => {
@@ -125,4 +125,10 @@ describe("pages and files", () => {
     const script = CONTENT_SECURITY_POLICY.split("; ").find((d) => d.startsWith("script-src"));
     expect(script).toBe("script-src 'self' 'wasm-unsafe-eval'");
   });
+});
+
+it("tells a player how long a file is, unless it was compressed on the way", () => {
+  const video = returnHeaders(new Headers({ "content-length": "100", "content-range": "bytes 0-99/500", "accept-ranges": "bytes", "set-cookie": "a=b" }));
+  expect([video.get("content-length"), video.get("content-range"), video.get("set-cookie")]).toEqual(["100", "bytes 0-99/500", null]);
+  expect(returnHeaders(new Headers({ "content-length": "100", "content-encoding": "gzip" })).get("content-length")).toBeNull();
 });
