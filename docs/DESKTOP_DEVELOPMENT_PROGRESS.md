@@ -33,12 +33,13 @@ Last updated: 24 December 2026.
 
 ## Record
 
+- **Octopus (24 December, same branch):** the website's 3D octopus, at rest and without the seasonal hat, beside the start screen's greeting. It ships as a 0.3 MB image strip, so the app doesn't load the 3D engine. `scripts/render-octopus.mjs` makes the strip again if the website's octopus changes.
 - **Third pass (24 December, branch `redesign/desktop-layout`):** icon rail, top toolbar, per-area sidebars and status bar replaced by one sidebar; settings and plans became dialogs; AI Tools and History became pages; start screen centred. Fixed: resizing beside a chat row could drag the chat instead; a plain link to plans reloaded the window.
 - **Second pass (24 December):** the web-style frame was replaced by the workbench, and the scope cut to seven features. Compare, Souls, Library, Feed, Agents, Notes, Scheduled, Styles and Rooms were removed; 90 fewer shared files ship.
 - **Modified in the web app:** nothing.
 - **Reused:** 762 source files, listed with hashes in `shared/manifest.json`; 16 overrides.
 - **APIs:** unchanged. The web app's `/api/*`, Studio, the account API, Clerk's native API.
-- **Tests:** 151 unit, 59 end to end, all passing.
+- **Tests:** 151 unit, 60 end to end, all passing.
 
 ## Decisions waiting for the owner
 

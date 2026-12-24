@@ -254,6 +254,24 @@ describe("workbench", () => {
     await arriveNew();
     await p.getByTestId("greeting").getByText(/^Good (morning|afternoon|evening), Test$/).waitFor();
   });
+  it("the octopus sits beside the greeting in both chats, moves gently, and rests when asked to", async () => {
+    const octopus = p.getByTestId("octopus");
+    const frame = () => octopus.evaluate((el) => getComputedStyle(el).backgroundPositionX);
+    for (const path of ["/agentic-chat", "/chat"]) {
+      await t.go(path);
+      await p.getByTestId("greeting").getByTestId("octopus").waitFor();
+      assert.equal(await octopus.count(), 1);
+      const first = await frame();
+      await until(async () => (await frame()) !== first, "it moves");
+    }
+    const image = await octopus.evaluate((el) => getComputedStyle(el).backgroundImage.slice(5, -2));
+    assert.equal(await p.evaluate(async (src) => { const i = new Image(); i.src = src; await i.decode(); return i.width / i.height; }, image), (90 * 65) / 56);
+    await p.emulateMedia({ reducedMotion: "reduce" });
+    assert.equal(await frame(), "0px");
+    await p.waitForTimeout(300);
+    assert.equal(await frame(), "0px");
+    await p.emulateMedia({ reducedMotion: null });
+  });
   it("with the sidebar closed, its controls move to the header and the window edge shows it", async () => {
     await p.keyboard.press("ControlOrMeta+b");
     await until(async () => !(await pane("sidebar").isVisible()), "the sidebar closes");

@@ -49,7 +49,10 @@ export function StartPanel() {
   const tools = recentTools().map(findTool).filter(Boolean).slice(0, 3).map(localize);
   return createPortal(
     <>
-      <h1 className="wb-greeting" data-testid="greeting">{greeting(i18n.language)}{who ? `, ${who}` : ""}</h1>
+      <h1 className="wb-greeting" data-testid="greeting">
+        <span aria-hidden="true" className="wb-octopus" data-testid="octopus" />
+        <span>{greeting(i18n.language)}{who ? `, ${who}` : ""}</span>
+      </h1>
       {tools.length ? (
         <section aria-label="Recent tools" className="wb-start-tools">
           <header><h2>Recent tools</h2><button type="button" onClick={() => go("/ai-tools")}>View all</button></header>

@@ -12,7 +12,10 @@
 /* An empty chat: greeting, message box, recent tools (workbench/start-panel.jsx), together in the middle. */
 .wb-main [data-thread-viewport] > .min-h-full { gap: 24px; }
 .wb-main [data-thread-viewport] > .min-h-full > .text-center { display: none; } /* the website's hero */
-.wb-greeting { order: -1; width: 100%; font-size: 30px; font-weight: 500; letter-spacing: -0.02em; text-align: center; color: var(--text-primary); }
+.wb-greeting { order: -1; display: flex; align-items: center; justify-content: center; gap: 12px; width: 100%; font-size: 30px; font-weight: 500; letter-spacing: -0.02em; color: var(--text-primary); }
+/* The website's octopus at rest: 90 frames in a row (scripts/render-octopus.mjs), one 6-second loop. */
+.wb-octopus { flex: none; width: 52px; height: 44.8px; background: url("../assets/octopus.webp") 0 0 / 4680px 44.8px no-repeat; animation: wb-octopus 6s steps(90) infinite; }
+@keyframes wb-octopus { to { background-position-x: -4680px; } }
 .wb-start-tools { order: 3; width: 100%; max-width: var(--column); padding: 0 4px; }
 .wb-start-tools header { display: flex; justify-content: space-between; margin-bottom: 8px; font-size: 13px; color: var(--text-secondary); }
 .wb-start-tools header button:hover { color: var(--text-primary); }
