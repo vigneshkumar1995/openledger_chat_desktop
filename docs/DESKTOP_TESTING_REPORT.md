@@ -9,8 +9,8 @@ Where: Linux x64 container, as an ordinary user with the sandbox on, against `te
 
 | Suite | Result |
 |---|---|
-| Unit (`npm test`) | 202 of 202 passed |
-| End to end (`npm run test:e2e`) | 138 of 138 passed |
+| Unit (`npm test`) | 205 of 205 passed |
+| End to end (`npm run test:e2e`) | 144 of 144 passed |
 | Fresh sync, build, then both suites | Passed |
 | Packaged Linux app starts (`npm run test:packaged`) | Passed |
 | AppImage and deb | Built from the previous version; not rebuilt since the workbench |

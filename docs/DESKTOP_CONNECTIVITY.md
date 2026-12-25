@@ -65,4 +65,4 @@ A request or answer silent for 20 seconds triggers the check. It is given up onl
 
 ## 6. Tests
 
-`tests/unit/connection.test.js` and `tests/e2e/connection.test.mjs`. The end-to-end tests cut a local backend off for real, in every area above except Account, Privacy, Plans and sign-in, which were not tested one by one in the permanent tests.
+`tests/unit/connection.test.js` and `tests/e2e/connection.test.mjs`. The end-to-end tests cut a local backend off for real, in every area above.

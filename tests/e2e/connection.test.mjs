@@ -208,6 +208,19 @@ describe("no connection, and back again", () => {
       await p.keyboard.press("Escape");
     });
   }
+  for (const [name, path, title, words] of [["Account", "/settings/account", "Settings", "test@example.com"], ["Privacy", "/settings/privacy", "Settings", "Delete all my data"], ["Plans", "/subscription", "Plans", "Simple pricing"]]) {
+    it(`${name}: opens without a connection, says so, and still works after`, async () => {
+      await t.go("/ai-tools");
+      await lost();
+      await t.go(path);
+      const sheet = p.getByRole("dialog", { name: title });
+      await sheet.getByTestId("connection").getByText("Reconnecting…").waitFor();
+      await sheet.getByText(words).first().waitFor();
+      await back();
+      await sheet.getByText(words).first().waitFor();
+      await p.keyboard.press("Escape");
+    });
+  }
   it("Settings: a note being typed is not lost when the connection returns", async () => {
     await t.go("/ai-tools");
     await lost();
@@ -247,5 +260,17 @@ describe("no connection, and back again", () => {
       await new Promise((r) => setTimeout(r, 1500));
       return false;
     }, "a question is answered");
+  });
+  it("Sign in: says HeyOpen can't be reached, and works once it can", async () => {
+    await t.app.close();
+    await boot();
+    await t.go("/login?from=/chat");
+    await p.locator("#login-email").fill("b@example.com");
+    server.cut();
+    await p.getByTestId("login-email-continue").click();
+    await p.getByText("Could not reach HeyOpen. Check your connection and try again.").waitFor();
+    await back();
+    await p.getByTestId("login-email-continue").click();
+    await p.getByText("Enter your code").waitFor();
   });
 });

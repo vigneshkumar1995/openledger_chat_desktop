@@ -92,6 +92,8 @@ export const SHARED_EDITS = Object.freeze({
   "components/council/council-turn.jsx": (code) => swap(code, FAILURE_WORDS, [[") : failed ? (\n            /**", ") : failed && !isConnectionFailure(member.error) ? (\n            /**"]]),
   "lib/agentic-v2/friendly-error.js": (code) => swap(code, "", [["return err?.status === 0 && err?.code == null;", 'return err?.code === "offline" || (err?.status === 0 && err?.code == null);']]),
   "lib/tools-hub/client/errors.js": (code) => swap(code, "", [["  const code = body?.error?.code;\n", '  if (body?.code === "offline") return banner("offline");\n  const code = body?.error?.code;\n']]),
+  /* Usage names a tool by its id; people know its name. */
+  "components/modals/usage-history-section.jsx": (code) => swap(code, 'import { findTool } from "@desktop/app/tools-catalog";', [["  const detail = [kind", '  const tool = entry.product === "tool" && entry.title ? findTool(entry.title) : null;\n  if (tool) return `${tm(t, PRODUCT_LABELS.tool)} · ${tool.name}`;\n  const detail = [kind']]),
   /* Every video plays in the desktop player. */
   "components/chat/generated-video.jsx": VIDEO,
   "components/chat/request-image.jsx": VIDEO,

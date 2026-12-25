@@ -13,6 +13,7 @@ import { AppToastHost } from "@/components/ui/app-toast";
 import { I18nProvider } from "@/lib/i18n/provider";
 import { APP_NAMESPACES, loadResources } from "@/lib/i18n/resources";
 import { savedLanguage } from "@/lib/i18n/switch-language";
+import { desktopWords } from "./app/desktop-words";
 import { installConnection } from "./app/connection";
 import { DesktopBridge } from "./app/desktop-bridge";
 import { Router } from "./app/router";
@@ -34,9 +35,10 @@ async function start() {
   document.documentElement.dataset.platform = window.heyopen.platform;
   const i18n = await loadResources(savedLanguage(), NAMESPACES);
   document.documentElement.lang = i18n.lang;
+  const resources = { ...i18n.resources, en: desktopWords(i18n.resources.en) };
   createRoot(document.getElementById("root")).render(
     <SessionHintProvider hasSession={Boolean(window.heyopen.session.marker())}>
-      <I18nProvider lang={i18n.lang} resources={i18n.resources}>
+      <I18nProvider lang={i18n.lang} resources={resources}>
         <ReduxProvider>
           <WalletSessionProvider>
             <SessionData />

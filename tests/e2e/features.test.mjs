@@ -573,6 +573,22 @@ describe("the web app's other features", () => {
     await row(/Competitor notes, new/).waitFor();
     assert.equal(p.url(), here);
   });
+  it("settings name tools as people know them, and speak of this computer", async () => {
+    server.state.credits = [{ id: 1, credits: 300, reference_type: "subscription", opening_balance: 0, closing_balance: 300, created_at: new Date().toISOString() }];
+    const sheet = p.getByRole("dialog", { name: "Settings" });
+    await t.go("/settings/usage");
+    await sheet.getByText("AI Tool · AI Image Generator").waitFor();
+    await sheet.getByText('AI Tool · "a-tool-long-gone"').waitFor();
+    await sheet.getByText("Agentic Chat · Image").waitFor();
+    await t.go("/settings/credits");
+    const type = sheet.getByRole("cell", { name: "subscription" });
+    await type.waitFor();
+    assert.equal(await type.evaluate((el) => getComputedStyle(el, "::first-letter").textTransform), "uppercase");
+    await t.go("/settings/storage");
+    await sheet.getByText("Your chat history is saved only on this computer.").waitFor();
+    server.state.credits = [];
+    await p.keyboard.press("Escape");
+  });
   it("a chat gets one share link, however often the button is clicked", async () => {
     server.state.shares.length = 0;
     server.state.shareDelay = 1200;

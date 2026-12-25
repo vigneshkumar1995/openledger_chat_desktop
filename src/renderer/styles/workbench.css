@@ -209,6 +209,8 @@ html[data-resizing] iframe { pointer-events: none; }
 .dark .wb-sheet :is(input, select, textarea, button, fieldset).border-line { border-color: var(--border-strong); }
 .dark .wb-sheet :is(fieldset label:has(:checked), [role="tab"][aria-selected="true"], .wb-segments [aria-pressed="true"]) { background: var(--border-strong); }
 .wb-sheet [role="progressbar"].bg-sunken { background: var(--border-default); }
+/* The ledger's types come as the backend writes them ("subscription"). */
+.wb-sheet [data-testid="settings-credits"] td::first-letter { text-transform: uppercase; }
 .wb-sheet > header { display: flex; align-items: center; justify-content: space-between; height: 48px; flex: none; padding: 0 12px 0 20px; border-bottom: 1px solid var(--border-default); }
 .wb-sheet > header h1 { font-size: 14px; font-weight: 600; }
 .wb-settings-nav { display: flex; flex-direction: column; gap: 10px; width: 216px; flex: none; padding: 14px; border-right: 1px solid var(--border-default); }

@@ -39,12 +39,13 @@ Last updated: 24 December 2026.
 
 ## Record
 
+- **App improvements (26 December, `feature/app-improvements`):** AI Tools as tiles; Usage names tools instead of their ids; Credits history types start with a capital; English texts say this computer instead of this browser (`app/desktop-words.js`).
 - **Connection lost and back (25 December, `feature/offline-handling`):** one judge in the main process, a sign in the window's bar, Retry where an answer broke, and everything that failed to load loads by itself. Audit and design: `DESKTOP_CONNECTIVITY.md`.
 - **Chat actions in the sidebar (25 December, `feature/web-features`):** a "…" button on the chat under the pointer opens the same menu as right-click and the top bar.
 - **One share link per chat (25 December, `feature/web-features`):** while an Agentic Chat has a link, the Share panel shows it and offers no new one. Repeated clicks, and reopening the panel while a link is being made, give the same link. Frontend only.
 - **Octopus while a tool works, dark settings (25 December, `feature/web-features`):** a running tool shows the web app's own loading octopus. In the dark theme, blocks in Settings and Plans use the app's raised surface instead of the page's near-black.
 - **Tools in an empty chat (25 December, `feature/web-features`):** Quick Chat and Agentic Chat show six tools below the box: pinned, then last used, then some to start with. Fixed: their icons had no colour until AI Tools had been opened.
-- **AI Tools (25 December, `feature/web-features`):** a tool opens as a full-height workspace: name, one line, form and result side by side, main button always in view. The list keeps its compact rows by kind; a card layout grouped by goal was tried and dropped at the owner's request. Tools can be pinned, and then show above "Recently used". Rows show the whole purpose on two lines, headings carry a count and stay on top while scrolling, and a pin appears on the row under the pointer.
+- **AI Tools (25 December, `feature/web-features`):** a tool opens as a full-height workspace: name, one line, form and result side by side, main button always in view. The list keeps its order and sections by kind, with a tile for each tool (26 December); a card layout grouped by goal was tried and dropped at the owner's request. Tools can be pinned, and then show above "Recently used". Tiles show the purpose on two lines, headings carry a count and stay on top while scrolling, and a pin appears on the tile under the pointer.
 - **Without an account (24 December, `feature/web-features`):** a settings menu beside "Sign in", with theme and language, and a Sign in button in the top bar of chats. The theme is in the signed-in account menu too.
 - **New (24 December, `feature/web-features`):** it opens a small choice beside the button, Quick Chat or Agentic Chat, instead of a chat. A new comparison starts from Compare.
 - **Desktop-native pages (24 December, `feature/web-features`):** a design system (`src/renderer/kit`, [DESKTOP_DESIGN_SYSTEM.md](DESKTOP_DESIGN_SYSTEM.md)) and Library, Community Feed, Souls, Scheduled, Meeting notes, Photo styles, History and AI Tools rebuilt on it, over the web app's own data code. One media viewer and one video player everywhere. Synced, Share and the Soul moved to the window's top bar; Share is a panel under its button. Confirmations are the system's. Downloads go to Downloads and say so. No new packages. The backend has no polls, and no names, likes or comments for the feed, so none are shown.
@@ -56,7 +57,7 @@ Last updated: 24 December 2026.
 - **Modified in the web app:** nothing.
 - **Reused:** 935 source files, listed with hashes in `shared/manifest.json`; 22 overrides.
 - **APIs:** unchanged. The web app's `/api/*`, Studio, the account API, Clerk's native API.
-- **Tests:** 202 unit, 138 end to end, all passing.
+- **Tests:** 205 unit, 144 end to end, all passing.
 
 ## Decisions waiting for the owner
 

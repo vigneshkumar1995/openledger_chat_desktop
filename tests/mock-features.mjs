@@ -62,6 +62,7 @@ export function featureState() {
     roomMessages: [],
     files: 0,
     shares: [],
+    credits: [],
   };
 }
 
@@ -108,6 +109,8 @@ export async function answerFeature({ req, res, url, path, data, state, origin, 
 
   const up = path.replace("/api/upstream/studio", "");
   if (up === "/users/referral") return ok({ data: { referral_code: "TEST42" } });
+  if (up === "/users/credits/history") return ok({ success: true, data: { items: state.credits } });
+  if (up === "/proxyllm/usage-history") return ok({ credits_per_usd: 800, next_cursor: null, entries: [["tool", "tool", "ai-image-generator"], ["tool", "tool", "a-tool-long-gone"], ["agentic", "image", null]].map(([product, kind, title], i) => ({ id: `use-${i}`, at: new Date().toISOString(), product, kind, title, messages: 1, credits: 7.5 })) });
   const sharing = /^\/agentic\/threads\/([^/]+)\/share$/.exec(up);
   if (sharing) {
     await new Promise((r) => setTimeout(r, state.shareDelay ?? 0));

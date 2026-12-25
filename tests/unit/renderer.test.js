@@ -100,3 +100,21 @@ describe("history", () => {
     expect(window.location.pathname).not.toBe("/x");
   });
 });
+
+describe("the shared texts in a desktop app", () => {
+  it("say this computer, not this browser, and leave real browsers alone", async () => {
+    const { desktopWords } = await import("../../src/renderer/app/desktop-words.js");
+    const { memory } = desktopWords({ memory: { intro: "Your memory is stored in this browser. It does not sync across devices. Clearing your browser data may delete it." } });
+    expect(memory.intro).toBe("Your memory is stored on this computer. It does not sync across devices. Deleting the app’s data deletes it.");
+    expect(desktopWords("Open it in any browser or host it anywhere.")).toBe("Open it in any browser or host it anywhere.");
+    expect(desktopWords("Hello {{name}}")).toBe("Hello {{name}}");
+  });
+  it("say it everywhere: no text of the app is left with this browser", async () => {
+    const { desktopWords } = await import("../../src/renderer/app/desktop-words.js");
+    const dir = path.join(import.meta.dirname, "../../shared/web/lib/i18n/locales/en");
+    const left = [];
+    const walk = (v) => (typeof v === "string" ? /\b(this|your) browser('s)? (data|settings)|\b(in|on|from) this browser\b/i.test(v) && left.push(v) : v && typeof v === "object" && Object.values(v).forEach(walk));
+    for (const file of ["app", "agents", "chat"]) walk(desktopWords(JSON.parse(fs.readFileSync(path.join(dir, `${file}.json`), "utf8"))));
+    expect(left).toEqual([]);
+  });
+});
