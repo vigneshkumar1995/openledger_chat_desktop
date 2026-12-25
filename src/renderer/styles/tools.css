@@ -1,17 +1,20 @@
 /* AI Tools: the list, and the workspace a tool opens into (screens/tools.jsx). */
 
-/* ---- the list: the workbench's rows, with room for the whole purpose and a pin */
+/* ---- the list: a tile for each tool, with its whole purpose and a pin */
 .tools-hub.tool-list { height: auto; overflow: visible; padding: 0 24px 40px; background: none; }
-.tool-list section + section { margin-top: 10px; }
+.tool-list section + section { margin-top: 16px; }
 /* A kind's name stays on top while its tools scroll by. */
 .tool-list h2 { position: sticky; z-index: 1; top: 0; display: flex; align-items: center; gap: 8px; margin: 0 -24px 2px; padding: 14px 24px 6px; background: var(--bg-canvas); font-size: 13.5px; font-weight: 600; color: var(--text-primary); }
 .tool-list h2 span { font-size: 12px; font-weight: 500; font-variant-numeric: tabular-nums; color: var(--text-secondary); }
 .tool-list h2::after { content: ""; flex: 1; height: 1px; background: var(--border-default); }
-.tool-list .wb-tool-grid { gap: 4px 12px; margin: 0 -10px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); }
+.tool-list .wb-tool-grid { gap: 12px; margin: 4px 0 6px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); }
 .tool-row { position: relative; min-width: 0; }
-.tool-row .wb-tool-item { align-items: flex-start; width: 100%; height: 100%; padding: 10px; border: 1px solid transparent; border-radius: 10px; transition: background 0.12s, border-color 0.12s; }
-.tool-row:hover .wb-tool-item { border-color: var(--border-default); background: var(--bg-surface); }
-.tool-row .font-medium { padding-right: 24px; font-size: 14px; line-height: 20px; }
+.tool-row .wb-tool-item { width: 100%; height: 100%; padding: 13px 12px; border: 1px solid var(--border-default); border-radius: 12px; background: var(--bg-surface); box-shadow: 0 1px 2px rgb(0 0 0 / 0.05); transition: border-color 0.15s, box-shadow 0.15s, transform 0.15s; }
+.tool-row:hover .wb-tool-item { transform: translateY(-1px); border-color: var(--border-strong); background: var(--bg-surface); box-shadow: 0 8px 20px -12px rgb(0 0 0 / 0.4); }
+@media (prefers-reduced-motion: reduce) { .tool-row:hover .wb-tool-item { transform: none; } }
+.tool-row .th-glyph { width: 46px; height: 46px; border-radius: 13px; }
+.tool-row .th-glyph svg { width: 23px; height: 23px; }
+.tool-row .font-medium { padding-right: 24px; font-size: 14.5px; font-weight: 600; line-height: 20px; }
 .tool-about { display: -webkit-box; overflow: hidden; margin-top: 1px; -webkit-box-orient: vertical; -webkit-line-clamp: 2; font-size: 12.5px; line-height: 17px; color: var(--text-secondary); }
 .tool-row > .wb-icon { position: absolute; top: 7px; right: 7px; width: 26px; height: 26px; opacity: 0; }
 .tool-row:hover > .wb-icon, .tool-row > .wb-icon:focus-visible { opacity: 1; }

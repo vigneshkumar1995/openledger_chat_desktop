@@ -447,6 +447,22 @@ describe("workbench", () => {
       const cut = await page().locator(".tool-about").evaluateAll((all) => all.filter((el) => el.scrollHeight > el.clientHeight + 1).length);
       assert.ok(cut < 20, `${cut} purposes are cut off`);
     });
+    it("every tool is a tile of its own, in the order of the catalogue", async () => {
+      await t.go("/ai-tools");
+      const tiles = page().locator(".wb-tool-item");
+      await tiles.first().waitFor();
+      const plain = await tiles.evaluateAll((all) => {
+        const surface = getComputedStyle(document.documentElement).getPropertyValue("--bg-surface").trim();
+        const probe = document.body.appendChild(Object.assign(document.createElement("i"), { style: `background:${surface}` }));
+        const want = getComputedStyle(probe).backgroundColor;
+        probe.remove();
+        return all.filter((el) => { const s = getComputedStyle(el); return s.backgroundColor !== want || s.borderTopWidth !== "1px" || s.borderTopColor === "rgba(0, 0, 0, 0)"; }).length;
+      });
+      assert.equal(plain, 0);
+      assert.deepEqual((await region("Write").locator(".font-medium").allInnerTexts()).slice(0, 4), ["AI Writer", "AI Text Generator", "AI Paragraph Generator", "Paraphrasing Tool"]);
+      const [a, b, c] = await Promise.all([0, 1, 2].map((i) => region("Write").locator(".wb-tool-item").nth(i).boundingBox()));
+      assert.ok(a.y === b.y && b.y === c.y && a.height === b.height, "three in a row, equally tall");
+    });
     it("opens ready to type, with its main button in view and both columns as tall as the window", async () => {
       await row("AI Writer").click();
       await arrive("/ai-tools/ai-writer");
