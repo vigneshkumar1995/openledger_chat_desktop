@@ -20,6 +20,8 @@ export const IPC = Object.freeze({
   WINDOW_NEW: "window:new",
   DOWNLOAD_DONE: "download:done", // event
   DOWNLOAD_SHOW: "download:show",
+  CONNECTION_CHECK: "connection:check",
+  CONNECTION_STATE: "connection:state", // event: online, offline or reconnecting
   COMMAND: "app:command", // event: menu, tray and deep-link commands
 });
 

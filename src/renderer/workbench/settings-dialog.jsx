@@ -1,6 +1,7 @@
 /** Settings: search and sections on the left, the section on the right. The bodies are the web app's own. */
 import { Suspense, lazy, useRef, useState } from "react";
 import { ArrowUpRight } from "lucide-react";
+import { useReconnectKey } from "../app/connection";
 import { SearchBox } from "./controls";
 import { go } from "./history/history-provider";
 import { focusFirstItem, moveFocus } from "./list-keys";
@@ -40,10 +41,18 @@ export function SettingsDialog({ state }) {
             </nav>
           </div>
           {active ? (
-            <section key={active.id} aria-label={active.label} className="wb-scroll min-w-0 flex-1 px-6 py-5" data-testid={`settings-${active.id}`}>
-              <Suspense fallback={null}><SettingsBody id={active.id} tab={state.tab ?? (state.section === "security" ? "security" : null)} /></Suspense>
-            </section>
+            <Section key={active.id} section={active} tab={state.tab ?? (state.section === "security" ? "security" : null)} />
           ) : null}
     </Overlay>
+  );
+}
+
+function Section({ section, tab }) {
+  const root = useRef(null);
+  const round = useReconnectKey(() => root.current?.contains(document.activeElement) && document.activeElement.matches("input, textarea"));
+  return (
+    <section ref={root} aria-label={section.label} className="wb-scroll min-w-0 flex-1 px-6 py-5" data-testid={`settings-${section.id}`}>
+      <Suspense fallback={null}><SettingsBody key={round} id={section.id} tab={tab} /></Suspense>
+    </section>
   );
 }

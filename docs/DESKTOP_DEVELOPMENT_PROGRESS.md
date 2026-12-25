@@ -39,6 +39,7 @@ Last updated: 24 December 2026.
 
 ## Record
 
+- **Connection lost and back (25 December, `feature/offline-handling`):** one judge in the main process, a sign in the window's bar, Retry where an answer broke, and everything that failed to load loads by itself. Audit and design: `DESKTOP_CONNECTIVITY.md`.
 - **Chat actions in the sidebar (25 December, `feature/web-features`):** a "…" button on the chat under the pointer opens the same menu as right-click and the top bar.
 - **One share link per chat (25 December, `feature/web-features`):** while an Agentic Chat has a link, the Share panel shows it and offers no new one. Repeated clicks, and reopening the panel while a link is being made, give the same link. Frontend only.
 - **Octopus while a tool works, dark settings (25 December, `feature/web-features`):** a running tool shows the web app's own loading octopus. In the dark theme, blocks in Settings and Plans use the app's raised surface instead of the page's near-black.
@@ -55,7 +56,7 @@ Last updated: 24 December 2026.
 - **Modified in the web app:** nothing.
 - **Reused:** 935 source files, listed with hashes in `shared/manifest.json`; 22 overrides.
 - **APIs:** unchanged. The web app's `/api/*`, Studio, the account API, Clerk's native API.
-- **Tests:** 191 unit, 119 end to end, all passing.
+- **Tests:** 202 unit, 138 end to end, all passing.
 
 ## Decisions waiting for the owner
 

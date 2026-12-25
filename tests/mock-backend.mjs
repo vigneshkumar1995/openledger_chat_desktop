@@ -156,7 +156,7 @@ export async function startMockBackend(port = 0) {
       open = false;
     });
     const send = (part) => open && res.write(`data: ${JSON.stringify(part)}\n\n`);
-    send({ type: "start", messageId: "m1" });
+    send({ type: "start", messageId: `answer-${seen.length}` });
     send({ type: "start-step" });
     send({ type: "text-start", id: "t1" });
     for (let i = 1; i <= state.chatWords && open; i += 1) {
@@ -180,7 +180,7 @@ export async function startMockBackend(port = 0) {
     send("TEXT_MESSAGE_START", { message_id: "a1", role: "assistant", phase: "final" });
     for (const word of ["Agent ", "answer ", "from ", "the ", "mock."]) {
       send("TEXT_MESSAGE_CONTENT", { message_id: "a1", delta: word });
-      await sleep(30);
+      await sleep(state.runDelay ?? 30);
     }
     send("TEXT_MESSAGE_END", { message_id: "a1" });
     send("STEP_FINISHED", { step: 1 });
@@ -213,7 +213,15 @@ export async function startMockBackend(port = 0) {
 
   await new Promise((r) => server.listen(port, "127.0.0.1", r));
   const origin = `http://127.0.0.1:${server.address().port}`;
-  return { origin, seen, state, close: () => new Promise((r) => (server.closeAllConnections(), server.close(r))) };
+  /** The connection breaks: answers under way stop, new requests fail. */
+  const cut = () => {
+    state.offline = true;
+    server.closeAllConnections();
+  };
+  const restore = () => {
+    state.offline = false;
+  };
+  return { origin, seen, state, cut, restore, close: () => new Promise((r) => (server.closeAllConnections(), server.close(r))) };
 }
 
 if (process.argv[1]?.endsWith("mock-backend.mjs")) {

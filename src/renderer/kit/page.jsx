@@ -12,6 +12,7 @@ import { useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { ArrowDown, ArrowUp, ChevronsUpDown, LayoutGrid, List, Loader2 } from "lucide-react";
 import { AppShell } from "@/components/layout/app-shell";
+import { useOnReconnect } from "../app/connection";
 import { layoutStore } from "../workbench/layout";
 import { useSlot } from "../workbench/screen-controls";
 
@@ -127,6 +128,7 @@ export const Facts = ({ rows }) => <dl className="kit-facts">{rows.filter(([, va
 /** A picture that says what it is when it cannot be shown. */
 export function Picture({ src, fallback, alt = "", onSize, ...rest }) {
   const [failed, setFailed] = useState(null);
+  useOnReconnect(() => setFailed(null));
   if (!src || failed === src) return fallback ?? null;
   return <img src={src} alt={alt} loading="lazy" decoding="async" draggable={false} onError={() => setFailed(src)} onLoad={(e) => onSize?.(e.currentTarget.naturalWidth, e.currentTarget.naturalHeight)} {...rest} />;
 }

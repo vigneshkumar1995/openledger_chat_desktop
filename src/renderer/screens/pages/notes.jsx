@@ -16,6 +16,7 @@ import { sheetsApi, startMeetingNotes } from "@/lib/agentic-v2/sheets-api";
 import { createStudioRepository } from "@/lib/agentic-v2/thread-repository";
 import { useIntlLocale } from "@/lib/i18n/use-intl-locale";
 import { popupActions } from "../../kit/actions";
+import { useOnReconnect } from "../../app/connection";
 import { PageFrame, PageState, Table } from "../../kit/page";
 import { useCollection } from "../../kit/use-collection";
 import { IconButton, SearchBox } from "../../workbench/controls";
@@ -46,6 +47,7 @@ function Meetings({ title }) {
       live = false;
     };
   }, [api, round]);
+  useOnReconnect(() => setRound((n) => n + 1));
   const words = text.trim().toLowerCase();
   const shown = (notes ?? []).filter((n) => n.title.toLowerCase().includes(words));
   const open = (note, { newWindow } = {}) => (newWindow ? void window.heyopen.openWindow(hrefOf(note)) : go(hrefOf(note)));

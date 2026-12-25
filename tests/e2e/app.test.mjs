@@ -215,12 +215,6 @@ describe("signed in", () => {
     await t.page.keyboard.press("Enter");
     await text(t.page, "Agent answer from the mock.");
   });
-  it("offline says so, and recovers", async () => {
-    server.state.offline = true;
-    assert.equal(await t.page.evaluate(async () => (await fetch("/api/models")).status), 502);
-    server.state.offline = false;
-    assert.equal(await t.page.evaluate(async () => (await fetch("/api/models")).status), 200);
-  });
   it("checkout opens in the browser and the window stays put", async () => {
     await t.go("/subscription");
     await text(t.page, "Simple pricing");

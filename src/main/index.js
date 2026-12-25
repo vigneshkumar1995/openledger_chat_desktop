@@ -1,12 +1,14 @@
 /** Main process entry: one instance, one session, any number of windows. */
 import fs from "node:fs";
 import path from "node:path";
-import { BrowserWindow, Menu, Notification, Tray, app, dialog, ipcMain, nativeImage, nativeTheme, protocol, session, shell } from "electron";
+import { BrowserWindow, Menu, Notification, Tray, app, dialog, ipcMain, nativeImage, nativeTheme, net, powerMonitor, protocol, session, shell } from "electron";
 import { IPC } from "../common/ipc.js";
+import { UNREACHABLE } from "../common/connection.js";
 import { cleanConfirm, cleanMenuItems } from "../common/menu-items.js";
 import { APP_ORIGIN, SCHEME, SCHEME_PRIVILEGES, createProtocolHandler } from "./app-protocol.js";
 import { createAuthService } from "./auth/auth-service.js";
 import { readConfig } from "./config.js";
+import { createConnection } from "./connection.js";
 import { createDownloads } from "./downloads.js";
 import { LINK_SCHEME, deepLinkIn, parseDeepLink } from "./deep-links.js";
 import { createLog } from "./log.js";
@@ -72,9 +74,18 @@ async function run() {
   await app.whenReady();
   const appSession = session.fromPartition(PARTITION);
   const fetchImpl = (url, options) => appSession.fetch(url, options);
-  const auth = createAuthService({ config, fetchImpl, openExternal: (url) => shell.openExternal(url) });
+  const connection = createConnection({ url: `${config.webOrigin}/favicon.ico`, fetchImpl, hasNetwork: () => net.isOnline(), publish: (state) => windows.broadcast(IPC.CONNECTION_STATE, state) });
+  powerMonitor.on("resume", () => void connection.check());
+  /* Signing in shows the error it gets, so it gets one that can be read. */
+  const authFetch = (url, options) =>
+    fetchImpl(url, options).catch((err) => {
+      log.warn("sign-in request failed", err);
+      void connection.check();
+      throw new Error(UNREACHABLE);
+    });
+  const auth = createAuthService({ config, fetchImpl: authFetch, openExternal: (url) => shell.openExternal(url) });
 
-  appSession.protocol.handle(SCHEME, createProtocolHandler({ config, fetchImpl, root: path.join(import.meta.dirname, "renderer"), onError: (err, target) => log.warn("request failed", new URL(target).pathname, err) }));
+  appSession.protocol.handle(SCHEME, createProtocolHandler({ config, fetchImpl, connection, root: path.join(import.meta.dirname, "renderer"), onError: (err, target) => log.warn("request failed", new URL(target).pathname, err) }));
   guardPermissions(appSession);
   downloads = createDownloads({ session: appSession, folder: () => app.getPath("downloads"), log, tell: (contents, message) => contents.send(IPC.DOWNLOAD_DONE, message) });
   await watchMarker(appSession);
@@ -152,7 +163,7 @@ async function run() {
         }
       });
     ipcMain.on(IPC.BOOT, (event) => {
-      event.returnValue = trusted(event) ? { marker, version: app.getVersion(), platform: process.platform } : {};
+      event.returnValue = trusted(event) ? { marker, version: app.getVersion(), platform: process.platform, connection: connection.get() } : {};
     });
     handle(IPC.AUTH_EMAIL_START, (email) => service.startEmail(email));
     handle(IPC.AUTH_EMAIL_VERIFY, (input) => service.verifyEmail(input));
@@ -191,6 +202,7 @@ async function run() {
       if (!file || !fs.existsSync(file)) throw new Error("The file has been moved or deleted.");
       shell.showItemInFolder(file);
     });
+    handle(IPC.CONNECTION_CHECK, () => connection.check());
     handle(IPC.WINDOW_NEW, (to) => void windows.openAt(to));
     handle(IPC.UPDATE_CHECK, () => updates.check());
     handle(IPC.UPDATE_INSTALL, () => updates.install());

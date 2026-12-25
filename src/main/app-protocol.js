@@ -13,6 +13,7 @@
  */
 import fs from "node:fs/promises";
 import path from "node:path";
+import { DROPPED, UNREACHABLE } from "../common/connection.js";
 
 export const SCHEME = "heyopen-app";
 export const APP_ORIGIN = `${SCHEME}://app`;
@@ -46,7 +47,10 @@ const DROPPED_RESPONSE_HEADERS = /^(set-cookie2?|content-encoding|content-length
 const BODYLESS = new Set(["GET", "HEAD"]);
 export const MAX_UPLOAD_BYTES = 200 * 1024 * 1024;
 
-const reply = (status, code, message) => Response.json({ code, message }, { status, headers: { "Cache-Control": "no-store" } });
+/** How long an answer may be silent before we ask whether the connection is still there. A slow answer is left alone. */
+const SILENT_MS = 20_000;
+
+const reply = (status, code, message, extra) => Response.json({ code, message, ...extra }, { status, headers: { "Cache-Control": "no-store" } });
 
 export function forwardHeaders(headers) {
   return Object.fromEntries([...headers].filter(([name]) => !DROPPED_REQUEST_HEADERS.test(name)));
@@ -84,9 +88,10 @@ export function bundledPath(root, pathname) {
 
 /**
  * @param {{ config: object, root: string, fetchImpl: typeof fetch, onError?: Function }} deps
- *   fetchImpl  the app session's fetch, whose cookie jar holds the sign-in
+ *   fetchImpl   the app session's fetch, whose cookie jar holds the sign-in
+ *   connection  { check, reached } from connection.js: told what happens here
  */
-export function createProtocolHandler({ config, root, fetchImpl, onError = () => {} }) {
+export function createProtocolHandler({ config, root, fetchImpl, onError = () => {}, connection = { check: async () => true, reached() {} }, silentMs = SILENT_MS }) {
   async function forward(request, target, { credentials, headers = forwardHeaders(request.headers) }) {
     let body;
     if (!BODYLESS.has(request.method)) {
@@ -99,14 +104,23 @@ export function createProtocolHandler({ config, root, fetchImpl, onError = () =>
     const abort = new AbortController();
     const stop = () => abort.abort();
     request.signal?.addEventListener("abort", stop, { once: true });
+    const silence = watchSilence(() => connection.check(), stop, silentMs);
     let upstream;
     try {
       upstream = await fetchImpl(target, { method: request.method, headers, body, credentials, signal: abort.signal, bypassCustomProtocolHandlers: true });
     } catch (err) {
-      if (!abort.signal.aborted) onError(err, target);
-      return reply(502, "offline", "Could not reach HeyOpen. Check your connection and try again.");
+      silence.end();
+      if (!abort.signal.aborted) {
+        onError(err, target);
+        void connection.check();
+      }
+      return reply(502, "offline", UNREACHABLE, { error: UNREACHABLE }); // Compare reads `error`
     }
-    return new Response(upstream.body && relay(upstream.body, stop), { status: upstream.status, statusText: upstream.statusText, headers: returnHeaders(upstream.headers) });
+    connection.reached();
+    if (!upstream.body) silence.end();
+    /* The chats' answers can say why they stop; anything else just breaks off. */
+    const last = upstream.headers.get("x-vercel-ai-ui-message-stream") ? `\n\ndata: ${JSON.stringify({ type: "error", errorText: DROPPED })}\n\n` : null;
+    return new Response(upstream.body && relay(upstream.body, { stop, silence, last, onDrop: () => void connection.check() }), { status: upstream.status, statusText: upstream.statusText, headers: returnHeaders(upstream.headers) });
   }
 
   async function bundled(pathname) {
@@ -157,21 +171,60 @@ export function createProtocolHandler({ config, root, fetchImpl, onError = () =>
   };
 }
 
+/**
+ * A dead connection can look like a slow answer for minutes: nothing arrives
+ * and nothing fails. After a silence this asks `check`, and only when HeyOpen
+ * really doesn't answer does it give the request up.
+ */
+function watchSilence(check, giveUp, ms) {
+  let timer;
+  let ended = false;
+  const wait = () => {
+    clearTimeout(timer);
+    if (ended) return;
+    const mine = (timer = setTimeout(async () => {
+      const ok = await check();
+      if (ended || timer !== mine) return; // finished, or heard from meanwhile
+      if (ok) wait();
+      else giveUp();
+    }, ms));
+    timer.unref?.();
+  };
+  wait();
+  return {
+    heard: wait,
+    end() {
+      ended = true;
+      clearTimeout(timer);
+    },
+  };
+}
+
 /** Pass a stream through, and stop the backend request when the window stops reading (Stop, a closed chat). */
-function relay(body, onCancel) {
+function relay(body, { stop, silence, last, onDrop }) {
   const reader = body.getReader();
   return new ReadableStream({
     async pull(controller) {
       try {
         const { done, value } = await reader.read();
-        if (done) controller.close();
-        else controller.enqueue(value);
+        if (done) {
+          silence.end();
+          controller.close();
+        } else {
+          silence.heard();
+          controller.enqueue(value);
+        }
       } catch (err) {
-        controller.error(err);
+        silence.end();
+        onDrop();
+        if (last === null) return controller.error(err);
+        controller.enqueue(new TextEncoder().encode(last));
+        controller.close();
       }
     },
     cancel() {
-      onCancel();
+      silence.end();
+      stop();
       return reader.cancel().catch(() => {});
     },
   });

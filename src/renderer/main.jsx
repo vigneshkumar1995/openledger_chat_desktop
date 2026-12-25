@@ -8,20 +8,21 @@ import { LeaveWarning } from "@/components/generation/leave-warning";
 import { FirstLoginModal } from "@/components/onboarding/first-login-modal";
 import { ReduxProvider } from "@/components/providers/redux-provider";
 import { SessionHintProvider } from "@/components/providers/session-hint";
-import { UserInfoFetcher } from "@/components/providers/user-info-fetcher";
 import { WalletSessionProvider } from "@/components/providers/wallet-session-provider";
 import { AppToastHost } from "@/components/ui/app-toast";
 import { I18nProvider } from "@/lib/i18n/provider";
 import { APP_NAMESPACES, loadResources } from "@/lib/i18n/resources";
 import { savedLanguage } from "@/lib/i18n/switch-language";
+import { installConnection } from "./app/connection";
 import { DesktopBridge } from "./app/desktop-bridge";
 import { Router } from "./app/router";
-import { ServerData } from "./app/server-data";
+import { ServerData, SessionData } from "./app/server-data";
 import { installTransfers } from "./app/transfers";
 import { Workbench } from "./workbench/workbench";
 
 installHistory();
 installTransfers();
+installConnection();
 /* Chromium's speech service needs Google's own API keys, which Electron does
    not have. Hiding it makes the shared dictation record and use the backend. */
 window.SpeechRecognition = undefined;
@@ -38,7 +39,7 @@ async function start() {
       <I18nProvider lang={i18n.lang} resources={i18n.resources}>
         <ReduxProvider>
           <WalletSessionProvider>
-            <UserInfoFetcher />
+            <SessionData />
             <ServerData />
             <DesktopBridge />
             <AppToastHost />

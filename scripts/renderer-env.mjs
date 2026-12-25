@@ -72,11 +72,26 @@ export function rewritePublicLinks(relative, code) {
  */
 const VIDEO = (code) => (/<video\b(?=[^>]*?\bcontrols\b)/s.test(code) ? `import { VideoPlayer as DesktopVideo } from "@desktop/kit/player";\n${code.replace(/<video\b(?=[^>]*?\bcontrols\b)/gs, "<DesktopVideo").replaceAll("</video>", "</DesktopVideo>")}` : code);
 const CHAT_HEADER = /<div( className="[^"]*" data-testid="chat-header")>(.*?)\n        <\/div>/s;
+/* Without a connection the proxy answers for the server (code "offline"). That is not a config that switches Agentic Chat off. */
+const CONFIG_ANSWER = '.then((r) => r.json());\n  configSlots';
+const CONFIG_OR_FAIL = '.then((r) => (r.status === 502 ? Promise.reject(new Error("offline")) : r.json()));\n  configSlots';
+const FAILURE_WORDS = 'import { isConnectionFailure } from "../../../../src/common/connection.js";';
+/** Every one of `pairs`, or none: a half-made edit must fail the build. */
+const swap = (code, before, pairs) => (pairs.every(([a]) => code.includes(a)) ? `${before}\n${pairs.reduce((out, [a, b]) => out.replace(a, b), code)}` : code);
 export const SHARED_EDITS = Object.freeze({
   /* The chat's own bar (Synced, Share, the Soul) goes to the window's top bar. */
-  "components/agentic-v2/agentic-v2-screen.jsx": (code) => (CHAT_HEADER.test(code) && code.includes("<ChatModeSelect ") ? `import { ShareIcon, TitleChatMode, WindowBar } from "@desktop/workbench/window-bar";\n${code.replace(CHAT_HEADER, "<WindowBar$1>$2\n        </WindowBar>").replace("<ChatModeSelect ", "<TitleChatMode ").replace("icon={Share2}", "icon={ShareIcon}")}` : code),
+  "components/agentic-v2/agentic-v2-screen.jsx": (code) => (CHAT_HEADER.test(code) && code.includes("<ChatModeSelect ") ? `import { ShareIcon, TitleChatMode, WindowBar } from "@desktop/workbench/window-bar";\n${code.replace(CHAT_HEADER, "<WindowBar$1>$2\n        </WindowBar>").replace("<ChatModeSelect ", "<TitleChatMode ").replace("icon={Share2}", "icon={ShareIcon}").replace(CONFIG_ANSWER, CONFIG_OR_FAIL)}` : code),
   /* …where its menu opens to the right, not over the sidebar. */
   "components/agentic-v2/chat-mode-select.jsx": (code) => code.replace('placement="bottom end"', 'placement="bottom start"'),
+  /* A connection that broke is said as such, with a way to ask again: in Quick Chat, Compare, Agentic Chat and the tools. */
+  "components/chat/thread.jsx": (code) =>
+    swap(code, 'import { ConnectionRetry } from "@desktop/workbench/connection-retry";', [
+      ['<ErrorPrimitive.Message className="block whitespace-pre-wrap" />\n        </ErrorNotice>', '<ErrorPrimitive.Message className="block whitespace-pre-wrap" />\n        </ErrorNotice>\n        <ConnectionRetry />'],
+      ["    return <ErrorNotice>{text}</ErrorNotice>;", "    return <><ErrorNotice>{text}</ErrorNotice><ConnectionRetry text={text} /></>;"],
+    ]),
+  "components/council/council-turn.jsx": (code) => swap(code, FAILURE_WORDS, [[") : failed ? (\n            /**", ") : failed && !isConnectionFailure(member.error) ? (\n            /**"]]),
+  "lib/agentic-v2/friendly-error.js": (code) => swap(code, "", [["return err?.status === 0 && err?.code == null;", 'return err?.code === "offline" || (err?.status === 0 && err?.code == null);']]),
+  "lib/tools-hub/client/errors.js": (code) => swap(code, "", [["  const code = body?.error?.code;\n", '  if (body?.code === "offline") return banner("offline");\n  const code = body?.error?.code;\n']]),
   /* Every video plays in the desktop player. */
   "components/chat/generated-video.jsx": VIDEO,
   "components/chat/request-image.jsx": VIDEO,

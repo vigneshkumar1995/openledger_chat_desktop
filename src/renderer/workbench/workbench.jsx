@@ -8,10 +8,12 @@ import { usePathname } from "next/navigation";
 import { Check, ChevronRight, Ellipsis, PanelRight, Share } from "lucide-react";
 import { useCatalogStatus } from "@/lib/chat/model-store";
 import { useOpenSettingsListener } from "@/lib/settings-open";
+import { useConnection } from "../app/connection";
 import { findTool, useToolText } from "../app/tools-catalog";
 import { signIn } from "./account-menu";
 import { AskTextHost, askText } from "./ask-text";
 import { installKeys, runCommand, setCommandHistory } from "./command-runner";
+import { ConnectionStatus } from "./connection-status";
 import { IconButton, tip } from "./controls";
 import { chatMenu } from "./history/history-actions";
 import { HistoryProvider, go, useHistoryList } from "./history/history-provider";
@@ -38,15 +40,6 @@ const resized = (l) => {
   window.addEventListener("resize", l);
   return () => window.removeEventListener("resize", l);
 };
-const network = (l) => {
-  window.addEventListener("online", l);
-  window.addEventListener("offline", l);
-  return () => {
-    window.removeEventListener("online", l);
-    window.removeEventListener("offline", l);
-  };
-};
-
 export function Workbench({ children }) {
   return (
     <HistoryProvider>
@@ -154,6 +147,7 @@ function Header({ view, sidebar, details }) {
         {tool ? <><button type="button" className="wb-crumb" onClick={() => go("/ai-tools")}>AI Tools</button><ChevronRight aria-hidden /><h1 className="truncate">{tool}</h1></> : chat ? <><h1 className="truncate">{chat}</h1><ChatMenu /></> : <div ref={titleSlot} className="contents" />}
         <div ref={titleSideSlot} className="wb-title-side" />
       </div>
+      <ConnectionStatus />
       <div ref={toolbarSlot} className="wb-actions" />
       {canShare ? <button type="button" className="wb-share" aria-label={shareCopied ? t("actions.copied", "Copied") : t("actions.share", "Share")} onClick={() => screenHandlers().share?.()}>{shareCopied ? <Check aria-hidden /> : <Share aria-hidden />}<span>{shareCopied ? t("actions.copied", "Copied") : t("actions.share", "Share")}</span></button> : null}
       {!signedIn && CHATS.has(view.area) ? <button type="button" className="wb-button wb-signin" onClick={signIn}>Sign in</button> : null}
@@ -174,12 +168,12 @@ function ChatMenu() {
   return <IconButton label="Chat actions" aria-haspopup="menu" onClick={() => void chatMenu(history, [row], { rename })}><Ellipsis /></IconButton>;
 }
 
-/** Says something only when there is something to say. */
+/** Says something only when there is something to say. A lost connection is told in the bar above (connection-status.jsx). */
 function Toast() {
   const notice = useNotice();
-  const isOnline = useSyncExternalStore(network, () => navigator.onLine);
+  const connection = useConnection();
   const catalog = useCatalogStatus();
-  const text = notice.text || (!isOnline ? "You’re offline. Your chats are still here; answers need a connection." : catalog === "error" ? "HeyOpen’s servers can’t be reached." : "");
+  const text = notice.text || (catalog === "error" && connection === "online" ? "HeyOpen’s servers can’t be reached." : "");
   return <div role="status" className="wb-toast" data-testid="notice" data-empty={text ? undefined : ""}>
     {text}
     {notice.action ? <button type="button" onClick={() => {

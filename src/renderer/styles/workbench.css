@@ -104,6 +104,20 @@ html[data-platform="darwin"] :is(.wb-side-head, .wb-header[data-alone]) { paddin
 
 [data-area="connections"] .wb-main .font-display { font-family: inherit; font-weight: 600; }
 
+/* ---- the connection, in the window's bar */
+.wb-connection { display: flex; align-items: center; flex: none; gap: 6px; font-size: 12.5px; color: var(--text-secondary); }
+.wb-connection:empty { display: none; }
+.wb-connection span { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
+.wb-connection svg { width: 14px; height: 14px; }
+.wb-connection:is([data-state="offline"], [data-state="reconnecting"]) svg { color: var(--status-warning); }
+.wb-connection[data-state="reconnecting"] svg { animation: spin 1.2s linear infinite; }
+.wb-connection button { height: 24px; padding: 0 8px; border: 1px solid var(--border-default); border-radius: 6px; color: var(--text-primary); }
+.wb-connection button:hover { background: var(--bg-selected); }
+.wb-header > .wb-connection { margin-right: 8px; }
+.wb-sheet > header > .wb-connection { margin: 0 10px 0 auto; }
+/* It keeps trying by itself, so in a small window the title gets the room. */
+@media (max-width: 760px) { .wb-header > .wb-connection button { display: none; } }
+
 /* ---- notices */
 .wb-toast { position: absolute; z-index: 30; bottom: 20px; left: 50%; max-width: calc(100% - 48px); padding: 8px 14px; transform: translateX(-50%); border-radius: 8px; background: var(--bg-inverse); color: var(--text-on-inverse); font-size: 13px; box-shadow: 0 8px 24px -8px rgb(0 0 0 / 0.4); }
 .wb-toast { display: flex; align-items: center; gap: 14px; }
@@ -131,7 +145,7 @@ html[data-resizing] iframe { pointer-events: none; }
 .wb-row[role="treeitem"] > .wb-icon { display: none; width: 24px; height: 24px; margin-right: -4px; }
 .wb-row[role="treeitem"]:is(:hover, :focus-visible, [data-menu]) > .wb-icon { display: grid; }
 .wb-row[role="treeitem"] > .wb-icon:hover { background: color-mix(in srgb, var(--text-primary) 12%, transparent); }
-.wb-row:focus-visible, .wb-icon:focus-visible, .wb-avatar:focus-visible, .wb-button:focus-visible, .wb-segments button:focus-visible, .wb-group-head button:focus-visible, .wb-tabs button:focus-visible, .wb-tool-item:focus-visible, .wb-start-tool:focus-visible, .wb-crumb:focus-visible, .wb-link:focus-visible { outline: 2px solid var(--color-brand, #f16622); outline-offset: -2px; }
+.wb-row:focus-visible, .wb-icon:focus-visible, .wb-avatar:focus-visible, .wb-button:focus-visible, .wb-segments button:focus-visible, .wb-group-head button:focus-visible, .wb-tabs button:focus-visible, .wb-tool-item:focus-visible, .wb-start-tool:focus-visible, .wb-crumb:focus-visible, .wb-link:focus-visible, .wb-connection button:focus-visible { outline: 2px solid var(--color-brand, #f16622); outline-offset: -2px; }
 .wb-group[data-drop] { border-radius: 6px; box-shadow: inset 0 0 0 2px var(--color-brand, #f16622); }
 .wb-group { margin-top: 18px; }
 .wb-group-head { display: flex; align-items: center; height: 26px; }

@@ -8,6 +8,7 @@ import { agenticApi } from "@/lib/agentic-v2/agentic-api";
 import { friendlyError } from "@/lib/agentic-v2/friendly-error";
 import { KIND_LABELS, TASK_FILTERS, filterTasks, formatWhen, scheduleTextOf, sortTasks, statusWords } from "@/lib/agentic-v2/scheduled";
 import { ActionButtons, ActionIcons, popupActions } from "../../kit/actions";
+import { useOnReconnect } from "../../app/connection";
 import { Details, DetailsEmpty, Facts, PageFrame, PageState, Section, Spacer, Table } from "../../kit/page";
 import { useCollection } from "../../kit/use-collection";
 import { IconButton, Tabs } from "../../workbench/controls";
@@ -40,6 +41,7 @@ function Tasks({ title }) {
     }
   }, [api]);
   useEffect(() => void refresh(), [refresh]);
+  useOnReconnect(refresh);
 
   const put = (next) => next && setTasks((now) => sortTasks((now ?? []).map((task) => (task.id === next.id ? { ...task, ...next } : task))));
   const act = async (task, work, done) => {

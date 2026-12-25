@@ -15,6 +15,7 @@ import { KIND_AGENTIC, KIND_COMPARE, KIND_QUICK, ROW_CLASSIC, ROW_SYNCED, agenti
 import { useSidebarHistory } from "@/lib/chat/use-sidebar-history";
 import { whenLeaveAllowed } from "@/lib/generation/leave-guard";
 import { navigate } from "@desktop/next/location-store";
+import { useOnReconnect } from "../../app/connection";
 import { screenHandlers, useScreenControls } from "../screen-controls";
 import { chatIdIn } from "../views";
 import { agenticHistory } from "./agentic-history";
@@ -85,6 +86,7 @@ export function HistoryProvider({ children }) {
   const threads = controls.chats ?? held ?? own.threads;
 
   useEffect(() => agenticHistory.setSignedIn(Boolean(authToken)), [authToken]);
+  useOnReconnect(() => void agenticHistory.refresh());
   useEffect(() => {
     const onFocus = () => void agenticHistory.refresh();
     window.addEventListener("focus", onFocus);

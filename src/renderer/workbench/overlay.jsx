@@ -9,6 +9,7 @@
 import { useRef } from "react";
 import { X } from "lucide-react";
 import { keepTabInside, useDialogFocus } from "../kit/dialog-focus";
+import { ConnectionStatus } from "./connection-status";
 import { IconButton } from "./controls";
 import { closeOverlay } from "./overlay-state";
 
@@ -27,6 +28,7 @@ export function Overlay({ title, children, ...rest }) {
       <div ref={root} role="dialog" aria-modal="true" aria-label={title} tabIndex={-1} className="wb-sheet" onKeyDown={onKeyDown} {...rest}>
         <header>
           <h1>{title}</h1>
+          <ConnectionStatus />
           <IconButton label={`Close ${title.toLowerCase()}`} title="Close (Esc)" onClick={closeOverlay}><X /></IconButton>
         </header>
         <div className="flex min-h-0 flex-1">{children}</div>
