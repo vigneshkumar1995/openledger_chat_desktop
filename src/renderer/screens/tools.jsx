@@ -14,51 +14,21 @@ import { ToolGlyph } from "@/components/tools-hub/shell/tool-glyph";
 import { UpgradeFlash } from "@/components/tools-hub/shell/upgrade-flash";
 import { familyById, familyStyle } from "@/components/tools-hub/shell/family-style";
 import { ToolWorkspace } from "@/components/tools-hub/workspaces";
-import { linkHref } from "@/components/tools-hub/workspaces/engines/link-workspace";
 import { toolPath } from "@/lib/tools-hub/contract";
 import { familyName } from "@/lib/tools-hub/family-text";
 import { navigate } from "../next/location-store";
 import { ScreenNotFound } from "../app/screen-states";
 import { rememberTool } from "../app/recent-tools";
-import { MAX_PINS, refreshShelf, togglePin, useToolShelf } from "../app/tool-shelf";
+import { refreshShelf, useToolShelf } from "../app/tool-shelf";
 import { aliasOf, allTools, familiesWith, findTool, useToolText } from "../app/tools-catalog";
-import { popupActions } from "../kit/actions";
 import { nextBox } from "../kit/geometry";
 import { PageFrame, PageState } from "../kit/page";
-import { go } from "../workbench/history/history-provider";
 import { LIMITS, layoutStore, useLayout } from "../workbench/layout";
 import { IconButton, SearchBox, Tabs, mac } from "../workbench/controls";
 import { focusFirstItem, moveFocus } from "../workbench/list-keys";
-import { showNotice } from "../workbench/notice";
 import { useSlot } from "../workbench/screen-controls";
 import { Splitter } from "../workbench/splitter";
-
-/** A tool that only opens another part of the app goes straight there; a page with one button would be in the way. */
-const placeOf = (tool) => (tool.config.engine === "link" ? linkHref(tool.config.href, tool.config.prefill) : toolPath(tool.slug));
-function open(tool, newWindow) {
-  if (newWindow) return void window.heyopen.openWindow(placeOf(tool));
-  if (tool.config.engine === "link") rememberTool(tool.slug);
-  return go(placeOf(tool));
-}
-function pin(slug) {
-  if (!togglePin(slug)) showNotice(`You can pin up to ${MAX_PINS} tools. Unpin one first.`);
-}
-/** Every button that opens a tool: a click, a new window with the middle button, and a menu. */
-const launch = (tool, pinned) => ({
-  type: "button",
-  "data-item": "",
-  onClick: (e) => open(tool, e.metaKey || e.ctrlKey),
-  onAuxClick: (e) => e.button === 1 && open(tool, true),
-  onContextMenu: (e) => {
-    e.preventDefault();
-    void popupActions([
-      { id: "open", label: "Open", run: () => open(tool) },
-      { id: "window", label: "Open in new window", run: () => open(tool, true) },
-      null,
-      { id: "pin", label: pinned ? "Unpin" : "Pin", run: () => pin(tool.slug) },
-    ]);
-  },
-});
+import { launch, pin } from "../workbench/tool-launch";
 
 function ToolRow({ tool, pinned }) {
   const label = `${pinned ? "Unpin" : "Pin"} ${tool.name}`;

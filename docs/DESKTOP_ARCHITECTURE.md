@@ -88,7 +88,7 @@ Over any screen: Search (Cmd/Ctrl+K), Settings (Cmd/Ctrl+,), Plans
 
 **What is shared and what is new.** The chat engine, composer, tool forms and payments are the web app's code, so behaviour and money logic exist once. The frame, navigation, history, search, settings structure, model list and plan layout are new.
 
-**Four places read the shared markup** instead of an API: the greeting and recent tools (the empty chat's container), the outline (`data-message-id`), Stop (the button's icon), and the tool divider (`.ws-cols`). Each has an end-to-end test, so a web change that breaks one fails a test after a sync.
+**Four places read the shared markup** instead of an API: the greeting and tools (the empty chat's container), the outline (`data-message-id`), Stop (the button's icon), and the tool divider (`.ws-cols`). Each has an end-to-end test, so a web change that breaks one fails a test after a sync.
 
 **Windows.** Any chat, tool or screen can open in its own window. Windows share the session and stored chats, as browser tabs do on the web.
 

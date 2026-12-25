@@ -39,6 +39,7 @@ Last updated: 24 December 2026.
 
 ## Record
 
+- **Tools in an empty chat (25 December, `feature/web-features`):** Quick Chat and Agentic Chat show six tools below the box: pinned, then last used, then some to start with. Fixed: their icons had no colour until AI Tools had been opened.
 - **AI Tools (25 December, `feature/web-features`):** a tool opens as a full-height workspace: name, one line, form and result side by side, main button always in view, no mascot. The list keeps its compact rows by kind; a card layout grouped by goal was tried and dropped at the owner's request. Tools can be pinned, and then show above "Recently used". Rows show the whole purpose on two lines, headings carry a count and stay on top while scrolling, and a pin appears on the row under the pointer.
 - **Without an account (24 December, `feature/web-features`):** a settings menu beside "Sign in", with theme and language, and a Sign in button in the top bar of chats. The theme is in the signed-in account menu too.
 - **New (24 December, `feature/web-features`):** it opens a small choice beside the button, Quick Chat or Agentic Chat, instead of a chat. A new comparison starts from Compare.
@@ -51,7 +52,7 @@ Last updated: 24 December 2026.
 - **Modified in the web app:** nothing.
 - **Reused:** 933 source files, listed with hashes in `shared/manifest.json`; 23 overrides.
 - **APIs:** unchanged. The web app's `/api/*`, Studio, the account API, Clerk's native API.
-- **Tests:** 190 unit, 115 end to end, all passing.
+- **Tests:** 191 unit, 116 end to end, all passing.
 
 ## Decisions waiting for the owner
 

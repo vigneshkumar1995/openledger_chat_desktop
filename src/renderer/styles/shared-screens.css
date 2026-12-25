@@ -15,17 +15,21 @@
 /* The website's octopus at rest: 90 frames in a row (scripts/render-octopus.mjs), one 6-second loop. */
 .wb-octopus { flex: none; width: 52px; height: 44.8px; background: url("../assets/octopus.webp") 0 0 / 4680px 44.8px no-repeat; animation: wb-octopus 6s steps(90) infinite; }
 @keyframes wb-octopus { to { background-position-x: -4680px; } }
-.wb-start-tools { order: 3; width: 100%; max-width: var(--column); padding: 0 4px; }
-.wb-start-tools header { display: flex; justify-content: space-between; margin-bottom: 8px; font-size: 13px; color: var(--text-secondary); }
+/* The tools below the box: icon and name. What each is for is in its tooltip; there is no room for it here. */
+.tools-hub.wb-start-tools { order: 3; width: 100%; height: auto; max-width: var(--column); padding: 0 4px; overflow: visible; background: none; container: start / inline-size; }
+.wb-start-tools header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; padding: 0 2px; font-size: 13px; color: var(--text-secondary); }
+.wb-start-tools header button { display: inline-flex; align-items: center; gap: 2px; border-radius: 5px; }
 .wb-start-tools header button:hover { color: var(--text-primary); }
-.wb-start-tools > div { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
-.wb-start-tool { display: flex; align-items: center; gap: 10px; min-width: 0; padding: 10px; border: 1px solid var(--border-default); border-radius: 10px; font-size: 13px; text-align: left; }
-.wb-start-tool:hover { border-color: var(--border-strong); }
+.wb-start-tools header svg { width: 14px; height: 14px; }
+.wb-start-tools > div { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.wb-start-tool { display: flex; align-items: center; gap: 11px; min-width: 0; padding: 8px 12px 8px 8px; border: 1px solid var(--border-default); border-radius: 12px; background: var(--bg-surface); font-size: 13.5px; font-weight: 500; text-align: left; color: var(--text-primary); transition: border-color 0.12s, box-shadow 0.12s; }
+.wb-start-tool:hover { border-color: var(--border-strong); box-shadow: 0 4px 12px -8px rgb(0 0 0 / 0.35); }
+@container start (max-width: 600px) { .wb-start-tools > div { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 [data-testid="chat-stage"][data-centred] > [aria-hidden]:first-child { order: -2; }
 [data-testid="chat-stage"][data-centred] > [aria-hidden]:not(:first-child) { order: 4; }
 [data-testid="chat-stage"][data-centred] > .wb-greeting { margin-bottom: 20px; }
 [data-testid="chat-stage"][data-centred] > .wb-start-tools { margin: 16px auto 0; padding: 0 20px; }
-@media (max-height: 620px) { .wb-start-tools { display: none; } }
+@media (max-height: 620px) { .tools-hub.wb-start-tools { display: none; } }
 
 
 /* ---- plans: cards side by side. The shared grid already lines their parts up in rows; this fits it to the dialog. */

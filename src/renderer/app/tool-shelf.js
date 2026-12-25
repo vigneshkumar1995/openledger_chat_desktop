@@ -42,6 +42,11 @@ export function togglePin(slug) {
 export const refreshShelf = changed;
 if (typeof window !== "undefined") window.addEventListener("storage", (e) => [PINS, RECENT].includes(e.key) && changed());
 
+/** For someone who hasn't used many tools yet: one of each main kind. */
+const STARTERS = ["ai-writer", "ai-image-generator", "background-remover", "ai-summarizer", "ai-presentation-maker", "ai-photo-editor"];
+/** The slugs an empty chat offers: pinned, then last used, then the starters, up to `count` and none twice. */
+export const toolsAtHand = ({ pinned, recent }, count = STARTERS.length) => [...new Set([...pinned, ...recent, ...STARTERS])].slice(0, count);
+
 export const useToolShelf = () =>
   useSyncExternalStore((l) => {
     listeners.add(l);

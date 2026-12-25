@@ -325,6 +325,23 @@ describe("workbench", () => {
       await pane("sidebar").waitFor();
     });
   });
+  it("both empty chats offer six tools in their own colours, and open them", async () => {
+    for (const path of ["/chat", "/agentic-chat"]) {
+      await t.go(path);
+      const tools = p.getByRole("region", { name: "Tools", exact: true });
+      await tools.waitFor();
+      assert.equal(await tools.locator(".wb-start-tool").count(), 6);
+      const looks = await tools.locator(".th-glyph").first().evaluate((el) => [getComputedStyle(el).backgroundColor, el.offsetWidth]);
+      assert.notEqual(looks[0], "rgba(0, 0, 0, 0)");
+      assert.equal(looks[1], 36);
+    }
+    const tools = p.getByRole("region", { name: "Tools", exact: true });
+    await tools.locator(".wb-start-tool").first().click();
+    await p.getByTestId("tool-page").waitFor();
+    await t.go("/chat");
+    await tools.getByRole("button", { name: "All tools" }).click();
+    await arrive("/ai-tools");
+  });
   it("the octopus sits beside the greeting in both chats, moves gently, and rests when asked to", async () => {
     const octopus = p.getByTestId("octopus");
     const frame = () => octopus.evaluate((el) => getComputedStyle(el).backgroundPositionX);

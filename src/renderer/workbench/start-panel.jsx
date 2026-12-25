@@ -1,19 +1,21 @@
 /**
- * What surrounds the message box in an empty chat: a greeting above, the tools
- * used last below. The box itself belongs to the shared chat screens, so this
+ * What surrounds the message box in an empty chat: a greeting above, a few
+ * tools below (pinned, last used, then some to start with). The box itself belongs to the shared chat screens, so this
  * finds their empty state and draws into it (order is set in shared-screens.css).
  */
+import "@/components/tools-hub/shell/tools-hub.css"; // the tools' colours
 import { useEffect, useState } from "react";
 import { createPortal } from "react-dom";
 import { useSelector } from "react-redux";
 import { useTranslation } from "react-i18next";
+import { ChevronRight } from "lucide-react";
 import { useDisplayIdentity } from "@/components/auth/use-display-name";
 import { ToolGlyph } from "@/components/tools-hub/shell/tool-glyph";
-import { toolPath } from "@/lib/tools-hub/contract";
 import { firstName, greeting } from "../app/greeting";
-import { recentTools } from "../app/recent-tools";
+import { toolsAtHand, useToolShelf } from "../app/tool-shelf";
 import { findTool, useToolText } from "../app/tools-catalog";
 import { go } from "./history/history-provider";
+import { launch } from "./tool-launch";
 
 const HOST = '[data-pane="main"] :is([data-thread-viewport] > .min-h-full, [data-testid="chat-stage"][data-centred])';
 
@@ -40,32 +42,31 @@ export function StartPanel() {
   const host = useHost();
   const { i18n } = useTranslation();
   const localize = useToolText();
+  const shelf = useToolShelf();
   const signedIn = Boolean(useSelector((s) => s.auth.authToken));
   const userInfo = useSelector((s) => s.auth.userInfo);
   const { name, kind } = useDisplayIdentity({ userInfo });
   if (!host) return null;
   /* A wallet address is not something to greet anyone by. */
   const who = signedIn && kind !== "address" ? firstName(name) : "";
-  const tools = recentTools().map(findTool).filter(Boolean).slice(0, 3).map(localize);
+  const tools = toolsAtHand(shelf).map(findTool).filter(Boolean).map(localize);
   return createPortal(
     <>
       <h1 className="wb-greeting" data-testid="greeting">
         <span aria-hidden="true" className="wb-octopus" data-testid="octopus" />
         <span>{greeting(i18n.language)}{who ? `, ${who}` : ""}</span>
       </h1>
-      {tools.length ? (
-        <section aria-label="Recent tools" className="wb-start-tools">
-          <header><h2>Recent tools</h2><button type="button" onClick={() => go("/ai-tools")}>View all</button></header>
-          <div>
-            {tools.map((tool) => (
-              <button key={tool.slug} type="button" className="wb-start-tool" onClick={() => go(toolPath(tool.slug))}>
-                <ToolGlyph icon={tool.icon} family={tool.family} size="md" />
-                <span className="truncate">{tool.name}</span>
-              </button>
-            ))}
-          </div>
-        </section>
-      ) : null}
+      <section aria-label="Tools" className="tools-hub wb-start-tools">
+        <header><h2>Tools</h2><button type="button" onClick={() => go("/ai-tools")}>All tools<ChevronRight aria-hidden /></button></header>
+        <div>
+          {tools.map((tool) => (
+            <button key={tool.slug} {...launch(tool, shelf.pinned.includes(tool.slug))} className="wb-start-tool" title={tool.summary}>
+              <ToolGlyph icon={tool.icon} family={tool.family} size="sm" />
+              <span className="truncate">{tool.name}</span>
+            </button>
+          ))}
+        </div>
+      </section>
     </>,
     host,
   );

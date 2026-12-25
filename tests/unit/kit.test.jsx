@@ -18,7 +18,7 @@ const { clock, columnsFor, fitZoom, keepInside, nextBox, zoomAt, zoomStep } = aw
 const { useCollection } = await import("../../src/renderer/kit/use-collection.js");
 const { usePages } = await import("../../src/renderer/kit/use-pages.js");
 const { popupActions } = await import("../../src/renderer/kit/actions.jsx");
-const { MAX_PINS, togglePin } = await import("../../src/renderer/app/tool-shelf.js");
+const { MAX_PINS, togglePin, toolsAtHand } = await import("../../src/renderer/app/tool-shelf.js");
 const { playerKey } = await import("../../src/renderer/kit/player.jsx");
 
 const box = (left, top, width = 100, height = 100) => ({ left, top, width, height });
@@ -234,6 +234,16 @@ describe("changes to shared files", () => {
 });
 
 describe("pinned tools", () => {
+  it("an empty chat offers six real tools: pinned, last used, then starters, none twice", () => {
+    const { tools } = JSON.parse(fs.readFileSync(path.join(SHARED, "../generated/tools-catalog.json"), "utf8"));
+    const known = new Set(tools.map((t) => t.slug));
+    const fresh = toolsAtHand({ pinned: [], recent: [] });
+    expect(fresh).toHaveLength(6);
+    expect(fresh.filter((s) => !known.has(s))).toEqual([]);
+    const used = toolsAtHand({ pinned: ["ai-humanizer"], recent: ["ai-writer", "ai-humanizer"] });
+    expect(used.slice(0, 2)).toEqual(["ai-humanizer", "ai-writer"]);
+    expect(new Set(used).size).toBe(6);
+  });
   it("pins are kept in order, up to a limit", () => {
     for (let i = 0; i < MAX_PINS; i += 1) expect(togglePin(`t${i}`)).toBe(true);
     expect(togglePin("one-too-many")).toBe(false);
