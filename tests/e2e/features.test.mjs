@@ -552,6 +552,27 @@ describe("the web app's other features", () => {
     await p.keyboard.press("Enter");
     await head().getByRole("heading", { name: "Launch plan, final" }).waitFor();
   });
+  it("a chat in the sidebar shows its actions under the pointer, without opening it", async () => {
+    await row(/Launch plan/).click();
+    await arrive(/^\/agentic-chat\/.+/);
+    const here = p.url();
+    const other = row(/Competitor notes/);
+    const actions = other.locator("button");
+    await head().hover();
+    assert.equal(await actions.isVisible(), false);
+    await other.hover();
+    assert.equal(await actions.getAttribute("aria-label"), "Chat actions");
+    await actions.click();
+    const menu = (await t.asked()).at(-1);
+    for (const label of ["Open", "Rename…", "Pin", "Archive", "Delete…"]) assert.ok(menu.labels.includes(label), `${label} in ${menu.labels}`);
+    assert.equal(p.url(), here, "the chat is not opened");
+    await t.answer("Rename…");
+    await actions.click();
+    await p.getByRole("textbox", { name: "Chat name" }).fill("Competitor notes, new");
+    await p.keyboard.press("Enter");
+    await row(/Competitor notes, new/).waitFor();
+    assert.equal(p.url(), here);
+  });
   it("a chat gets one share link, however often the button is clicked", async () => {
     server.state.shares.length = 0;
     server.state.shareDelay = 1200;

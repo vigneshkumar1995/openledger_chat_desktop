@@ -41,7 +41,7 @@ export async function launch({ backend, profile } = {}) {
       menu.popup = ({ callback } = {}) => {
         globalThis.asked.push({ kind: "menu", labels: flat(template).map((i) => i.label).filter(Boolean) });
         const wanted = globalThis.answers.shift();
-        flat(template).find((i) => i.label === wanted)?.click();
+        if (wanted) flat(template).find((i) => i.label === wanted)?.click(); // no answer: closed without a choice
         callback?.();
       };
       return menu;

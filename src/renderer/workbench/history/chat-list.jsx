@@ -1,6 +1,6 @@
-/** The sidebar's chats: pinned, folders, recents. Keyboard, right-click and drag to a folder. */
+/** The sidebar's chats: pinned, folders, recents. Actions on each row and by right-click, keyboard, and drag to a folder. */
 import { useMemo, useRef, useState } from "react";
-import { ChevronDown, FolderPlus } from "lucide-react";
+import { ChevronDown, Ellipsis, FolderPlus } from "lucide-react";
 import { useStorageNotice } from "@/lib/chat/storage-notice";
 import { askText } from "../ask-text";
 import { IconButton } from "../controls";
@@ -17,6 +17,7 @@ export function ChatList() {
   const [closed, setClosed] = useState(() => new Set());
   const [editing, setEditing] = useState(null);
   const [dropOn, setDropOn] = useState(null);
+  const [menuOf, setMenuOf] = useState(null); // its button stays while the menu is open
   const list = useRef(null);
 
   const shown = useMemo(() => filterRows(history.rows), [history.rows]);
@@ -29,13 +30,20 @@ export function ChatList() {
     if (!next.delete(id)) next.add(id);
     return next;
   });
-  const menu = (rows) => chatMenu(history, rows, { rename: (row) => setEditing(row.key) });
+  const menu = async (row) => {
+    setMenuOf(row.key);
+    try {
+      await chatMenu(history, [row], { rename: (r) => setEditing(r.key) });
+    } finally {
+      setMenuOf(null);
+    }
+  };
 
   const onRowKey = (e, row) => {
     if (e.key === "Enter") openRow(row, { newWindow: e.metaKey || e.ctrlKey });
     else if (e.key === "F2") setEditing(row.key);
     else if (e.key === "Delete" || (e.key === "Backspace" && e.metaKey)) void deleteRows(history, [row]);
-    else if (e.key === "ContextMenu" || (e.key === "F10" && e.shiftKey)) void menu([row]);
+    else if (e.key === "ContextMenu" || (e.key === "F10" && e.shiftKey)) void menu(row);
     else return;
     e.preventDefault();
     e.stopPropagation();
@@ -102,17 +110,30 @@ export function ChatList() {
                 title={row.title}
                 draggable
                 className="wb-row"
+                data-menu={menuOf === row.key || undefined}
                 onDragStart={(e) => e.dataTransfer.setData("application/x-heyopen-chat", row.key)}
                 onClick={(e) => openRow(row, { newWindow: e.metaKey || e.ctrlKey })}
                 onAuxClick={(e) => e.button === 1 && openRow(row, { newWindow: true })}
                 onKeyDown={(e) => onRowKey(e, row)}
                 onContextMenu={(e) => {
                   e.preventDefault();
-                  void menu([row]);
+                  void menu(row);
                 }}
               >
                 <KindIcon kind={row.kind} />
                 <span className="wb-fade">{row.title || "Untitled"}</span>
+                <IconButton
+                  label="Chat actions"
+                  aria-haspopup="menu"
+                  tabIndex={-1}
+                  onClick={(e) => {
+                    e.stopPropagation();
+                    void menu(row);
+                  }}
+                  onAuxClick={(e) => e.stopPropagation()}
+                >
+                  <Ellipsis />
+                </IconButton>
               </div>
             ),
           )}
