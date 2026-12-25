@@ -61,6 +61,7 @@ export function featureState() {
     rooms: [],
     roomMessages: [],
     files: 0,
+    shares: [],
   };
 }
 
@@ -107,6 +108,19 @@ export async function answerFeature({ req, res, url, path, data, state, origin, 
 
   const up = path.replace("/api/upstream/studio", "");
   if (up === "/users/referral") return ok({ data: { referral_code: "TEST42" } });
+  const sharing = /^\/agentic\/threads\/([^/]+)\/share$/.exec(up);
+  if (sharing) {
+    await new Promise((r) => setTimeout(r, state.shareDelay ?? 0));
+    const id = `share${state.shares.length + 1}`;
+    const share = { share_id: id, path: `/share/a/${id}`, thread_id: sharing[1], revoked_at: null };
+    state.shares.push(share);
+    return ok(share);
+  }
+  if (up === "/agentic/shares") return ok({ shares: state.shares.filter((s) => s.thread_id === url.searchParams.get("thread_id")) });
+  if (up.startsWith("/agentic/shares/") && method === "DELETE") {
+    state.shares.find((s) => up.endsWith(`/${s.share_id}`)).revoked_at = new Date().toISOString();
+    return ok({ ok: true });
+  }
   if (up === "/agentic/assets" && method === "GET") {
     const kind = url.searchParams.get("kind");
     const source = url.searchParams.get("source");

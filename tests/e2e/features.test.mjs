@@ -552,6 +552,44 @@ describe("the web app's other features", () => {
     await p.keyboard.press("Enter");
     await head().getByRole("heading", { name: "Launch plan, final" }).waitFor();
   });
+  it("a chat gets one share link, however often the button is clicked", async () => {
+    server.state.shares.length = 0;
+    server.state.shareDelay = 1200;
+    const share = head().getByTestId("share-link");
+    const panel = p.getByRole("dialog", { name: "Share and export" });
+    const made = () => asked("POST", "/share").filter((r) => r.path.includes("/agentic/threads/")).length;
+    const before = made();
+    const create = panel.getByTestId("share-create");
+    const links = panel.getByRole("textbox", { name: "Share link" });
+    await share.click();
+    await until(() => create.isEnabled(), "it can be created");
+    await create.evaluate((el) => { for (let i = 0; i < 5; i += 1) el.click(); });
+    /* Closed and opened again while the link is still being made. */
+    await p.keyboard.press("Escape");
+    await share.click();
+    await links.waitFor();
+    assert.equal(made() - before, 1);
+    assert.equal(await links.count(), 1);
+    assert.equal(await create.count(), 0, "nothing more to create");
+    await panel.getByRole("button", { name: "Copy link" }).waitFor();
+    await p.keyboard.press("Escape");
+    await share.click();
+    await links.waitFor();
+    assert.equal(await create.count(), 0, "nor after opening it again");
+    /* Turned off, a new one can be made. */
+    server.state.shareDelay = 0;
+    await panel.getByTestId("share-revoke").click();
+    await create.click();
+    await links.waitFor();
+    /* A link made elsewhere since the panel opened is shown, not doubled. */
+    await panel.getByTestId("share-revoke").click();
+    await create.waitFor();
+    server.state.shares.push({ ...server.state.shares[0], share_id: "elsewhere", path: "/share/a/elsewhere", revoked_at: null });
+    await create.click();
+    await links.waitFor();
+    assert.equal(made() - before, 2);
+    await p.keyboard.press("Escape");
+  });
   it("pictures and videos in a chat use the same viewer and player", async () => {
     server.state.chatFiles = ["/images/cdn/3.png", "/images/cdn/4.png", "/images/cdn/1.mp4"];
     await t.go("/chat");

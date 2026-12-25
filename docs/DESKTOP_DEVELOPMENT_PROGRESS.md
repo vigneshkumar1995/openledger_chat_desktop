@@ -39,6 +39,7 @@ Last updated: 24 December 2026.
 
 ## Record
 
+- **One share link per chat (25 December, `feature/web-features`):** while an Agentic Chat has a link, the Share panel shows it and offers no new one. Repeated clicks, and reopening the panel while a link is being made, give the same link. Frontend only.
 - **Octopus while a tool works, dark settings (25 December, `feature/web-features`):** a running tool shows the web app's own loading octopus. In the dark theme, blocks in Settings and Plans use the app's raised surface instead of the page's near-black.
 - **Tools in an empty chat (25 December, `feature/web-features`):** Quick Chat and Agentic Chat show six tools below the box: pinned, then last used, then some to start with. Fixed: their icons had no colour until AI Tools had been opened.
 - **AI Tools (25 December, `feature/web-features`):** a tool opens as a full-height workspace: name, one line, form and result side by side, main button always in view. The list keeps its compact rows by kind; a card layout grouped by goal was tried and dropped at the owner's request. Tools can be pinned, and then show above "Recently used". Rows show the whole purpose on two lines, headings carry a count and stay on top while scrolling, and a pin appears on the row under the pointer.
@@ -53,7 +54,7 @@ Last updated: 24 December 2026.
 - **Modified in the web app:** nothing.
 - **Reused:** 935 source files, listed with hashes in `shared/manifest.json`; 22 overrides.
 - **APIs:** unchanged. The web app's `/api/*`, Studio, the account API, Clerk's native API.
-- **Tests:** 191 unit, 117 end to end, all passing.
+- **Tests:** 191 unit, 118 end to end, all passing.
 
 ## Decisions waiting for the owner
 

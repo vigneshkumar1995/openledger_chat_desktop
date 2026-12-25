@@ -2,7 +2,8 @@
  * Share and export a chat, in a panel that hangs from the Share button: the
  * public link on top, the file formats in one row below. Same rules and calls
  * as the web's dialog: only synced, standard chats; a link is a copy of the
- * chat as it is now and can be turned off.
+ * chat as it is now and can be turned off. A chat has one link at a time: while
+ * it has one, there is nothing to create, only to copy or turn off.
  */
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
@@ -17,6 +18,18 @@ const place = () => {
   const box = document.querySelector('.wb-header [data-testid="share-link"]')?.getBoundingClientRect();
   return box?.width ? { top: box.bottom + 6, right: Math.max(8, window.innerWidth - box.right) } : { top: 48, right: 12 };
 };
+
+const activeShares = (api, threadId) => api.listShares(threadId).then((list) => (list || []).filter((s) => s && !s.revoked_at));
+/** Links being made, by chat. Kept outside the panel, so closing and reopening it can't start a second one. */
+const making = new Map();
+/** The chat's links, made first if it has none. Asking again meanwhile, by a double click or a reopened panel, gets the same answer. */
+function ensureShare(api, threadId) {
+  if (!making.has(threadId)) {
+    const work = activeShares(api, threadId).then(async (list) => (list.length ? list : [await api.createShare(threadId)]));
+    making.set(threadId, work.finally(() => making.delete(threadId)));
+  }
+  return making.get(threadId);
+}
 
 export function ShareDialog({ api, threadId, mode, lane, onClose, origin = __WEB_ORIGIN__ }) {
   const { t } = useTranslation("agents");
@@ -44,7 +57,12 @@ export function ShareDialog({ api, threadId, mode, lane, onClose, origin = __WEB
   }, []);
   useEffect(() => {
     if (!can.ok) return;
-    api.listShares(threadId).then((list) => setShares((list || []).filter((s) => s && !s.revoked_at))).catch(() => setShares([]));
+    let gone = false;
+    const show = (list) => gone || setShares(list);
+    (making.get(threadId) ?? activeShares(api, threadId)).then(show, () => show([]));
+    return () => {
+      gone = true;
+    };
   }, [api, threadId, can.ok]);
 
   const attempt = async (work, words) => {
@@ -68,8 +86,8 @@ export function ShareDialog({ api, threadId, mode, lane, onClose, origin = __WEB
     }
   };
   const create = () => attempt(async () => {
-    const s = await api.createShare(threadId);
-    setShares((cur) => [s, ...(cur || [])]);
+    setShares(await ensureShare(api, threadId));
+    panel.current?.focus(); // the button that had it is gone
   }, (err) => (err?.code === "uncensored_not_shareable" ? t("shareDialog.privateNotShareable", "Private chats can't be shared.") : t("shareDialog.createFailed", "Could not create the link. Try again.")));
   const revoke = (s) => attempt(async () => {
     await api.revokeShare(s.share_id);
@@ -117,9 +135,11 @@ export function ShareDialog({ api, threadId, mode, lane, onClose, origin = __WEB
                   ))}
                 </ul>
               )}
-              <button type="button" className={`wb-button mt-2.5 w-full ${shares?.length ? "" : "wb-primary"}`} onClick={create} disabled={busy || shares === null} data-testid="share-create">
-                <span className="inline-flex items-center gap-2">{busy ? <Loader2 className="size-3.5 animate-spin" /> : <Link2 className="size-3.5" aria-hidden />}{shares?.length ? t("shareDialog.createNew", "Create a new link") : t("shareDialog.create", "Create link")}</span>
-              </button>
+              {shares?.length ? null : (
+                <button type="button" className="wb-button wb-primary mt-2.5 w-full" onClick={create} disabled={busy || shares === null} data-testid="share-create">
+                  <span className="inline-flex items-center gap-2">{busy ? <Loader2 className="size-3.5 animate-spin" /> : <Link2 className="size-3.5" aria-hidden />}{t("shareDialog.create", "Create link")}</span>
+                </button>
+              )}
             </>
           )}
         </section>
