@@ -65,8 +65,7 @@
 .wb-tool .ws-empty { border: 1px dashed var(--border-default); border-radius: 12px; }
 .wb-tool .ws-empty img, .wb-tool .ws-link img { display: none; }
 .wb-tool .ws-empty p { font-size: 13px; }
-.wb-tool .ws-octo-load { border-radius: 0; background: var(--pane); backdrop-filter: none; animation: none; }
-.wb-tool .ws-octo-msg { font-size: 14px; }
+.wb-tool .ws-octo-load { border-radius: 0; background: var(--pane); backdrop-filter: none; }
 .wb-tool .ws-result { animation: none; }
 .wb-tool .ws-link { margin: 20px; border: 1px solid var(--border-default); border-radius: 12px; }
 @media (max-height: 560px) { .tool-head { padding-block: 7px; } }

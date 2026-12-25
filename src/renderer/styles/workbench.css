@@ -186,6 +186,11 @@ html[data-resizing] iframe { pointer-events: none; }
 /* ---- settings and plans. Above the frame, below the shared dialogs its sections open (z-index 200 and up). */
 .wb-overlay { position: fixed; z-index: 150; inset: 0; display: grid; place-items: center; padding: 32px; font-size: 13.5px; }
 .wb-sheet { display: flex; flex-direction: column; width: min(1080px, 100%); height: min(760px, 100%); overflow: hidden; outline: none; border: 1px solid var(--border-default); border-radius: 14px; background: var(--bg-surface); color: var(--text-primary); box-shadow: 0 32px 80px -20px rgb(0 0 0 / 0.5); }
+/* In the dark theme the sheet is lighter than the page, so the page's near-black would punch holes in it. Blocks sit just above the sheet instead. */
+.dark .wb-sheet { --bg-canvas: var(--bg-surface-raised); --bg-surface-sunken: var(--bg-surface-raised); }
+.dark .wb-sheet :is(input, select, textarea, button, fieldset).border-line { border-color: var(--border-strong); }
+.dark .wb-sheet :is(fieldset label:has(:checked), [role="tab"][aria-selected="true"], .wb-segments [aria-pressed="true"]) { background: var(--border-strong); }
+.wb-sheet [role="progressbar"].bg-sunken { background: var(--border-default); }
 .wb-sheet > header { display: flex; align-items: center; justify-content: space-between; height: 48px; flex: none; padding: 0 12px 0 20px; border-bottom: 1px solid var(--border-default); }
 .wb-sheet > header h1 { font-size: 14px; font-weight: 600; }
 .wb-settings-nav { display: flex; flex-direction: column; gap: 10px; width: 216px; flex: none; padding: 14px; border-right: 1px solid var(--border-default); }

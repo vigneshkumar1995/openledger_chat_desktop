@@ -26,7 +26,7 @@ const WEB = fs.existsSync(wanted) ? fs.realpathSync(wanted) : wanted;
 const MANIFEST = path.join(ROOT, "shared/manifest.json");
 
 /** Small images the UI needs offline. Larger showcase media streams from the backend. */
-const PUBLIC = ["Models", "menu-icons", "Icons", "souls", "auth", "heyopen_wordmark_white.svg", "Heyopen_wordmark_black.svg", "heyopen_icon_mark.svg", "heyopen_icon_mark_white.svg", "heyopen_icon_mark_black.svg", "heyopen_wallet_icon.png", "html-preview-frame.html"];
+const PUBLIC = ["Models", "menu-icons", "Icons", "souls", "auth", "heyopen_wordmark_white.svg", "Heyopen_wordmark_black.svg", "heyopen_icon_mark.svg", "heyopen_icon_mark_white.svg", "heyopen_icon_mark_black.svg", "heyopen_wallet_icon.png", "html-preview-frame.html", "tools-hub/octo-mascot.webp"];
 /** The desktop app has no server: nothing under these may ever be copied. */
 const SERVER_ONLY = [/^app\/api\//, /^middleware\.js$/, /^lib\/tools-hub\/catalog(\/|\.js$)/, /^lib\/tools-hub\/server\//, /^lib\/ai\/gateway\.js$/, /^lib\/guest\/server\.js$/, /(^|\/)\.env/];
 

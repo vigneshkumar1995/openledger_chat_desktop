@@ -1,7 +1,7 @@
 {
  "source": "openledger_chat",
  "commit": null,
- "syncedAt": "2026-12-24T21:29:07.249Z",
+ "syncedAt": "2026-12-25T16:23:40.737Z",
  "files": {
   "app/globals.css": "50e7a1522bb24fb2",
   "app/credits/page.js": "6bc7a1815b28c780",
@@ -287,6 +287,7 @@
   "components/tools-hub/workspaces/parts/history-panel.jsx": "bc404d0e73f9c240",
   "components/tools-hub/workspaces/parts/markdown.jsx": "89185add677f8acc",
   "components/tools-hub/workspaces/parts/object-url.js": "226432cb040135c7",
+  "components/tools-hub/workspaces/parts/octo-loader.jsx": "7eb47ad2f16c1f9a",
   "components/tools-hub/workspaces/parts/result-bar.jsx": "c769f9dbae3decea",
   "components/tools-hub/workspaces/parts/result-bits.jsx": "e076e88af86b5435",
   "components/tools-hub/workspaces/parts/toast.jsx": "9fb7c317f72115c2",
@@ -935,6 +936,7 @@
   "public/menu-icons/uncensored_ai.svg": "32f05ee3e4df477e",
   "public/souls/atlas.jpg": "104a4b576b7e7b10",
   "public/souls/sam.jpg": "58570a9acc1c9d1f",
-  "public/souls/zoe.jpg": "1f70d429b107acd0"
+  "public/souls/zoe.jpg": "1f70d429b107acd0",
+  "public/tools-hub/octo-mascot.webp": "a93824da697ee7ee"
  }
 }

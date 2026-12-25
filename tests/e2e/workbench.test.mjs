@@ -208,6 +208,23 @@ describe("workbench", () => {
     await until(async () => (await p.locator("dialog[open]").count()) === 0, "the dialog closes");
   });
 
+  it("dark settings: no block is darker than the sheet it lies on", async () => {
+    const wasDark = await p.evaluate(() => document.documentElement.classList.contains("dark"));
+    await p.evaluate(() => document.documentElement.classList.add("dark"));
+    for (const id of ["usage", "credits", "billing", "memory", "privacy", "storage", "account"]) {
+      await t.go(`/settings/${id}`);
+      const section = p.getByTestId(`settings-${id}`);
+      await section.waitFor();
+      await until(async () => (await section.innerText()).trim().length > 20, `${id} has loaded`);
+      const holes = await section.evaluate((el) => {
+        const black = "rgb(9, 9, 11)";
+        return [...el.querySelectorAll("div, section, ul, table, thead, tr, input, fieldset")].filter((e) => getComputedStyle(e).backgroundColor === black).map((e) => e.className);
+      });
+      assert.deepEqual(holes, [], id);
+    }
+    await p.evaluate((dark) => document.documentElement.classList.toggle("dark", dark), wasDark);
+    await p.getByRole("button", { name: "Close settings" }).click();
+  });
   it("settings open over a chat that is still answering, and leave it alone", async () => {
     server.state.chatWords = 60;
     server.state.chatDelay = 40;
@@ -453,7 +470,8 @@ describe("workbench", () => {
       const tool = p.getByTestId("tool-page");
       await tool.getByRole("textbox").first().fill("A post about tea");
       await p.keyboard.press("ControlOrMeta+Enter");
-      await tool.getByTestId("tool-working").waitFor();
+      await tool.locator(".ws-octo-load").waitFor();
+      await until(() => tool.locator(".ws-octo-img").evaluate((el) => el.complete && el.naturalWidth > 0), "the octopus shows while it works");
       await p.keyboard.press("ControlOrMeta+3");
       await arrive("/ai-tools");
       await row("AI Writer").click();
